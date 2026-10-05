@@ -29,6 +29,106 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    id: 'us-super-intelligence-force-2026-10-04',
+    image: '/news/us-super-intelligence-force.png',
+    imageAlt: '四個公共機構控制台連結中央 AI 核心與外圍利害關係人的彩色概念圖',
+    category: '政策與治理',
+    title: '美國成立 Super Intelligence Force：四大機關共管，但權限與問責仍待公開',
+    summary:
+      '川普宣布由國家情報總監 Jay Clayton 領導新的聯邦 AI 協調小組，成員橫跨 FTC、國防部與人事管理局；已確認的任務是統籌政府與產業及公眾溝通，但正式章程、權限、預算與公開報告規則仍不完整。',
+    publishedAt: '2026-10-04 21:12',
+    updatedAt: '2026-10-05 10:25',
+    tags: ['美國', 'AI 政策', 'Super Intelligence Force', 'Jay Clayton', 'FTC', '國防部'],
+    verified: true,
+    evidenceLevel: '官方確認',
+    evidenceNote:
+      '川普的官方 Truth Social 貼文確認小組成立、四名領導人、匯報關係與利害關係人範圍；AP、CBS News、TechCrunch 與 Reuters／DW 交叉核對主要事實。120 天報告、章程文字與部分職權細節目前主要來自媒體取得的資料，尚未見白宮正式公布完整章程、法定權限、預算或公開成果規則。',
+    body: [
+      {
+        heading: '共同確認的事實：四名官員組成新的聯邦 AI 協調核心',
+        text: '美國總統川普於 10 月 4 日宣布成立「Super Intelligence Force」，由國家情報總監 Jay Clayton 領導，聯邦貿易委員會主席 Andrew Ferguson、國防部研究與工程次長兼技術長 Emil Michael，以及人事管理局局長 Scott Kupor 共同領導。小組將直接向總統與白宮幕僚長 Susie Wiles 匯報；官方貼文、AP、CBS、TechCrunch 與 Reuters／DW 對成員與匯報關係的描述一致。[1][2][3][4][5]',
+        citations: [1, 2, 3, 4, 5],
+      },
+      {
+        heading: '已公布任務：統籌政府與產業、公眾及基礎設施的接觸',
+        text: '官方公告把任務描述為協調聯邦政府的 AI 工作，並與消費者、公共利益團體、宗教組織、關鍵基礎設施供應者及 AI 公司接觸。這使小組同時連結國安情報、競爭與消費者保護、國防研發，以及聯邦人才與組織管理；它比較像跨機關協調節點，而不是已由國會設立、具有單一明確法定權限的新監管機關。[1][2][3][5]',
+        citations: [1, 2, 3, 5],
+      },
+      {
+        heading: '媒體補充的章程方向：安全風險、競爭與避免過度監管並列',
+        text: 'TechCrunch 引述媒體取得的章程稱，小組預計在 120 天內提出 AI 風險與機會報告，並規劃回應 AI 促成的社會威脅，同時避免過度監管與監管俘虜。這些內容提供較具體的工作方向，但目前尚未在白宮公開的完整章程或行政命令中逐項核對，因此不能把媒體取得的時程與文字視為已完成的制度。[4] AP、CBS 與 Reuters／DW 則把成立背景連結到前一週六家 AI 公司簽署的自願安全承諾。[2][3][5]',
+        citations: [2, 3, 4, 5],
+      },
+      {
+        heading: '限制與矛盾：橫跨多機關不等於已有執行工具',
+        text: '目前公開資訊沒有說明小組是否可命令其他機關、要求公司交付資料、啟動獨立技術測試、公開會議紀錄或強制落實建議，也沒有列出預算、人員、利益衝突規則與公眾申訴機制。領導成員同時掌管情報、執法、軍事研發與聯邦人事，能帶來跨機關視角，也可能讓國安、產業競爭、消費者權益與勞動影響在同一架構內發生優先順序衝突。[1][2][3][4][5]',
+        citations: [1, 2, 3, 4, 5],
+      },
+      {
+        heading: '綜合判讀',
+        text: '這項任命把美國分散在情報、競爭執法、國防技術與政府人才體系的 AI 權責，拉進一個直接向白宮匯報的協調中心；短期價值在於加速跨機關決策與利害關係人溝通。它能否成為有效治理，則取決於完整章程是否公開、權限是否有法律依據、外部意見如何納入、風險評估能否獨立，以及 120 天後是否產生可追蹤的目標與成果。在這些條件出現前，應把它視為高層政策協調機制，而不是新的 AI 監管保證。[1][2][3][4][5]',
+        citations: [1, 2, 3, 4, 5],
+      },
+    ],
+    sources: [
+      {
+        id: 1,
+        name: 'Donald J. Trump／Truth Social',
+        type: '官方公告',
+        title: 'Announcement of the Super Intelligence Force',
+        url: 'https://truthsocial.com/@realDonaldTrump/posts/117382616783706638',
+        date: '2026-10-04',
+        reliability: '第一手官方來源',
+        reliabilityNote:
+          '總統本人公布小組成立、領導名單、匯報關係與接觸對象；頁面需啟用 JavaScript，且未附完整章程、法定權限或預算。',
+      },
+      {
+        id: 2,
+        name: 'Associated Press',
+        type: '新聞',
+        title: 'Trump names national intelligence director Jay Clayton to lead a new federal AI task force',
+        url: 'https://apnews.com/article/trump-jay-clayton-artificial-intelligence-task-force-b8689ea07de9102a52bd1cd2049b5901',
+        date: '2026-10-04',
+        reliability: '可信媒體',
+        reliabilityNote:
+          '獨立核對任命、成員、匯報關係與利害關係人範圍，並補充前一週自願安全協議背景。',
+      },
+      {
+        id: 3,
+        name: 'CBS News',
+        type: '新聞',
+        title: 'Trump announces formation of AI "Super Intelligence Force"',
+        url: 'https://www.cbsnews.com/news/ai-super-intelligence-force-trump-jay-clayton/',
+        date: '2026-10-04',
+        reliability: '可信媒體',
+        reliabilityNote:
+          '具名政治記者核對官方貼文、四名領導人與白宮安全協議脈絡，並直接連回原始公告。',
+      },
+      {
+        id: 4,
+        name: 'TechCrunch',
+        type: '新聞',
+        title: 'Trump unveils his new Super Intelligence Force',
+        url: 'https://techcrunch.com/2026/10/04/trump-unveils-his-new-super-intelligence-force/',
+        date: '2026-10-04',
+        reliability: '可信媒體',
+        reliabilityNote:
+          '核對成立與成員，並引述其他媒體取得的 120 天報告與章程方向；後兩項尚待政府公布完整文件。',
+      },
+      {
+        id: 5,
+        name: 'Reuters／DW',
+        type: '新聞',
+        title: 'Trump names AI czar to head White House task force',
+        url: 'https://www.dw.com/en/trump-ai-czar-clayton-task-force/a-79537966',
+        date: '2026-10-04',
+        reliability: '可信媒體',
+        reliabilityNote:
+          'Reuters 採訪線經 DW 免費呈現，核對小組領導、接觸對象與美國 AI 監管爭論背景。',
+      },
+    ],
+  },
+  {
     id: 'meta-muse-small-business-2026-09-29',
     image: '/news/meta-muse-small-business.png',
     imageAlt: 'AI 營運中樞連結商店、庫存、行銷、帳務與物流的彩色概念圖',
@@ -3339,6 +3439,16 @@ export const articles: Article[] = [
 
 export const calendarEvents = [
   {
+    id: 68,
+    date: '2026-10-04',
+    title: '美國成立 Super Intelligence Force 跨機關 AI 協調小組',
+    type: '政策',
+    company: 'White House／ODNI／FTC／DoD／OPM',
+    status: '已確認',
+    format: '線上',
+    source: 'https://truthsocial.com/@realDonaldTrump/posts/117382616783706638',
+  },
+  {
     id: 67,
     date: '2026-09-29',
     title: 'Meta 擴大 Muse for Small Business 跨工具營運代理',
@@ -3499,12 +3609,13 @@ export const calendarEvents = [
   {
     id: 56,
     date: '2026-10-01',
-    title: 'Project Suncatcher 首顆原型衛星預計隨 Transporter-18 發射',
+    title: 'Project Suncatcher 首顆原型衛星隨 Transporter-18 成功入軌',
     type: '產業',
     company: 'Google／Planet／SpaceX',
-    status: '預計',
+    status: '已確認',
     format: '實體',
-    source: 'https://www.spacex.com/launches/transporter18/',
+    source:
+      'https://blog.google/innovation-and-ai/models-and-research/google-research/project-suncatcher-prototype/',
   },
   {
     id: 48,
@@ -4037,24 +4148,9 @@ export const calendarEvents = [
 
 export const dailyPoints = [
   {
-    title: 'Sonnet 5.5 以同價換取更快、更少 token 的工作流',
-    text: '獨立測試支持部分效率改善，也顯示每項任務成本會隨工作負載與 effort 設定改變。',
-    articleId: 'claude-sonnet-55-2026-09-28',
-  },
-  {
-    title: '代理安全從模型護欄下沉到執行環境與硬體',
-    text: 'NVIDIA 以 OpenShell 限制權限、Sentry 獨立監控越界；效果與成本仍待第三方攻防測試。',
-    articleId: 'nvidia-open-agent-safety-platform-2026-09-28',
-  },
-  {
-    title: '前沿研究者要求政府監測 AI 自動化自身研發',
-    text: '新白皮書警告能力進步可能突然加速，但作者承認發生機率、速度與影響仍高度不確定。',
-    articleId: 'automated-ai-rd-intelligence-explosion-2026-09-28',
-  },
-  {
-    title: '佛州把 AI 安全爭議帶進模型開發禁制令',
-    text: '州方要求第三方安全審查與未成年人限制；法院尚未裁定，現階段不是禁令已生效。',
-    articleId: 'florida-openai-temporary-injunction-2026-09-28',
+    title: '美國把 AI 協調拉進情報、競爭、國防與政府人才四條線',
+    text: '新小組已獲官方確認，但完整章程、法定權限、預算、公開成果與外部問責仍待公布。',
+    articleId: 'us-super-intelligence-force-2026-10-04',
   },
 ];
 
@@ -5432,7 +5528,7 @@ export const dailyBriefing20260929 = {
   ],
 };
 
-export const dailyBriefing = {
+export const dailyBriefing20260930 = {
   date: '2026 年 9 月 30 日',
   updatedAt: '10:05',
   readingMinutes: 6,
@@ -5640,6 +5736,126 @@ export const dailyBriefing = {
       name: 'The Next Web',
       title: 'Meta expands Muse into a small-business AI agent',
       url: 'https://thenextweb.com/news/meta-muse-small-business-ai-agent',
+      type: '新聞',
+    },
+  ],
+};
+
+export const dailyBriefing = {
+  date: '2026 年 10 月 5 日',
+  updatedAt: '10:25',
+  readingMinutes: 5,
+  title: '美國成立跨機關 AI 協調核心，但治理能力仍取決於章程與問責',
+  summary:
+    '過去 24 小時唯一通過三個獨立來源門檻的新事件，是美國成立 Super Intelligence Force。情報、競爭執法、國防研發與聯邦人事四條線被拉進同一個白宮協調機制；成立與領導名單已確認，但完整權限、預算、公開成果與外部監督仍未落地。',
+  lead: '今天沒有用來源不足的模型預告或窗口外舊消息填滿版面。唯一通過正式刊登門檻的事件，是川普宣布成立「Super Intelligence Force」，由國家情報總監 Jay Clayton 領導，聯邦貿易委員會主席 Andrew Ferguson、國防部研究與工程次長兼技術長 Emil Michael，以及人事管理局局長 Scott Kupor 共同領導。這個組合把 AI 的國安風險、競爭與消費者保護、軍事與關鍵技術、政府人才及組織能力放進同一個直接向白宮匯報的協調中心。它可能加快跨機關決策，但目前公開資訊仍不足以證明它已具備獨立監管、強制取證、技術測試或執法能力。[1][2][3][4][5]',
+  sections: [
+    {
+      heading: '今日全貌：成立與人事已確認，制度細節仍分成兩個證據層級',
+      paragraphs: [
+        {
+          text: '官方 Truth Social 貼文確認小組名稱、四名領導人、向總統與白宮幕僚長 Susie Wiles 匯報，以及與消費者、公共利益團體、宗教組織、關鍵基礎設施供應者和 AI 公司接觸的範圍。AP、CBS News、TechCrunch 與 Reuters／DW 對這些核心事實的報導一致，因此「小組成立」不是媒體傳聞。[1][2][3][4][5]',
+          citations: [1, 2, 3, 4, 5],
+        },
+        {
+          text: '另一層是尚未由政府完整公開的制度細節。TechCrunch 引述媒體取得的章程稱，小組將在 120 天內提交風險與機會報告，並規劃處理 AI 促成的威脅，同時避免過度監管與監管俘虜。這提供重要方向，但目前找不到白宮公布的完整章程、行政命令、預算或工作時程，不能把報導中的每一項文字都當成已落實的政府規則。[4]',
+          citations: [4],
+        },
+      ],
+    },
+    {
+      heading: '消息關聯：從企業自律協議走向白宮跨機關協調',
+      paragraphs: [
+        {
+          text: '這項成立公告緊接在白宮與 Google、Anthropic、Meta、OpenAI、SpaceXAI、NVIDIA 簽署前沿 AI 自願安全協議之後。前一份協議要求公司建立內控、內部驗證、外部評估與董事會監督；新小組則試圖把政府內部的情報、競爭執法、國防技術與人事能力放在同一張桌上。前者處理公司如何自我治理，後者處理政府如何跨部門協調，但兩者目前都還缺少可強制執行的公開細則。[2][3][5]',
+          citations: [2, 3, 5],
+        },
+        {
+          text: '領導組合本身透露政策焦點：Clayton 帶入國家安全與對外競爭視角，Ferguson 掌握既有消費者保護及競爭法工具，Michael 連結軍事研發與關鍵基礎設施，Kupor 則對應政府人才、採用與組織執行。這比單一「AI czar」更像四個權力中心的聯席架構；優點是能跨越部會邊界，風險是不同機關對安全、速度、產業競爭與公民權益的優先順序可能衝突。[1][2][3][4]',
+          citations: [1, 2, 3, 4],
+        },
+      ],
+    },
+    {
+      heading: '市場、產業與企業影響：政策入口集中，合規訊號可能更快形成',
+      paragraphs: [
+        {
+          text: '對大型 AI 公司而言，新小組可能成為聯邦政府處理前沿模型安全、關鍵基礎設施、反壟斷、消費者風險與政府採購的高層入口。若協調有效，企業面對不同機關重複或矛盾要求的成本可能下降；若決策高度集中卻缺乏公開程序，政策可預測性反而可能取決於少數官員與白宮優先事項。[1][3][5]',
+          citations: [1, 3, 5],
+        },
+        {
+          text: '對中小型供應商、開源社群與企業客戶，最重要的不是名稱，而是小組會否建立可比較的安全測試、事件通報、關鍵基礎設施存取、採購條件與市場競爭規則。若標準只由大型實驗室與政府協商，小公司可能承受更高合規門檻；若同時納入公共利益團體、消費者與基礎設施營運者，則有機會把實際部署風險帶進決策。[1][2][4]',
+          citations: [1, 2, 4],
+        },
+        {
+          text: '由國家情報總監領導，也代表美國可能更重視 AI 供應鏈、模型能力外流、網路攻防與對中競爭。這可以加速回應高風險事件，但企業仍需要明確知道哪些要求屬國安、哪些屬民事執法、哪些只是政策建議，避免把協調小組的政治訊號誤當成已具法律效力的規則。[2][4][5]',
+          citations: [2, 4, 5],
+        },
+      ],
+    },
+    {
+      heading: '未確定處：權限、透明度與利益衝突規則都還沒有答案',
+      paragraphs: [
+        {
+          text: '官方公告沒有說明小組是否能命令其他機關、要求企業交付內部資料、啟動獨立模型測試、核准或阻止部署，也沒有公布預算、專職人力、會議規則、利益衝突處理、資料保存與公眾申訴機制。這些缺口決定它究竟是政策協調平台、總統顧問機制，還是可能逐步擴張的監管中樞。[1][2][3][5]',
+          citations: [1, 2, 3, 5],
+        },
+        {
+          text: '120 天報告與章程內容目前主要由媒體轉述，還需要政府公布原文才能核對交付期限、報告是否公開、是否要諮詢國會與州政府，以及建議如何轉化成行政命令、機關規則或立法。成立一個小組不等於風險已受控制，也不等於企業自願協議已有執法後果。[3][4][5]',
+          citations: [3, 4, 5],
+        },
+      ],
+    },
+    {
+      heading: '後續觀察：用公開文件與可追蹤成果檢驗協調是否有效',
+      paragraphs: [
+        {
+          text: '第一個觀察點是完整章程：應公開任務範圍、法律依據、成員權責、預算、人員、會議與利益衝突規則。第二個是外部參與：官方列出的消費者、公共利益、宗教、基礎設施與產業代表，是否有透明遴選、會議紀錄與不同意見摘要，而不只是閉門諮詢。[1][2][3]',
+          citations: [1, 2, 3],
+        },
+        {
+          text: '第三個是 120 天後能否看到可核對成果，包括共同風險分類、跨機關事件通報、模型測試標準、關鍵基礎設施防護、採購條件與責任分工。第四個是問責：若小組建議與 FTC 執法、國防採購、情報評估或州法衝突，誰做最後決定、如何接受國會與法院檢驗，必須在制度上說清楚。[2][4][5]',
+          citations: [2, 4, 5],
+        },
+      ],
+    },
+  ],
+  conclusion:
+    '今天的綜合判讀是，美國首次把 AI 的國安、競爭與消費者保護、國防研發及政府組織能力，明確放進一個直接向白宮匯報的四方協調核心。這是制度位置的改變，但還不是治理成效。它可能減少跨機關斷裂，也可能讓決策更集中而缺少透明程序。判斷這個小組是否有效，不能只看名稱或成員層級，而要看完整章程是否公開、權限是否有法律依據、外部意見是否真正進入決策、技術評估是否獨立，以及報告與後續措施能否被國會、法院、企業與公眾追蹤。',
+  sources: [
+    {
+      id: 1,
+      name: 'Donald J. Trump／Truth Social',
+      title: 'Announcement of the Super Intelligence Force',
+      url: 'https://truthsocial.com/@realDonaldTrump/posts/117382616783706638',
+      type: '官方公告',
+    },
+    {
+      id: 2,
+      name: 'Associated Press',
+      title: 'Trump names national intelligence director Jay Clayton to lead a new federal AI task force',
+      url: 'https://apnews.com/article/trump-jay-clayton-artificial-intelligence-task-force-b8689ea07de9102a52bd1cd2049b5901',
+      type: '新聞',
+    },
+    {
+      id: 3,
+      name: 'CBS News',
+      title: 'Trump announces formation of AI "Super Intelligence Force"',
+      url: 'https://www.cbsnews.com/news/ai-super-intelligence-force-trump-jay-clayton/',
+      type: '新聞',
+    },
+    {
+      id: 4,
+      name: 'TechCrunch',
+      title: 'Trump unveils his new Super Intelligence Force',
+      url: 'https://techcrunch.com/2026/10/04/trump-unveils-his-new-super-intelligence-force/',
+      type: '新聞',
+    },
+    {
+      id: 5,
+      name: 'Reuters／DW',
+      title: 'Trump names AI czar to head White House task force',
+      url: 'https://www.dw.com/en/trump-ai-czar-clayton-task-force/a-79537966',
       type: '新聞',
     },
   ],
