@@ -5,6 +5,7 @@ import type { RefObject } from 'react';
 import {
   CalendarDays,
   Check,
+  CircleHelp,
   ChevronLeft,
   ChevronRight,
   ExternalLink,
@@ -2016,7 +2017,9 @@ function GlossaryText({
             key={`${part}-${index}`}
             type="button"
             onClick={() => onTerm(term)}
-            className="rounded-sm border-b border-dashed border-current bg-secondary/60 px-0.5 font-inherit text-inherit transition hover:bg-secondary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
+            aria-haspopup="dialog"
+            aria-label={`查看專有名詞「${term.name}」的解釋`}
+            className="rounded-sm border-b-2 border-dotted border-blue-500 bg-blue-500/10 px-1 font-inherit font-semibold text-inherit transition hover:bg-blue-500/20 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 dark:border-blue-400 dark:bg-blue-400/10 dark:hover:bg-blue-400/20"
             title={`查看「${term.name}」的解釋`}
           >
             {part}
@@ -2223,6 +2226,12 @@ function ArticleView({
         <p className="mt-5 text-xl leading-9 text-muted-foreground">
           <GlossaryText text={article.summary} onTerm={onTerm} />
         </p>
+        <div className="mt-5 inline-flex items-center gap-2 rounded-full border border-blue-500/40 bg-blue-500/10 px-3 py-2 text-sm font-medium">
+          <CircleHelp className="size-4 text-blue-600 dark:text-blue-400" />
+          <span>
+            看到藍色虛線名詞時，點一下即可閱讀中文解釋與資料來源。
+          </span>
+        </div>
         <p className="mt-4 text-sm text-muted-foreground">
           發布 {article.publishedAt}・最後更新 {article.updatedAt}
         </p>
