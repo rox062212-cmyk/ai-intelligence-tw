@@ -1195,15 +1195,15 @@ function HomeView({
       </div>
       <div
         ref={latestRail}
-        className="flex snap-x snap-mandatory gap-6 overflow-x-auto scroll-smooth [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+        className="flex items-start snap-x snap-mandatory gap-6 overflow-x-auto scroll-smooth [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
       >
         {featuredArticles.map((article) => (
           <button
             key={article.id}
             onClick={() => onArticle(article)}
-            className="group shrink-0 basis-[88%] snap-start border-b border-border py-4 text-left sm:basis-[calc((100%-1.5rem)/2)] lg:basis-[calc((100%-3rem)/3)]"
+            className="group flex shrink-0 basis-[88%] snap-start flex-col self-start border-b border-border py-4 text-left sm:basis-[calc((100%-1.5rem)/2)] lg:basis-[calc((100%-3rem)/3)]"
           >
-            <div className="relative mb-3 aspect-[2/1] overflow-hidden bg-secondary">
+            <div className="relative mb-3 h-48 w-full shrink-0 overflow-hidden bg-secondary sm:h-52 xl:h-56">
               <img
                 src={article.image}
                 alt={article.imageAlt}
