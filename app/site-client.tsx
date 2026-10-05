@@ -1091,24 +1091,24 @@ function HomeView({
   };
 
   return (
-    <main className="mx-auto max-w-7xl px-4 py-10 lg:px-8">
+    <main className="mx-auto max-w-7xl px-4 py-7 lg:px-8 lg:py-6">
       <p
         suppressHydrationWarning
         className="text-sm font-semibold tracking-widest text-muted-foreground"
       >
         {todayLabel}・每日持續更新
       </p>
-      <h1 className="mt-4 max-w-4xl font-serif text-4xl font-medium leading-tight tracking-tight sm:text-5xl">
+      <h1 className="mt-3 max-w-4xl font-serif text-4xl font-medium leading-tight tracking-tight">
         掌握 AI 現況，也查得到每一次重要變化
       </h1>
-      <p className="mt-4 max-w-3xl text-lg leading-8 text-muted-foreground">
+      <p className="mt-3 max-w-3xl text-base leading-7 text-muted-foreground sm:text-lg">
         每日整理最新 AI
         情報，並持續保存可搜尋的歷史紀錄；每項結論都能回到原始資料。
       </p>
-      <div className="mt-10 grid gap-5 lg:grid-cols-[1.7fr_0.8fr]">
-        <section className="self-start rounded-2xl border border-border border-t-4 border-t-foreground bg-card p-6 sm:p-8">
+      <div className="mt-6 grid gap-5 lg:grid-cols-[1.7fr_0.8fr]">
+        <section className="self-start rounded-2xl border border-border border-t-4 border-t-foreground bg-card p-5 sm:p-6">
           <div className="flex items-center justify-between gap-3">
-            <h2 className="text-2xl font-semibold">每日 AI 重點</h2>
+            <h2 className="text-xl font-semibold sm:text-2xl">每日 AI 重點</h2>
             <div className="flex items-center gap-2 text-sm text-muted-foreground">
               <span className="rounded-full border border-border px-2.5 py-1 font-medium text-foreground">
                 {dailyBriefing.date.replaceAll('年 ', '.').replaceAll('月 ', '.').replace('日', '')}
@@ -1118,20 +1118,20 @@ function HomeView({
               </span>
             </div>
           </div>
-          <h3 className="mt-6 max-w-2xl font-serif text-3xl font-medium leading-tight">
+          <h3 className="mt-4 max-w-2xl font-serif text-2xl font-medium leading-tight">
             {dailyBriefing.title}
           </h3>
-          <p className="mt-3 max-w-2xl text-lg leading-8 text-muted-foreground">
+          <p className="mt-2 max-w-2xl leading-7 text-muted-foreground">
             五分鐘掌握今天 AI 產業的重要變化、實際影響與後續觀察。
           </p>
           <button
             onClick={onDaily}
-            className="mt-6 font-semibold underline underline-offset-4"
+            className="mt-4 font-semibold underline underline-offset-4"
           >
             閱讀今日完整整理 →
           </button>
         </section>
-        <aside className="rounded-2xl border border-border bg-card p-6">
+        <aside className="rounded-2xl border border-border bg-card p-5">
           <div className="flex items-center justify-between">
             <h2 className="text-xl font-semibold">即將發生</h2>
             <CalendarDays className="size-5" />
@@ -1139,7 +1139,7 @@ function HomeView({
           {upcomingEvents.map((event) => (
             <div
               key={event.id}
-              className="border-b border-border py-5 last:border-0"
+              className="border-b border-border py-3 last:border-0"
             >
               <div className="text-sm text-muted-foreground">
                 {event.date.slice(5).replace('-', '/')}
@@ -1152,13 +1152,13 @@ function HomeView({
           ))}
           <button
             onClick={onCalendar}
-            className="mt-3 font-semibold underline underline-offset-4"
+            className="mt-2 font-semibold underline underline-offset-4"
           >
             打開 AI 日曆 →
           </button>
         </aside>
       </div>
-      <div className="mt-12 flex items-end justify-between gap-4 border-b border-foreground pb-3">
+      <div className="mt-8 flex items-end justify-between gap-4 border-b border-foreground pb-3">
         <div>
           <button
             type="button"
@@ -1201,9 +1201,9 @@ function HomeView({
           <button
             key={article.id}
             onClick={() => onArticle(article)}
-            className="group shrink-0 basis-[88%] snap-start border-b border-border py-6 text-left sm:basis-[calc((100%-1.5rem)/2)] lg:basis-[calc((100%-3rem)/3)]"
+            className="group shrink-0 basis-[88%] snap-start border-b border-border py-4 text-left sm:basis-[calc((100%-1.5rem)/2)] lg:basis-[calc((100%-3rem)/3)]"
           >
-            <div className="relative mb-5 aspect-[16/9] overflow-hidden bg-secondary">
+            <div className="relative mb-3 aspect-[2/1] overflow-hidden bg-secondary">
               <img
                 src={article.image}
                 alt={article.imageAlt}
@@ -1221,10 +1221,10 @@ function HomeView({
             <span className="text-sm font-semibold text-muted-foreground">
               {article.category}・{evidenceLabel(article)}・{article.sources.length} 個來源
             </span>
-            <h3 className="mt-2 text-xl font-semibold leading-8 group-hover:underline">
+            <h3 className="mt-2 text-lg font-semibold leading-7 group-hover:underline">
               {article.title}
             </h3>
-            <p className="mt-2 leading-7 text-muted-foreground">
+            <p className="mt-1 text-sm leading-6 text-muted-foreground">
               {article.summary}
             </p>
           </button>
