@@ -2,6 +2,84 @@
 
 此檔只保存尚未達到正式發布門檻的事件。事件取得至少三個彼此獨立、免費且能直接閱讀的來源前，不得進入首頁或每日 AI 重點。
 
+## 2026-10-08 檢查（10:03 CST）
+
+檢查範圍：2026-10-07 10:03 至 2026-10-08 10:03（台北時間）；交叉搜尋官方公告、可信媒體、研究／技術來源與具名產業線索，並以原始事件發生或正式公開時間判定是否落在窗口，較晚報導不重新包裝窗口外事件。
+
+本次有四件事通過門檻並發布：Claude Haiku 5.5 上線（Anthropic、VentureBeat、Artificial Analysis、AWS）、Google SynthID Detector 全球公開（Google、TechCrunch、Ars Technica、Android Authority）、Windows Hybrid Intelligence 與 MXC（Microsoft、GeekWire、Windows Central）、Cantwell 前沿 AI 治理框架（美國參議院商務委員會、Roll Call、GeekWire）。文章分別保留長提示與 tokenizer 對成本的影響、浮水印未命中不能證明真實、完整 Copilot 體驗尚未推出，以及政策框架尚未成為法案等限制。
+
+### 芬蘭要求 Google 暫停兩處資料中心前置工程
+
+- 狀態：事件重要且來源充分，但原始監管通知發生於 10 月 6 日，早於本次固定窗口；不以 10 月 7–8 日較晚媒體稿重新包裝為今日新增。
+- 已有：芬蘭 Licensing and Supervision Authority（LVV）通知、Google 回應、The Guardian、Euronews、Helsinki Times 等可核對 Muhos 與 Kajaani 工程、環境影響評估與 10 月 23 日期限。
+- 後續：等待 Google 書面說明、LVV 正式強制處分或罰款、環評完成與工程恢復決定；若出現新的可驗證決定，再按新事件評估。
+
+### BEREC 生成式 AI 與網路開放影響報告
+
+- 狀態：歐洲監管機構已正式發布，但窗口內主要是 BEREC 自身報告與新聞稿，尚缺兩個獨立、免費且深入討論同一份報告的來源；不發布。
+- 已有：BEREC 10 月 7 日說明生成式 AI 服務逐漸成為資訊入口，並把報告連到 2027 工作計畫諮詢。
+- 缺口：需要消費者／網路中立團體、業者或政策媒體分析市場支配、互通性、流量與終端使用者權利，而不是以 BEREC 同一機構多頁充數。
+
+### Claude Haiku 5.5 社群越獄與成本回報
+
+- 狀態：可作受影響使用者線索，但個別 Reddit 測試方法、提示與樣本不可重現，不能寫成模型已普遍被突破或實際成本一定高於官方估算。
+- 已有：多個具名帳號回報高 token 使用、越獄與模型表現差異；Artificial Analysis 與 OpenRouter 已有可量化速度、輸出量與價格資料，正式文章只採可核對的技術量測。
+- 缺口：等待系統卡細節、可重現安全測試、跨提供者的固定任務成本與獨立研究者評議。
+
+### 其他來源不足或不合格線索
+
+- Finland 資料中心、Meta／Microsoft 內部 Claude 使用調整與多筆投資／IPO 數字，均不得因較晚轉述或聚合頁重新列為窗口內事件。
+- Anthropic Cyber Verification Program、Personal Agent Protocol、英國醫療 AI 監管 44 項建議與 OpenAI／Ironclad 評測仍缺足夠獨立來源或生產環境驗證，續留待查。
+- AI Weekly、AI Hub、社群討論與即時聚合站只用於發現線索，不列為正式三來源證據。
+
+### AI 日曆核對
+
+- 新增 10 月 7 日 Claude Haiku 5.5、Windows Hybrid Intelligence／MXC、Cantwell 前沿 AI 治理框架、Google SynthID Detector 全球公開四筆已確認事件。
+- COLM 官方頁仍顯示 2026 會議資訊；World Summit AI 2026 已結束，官網首頁已切換至 2027 年 10 月 6–7 日，沒有發現 2026 活動取消或延期證據，因此保留 10 月 7–8 日歷史紀錄，不把 2027 日期覆寫到舊事件。
+- 重新核對執行日前後各 180 天：NVIDIA AI Day Seoul 維持 11 月 9–10 日；NeurIPS 維持雪梨 12 月 6–12 日、亞特蘭大 12 月 8–13 日、巴黎 12 月 9–13 日；IEEE QAI 維持 12 月 13–16 日；AAAI-27 維持 2027 年 2 月 16–23 日；MWC Barcelona 維持 2027 年 3 月 1–4 日；NVIDIA GTC Berlin 維持 10 月 20–22 日，TEDAI Vienna 維持 10 月 28–30 日。未發現延期或取消。
+
+## 2026-10-07 檢查（10:10 CST）
+
+檢查範圍：2026-10-06 10:10 至 2026-10-07 10:10（台北時間）；交叉搜尋官方公告、可信媒體、研究與具名產業線索，並比對 10 月 6 日正式內容與既有待查清單。只把原始事件發生或正式公開時間落在固定窗口內的消息列為今日新增。
+
+本次有兩件事通過門檻並發布：Mistral Large 4 公開 API 預覽與 10 月 27 日開放權重計畫（Mistral、Axios、VentureBeat、Vals AI），以及 OpenAI 公開 722 份 AI 生成數學手稿與部分 Lean 形式化（OpenAI、AGMAI、ITmedia、Exame、公開 GitHub 倉庫）。文章分別保留權重尚未交付、最終模型與授權仍待核對，以及手稿數不等於獨立已解問題數、數學正確性與重要性仍待社群驗證等限制。
+
+### Anthropic 擴大 Cyber Verification Program
+
+- 狀態：官方細節充分，但缺少兩個獨立、免費且具編輯制度的同事件來源；不發布。
+- 已有：Anthropic 10 月 6 日公告確認三層存取、受支持模型、資料保留與安全要求；Claude 說明中心提供申請與控制細節；The Information 有一則簡訊報導，但全文受付費牆限制。
+- 缺口：Anthropic 公告、說明中心與 Project Glasswing 頁面屬同一組織，不能拆算多個獨立來源；Reddit 使用者回報可作社群線索，但不足以驗證漏洞數、阻擋率或實際存取效果。
+
+### Sierra／Meta Personal Agent Protocol
+
+- 狀態：協作官方公告已確認，獨立媒體與受影響方分析不足；不發布。
+- 已有：Sierra 10 月 6 日公告由 Meta、Sierra、Genesys、Instinct、Rocket、Shopify、Stripe、Walmart 共同發展以 OAuth 為基礎的個人代理協定；部分合作方頁面與二手技術整理可核對設計方向。
+- 缺口：目前可直接閱讀的主要材料多是同一協作公告或其改寫，尚無兩個獨立採訪來源核對治理、規格成熟度、互通測試、撤銷權與個資責任。
+
+### 英國接受醫療 AI 監管委員會 44 項建議
+
+- 狀態：政府決定與受影響機構回應已確認，獨立新聞查證不足；不發布。
+- 已有：英國政府／MHRA 10 月 6 日正式接受 44 項建議並啟動 AI Airlock 第三階段；Health Research Authority 發布獨立機構回應；原始委員會報告提供背景。
+- 缺口：政府新聞稿、政策回應與 Airlock 頁面屬同一政府體系；目前缺少兩個具編輯制度的免費媒體或患者／臨床團體來源，不能把政策方向寫成 44 條已生效法律。
+
+### OpenAI／Ironclad 電腦操作代理研究
+
+- 狀態：單一公司合作研究線，缺少獨立實測；不發布。
+- 已有：OpenAI 10 月 6 日公告與 Ironclad 合作，把 11 項合約、採購和核准工作流轉成訓練及評估任務，並公布 Astra 與 GPT-5.6 Sol 的內部比較。
+- 缺口：11 項任務、模擬時間與評分均由合作方共同設計，尚無第三方重現、客戶環境成效或錯誤與責任分析，不能把研究評測寫成生產效率證明。
+
+### 其他來源不足或不合格線索
+
+- Meta、Microsoft 減少內部 Claude 使用的消息主要來自 The Information 單一付費採訪線，其他內容多為轉述；不發布。
+- 韓國金融機構遭入侵已有政府與媒體確認，但把攻擊歸因於 ARTEX AI 或同一攻擊者的證據仍不足，未取得第三個獨立技術鑑識來源；續留待查。
+- Google Gemini 方案調整、Anthropic IPO 數字與推理晶片新創募資多依單一郵件、付費牆或未具名消息；未以社群截圖、內容聚合站或同一通訊社轉載湊滿來源。
+
+### AI 日曆核對
+
+- 新增 10 月 6 日 Mistral Large 4 API 預覽與 OpenAI 數學手稿公開兩筆已確認事件；另補入 10 月 14 日至 11 月 17 日 European AI Innovation Month、10 月 20–22 日 NVIDIA GTC Berlin、10 月 28–30 日 TEDAI Vienna，均依主辦單位頁面列為已確認。
+- World Summit AI Amsterdam 官方頁仍列 10 月 7–8 日，COLM 官方頁仍列 10 月 6–9 日；IEEE SMC 維持 10 月 4–7 日，未見取消或延期。
+- 已重新核對執行日前後各 180 天：NVIDIA AI Day Seoul 維持 11 月 9–10 日；NeurIPS 維持雪梨 12 月 6–12 日、亞特蘭大與巴黎 12 月 9–13 日；AAAI-27 維持 2027 年 2 月 16–23 日；MWC Barcelona 維持 2027 年 3 月 1–4 日。未發現既有事件取消或延期。
+
 ## 2026-10-06 檢查（10:20 CST）
 
 檢查範圍：2026-10-05 10:07 至 2026-10-06 10:07（台北時間）；交叉搜尋官方公告、可信媒體、研究與具名產業線索，並比對 10 月 5 日正式內容與既有待查清單。晚於固定截止時間的新稿留待下一次，窗口外事件不以較晚評論重新包裝。

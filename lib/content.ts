@@ -29,6 +29,525 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    id: 'claude-haiku-55-2026-10-07',
+    image: '/news/claude-haiku-55.png',
+    imageAlt: '高速小型 AI 核心同時調度程式、文件、資料庫與瀏覽器子代理的彩色概念圖',
+    category: '模型發布',
+    title: 'Claude Haiku 5.5 上線：短提示價格降九成，真正成本仍要看 token 與任務成功率',
+    summary:
+      'Anthropic 推出主打大量、低延遲工作的 Haiku 5.5，10 萬 token 以下每百萬輸入／輸出 token 定價 0.10／0.50 美元；獨立評測確認速度與價格競爭力，也顯示高推理強度可能非常冗長，不能把牌價直接等同每項工作成本。',
+    publishedAt: '2026-10-08 02:08',
+    updatedAt: '2026-10-08 10:03',
+    tags: ['Anthropic', 'Claude Haiku 5.5', '小型模型', 'API 定價', '代理', '獨立評測'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'Anthropic、VentureBeat、AWS 與 Artificial Analysis 共同確認模型上線、分段定價、百萬 token 上下文與代理用途；速度、能力與成本結論包含供應商測試及單一第三方評測，模型參數、訓練資料與完整安全細節未公開，實際每項工作成本仍受提示長度、tokenizer、推理強度與輸出長度影響。',
+    body: [
+      {
+        heading: '共同確認的事實：小型 Claude 5.5 已跨平台上線，價格採提示長度分段',
+        text: 'Anthropic 於 10 月 7 日推出 Claude Haiku 5.5，並在自家 API、Amazon Bedrock、Google Cloud 與 Microsoft Foundry 提供。10 萬 token 以下每百萬輸入／輸出 token 為 0.10／0.50 美元；超過門檻後價格提高。官方稱多數 Haiku 4.5 請求落在短提示區間，因此牌價降九成、綜合每項工作平均約便宜 75%。VentureBeat 與 AWS 均核對到同一分段規則與上線範圍。[1][2][4]',
+        citations: [1, 2, 4],
+      },
+      {
+        heading: '能力與用途：把快速重複工作交給小模型，大模型保留判斷任務',
+        text: '官方把 Haiku 5.5 定位在摘要、分類、資料庫查詢、客服、瀏覽器操作與大型模型的子代理，支援百萬 token 上下文、文字與影像輸入、工具與自適應思考。AWS 的實務說明也把它放在路由、文件掃描、小型程式修改與大量平行子代理；這是「分層模型」策略，而不是宣稱小模型在所有複雜任務取代 Opus 或 Sonnet。[1][2][4]',
+        citations: [1, 2, 4],
+      },
+      {
+        heading: '第三方評測：速度與價格亮眼，但長等待與高輸出量是重要反面證據',
+        text: 'Artificial Analysis 將最高推理設定的 Haiku 5.5 評為同價位模型中的高能力、高速度選項，測得約每秒 242 個輸出 token；同一頁也顯示首次 token 等待時間偏高，且完成其綜合評測時產生約 4.4 億輸出 token，顯著高於同類中位數。這表示單位 token 很便宜，不代表高強度推理一定低延遲或低總成本。[3]',
+        citations: [3],
+      },
+      {
+        heading: '限制與不同立場：供應商談平均節省，採購者要核對長提示與 tokenizer',
+        text: 'Anthropic 的 75% 節省已把新版 tokenizer 每項工作可能使用更多 token 的影響納入平均估算，但不同工作負載不會自然得到同樣結果。超過 10 萬 token 的長提示、預設自適應思考、冗長輸出、快取與批次折扣，都會改變真實帳單；供應商基準也不能替代企業自己的語言、工具錯誤、客服升級率與任務成功率測試。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '綜合判讀',
+        text: 'Haiku 5.5 的重要性不只是「更便宜的小模型」，而是讓企業更容易把代理拆成規劃層與大量執行層。它已具備可核對的價格、雲端供應與第三方初測，但最值得追蹤的是每個成功任務的總 token、延遲、重試與人工修正成本。若只用短提示牌價比較，會漏掉長上下文加價、思考強度與冗長輸出三個關鍵變數。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+    ],
+    sources: [
+      {
+        id: 1,
+        name: 'Anthropic',
+        type: '官方公告',
+        title: 'Introducing Claude Haiku 5.5',
+        url: 'https://www.anthropic.com/claude-haiku-5-5',
+        date: '2026-10-07',
+        reliability: '第一手官方來源',
+        reliabilityNote: '確認模型定位、分段價格、tokenizer 變動、平台與供應商自述評測；能力與平均節省仍屬供應商主張。',
+      },
+      {
+        id: 2,
+        name: 'VentureBeat',
+        type: '新聞',
+        title: 'Anthropic launches Claude Haiku 5.5 with 90% API price reduction, matching GPT-6 Luna',
+        url: 'https://venturebeat.com/technology/anthropic-launches-claude-haiku-5-5-with-90-api-price-reduction-matching-gpt-6-luna',
+        date: '2026-10-07',
+        reliability: '可信媒體',
+        reliabilityNote: '具名記者拆解短／長提示價格、前代比較與企業大量工作負載的成本含義。',
+      },
+      {
+        id: 3,
+        name: 'Artificial Analysis',
+        type: '技術文件',
+        title: 'Claude Haiku 5.5 Intelligence, Performance & Price Analysis',
+        url: 'https://artificialanalysis.ai/models/claude-haiku-5-5/',
+        date: '2026-10-07',
+        reliability: '研究或技術來源',
+        reliabilityNote: '提供獨立速度、成本、能力、首次 token 延遲與輸出量測；單一評測組合不能代表所有真實任務。',
+      },
+      {
+        id: 4,
+        name: 'AWS',
+        type: '技術文件',
+        title: 'Introducing Claude Haiku 5.5 on AWS',
+        url: 'https://aws.amazon.com/blogs/machine-learning/introducing-claude-haiku-5-5-on-aws/',
+        date: '2026-10-07',
+        reliability: '第一手官方來源',
+        reliabilityNote: '受影響雲端平台確認區域可用性、治理工具整合與實際部署用途，並清楚標示效能主張來自 Anthropic。',
+      },
+    ],
+  },
+  {
+    id: 'windows-hybrid-intelligence-mxc-2026-10-07',
+    image: '/news/windows-hybrid-intelligence.png',
+    imageAlt: '個人電腦內多個隔離代理核心透過受控閘門連接雲端運算的彩色概念圖',
+    category: '平台與代理',
+    title: 'Windows 推「混合智慧」：代理可讀本機內容並分流雲端，MXC 隔離正式上線',
+    summary:
+      'Microsoft 把本機模型、雲端模型、Copilot 行動能力與代理隔離整合成 Windows 平台策略；MXC 已正式提供，但 Copilot 本機內容與行動功能仍要分階段推出，Recall 的歷史也讓權限、記錄與真正隔離成為驗收重點。',
+    publishedAt: '2026-10-08 01:52',
+    updatedAt: '2026-10-08 10:03',
+    tags: ['Microsoft', 'Windows', 'Hybrid Intelligence', 'MXC', 'Copilot', '本機 AI', '代理安全'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'Microsoft 官方、GeekWire 與 Windows Central 均確認 Windows 的本機／雲端分流、Copilot 本機內容與行動規劃、RTX Spark 裝置及 MXC 隔離方向；MXC 已一般可用，但多數 Copilot 體驗仍是未來數月或測試通道功能，官方效能與安全主張尚待真實部署驗證。',
+    body: [
+      {
+        heading: '共同確認的事實：Windows 把模型路由、代理行動與新硬體包成同一平台',
+        text: 'Microsoft 於 10 月 7 日公布 Windows Hybrid Intelligence：任務可依隱私、成本與能力在本機或雲端模型之間路由；經使用者允許後，Copilot 將能使用本機檔案與近期活動，並替使用者採取行動。GeekWire 現場報導確認這些能力預計未來數月先進入 Copilot+ PC，開發者版分流功能則先以實驗形式推出。[1][3]',
+        citations: [1, 3],
+      },
+      {
+        heading: 'MXC 的安全模型：代理不能自己決定權限，政策放在工作負載之外',
+        text: 'Microsoft Execution Containers 已在 Windows 11 一般可用。開發者或 IT 可宣告代理能讀寫哪些檔案、連到哪些網路，執行時再由程序、獨立桌面工作階段、WSL 或實驗性 microVM 等不同隔離層強制執行。官方強調政策不由代理控制；這比只靠提示詞要求模型「不要越權」更接近可稽核的系統邊界。[1][2]',
+        citations: [1, 2],
+      },
+      {
+        heading: '市場與裝置：把雲端 token 成本轉成在地硬體投資',
+        text: '新策略同時依賴 RTX Spark PC 與量化模型。Microsoft 表示可在裝置上執行 MAI Code 1.1 Flash 等模型；GeekWire 報導 Surface Laptop Ultra 起價 2,599 美元，10 月 16 日出貨，另有更昂貴的開發桌機。Windows Central 會前資料也顯示最高 128GB 統一記憶體與 120B 級本機模型是核心賣點。企業得到較低雲端用量與資料在地化，卻要承擔硬體、模型更新與端點治理成本。[1][3][4]',
+        citations: [1, 3, 4],
+      },
+      {
+        heading: '限制與反方經驗：整合進作業系統提高便利，也放大權限與信任風險',
+        text: 'Microsoft 的主張是代理存取必須經允許、活動有獨立身分與記錄，並可由 Agent 365、Intune 等工具治理；但這些控制要在不同容器、工具、外掛與未來功能上逐一驗證。GeekWire 以 Recall 先前因安全研究者質疑而延後、改為選擇加入作為背景，提醒「本機」不自動等於「私密」，「有容器」也不等於所有整合都採最高隔離。[2][3]',
+        citations: [2, 3],
+      },
+      {
+        heading: '綜合判讀',
+        text: 'Windows 正嘗試把代理從單一應用程式提升成作業系統工作負載，並用本機算力、雲端路由與 MXC 建立自己的平台優勢。真正突破不是某台電腦能跑多大模型，而是權限能否最小化、每個行動能否歸因、敏感資料是否真的不離機、容器逃逸與外掛風險能否被獨立測試。已上線的是 MXC 基礎層；完整 Copilot 體驗仍應標為分階段承諾。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+    ],
+    sources: [
+      {
+        id: 1,
+        name: 'Microsoft Windows',
+        type: '官方公告',
+        title: 'Building Windows for hybrid intelligence',
+        url: 'https://blogs.windows.com/windowsexperience/2026/10/07/building-windows-for-hybrid-intelligence/',
+        date: '2026-10-07',
+        reliability: '第一手官方來源',
+        reliabilityNote: '確認產品方向、MXC 一般可用、合作代理、本機模型與硬體時程；效能與安全優勢仍屬官方主張。',
+      },
+      {
+        id: 2,
+        name: 'Microsoft Windows Developer Blog',
+        type: '技術文件',
+        title: 'Microsoft Execution Containers: Policy-driven containment for AI agents',
+        url: 'https://blogs.windows.com/windowsdeveloper/2026/10/07/microsoft-execution-containers-policy-driven-containment-for-ai-agents/',
+        date: '2026-10-07',
+        reliability: '第一手官方來源',
+        reliabilityNote: '提供容器後端、政策模型、身分與管理規劃的第一手技術細節；與來源 1 同屬 Microsoft，不列為第二個獨立組織。',
+      },
+      {
+        id: 3,
+        name: 'GeekWire',
+        type: '新聞',
+        title: 'Microsoft plays the Windows card in the AI game, with help from Nvidia',
+        url: 'https://www.geekwire.com/2026/microsoft-plays-the-windows-card-in-the-ai-game-with-help-from-nvidia/',
+        date: '2026-10-07',
+        reliability: '可信媒體',
+        reliabilityNote: '具名記者現場報導功能、推出時程、硬體價格、Recall 前例與 Microsoft 在代理市場的競爭背景。',
+      },
+      {
+        id: 4,
+        name: 'Windows Central',
+        type: '新聞',
+        title: "What to expect at Microsoft's special Windows & Surface event on October 7",
+        url: 'https://www.windowscentral.com/microsoft/windows-11/what-to-expect-at-microsofts-special-windows-and-surface-event-on-october-7-surface-laptop-ultra-and-rtx-spark-revealed-new-agentic-os-capabilities-and-more',
+        date: '2026-10-05',
+        reliability: '可信媒體',
+        reliabilityNote: '會前具名產業報導提供硬體規格、目標客群與 Windows 代理背景，事後可與官方及現場報導交叉核對。',
+      },
+    ],
+  },
+  {
+    id: 'cantwell-frontier-ai-framework-2026-10-07',
+    image: '/news/cantwell-frontier-ai-framework.png',
+    imageAlt: '前沿 AI 核心由標準、稽核、事件通報與人類監督六層透明防護包圍的彩色概念圖',
+    category: '政策與治理',
+    title: 'Cantwell 提六項前沿 AI 治理原則：要求 NIST 標準、獨立稽核與事故通報',
+    summary:
+      '美國參議院商務委員會民主黨首席議員 Maria Cantwell 提出前沿 AI 治理框架，主張模型發布前獨立稽核、持續測試、重大事故通報與人類覆核；這仍是政策原則而非已提出或通過的法案。',
+    publishedAt: '2026-10-08 00:43',
+    updatedAt: '2026-10-08 10:03',
+    tags: ['美國國會', 'Maria Cantwell', 'NIST', '前沿 AI', '獨立稽核', '事故通報'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      '參議院商務委員會官方公告、Roll Call 與 GeekWire 一致確認六項原則、NIST 標準、持續測試、獨立稽核與事故通報方向；幕僚向 Roll Call 表示可能拆成多項法案並尋求兩黨合作，因此不能寫成已提交、已表決或具有法律效力。',
+    body: [
+      {
+        heading: '共同確認的事實：框架有六項原則，但目前不是法律文本',
+        text: '參議員 Maria Cantwell 以參議院商務委員會民主黨首席議員身分提出六項前沿 AI 治理原則，涵蓋可執行聯邦標準、持續測試與稽核、揭露與問責、公私協作、兒少／勞工／人類判斷保護，以及國際合作。Roll Call 引述委員會幕僚指出，框架可能發展為不只一項法案，目標是尋求兩黨立法；目前沒有法案編號、最終條文或表決結果。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '技術治理主張：NIST 設標準，模型發布前由獨立單位確認',
+        text: '框架要求 NIST 與其他聯邦機關建立透明、可量測且依風險分級的標準，涵蓋 AI 網攻、CBRN 危害、失去人類控制、自我改進與代理逃離安全測試環境。符合門檻的模型在發布前，應由獨立稽核確認符合標準；部署後仍要接受政府與獨立專家的持續壓力測試。[1][2]',
+        citations: [1, 2],
+      },
+      {
+        heading: '責任與受影響方：從模型能力延伸到醫療、工作、信用與吹哨者',
+        text: 'Cantwell 不只談災難風險，也要求重大安全事故、危險網攻能力、保障失效與不安全自我改進要及時通報；開發者仍受現行民刑事責任拘束，吹哨者要受保護。當 AI 參與醫療、就業、信用等重要決定時，個人應知道 AI 如何影響結果、能提出異議並取得合格人員覆核。[1][3]',
+        citations: [1, 3],
+      },
+      {
+        heading: '政治可行性與矛盾：兩黨都談聯邦角色，但標準強度與州法關係未解',
+        text: 'Roll Call 指出共和黨籍委員會主席 Ted Cruz 也曾主張讓「獨立裁判」參與 AI 安全，並處理各州規則碎片化；這提供潛在交集。可是框架尚未定義哪些模型受管、誰有能力稽核、開放權重如何適用、商業機密如何保護、州法是否被排除，以及不合格模型由誰阻止發布。GeekWire 也把它放在白宮、各州與科技公司規則彼此不協調的背景下。[2][3]',
+        citations: [2, 3],
+      },
+      {
+        heading: '綜合判讀',
+        text: '這份框架的訊號是，美國前沿 AI 辯論正從自願承諾轉向會計稽核式的可驗證責任：事前標準、外部存取、持續測試、事故通報與法律後果被串成同一制度鏈。不過框架離法律仍有多道關卡，最值得追蹤的是法案門檻、NIST 資源、稽核者資格、州法處理與執法權，而不是把六項原則當成已生效規則。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+    ],
+    sources: [
+      {
+        id: 1,
+        name: 'U.S. Senate Committee on Commerce, Science, & Transportation',
+        type: '官方公告',
+        title: 'Cantwell Outlines Comprehensive Governance Framework for Safe and Secure Frontier AI',
+        url: 'https://www.commerce.senate.gov/press/dem/release/cantwell-outlines-comprehensive-governance-framework-for-safe-and-secure-frontier-ai/',
+        date: '2026-10-07',
+        reliability: '第一手官方來源',
+        reliabilityNote: '完整列出六項政策原則與各項具體主張；這是提案者立場，不是已通過法律。',
+      },
+      {
+        id: 2,
+        name: 'Roll Call',
+        type: '新聞',
+        title: 'Sen. Maria Cantwell looks to federal testing role in AI safety framework',
+        url: 'https://rollcall.com/2026/10/07/sen-maria-cantwell-looks-to-federal-testing-role-in-ai-safety-framework/',
+        date: '2026-10-07',
+        reliability: '可信媒體',
+        reliabilityNote: '國會專業媒體加入幕僚說明、兩黨動態、立法可能拆分與 NIST 角色背景。',
+      },
+      {
+        id: 3,
+        name: 'GeekWire',
+        type: '新聞',
+        title: 'Sen. Maria Cantwell outlines six-point plan to regulate frontier AI as concerns escalate',
+        url: 'https://www.geekwire.com/2026/sen-maria-cantwell-outlines-six-point-plan-to-regulate-frontier-ai-as-concerns-escalate/',
+        date: '2026-10-07',
+        reliability: '可信媒體',
+        reliabilityNote: '具名記者把框架放進聯邦、州政府與科技公司規則不協調的政策脈絡，並核對過去主張。',
+      },
+    ],
+  },
+  {
+    id: 'google-synthid-detector-public-2026-10-07',
+    image: '/news/synthid-detector-public.png',
+    imageAlt: '照片、影片與聲音穿過掃描門並顯現彩色數位浮水印指紋的概念圖',
+    category: '內容真偽',
+    title: 'Google 向全球開放 SynthID Detector：可查多家 AI 浮水印，但不能證明所有假內容',
+    summary:
+      'Google 將原先限媒體專業人士使用的 SynthID Detector 以英文向全球開放，可檢查圖像、影片與音訊中的 Google、OpenAI、NVIDIA、Kakao 浮水印；命中能提供強訊號，未命中卻不能證明內容真實或未經 AI 編修。',
+    publishedAt: '2026-10-07 22:00',
+    updatedAt: '2026-10-08 10:03',
+    tags: ['Google', 'SynthID', 'AI 浮水印', '內容溯源', 'Deepfake', '媒體查證'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'Google 官方、TechCrunch、Ars Technica 與 Android Authority 一致確認全球英文版上線、支援圖像／影片／音訊及合作夥伴；所有來源也顯示它只辨識已嵌入且仍可讀的 SynthID 訊號，不能掃描所有模型或把未命中解讀為真實證明。',
+    body: [
+      {
+        heading: '共同確認的事實：從限量測試轉為所有人可用的獨立入口',
+        text: 'Google 於 10 月 7 日把 SynthID Detector 以英文向全球開放。任何人都可上傳圖像、影片或音訊，檢查是否含有 Google 或合作夥伴寫入的 SynthID 浮水印。Google、TechCrunch、Ars Technica 與 Android Authority 都確認合作夥伴包含 OpenAI、NVIDIA、Kakao，Apple 支援仍標為「即將加入」。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '涵蓋範圍：多媒體、多家公司，但不是通用 AI 偵測器',
+        text: 'TechCrunch 列出常見圖像、MP4／MOV／WEBM 影片與 WAV／MP3／AAC 等音訊格式；Google 表示自 2023 年起已在超過 1,800 億張圖像與影片、以及 24 萬年份音訊中加入標記。這些規模是公司統計，真正能否查到取決於生成工具是否使用 SynthID、檔案是否保留訊號，以及合作夥伴版本是否已納入。[1][2]',
+        citations: [1, 2],
+      },
+      {
+        heading: '專業分析與限制：命中很有用，未命中沒有同等證明力',
+        text: 'Ars Technica 指出新網站比要求 Gemini 回答更直接，也能集中檢查多家公司訊號；它同時提醒，Detector 不會提供受限內部版本的所有區域細節，更無法辨識沒有嵌入 SynthID 的模型輸出。裁切、重編碼或惡意處理也可能影響偵測，因此結果應與來源紀錄、反向搜尋、Content Credentials 與內容查證一起使用。[3]',
+        citations: [3],
+      },
+      {
+        heading: '產業影響：跨模型共同驗證入口開始形成，但權力仍集中於供應商',
+        text: '讓記者、平台、學校與一般使用者使用同一個入口，可降低不同供應商各自提供檢測工具的摩擦；Chrome、搜尋與 Gemini 既有驗證功能每天已有超過百萬次請求，也顯示需求真實存在。不過浮水印的設計、寫入、偵測與支援名單多由大型供應商控制，外部研究者仍需要可重現測試、錯誤率與版本變更紀錄。[1][3][4]',
+        citations: [1, 3, 4],
+      },
+      {
+        heading: '綜合判讀',
+        text: 'SynthID Detector 的進步是把「有沒有供應商嵌入訊號」變成一般人可查的具體證據，而不是靠肉眼猜測 AI 痕跡。它的正確使用方式是：命中時作為強溯源訊號，未命中時保持未知；不能把它寫成能抓出所有 deepfake，也不能用單一供應商工具替代攝影來源、檔案歷史與跨平台查證。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+    ],
+    sources: [
+      {
+        id: 1,
+        name: 'Google',
+        type: '官方公告',
+        title: 'Google expands SynthID Detector for AI content',
+        url: 'https://blog.google/innovation-and-ai/models-and-research/google-deepmind/synth-id-ai-content/',
+        date: '2026-10-07',
+        reliability: '第一手官方來源',
+        reliabilityNote: '確認全球英文版、合作夥伴、支援媒體與公司統計；規模與有效性仍需外部驗證。',
+      },
+      {
+        id: 2,
+        name: 'TechCrunch',
+        type: '新聞',
+        title: "Google's new SynthID website can identify AI-generated media",
+        url: 'https://techcrunch.com/2026/10/07/googles-new-synthid-website-can-identify-ai-generated-media/',
+        date: '2026-10-07',
+        reliability: '可信媒體',
+        reliabilityNote: '具名記者核對公開範圍、檔案格式、支援產品與其他業者的驗證方案。',
+      },
+      {
+        id: 3,
+        name: 'Ars Technica',
+        type: '新聞',
+        title: 'Google rolls out improved SynthID AI content detector, now available globally',
+        url: 'https://arstechnica.com/ai/2026/10/google-rolls-out-improved-synthid-ai-content-detector-now-available-globally/',
+        date: '2026-10-07',
+        reliability: '可信媒體',
+        reliabilityNote: '提供專業技術分析，清楚區分命中訊號、支援範圍、缺失資訊與 C2PA 等替代溯源方法。',
+      },
+      {
+        id: 4,
+        name: 'Android Authority',
+        type: '新聞',
+        title: "Google's cross-model AI detection tool is finally available for all",
+        url: 'https://www.androidauthority.com/google-synthid-detector-general-availability-3720172/',
+        date: '2026-10-07',
+        reliability: '可信媒體',
+        reliabilityNote: '獨立核對全球開放、媒體類型、合作夥伴與先前僅限測試者的背景。',
+      },
+    ],
+  },
+  {
+    id: 'openai-math-results-release-2026-10-06',
+    image: '/news/openai-math-release.png',
+    imageAlt: '大量數學手稿從 AI 研究核心流向人類數學家與形式證明檢查網路的彩色概念圖',
+    category: 'AI 與科學',
+    title: 'OpenAI 公開 722 份 AI 數學手稿：可供審查不等於已被數學界驗證',
+    summary:
+      'OpenAI 將未公開前沿模型產生的 722 份手稿、372 組相關成果與部分 Lean 形式化放上 GitHub；獨立數學顧問團認為這是重要公開起點，但不背書成果、取得過程或影響，完整驗證仍要由數學界完成。',
+    publishedAt: '2026-10-07 09:32',
+    updatedAt: '2026-10-07 10:10',
+    tags: ['OpenAI', 'AI for Math', '數學研究', 'Lean', '科學驗證', '研究治理'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'OpenAI 與公開 GitHub 倉庫可核對發表範圍、生成流程與部分形式化；AGMAI、ITmedia 與 Exame 均確認公開事件並強調公開不等於驗證。722 是手稿數、372 是相關成果家族，不代表 722 個獨立未解問題都已解決；未形式化內容可能仍有錯誤，模型也尚未對外開放。',
+    body: [
+      {
+        heading: '共同確認的事實：手稿與部分形式證明已公開，模型仍未釋出',
+        text: 'OpenAI 於 10 月 6 日把一批由內部前沿模型產生的數學成果放上 GitHub。ITmedia 與 Exame 核對倉庫後報導，目前共有 722 份手稿，整理成 372 組相關成果；其中一些主結果已用 Lean 形式化，另有 10 份模型推理摘要、嘗試題目數與估算運算量。OpenAI 表示平均每項成果約使用相當於三小時 ChatGPT Pro 思考的運算，但產生這些成果的模型尚未公開。[1][3][4][5]',
+        citations: [1, 3, 4, 5],
+      },
+      {
+        heading: '數字怎麼讀：722 份手稿不是 722 個已解決的獨立問題',
+        text: '公開資料顯示，評估約涵蓋 4,000 個研究問題，最後選出的手稿可能包含同一主要結果的推論、不同證法或相關延伸，因此不能把手稿數直接寫成獨立難題的解答數。OpenAI 也承認未形式化成果可能存在問題，並承諾保存版本、記錄修正及繼續補上形式證明。Lean 能檢查形式化論證是否依規則成立，卻不能替代對問題價值、假設選擇、先行研究、可讀性與整體數學意義的人工評估。[1][3][4][5]',
+        citations: [1, 3, 4, 5],
+      },
+      {
+        heading: '獨立數學顧問團立場：重要事件，但不是背書',
+        text: 'Institute for Advanced Study 相關的獨立顧問團 AGMAI 表示，這次公開對數學與數學社群都很重要，但其顧問角色不代表判定成果影響、認可 OpenAI 取得成果的過程，也不代表整個數學界。該團體認為公開只是理解與納入數學知識的開始，並主張研究者仍須能自行提出問題、選擇方向，且應公平取得強大工具與運算資源。[2][3][4]',
+        citations: [2, 3, 4],
+      },
+      {
+        heading: '研究治理與產業影響：驗證、引用、存取與算力分配成為瓶頸',
+        text: '這批成果把科學工作流的瓶頸從「能不能生成候選證明」推向「誰有時間與資源理解、驗證、引用及修正」。OpenAI 表示將資助工作坊、會議與專案，並繼續改善引用與數學表達；AGMAI 則提醒，若最強模型只在企業內部，研究題目與算力配置可能由少數實驗室主導。大學、期刊與資助機構需要建立可追蹤版本、作者與 AI 貢獻揭露、驗證優先級及對錯誤的處理流程。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '綜合判讀',
+        text: '這次最可靠的結論是「大規模候選數學成果已公開供審查」，而不是「722 個難題已被 AI 證明」。部分 Lean 形式化提高可檢查性，獨立顧問團的公開保留意見也讓治理爭點更清楚；但成果正確性、重要性、先行研究關係與整體影響仍需逐項驗證。後續應追蹤倉庫修訂紀錄、更多形式化比例、外部數學家的確認或反例、模型存取方式，以及資助是否真正交由社群自主運作。[1][2][3][4][5]',
+        citations: [1, 2, 3, 4, 5],
+      },
+    ],
+    sources: [
+      {
+        id: 1,
+        name: 'OpenAI',
+        type: '研究',
+        title: 'Sharing AI progress in mathematics',
+        url: 'https://openai.com/index/sharing-ai-progress-in-mathematics/',
+        date: '2026-10-06',
+        reliability: '第一手官方來源',
+        reliabilityNote:
+          '可核對公開範圍、部分 Lean 形式化、推理摘要、運算量與後續資助承諾；屬研究方自述，不能獨立證明每項成果正確。',
+      },
+      {
+        id: 2,
+        name: 'AGMAI',
+        type: '研究',
+        title: 'On OpenAI’s Release of Mathematical Results',
+        url: 'https://agmai.org/statement-oct6/',
+        date: '2026-10-06',
+        reliability: '研究或技術來源',
+        reliabilityNote:
+          '獨立數學與 AI 顧問團的第一手立場，明確區分提供建議、成果驗證與對取得過程的背書。',
+      },
+      {
+        id: 3,
+        name: 'ITmedia NEWS',
+        type: '新聞',
+        title: 'OpenAI、社内AIがリーマン予想の関連難問を証明と主張　論文722本をGitHubで公開',
+        url: 'https://www.itmedia.co.jp/news/article/2610/07/2000002071/',
+        date: '2026-10-07',
+        reliability: '可信媒體',
+        reliabilityNote:
+          '日本具編輯制度科技媒體核對 GitHub 內容、題目數、形式化比例與 AGMAI 限制，並整理前次爭議背景。',
+      },
+      {
+        id: 4,
+        name: 'Exame',
+        type: '新聞',
+        title: 'OpenAI divulga 722 manuscritos matemáticos criados por IA ainda não lançada',
+        url: 'https://exame.com/inteligencia-artificial/openai-divulga-722-manuscritos-matematicos-criados-por-ia-ainda-nao-lancada/',
+        date: '2026-10-06',
+        reliability: '可信媒體',
+        reliabilityNote:
+          '具名記者逐項核對 722 份手稿、372 組成果與約 4,000 題，並提醒手稿數不等於已解決問題數。',
+      },
+      {
+        id: 5,
+        name: 'OpenAI／GitHub',
+        type: '技術文件',
+        title: 'openai/math public repository',
+        url: 'https://github.com/openai/math',
+        date: '2026-10-06',
+        reliability: '第一手官方來源',
+        reliabilityNote:
+          '公開手稿、內容索引、部分 Lean 形式化與版本紀錄的原始倉庫；與 OpenAI 公告屬同一來源，不另計獨立來源。',
+      },
+    ],
+  },
+  {
+    id: 'mistral-large-4-preview-2026-10-06',
+    image: '/news/mistral-large-4.png',
+    imageAlt: '歐洲資料中心內僅部分專家模組亮起並連結程式、影像與工業設計工作流的彩色概念圖',
+    category: '模型與開放權重',
+    title: 'Mistral Large 4 開放 API 預覽：1 兆參數旗艦上線，權重預定 10 月 27 日才公開',
+    summary:
+      'Mistral 推出 1.05 兆總參數、490 億啟動參數的原生多模態 MoE 模型預覽，提供百萬 token 上下文與代理工具；官方承諾 10 月 27 日公開權重，目前仍是受監控 API，效能與安全主張尚待完整模型卡及更多獨立測試。',
+    publishedAt: '2026-10-06 21:15',
+    updatedAt: '2026-10-07 10:10',
+    tags: ['Mistral AI', 'Mistral Large 4', '開放權重', 'MoE', '多模態', '歐洲 AI'],
+    verified: true,
+    evidenceLevel: '官方確認',
+    evidenceNote:
+      'Mistral 官方、Axios、VentureBeat 與 Vals AI 一致確認 API 預覽、模型規模、訓練基礎設施與權重預計公開時程；目前權重與最終模型卡尚未交付，官方基準仍可能隨強化學習與安全測試調整，不能寫成已完成的開放權重發布。',
+    body: [
+      {
+        heading: '共同確認的事實：API 已可測試，開放權重仍是承諾',
+        text: 'Mistral 於 10 月 6 日開放 Mistral Large 4 公開預覽。官方文件、Axios 與 VentureBeat 都確認它是原生多模態的稀疏 Mixture-of-Experts 模型，約 1.05 兆總參數、每次啟動 490 億參數，並在 Mistral Studio 與 API 提供測試。公司預定 10 月 27 日公開權重；在此之前是有監控與限制的 API，不應標成可自行下載部署的完成版開放模型。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '架構與訓練：用歐洲自建算力支撐多模態與代理工作',
+        text: 'Mistral 表示模型以約 4,000 張 NVIDIA Grace Blackwell GPU、在自家歐洲資料中心訓練約兩個月，涵蓋 160 多種語言，支援文字與影像輸入、百萬 token 上下文、函式呼叫及代理工作流。這些規格在官方文件與媒體採訪中相互一致，但訓練資料構成、完整成本、能源使用、污染控制與最終硬體需求仍未完整公開。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '能力與市場位置：西方開放模型選項增加，但領先主張仍要拆開看',
+        text: 'Mistral 把 Large 4 定位為程式、資安、金融、製造與視覺理解的旗艦，並主張在若干企業任務接近或領先其他開放模型。Axios 記錄公司主管承認尚未追上最前沿封閉模型；VentureBeat 也把多項成績標為公司基準。Vals AI 提供第三方任務頁，可補充獨立比較，但單一評測不能代表所有語言、代理長任務或企業可靠性。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '開放與安全的矛盾：分階段發布增加檢查時間，也延後可驗收性',
+        text: 'Mistral 說預覽期會與開發者、資安領導者和公共機關測試，之後才放出權重。這能在公開前保留強化學習與安全修正空間，但也意味外界現在無法核對授權、權重內容、可重現部署與移除防護後的能力。開放權重能提高客戶控制與外部稽核，同時也讓使用者更容易修改安全限制，兩面性都需要具體模型卡與發布條件，而不是只靠「開放」標籤。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '綜合判讀',
+        text: 'Large 4 的產業意義在於歐洲供應商用自建算力重新進入超大型多模態開放模型競賽，讓企業多一個可望自行部署、在地化與稽核的選項；但今天能驗收的只有 API 預覽，不是權重交付。10 月 27 日應核對權重是否如期上線、授權是否允許商用與微調、最終模型是否與預覽一致、獨立評測能否重現基準，以及資安能力與部署成本是否有清楚邊界。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+    ],
+    sources: [
+      {
+        id: 1,
+        name: 'Mistral AI',
+        type: '官方公告',
+        title: 'Introducing Mistral Large 4',
+        url: 'https://mistral.ai/news/mistral-large-4/',
+        date: '2026-10-06',
+        reliability: '第一手官方來源',
+        reliabilityNote:
+          '可核對 API 預覽、模型架構、訓練基礎設施、官方基準與權重發布計畫；效能、安全與效率仍含供應商自述。',
+      },
+      {
+        id: 2,
+        name: 'Axios',
+        type: '新聞',
+        title: "Western AI labs challenge China's open-model lead",
+        url: 'https://www.axios.com/2026/10/06/reflection-mistral-open-weight-ai-models-china',
+        date: '2026-10-06',
+        reliability: '可信媒體',
+        reliabilityNote:
+          '具名記者採訪 Mistral 科學主管，核對訓練規模、分階段發布、安全取捨與尚未追上頂尖封閉模型的限制。',
+      },
+      {
+        id: 3,
+        name: 'VentureBeat',
+        type: '新聞',
+        title: 'Mistral debuts Large 4 “Le Chonk,” a 1-trillion parameter multimodal model with open weights planned',
+        url: 'https://venturebeat.com/technology/mistral-debuts-large-4-le-chonk-a-1-trillion-parameter-text-output-model-with-high-benchmarks-planned-for-open-weights-release',
+        date: '2026-10-06',
+        reliability: '可信媒體',
+        reliabilityNote:
+          '具名技術記者核對 API、規格、語言範圍、預覽期與 10 月 27 日權重計畫，並區分公司基準和已交付功能。',
+      },
+      {
+        id: 4,
+        name: 'Vals AI',
+        type: '技術文件',
+        title: 'Mistral Large 4 Benchmarks, Cost and Capabilities',
+        url: 'https://www.vals.ai/models/mistralai_mistral-large-4',
+        date: '2026-10-06',
+        reliability: '研究或技術來源',
+        reliabilityNote:
+          '獨立評測平台提供模型任務頁與第三方企業領域測試；覆蓋有限，不能外推為全面能力排名。',
+      },
+    ],
+  },
+  {
     id: 'reflection-beam-preview-2026-10-05',
     image: '/news/reflection-beam.png',
     imageAlt: '大型專家混合運算核心只啟動部分模組並連結程式與代理工作流的彩色概念圖',
@@ -3806,6 +4325,103 @@ export const articles: Article[] = [
 
 export const calendarEvents = [
   {
+    id: 85,
+    date: '2026-10-07',
+    title: 'Claude Haiku 5.5 正式上線',
+    type: '模型',
+    company: 'Anthropic',
+    status: '已確認',
+    format: '線上',
+    source: 'https://www.anthropic.com/claude-haiku-5-5',
+  },
+  {
+    id: 84,
+    date: '2026-10-07',
+    title: 'Windows Hybrid Intelligence 與 Microsoft Execution Containers 一般可用公告',
+    type: '產品更新',
+    company: 'Microsoft',
+    status: '已確認',
+    format: '線上／實體',
+    source:
+      'https://blogs.windows.com/windowsexperience/2026/10/07/building-windows-for-hybrid-intelligence/',
+  },
+  {
+    id: 83,
+    date: '2026-10-07',
+    title: 'Cantwell 公布六項前沿 AI 治理框架',
+    type: '政策',
+    company: 'U.S. Senate Commerce Committee',
+    status: '已確認',
+    format: '線上',
+    source:
+      'https://www.commerce.senate.gov/press/dem/release/cantwell-outlines-comprehensive-governance-framework-for-safe-and-secure-frontier-ai/',
+  },
+  {
+    id: 82,
+    date: '2026-10-07',
+    title: 'Google SynthID Detector 全球英文版向所有人開放',
+    type: '產品更新',
+    company: 'Google',
+    status: '已確認',
+    format: '線上',
+    source:
+      'https://blog.google/innovation-and-ai/models-and-research/google-deepmind/synth-id-ai-content/',
+  },
+  {
+    id: 81,
+    date: '2026-10-28',
+    endDate: '2026-10-30',
+    title: 'TEDAI Vienna 2026',
+    type: '產業活動',
+    company: 'TEDAI',
+    status: '已確認',
+    format: '實體',
+    source: 'https://tedai-vienna.ted.com/',
+  },
+  {
+    id: 80,
+    date: '2026-10-20',
+    endDate: '2026-10-22',
+    title: 'NVIDIA GTC Berlin 2026',
+    type: '產業活動',
+    company: 'NVIDIA',
+    status: '已確認',
+    format: '實體',
+    source: 'https://www.nvidia.com/en-eu/gtc/',
+  },
+  {
+    id: 79,
+    date: '2026-10-14',
+    endDate: '2026-11-17',
+    title: 'European AI Innovation Month 2026',
+    type: '政策活動',
+    company: 'European Commission／Irish Presidency',
+    status: '已確認',
+    format: '混合',
+    source:
+      'https://digital-strategy.ec.europa.eu/en/policies/european-ai-innovation-month',
+  },
+  {
+    id: 78,
+    date: '2026-10-06',
+    title: 'OpenAI 公開 722 份 AI 生成數學手稿與部分 Lean 形式化',
+    type: '研究',
+    company: 'OpenAI／AGMAI',
+    status: '已確認',
+    format: '線上',
+    source: 'https://openai.com/index/sharing-ai-progress-in-mathematics/',
+  },
+  {
+    id: 77,
+    date: '2026-10-06',
+    title: 'Mistral Large 4 公開 API 預覽',
+    type: '模型',
+    company: 'Mistral AI',
+    status: '已確認',
+    format: '線上',
+    source: 'https://mistral.ai/news/mistral-large-4/',
+  },
+  {
     id: 74,
     date: '2026-10-07',
     endDate: '2026-10-08',
@@ -6306,7 +6922,7 @@ export const dailyBriefing20261005 = {
   ],
 };
 
-export const dailyBriefing = {
+export const dailyBriefing20261006 = {
   date: '2026 年 10 月 6 日',
   updatedAt: '10:20',
   readingMinutes: 5,
@@ -6501,6 +7117,336 @@ export const dailyBriefing = {
       name: 'NBC New York',
       title: 'WATCH LIVE: NYC Council holds rare hearing on AI risks with top tech executives',
       url: 'https://www.nbcnewyork.com/new-york-city/nyc-council-hearing-ai-dangers/6555627/',
+      type: '新聞',
+    },
+  ],
+};
+
+export const dailyBriefing20261007 = {
+  date: '2026 年 10 月 7 日',
+  updatedAt: '10:10',
+  readingMinutes: 5,
+  title: 'AI 的競爭焦點從生成能力轉向可交付、可驗證與可共享的研究基礎設施',
+  summary:
+    '過去 24 小時兩件通過三個獨立來源門檻的消息指向同一件事：Mistral Large 4 把歐洲自建算力與開放權重承諾推到超大型多模態模型；OpenAI 則一次公開 722 份 AI 生成數學手稿。兩者都已交付可檢查材料，但一個尚未公開權重，另一個尚未完成數學社群驗證。',
+  lead: '今天的核心不是「又有更大模型」或「AI 已解決數百個數學難題」，而是前沿實驗室開始把能力轉成外界可以驗收的交付物。Mistral Large 4 已開放 API 預覽，規格、價格與部分第三方評測可查，但 10 月 27 日才是權重、授權與最終模型卡的真正驗收日；OpenAI 已公開 722 份手稿、372 組相關成果與部分 Lean 形式化，但獨立數學顧問團明確表示，公開不等於成果背書，也不等於取得過程獲得認可。兩件事共同顯示，下一階段的競爭將不只看模型能生成什麼，而要看權重、證據、版本、驗證資源與社群存取是否一起到位。[1][5][6][7]',
+  sections: [
+    {
+      heading: '今日全貌：一個交付 API，一個交付研究倉庫，兩者都還不是終點',
+      paragraphs: [
+        {
+          text: 'Mistral Large 4 是原生多模態的稀疏 MoE 模型，約 1.05 兆總參數、每次啟動 490 億參數，支援百萬 token 上下文、函式呼叫與代理工作流。它已在 Mistral Studio 與 API 進入公開預覽，官方、Axios 與 VentureBeat 均確認權重預定 10 月 27 日公開。今天能驗證的是預覽服務與規格，不是任何組織都能下載、重現或自行部署的完成版開放模型。[1][2][3]',
+          citations: [1, 2, 3],
+        },
+        {
+          text: 'OpenAI 另一邊把內部前沿模型產生的數學成果放上 GitHub。ITmedia 與 Exame 核對後報導，倉庫有 722 份手稿，整理為 372 組相關成果，部分主結果已有 Lean 形式化，另有 10 份推理摘要、約 4,000 個評估問題的統計與運算量估算。這是可檢查性的大幅增加，但 722 份手稿不代表 722 個獨立問題已被確認解決。[5][7][8][9]',
+          citations: [5, 7, 8, 9],
+        },
+      ],
+    },
+    {
+      heading: '消息關聯：開放權重與開放研究都需要把承諾拆成可追蹤版本',
+      paragraphs: [
+        {
+          text: 'Mistral 的「開放」現在仍是一個帶日期的未來交付：外界要等權重、授權、模型卡、安全說明與最終版本才能測試可重現性。OpenAI 的數學公開則已提供實際倉庫，但其中有多個驗證階段，部分未形式化結果可能仍有錯誤，後續還會修訂。兩者都說明「公開」不是二元標籤，而是一條從預告、受控預覽、原始材料、版本紀錄到外部驗證的流程。[1][2][5][7][8]',
+          citations: [1, 2, 5, 7, 8],
+        },
+        {
+          text: '這也改變新聞與採購判讀方式。模型發布不能只記參數與排行榜，還要核對權重是否真的存在、授權能否商用、預覽和最終版是否一致；科學突破不能只數手稿，而要分辨問題數、證明狀態、形式化範圍、先行研究與外部確認。今天兩件消息的共同價值，正是提供了可以持續回頭檢查的日期、倉庫與版本節點。[3][4][6][7][9]',
+          citations: [3, 4, 6, 7, 9],
+        },
+      ],
+    },
+    {
+      heading: '市場與產業影響：歐洲模型主權和科學算力分配同時浮上檯面',
+      paragraphs: [
+        {
+          text: 'Large 4 由 Mistral 自述在歐洲自有資料中心、約 4,000 張 NVIDIA Grace Blackwell GPU 上訓練，讓歐洲企業與政府多一個可能自行部署、在地化與稽核的旗艦模型來源。Axios 的採訪顯示，客戶關心的不只是能力，還包括資料與智慧財產控制、營運持續性、客製化與成本。不過超大型權重仍可能要求昂貴多卡系統，490 億啟動參數也不代表低成本或一般設備可運行。[1][2][3]',
+          citations: [1, 2, 3],
+        },
+        {
+          text: '數學成果公開則把另一種基礎設施成本推到前台：數百份候選證明需要誰來理解、形式化、找錯、整理引用與判斷重要性。OpenAI 表示會資助工作坊、會議與特殊計畫；AGMAI 同時要求公平取得強大研究工具與運算資源，避免只有少數實驗室決定研究題目和方向。對大學、期刊與資助機構而言，驗證算力、人力與版本管理可能成為新的公共研究支出。[5][6][7][8]',
+          citations: [5, 6, 7, 8],
+        },
+      ],
+    },
+    {
+      heading: '不同立場與限制：供應商看能力突破，外部社群看驗證權與選題權',
+      paragraphs: [
+        {
+          text: 'Mistral 主張 Large 4 在程式、資安、金融、製造與視覺理解上進入最強開放模型行列，但公司主管也向 Axios 承認尚未追上頂尖封閉模型。Vals AI 的第三方任務頁提供外部比較，卻不能涵蓋所有語言、長時間代理或企業可靠性。預覽期間模型仍在強化學習與安全測試，現在的分數也未必等於 10 月 27 日版本。[1][2][3][4]',
+          citations: [1, 2, 3, 4],
+        },
+        {
+          text: 'OpenAI 將數學成果描述為推進人類知識的公開材料；AGMAI 的立場更保留：它不判定個別成果影響、不認可取得成果的做法，也不代表整個數學界。該團體認為研究者必須保有自行提出問題、發展方法與探索未被實驗室選中的方向。兩種立場並非否定成果存在，而是在爭論誰擁有選題、算力、驗證與敘事權。[5][6][7][8]',
+          citations: [5, 6, 7, 8],
+        },
+      ],
+    },
+    {
+      heading: '未確定處與後續觀察：用四個具體節點取代抽象宣稱',
+      paragraphs: [
+        {
+          text: '第一個節點是 10 月 27 日：Large 4 權重是否如期公開、採何種授權、模型卡是否揭露資料與安全邊界、最終版是否與 API 預覽一致。第二個是獨立部署：第三方能否在公開硬體設定上重現吞吐、成本、長上下文與多模態能力。第三個是數學倉庫修訂：手稿是否增加 Lean 形式化、外部數學家是否確認、修正或提出反例。第四個是研究存取：OpenAI 是否真的提供產生這批成果的模型或可比較工具，以及資助能否由社群自主分配。[1][2][5][6][7][9]',
+          citations: [1, 2, 5, 6, 7, 9],
+        },
+        {
+          text: '今天沒有把 Anthropic 資安分級、英國醫療 AI 規範、Personal Agent Protocol 或 Ironclad 代理評測填進正式版面，因為在固定窗口內尚未取得三個彼此獨立、免費且確實討論同一事件的合格來源。這些線索會留在待查清單，等待更多媒體採訪、受影響方回應或可重現技術資料，而不是用同一組織的多個頁面湊數。[5][6]',
+          citations: [5, 6],
+        },
+      ],
+    },
+  ],
+  conclusion:
+    '今天的綜合判讀是，AI 競爭正從「誰能產生最驚人的輸出」進入「誰能讓外界重現、驗證、修正與公平使用」的階段。Mistral Large 4 為歐洲自建算力與開放權重路線增加一個重量級候選者，但要到權重與授權交付後才算完成承諾；OpenAI 的 722 份數學手稿讓成果第一次能被大規模公開檢查，但公開只是科學流程的起點。企業與研究機構現在最該追蹤的，不是宣傳標籤或手稿數量，而是版本、證據、存取、驗證責任與資源分配是否一起透明。',
+  sources: [
+    {
+      id: 1,
+      name: 'Mistral AI',
+      title: 'Introducing Mistral Large 4',
+      url: 'https://mistral.ai/news/mistral-large-4/',
+      type: '官方公告',
+    },
+    {
+      id: 2,
+      name: 'Axios',
+      title: "Western AI labs challenge China's open-model lead",
+      url: 'https://www.axios.com/2026/10/06/reflection-mistral-open-weight-ai-models-china',
+      type: '新聞',
+    },
+    {
+      id: 3,
+      name: 'VentureBeat',
+      title: 'Mistral debuts Large 4 “Le Chonk,” a 1-trillion parameter multimodal model',
+      url: 'https://venturebeat.com/technology/mistral-debuts-large-4-le-chonk-a-1-trillion-parameter-text-output-model-with-high-benchmarks-planned-for-open-weights-release',
+      type: '新聞',
+    },
+    {
+      id: 4,
+      name: 'Vals AI',
+      title: 'Mistral Large 4 Benchmarks, Cost and Capabilities',
+      url: 'https://www.vals.ai/models/mistralai_mistral-large-4',
+      type: '技術文件',
+    },
+    {
+      id: 5,
+      name: 'OpenAI',
+      title: 'Sharing AI progress in mathematics',
+      url: 'https://openai.com/index/sharing-ai-progress-in-mathematics/',
+      type: '研究',
+    },
+    {
+      id: 6,
+      name: 'AGMAI',
+      title: 'On OpenAI’s Release of Mathematical Results',
+      url: 'https://agmai.org/statement-oct6/',
+      type: '研究',
+    },
+    {
+      id: 7,
+      name: 'ITmedia NEWS',
+      title: 'OpenAI、社内AIが論文722本をGitHubで公開',
+      url: 'https://www.itmedia.co.jp/news/article/2610/07/2000002071/',
+      type: '新聞',
+    },
+    {
+      id: 8,
+      name: 'Exame',
+      title: 'OpenAI divulga 722 manuscritos matemáticos criados por IA ainda não lançada',
+      url: 'https://exame.com/inteligencia-artificial/openai-divulga-722-manuscritos-matematicos-criados-por-ia-ainda-nao-lancada/',
+      type: '新聞',
+    },
+    {
+      id: 9,
+      name: 'OpenAI／GitHub',
+      title: 'openai/math public repository',
+      url: 'https://github.com/openai/math',
+      type: '技術文件',
+    },
+  ],
+};
+
+export const dailyBriefing = {
+  date: '2026 年 10 月 8 日',
+  updatedAt: '10:03',
+  readingMinutes: 6,
+  title: 'AI 進入「大量執行」階段：便宜小模型、作業系統代理、內容驗證與聯邦稽核同時補位',
+  summary:
+    '過去 24 小時四件通過三個獨立來源門檻的消息，分別補上代理規模化的四個缺口：Anthropic 用 Haiku 5.5 壓低大量任務成本，Microsoft 把本機與雲端代理整合進 Windows 並推出 MXC 隔離，Google 向所有人開放跨模型 SynthID 驗證入口，Cantwell 則提出發布前獨立稽核與事故通報框架。',
+  lead: '今天的主線不是單一模型能力，而是 AI 如何從少量聊天走向大量、自動、長時間執行。Claude Haiku 5.5 讓子代理的單位 token 價格大幅下降；Windows 希望本機模型、雲端模型與系統行動能在同一平台分流；SynthID Detector 讓一般人更容易核對多家供應商寫入的媒體浮水印；美國參議員 Maria Cantwell 則主張用 NIST 標準、獨立稽核、持續測試與事故通報約束前沿模型。四件事共同顯示，當推理更便宜、代理更靠近檔案與作業系統，成本、權限、溯源與問責必須一起設計。[1][5][9][13]',
+  sections: [
+    {
+      heading: '今日全貌：小模型把執行成本打下來，作業系統把代理行動拉近使用者資料',
+      paragraphs: [
+        {
+          text: 'Anthropic 推出 Claude Haiku 5.5，10 萬 token 以下每百萬輸入／輸出 token 定價 0.10／0.50 美元，並在 Anthropic、AWS、Google Cloud 與 Microsoft Foundry 提供。官方把它放在摘要、分類、資料庫查詢、瀏覽器操作與大型模型的子代理；VentureBeat 與 AWS 也確認分段價格與大量工作負載定位。不過官方所稱平均每項工作便宜約 75%，已受 tokenizer、輸出長度與提示門檻影響，不能直接套到所有企業帳單。[1][2][4]',
+          citations: [1, 2, 4],
+        },
+        {
+          text: 'Microsoft 同日公布 Windows Hybrid Intelligence，規劃讓 Copilot 在使用者允許後讀取本機檔案與近期活動、採取行動，並依隱私、成本與任務難度在本機與雲端模型間路由。真正已一般可用的核心是 Microsoft Execution Containers：開發者或 IT 先宣告檔案與網路權限，再由程序、獨立工作階段、WSL 或 microVM 等隔離層執行；完整 Copilot 體驗則仍要在未來數月分階段推出。[9][10][11][12]',
+          citations: [9, 10, 11, 12],
+        },
+      ],
+    },
+    {
+      heading: '消息關聯：當模型變成大量子代理，便宜 token 不足以保證低風險或低總成本',
+      paragraphs: [
+        {
+          text: 'Haiku 5.5 與 Windows 的方向可以連成同一個代理堆疊：較強模型負責規劃與判斷，小模型大量執行；簡單工作留在裝置，困難工作送往雲端；MXC 再限制每個代理可碰的檔案、網路與工作階段。這能降低雲端 token 支出與敏感資料外流，但同時把成本轉到本機硬體、端點管理、模型更新、隔離政策與稽核記錄。[1][4][9][10][11]',
+          citations: [1, 4, 9, 10, 11],
+        },
+        {
+          text: '第三方評測讓「便宜」更具體也更複雜。Artificial Analysis 測得 Haiku 5.5 最高推理設定約每秒 242 個輸出 token，卻同時看到偏高首次 token 等待與大量輸出；因此採購者應比較每個成功任務的總 token、延遲、重試與人工修正，而不是只比百萬 token 牌價。Windows 也一樣：本機推理可避免雲端用量，卻可能需要 2,599 美元起的高階裝置與持續治理。[3][11]',
+          citations: [3, 11],
+        },
+      ],
+    },
+    {
+      heading: '市場與產業影響：AI 平台競爭從「誰有最好模型」擴大到路由、硬體、安全與證據入口',
+      paragraphs: [
+        {
+          text: 'Anthropic 透過 AWS、Google Cloud 與 Microsoft 擴大 Haiku 5.5 的企業可用性；Microsoft 則用 Windows、RTX Spark 與 MXC，試圖把本機代理的預設平台掌握在作業系統層。對企業來說，模型不再只是 API 選型，而是要一起決定敏感資料在哪裡處理、誰能設定權限、硬體折舊如何計算、行動記錄如何進入既有身分與端點管理。[2][4][9][10][11]',
+          citations: [2, 4, 9, 10, 11],
+        },
+        {
+          text: 'Google 的 SynthID Detector 則把另一個平台層公開給所有人：圖像、影片與音訊可在單一網站檢查 Google、OpenAI、NVIDIA、Kakao 的 SynthID，Apple 支援仍在路上。Google 表示已標記超過 1,800 億張圖像與影片、以及 24 萬年份音訊，既有驗證入口每天超過百萬次請求。這顯示內容溯源正在形成跨模型共同基礎設施，但標準、偵測器與支援名單仍高度依賴大型供應商。[5][6][7][8]',
+          citations: [5, 6, 7, 8],
+        },
+      ],
+    },
+    {
+      heading: '不同立場與限制：浮水印只能證明「找到訊號」，容器只能證明「設定了邊界」',
+      paragraphs: [
+        {
+          text: 'SynthID 命中可提供強溯源訊號，未命中卻不能證明內容真實或未經 AI 編修，因為許多模型沒有使用 SynthID，裁切、重編碼與惡意處理也可能影響偵測。Ars Technica 建議把浮水印與 C2PA 等真實來源憑證搭配。實務上，記者與平台仍要保留原始檔、發布脈絡、反向搜尋與人工查證，不能把「偵測器沒看到」寫成「不是 AI」。[5][6][7][8]',
+          citations: [5, 6, 7, 8],
+        },
+        {
+          text: 'Windows 的 MXC 同樣不能只看產品名稱。不同後端有不同隔離強度，外掛、工具、身分與政策錯誤仍可能越過預期邊界；GeekWire 也以 Recall 曾因安全質疑延後並改成選擇加入作為前例。Microsoft 的方向是正確地把權限放在代理之外，但是否每個整合都採最小權限、行動可歸因、敏感內容確實留在本機，仍需要獨立測試與部署證據。[10][11]',
+          citations: [10, 11],
+        },
+      ],
+    },
+    {
+      heading: '治理與後續觀察：Cantwell 框架把技術驗證翻成政策責任，但離法律仍很遠',
+      paragraphs: [
+        {
+          text: 'Cantwell 的六項原則要求 NIST 建立可量測、依風險分級的前沿 AI 標準，涵蓋 AI 網攻、CBRN、失去人類控制、自我改進與代理逃離測試環境；模型發布前應由獨立單位稽核，部署後持續測試，重大事故與安全失效必須通報，吹哨者及受到醫療、工作、信用決策影響的人也要有保護與人類覆核。[13][14][15]',
+          citations: [13, 14, 15],
+        },
+        {
+          text: '這仍是一份政策框架。Roll Call 引述幕僚表示它可能拆成多項法案並尋求兩黨合作；受管模型門檻、稽核者資格、開放權重規則、商業機密、NIST 資源、州法關係與實際阻止發布的權力都還沒寫成可執行條文。後續應同時追蹤四件可驗收成果：Haiku 的真實任務成本、Windows 代理推出與 MXC 獨立測試、SynthID 錯誤率與夥伴支援、以及 Cantwell 框架是否形成有編號的跨黨派法案。[1][3][7][10][13][14][15]',
+          citations: [1, 3, 7, 10, 13, 14, 15],
+        },
+      ],
+    },
+  ],
+  conclusion:
+    '今天的綜合判讀是，AI 的下一階段不只是模型更強，而是執行次數快速增加、系統權限更靠近個人與企業資料。Haiku 5.5 把大量子代理的經濟門檻壓低；Windows 把代理工作移到作業系統與本機硬體；SynthID 提供跨模型媒體訊號入口；Cantwell 則嘗試把外部測試與事故責任寫成聯邦制度。四者缺一不可：沒有成本效率，代理無法規模化；沒有隔離，規模化會放大越權；沒有溯源，生成內容難以查證；沒有獨立稽核與法律責任，供應商承諾就難以被外界驗收。企業現在最該建立的是「每個成功任務成本、最小權限、可追蹤輸出、事故通報」四張共用帳表。',
+  sources: [
+    {
+      id: 1,
+      name: 'Anthropic',
+      title: 'Introducing Claude Haiku 5.5',
+      url: 'https://www.anthropic.com/claude-haiku-5-5',
+      type: '官方公告',
+    },
+    {
+      id: 2,
+      name: 'VentureBeat',
+      title: 'Anthropic launches Claude Haiku 5.5 with 90% API price reduction, matching GPT-6 Luna',
+      url: 'https://venturebeat.com/technology/anthropic-launches-claude-haiku-5-5-with-90-api-price-reduction-matching-gpt-6-luna',
+      type: '新聞',
+    },
+    {
+      id: 3,
+      name: 'Artificial Analysis',
+      title: 'Claude Haiku 5.5 Intelligence, Performance & Price Analysis',
+      url: 'https://artificialanalysis.ai/models/claude-haiku-5-5/',
+      type: '技術文件',
+    },
+    {
+      id: 4,
+      name: 'AWS',
+      title: 'Introducing Claude Haiku 5.5 on AWS',
+      url: 'https://aws.amazon.com/blogs/machine-learning/introducing-claude-haiku-5-5-on-aws/',
+      type: '技術文件',
+    },
+    {
+      id: 5,
+      name: 'Google',
+      title: 'Google expands SynthID Detector for AI content',
+      url: 'https://blog.google/innovation-and-ai/models-and-research/google-deepmind/synth-id-ai-content/',
+      type: '官方公告',
+    },
+    {
+      id: 6,
+      name: 'TechCrunch',
+      title: "Google's new SynthID website can identify AI-generated media",
+      url: 'https://techcrunch.com/2026/10/07/googles-new-synthid-website-can-identify-ai-generated-media/',
+      type: '新聞',
+    },
+    {
+      id: 7,
+      name: 'Ars Technica',
+      title: 'Google rolls out improved SynthID AI content detector, now available globally',
+      url: 'https://arstechnica.com/ai/2026/10/google-rolls-out-improved-synthid-ai-content-detector-now-available-globally/',
+      type: '新聞',
+    },
+    {
+      id: 8,
+      name: 'Android Authority',
+      title: "Google's cross-model AI detection tool is finally available for all",
+      url: 'https://www.androidauthority.com/google-synthid-detector-general-availability-3720172/',
+      type: '新聞',
+    },
+    {
+      id: 9,
+      name: 'Microsoft Windows',
+      title: 'Building Windows for hybrid intelligence',
+      url: 'https://blogs.windows.com/windowsexperience/2026/10/07/building-windows-for-hybrid-intelligence/',
+      type: '官方公告',
+    },
+    {
+      id: 10,
+      name: 'Microsoft Windows Developer Blog',
+      title: 'Microsoft Execution Containers: Policy-driven containment for AI agents',
+      url: 'https://blogs.windows.com/windowsdeveloper/2026/10/07/microsoft-execution-containers-policy-driven-containment-for-ai-agents/',
+      type: '技術文件',
+    },
+    {
+      id: 11,
+      name: 'GeekWire',
+      title: 'Microsoft plays the Windows card in the AI game, with help from Nvidia',
+      url: 'https://www.geekwire.com/2026/microsoft-plays-the-windows-card-in-the-ai-game-with-help-from-nvidia/',
+      type: '新聞',
+    },
+    {
+      id: 12,
+      name: 'Windows Central',
+      title: "What to expect at Microsoft's special Windows & Surface event on October 7",
+      url: 'https://www.windowscentral.com/microsoft/windows-11/what-to-expect-at-microsofts-special-windows-and-surface-event-on-october-7-surface-laptop-ultra-and-rtx-spark-revealed-new-agentic-os-capabilities-and-more',
+      type: '新聞',
+    },
+    {
+      id: 13,
+      name: 'U.S. Senate Committee on Commerce, Science, & Transportation',
+      title: 'Cantwell Outlines Comprehensive Governance Framework for Safe and Secure Frontier AI',
+      url: 'https://www.commerce.senate.gov/press/dem/release/cantwell-outlines-comprehensive-governance-framework-for-safe-and-secure-frontier-ai/',
+      type: '官方公告',
+    },
+    {
+      id: 14,
+      name: 'Roll Call',
+      title: 'Sen. Maria Cantwell looks to federal testing role in AI safety framework',
+      url: 'https://rollcall.com/2026/10/07/sen-maria-cantwell-looks-to-federal-testing-role-in-ai-safety-framework/',
+      type: '新聞',
+    },
+    {
+      id: 15,
+      name: 'GeekWire',
+      title: 'Sen. Maria Cantwell outlines six-point plan to regulate frontier AI as concerns escalate',
+      url: 'https://www.geekwire.com/2026/sen-maria-cantwell-outlines-six-point-plan-to-regulate-frontier-ai-as-concerns-escalate/',
       type: '新聞',
     },
   ],
