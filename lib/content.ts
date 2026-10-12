@@ -4325,6 +4325,17 @@ export const articles: Article[] = [
 
 export const calendarEvents = [
   {
+    id: 86,
+    date: '2026-10-12',
+    endDate: '2026-10-14',
+    title: 'AI Engineer New York 2026',
+    type: '產業活動',
+    company: 'AI Engineer',
+    status: '已確認',
+    format: '實體',
+    source: 'https://ai.engineer/nyc/2026',
+  },
+  {
     id: 85,
     date: '2026-10-07',
     title: 'Claude Haiku 5.5 正式上線',
