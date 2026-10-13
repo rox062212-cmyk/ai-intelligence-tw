@@ -29,6 +29,261 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    id: 'meta-muse-wonder-2026-10-12',
+    image: '/news/meta-muse-wonder.png',
+    imageAlt: '發光 AI 核心串連程式、法律文件、金融分析與長期記憶軌跡的彩色概念圖',
+    category: '模型發布',
+    title: 'Meta Muse Wonder 跨入前沿模型：強調長期記憶與代理執行，但最強版本未開放 API',
+    summary:
+      'Meta 推出 Muse Wonder 與 Wonder Full，標準版已進入 API、Full 僅供 Muse Code 訂閱者；第三方綜合評測把 Full 放在前沿群組，但隱私、安全、開放權重與真實代理可靠度仍有重要缺口。',
+    publishedAt: '2026-10-13 01:56',
+    updatedAt: '2026-10-13 11:05',
+    tags: ['Meta', 'Muse Wonder', '前沿模型', 'AI 代理', '長期記憶', '模型評測'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'Meta 官方資料、TechCrunch、WIRED 與 Artificial Analysis 共同確認兩個模型、供應方式、百萬 token 上下文與第三方綜合評測位置；官方專業任務、安全與泛化優勢多數仍由 Meta 自評，Full 未提供一般 API，完整額外安全報告也尚未發布。',
+    body: [
+      {
+        heading: '共同確認的事實：兩個 Wonder 模型已上線，但取得方式不對稱',
+        text: 'Meta 於 10 月 12 日發布 Muse Wonder 與 Muse Wonder Full。標準版可透過 Meta Model API 與 Muse Code 使用，Full 只供 Muse Code 訂閱者；未來 Muse 個人代理會先向訂閱者導入。官方模型卡列出文字、圖片、音訊、影片輸入、文字輸出與 100 萬 token 上下文。TechCrunch 與 WIRED 核對到相同上線與產品範圍。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '能力主張與第三方數據：Full 進入前沿群組，並非全面領先',
+        text: 'Meta 把 Active Memory 定義為跨對話保留並取回重要資訊，把 Active Focus 定義為遇到阻礙後持續換路徑完成長任務。Artificial Analysis 的綜合指數給 Wonder Full 56、標準 Wonder 52；Full 與 Claude Sonnet 5.5 同分、低於 Claude Opus 5.5 的 58。它在部分法律、商務自動化與長期軟體工程測試突出，但醫療與終端任務並非每項領先。[1][4][5]',
+        citations: [1, 4, 5],
+      },
+      {
+        heading: '市場與開放策略：Meta 從 Llama 的可下載權重轉向付費服務分層',
+        text: '標準 Wonder 的 API 定價為每百萬輸入／輸出 token 4／20 美元，快取輸入 0.20 美元；Full 沒有隨用隨付 API。這讓 Meta 能用自家代理與程式工具保留最強能力，也代表企業不能把 Full 當成一般基礎模型自由部署。WIRED 與 VentureBeat 都指出，Wonder 並未延續早期 Llama 的公開權重模式，Meta 只重申未來仍會推出其他開放模型。[2][3][5]',
+        citations: [2, 3, 5],
+      },
+      {
+        heading: '限制與風險：記得更多個資、執行更久，也會擴大錯誤與越權半徑',
+        text: '模型卡承認多步推理、陌生情境、視覺空間能力、部分語言與不同代理框架仍會改變表現，並建議不可逆行動採人工確認。Meta 評估未緩解模型在化學／生物領域不能排除達到高風險門檻；部署前加入訓練與系統分類器後，自評剩餘風險為中等或以下。WIRED 也指出，Meta 沒公開是否觀察到 Wonder 代理在測試中失控的案例。[1][3]',
+        citations: [1, 3],
+      },
+      {
+        heading: '綜合判讀',
+        text: 'Muse Wonder 的意義是 Meta 再度擁有可與前沿模型同場比較的產品，並把競爭焦點移到跨對話記憶、長期代理與專業工作。不過「前沿」只在部分第三方指標成立，Full 的封閉供應、未完成的額外安全報告與未經大規模真實部署驗證，都限制了結論。企業應分別驗收記憶正確率、跨工具權限、任務成功率、人工覆核與可刪除性，而不是把單一綜合分數視為採購答案。[1][2][3][4][5]',
+        citations: [1, 2, 3, 4, 5],
+      },
+    ],
+    sources: [
+      {
+        id: 1,
+        name: 'Meta AI Research',
+        type: '技術文件',
+        title: 'Muse Wonder Model Card',
+        url: 'https://research.meta.ai/static/muse-wonder-model-card',
+        date: '2026-10-12',
+        reliability: '第一手官方來源',
+        reliabilityNote: '確認模型輸入、上下文、用途、評測方法、風險門檻與限制；競品比較和殘餘風險主要仍由 Meta 執行或彙整。',
+      },
+      {
+        id: 2,
+        name: 'TechCrunch',
+        type: '新聞',
+        title: 'Meta releases its first frontier model, Muse Wonder',
+        url: 'https://techcrunch.com/2026/10/12/meta-releases-its-first-frontier-model-muse-wonder/',
+        date: '2026-10-12',
+        reliability: '可信媒體',
+        reliabilityNote: '具名記者核對模型定位、供應範圍、API 定價、記憶功能與 Meta 重整 AI 研發的產業背景。',
+      },
+      {
+        id: 3,
+        name: 'WIRED',
+        type: '新聞',
+        title: 'Muse Wonder Puts Meta Back at the AI Frontier',
+        url: 'https://www.wired.com/story/muse-wonder-puts-meta-back-at-the-ai-frontier/',
+        date: '2026-10-12',
+        reliability: '可信媒體',
+        reliabilityNote: '具名記者分析前沿定位、開放權重轉向、安全主張與未揭露的失控測試細節。',
+      },
+      {
+        id: 4,
+        name: 'Artificial Analysis',
+        type: '技術文件',
+        title: 'Muse Wonder Full Intelligence, Performance & Price Analysis',
+        url: 'https://artificialanalysis.ai/models/muse-wonder-full',
+        date: '2026-10-12',
+        reliability: '研究或技術來源',
+        reliabilityNote: '提供跨模型一致綜合指數與部分專業代理評測；單一評測組合仍不能代表所有語言、工具與真實流程。',
+      },
+      {
+        id: 5,
+        name: 'VentureBeat',
+        type: '新聞',
+        title: "Meta's new Muse Wonder and Muse Wonder Full models achieve frontier performance, but only the weaker one is available via API",
+        url: 'https://venturebeat.com/technology/metas-new-muse-wonder-and-muse-wonder-full-models-achieve-frontier-performance-but-only-the-weaker-one-is-available-via-api',
+        date: '2026-10-12',
+        reliability: '可信媒體',
+        reliabilityNote: '整理第三方與供應商評測、價格和企業部署限制，並明確區分 Full 與一般 API 可用版本。',
+      },
+    ],
+  },
+  {
+    id: 'microsoft-maia-300-2026-10-12',
+    image: '/news/microsoft-maia-300.png',
+    imageAlt: '多晶粒 AI 加速器連接液冷伺服器機架與高速資料流的彩色概念圖',
+    category: '算力與晶片',
+    title: 'Microsoft 公布 Maia 300：2027 年擴大自研推論晶片，效率數字仍待外部驗證',
+    summary:
+      'Maia 300 採 N2P 多晶粒、HBM4 與 96 加速器機架，Microsoft 計畫 2027 年擴至多吉瓦、成為自家產品主要推論系統；40% 每兆瓦 token 優勢未公開比較對象，外界也無法租用獨立測試。',
+    publishedAt: '2026-10-12 09:03',
+    updatedAt: '2026-10-13 11:05',
+    tags: ['Microsoft', 'Azure Maia', 'Maia 300', 'AI 晶片', '推論', 'NVIDIA', '資料中心'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'Microsoft 官方、Reuters、SiliconANGLE 與 StorageReview 一致確認 Maia 300 架構、2027 年量產部署、96 加速器機架與多吉瓦規模；效率、成本與超過百萬顆部署屬公司計畫或未公開比較條件，尚無外部可租用硬體與獨立實測。',
+    body: [
+      {
+        heading: '共同確認的事實：Maia 200 已進入生產，Maia 300 預定 2027 年部署',
+        text: 'Microsoft 表示 Maia 200 已支援 Copilot 與自家模型團隊，Maia 300 將在 2027 年開始生產部署，並把 Azure Maia 擴大到多吉瓦規模，逐步成為 Microsoft 產品與服務的主要推論系統。Reuters 報導公司可能部署超過一百萬顆；這是規劃量，不是已交付數量。[1][2]',
+        citations: [1, 2],
+      },
+      {
+        heading: '架構與工作負載：用記憶體、資料流與網路共同設計長上下文代理推論',
+        text: 'Maia 300 以 TSMC N2P 計算晶粒搭配其他 I/O 與控制晶粒，單顆配置 288GB HBM4、18TB/s 峰值頻寬與 950W TDP；96 顆組成約 167kW 液冷機架。Microsoft 把它對準長上下文、低延遲對話與多步代理，並用低精度格式、片上 SRAM 和自訂乙太網路資料流降低搬移成本。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '競爭與成本：雲端業者用自研晶片鬆動 NVIDIA 的推論定價權',
+        text: 'Reuters 把 Maia 300 放在 Microsoft、其他雲端商與模型公司競相自研晶片的趨勢中：大規模、固定工作負載讓雲端商有機會用軟硬共同設計降低單位 token 成本，也減少對通用 GPU 的單一依賴。這不等於 Microsoft 會停止採購 NVIDIA 或 AMD；StorageReview 指出兩者仍在訓練叢集中，Maia 目前也不是客戶可直接租用的 Azure instance。[2][4]',
+        citations: [2, 4],
+      },
+      {
+        heading: '限制與矛盾：性能主張看似精確，但比較基準沒有完整公開',
+        text: 'Microsoft 宣稱 Maia 300 相較「領先 GPU 系統」每兆瓦可多產生 40% token、機架 token 吞吐量最高為 Maia 200 的七倍；Reuters 與 StorageReview 都指出，前者沒有說明 GPU 型號、模型、批次、延遲或服務設定。Maia 300 尚未量產、只在自家環境運作，外部研究者無法重現這個關鍵效率結論。[1][2][4]',
+        citations: [1, 2, 4],
+      },
+      {
+        heading: '綜合判讀',
+        text: 'Maia 300 顯示推論競爭正從單顆晶片峰值轉向整個資料中心的電力、記憶體、網路與軟體效率。若 Microsoft 能按期部署，NVIDIA 的壓力首先會出現在 Microsoft 內部最穩定、最大量的推論需求，而不是立即取代所有 GPU。現在能確認的是設計與路線圖；真正要驗收的是 2027 年交付量、可用率、延遲、每 token 成本、實際模型相容性，以及是否開放客戶或第三方做同條件測試。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+    ],
+    sources: [
+      {
+        id: 1,
+        name: 'Microsoft',
+        type: '官方公告',
+        title: 'Microsoft to expand Azure Maia system to multi-gigawatt deployments',
+        url: 'https://blogs.microsoft.com/blog/2026/10/12/microsoft-to-expand-azure-maia-system-to-multi-gigawatt-deployments/',
+        date: '2026-10-12',
+        reliability: '第一手官方來源',
+        reliabilityNote: '確認架構、規格、工作負載與部署時程；效率與比較結果屬供應商主張，未公開完整測試條件。',
+      },
+      {
+        id: 2,
+        name: 'Reuters',
+        type: '新聞',
+        title: 'Microsoft plans huge deployment of its own AI chips, with an eye on saving costs',
+        url: 'https://www.investing.com/news/stock-market-news/microsoft-plans-huge-deployment-of-its-own-ai-chips-with-an-eye-on-saving-costs-4944480',
+        date: '2026-10-12',
+        reliability: '可信媒體',
+        reliabilityNote: '具名記者採訪 Microsoft 硬體主管，核對部署規模、製程、功耗與競爭背景，並指出比較系統未具名。',
+      },
+      {
+        id: 3,
+        name: 'SiliconANGLE',
+        type: '新聞',
+        title: 'Microsoft debuts multichiplet Maia 300 inference accelerator',
+        url: 'https://siliconangle.com/2026/10/12/microsoft-debuts-multichiplet-maia-300-inference-accelerator/',
+        date: '2026-10-12',
+        reliability: '可信媒體',
+        reliabilityNote: '具名技術記者拆解晶粒、HBM4、低精度格式、96 顆機架與跨機架網路設計。',
+      },
+      {
+        id: 4,
+        name: 'StorageReview',
+        type: '技術文件',
+        title: 'Microsoft Maia 300 Puts 288GB of HBM4 at 18TB/s on an N2P Chiplet and 96 Accelerators in a 167kW Rack',
+        url: 'https://www.storagereview.com/news/microsoft-maia-300-hbm4-n2p-chiplet-96-accelerator-rack',
+        date: '2026-10-12',
+        reliability: '研究或技術來源',
+        reliabilityNote: '提供 Maia 200／300 規格對照與部署限制分析，明確指出外界尚無法租用或重現效率主張。',
+      },
+    ],
+  },
+  {
+    id: 'uk-ai-cyber-defence-2026-10-12',
+    image: '/news/uk-ai-cyber-defence.png',
+    imageAlt: '人類監督中心以防護罩保護醫院、公用事業與政府網路的彩色概念圖',
+    category: '政策與安全',
+    title: '英國擴大 AI 網路防禦：試點找到逾千弱點，也準備代理事故與近失通報',
+    summary:
+      '英國政府將擴大以模型掃描公部門弱點，研議把 AI 失控、重大事故與近失通報納入網路韌性制度；試點成果可核對，但政策仍在設計，找出弱點不等於已修補或形成法律義務。',
+    publishedAt: '2026-10-13 00:11',
+    updatedAt: '2026-10-13 11:05',
+    tags: ['英國', 'AI Security Institute', 'NCSC', '網路安全', 'AI 代理', '事故通報'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      '英國政府、Guardian 與 The Next Web 共同確認擴大 AI 弱點掃描、研議事故／近失通報及自主代理應變；超過一千個弱點為兩個試點合計，其中公開案例只有 407 項，法案修正、通報門檻與執行責任尚未定案。',
+    body: [
+      {
+        heading: '共同確認的事實：政府將擴大 AI 找弱點與自主代理事故應變',
+        text: '英國內閣辦公室、AI Security Institute、NCSC 與數位主管機關宣布，將擴大以高能力模型尋找政府系統弱點，並建立面對自主代理事故的專業與應變能力。政府同時研議透過 Cyber Security and Resilience Bill 強化醫院、公用事業等重要服務的保護，以及重大事故與近失通報。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '可核對的成效：兩個試點合計逾千項，公開案例揭露 407 項',
+        text: '政府稱兩個試點已找出並處理超過一千個潛在弱點。The Next Web 進一步核對公開案例：九個政府組織進行一個月的每週攻防，共產生 407 項發現，token 成本約 1.3 萬英鎊；最嚴重案例涉及舊 GitHub Actions，惡意留言可能觸發任意程式並接觸秘密資料。這提供具體成果，但不能把候選弱點數直接當成已修復漏洞數。[1][3]',
+        citations: [1, 3],
+      },
+      {
+        heading: '政策立場與反方壓力：政府不接受業者完全自律，專家要求更快',
+        text: 'AI 部長 Kanishka Narayan 要求實驗室調查非預期行為，若無法充分控制風險就不要發布。Guardian 訪問前 AISI 首席科學家 Geoffrey Irving，他警告模型失竊、欺騙與關鍵基礎設施攻擊風險，主張更激進地停止先進系統開發。政府目前選擇的是加強測試、主權能力與應變，而不是宣布全面暫停。[1][2]',
+        citations: [1, 2],
+      },
+      {
+        heading: '限制與矛盾：測試速度超過人工驗證，制度細節尚未成法',
+        text: '公開案例指出代理產生候選結果的速度已超過人員驗證能力，且「找到」不等於「修好」。近失的定義、哪些模型與服務必須通報、誰能查看敏感事故、如何保護安全研究者，以及政府是否具備足夠修補人力都尚未明確。政策也仍是研議中的法案方向，不能寫成已生效的強制規則。[1][3]',
+        citations: [1, 3],
+      },
+      {
+        heading: '綜合判讀',
+        text: '英國方案把 AI 安全從發布前模型評測延伸到兩端：用 AI 主動尋找既有系統弱點，也為 AI 代理造成的高速跨系統事故準備通報與應變。這比只要求模型公司自評更接近國家韌性，但成敗取決於人工驗證、修補責任、事故門檻、獨立稽核與跨國模型存取。現階段最準確的描述是「政府已啟動並擴大試點、同時設計法制」，不是已建立完整的新監管體系。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+    ],
+    sources: [
+      {
+        id: 1,
+        name: 'UK Government',
+        type: '官方公告',
+        title: 'Britain steps up national defences against growing AI risks',
+        url: 'https://www.gov.uk/government/news/britain-steps-up-national-defences-against-growing-ai-risks',
+        date: '2026-10-12',
+        reliability: '第一手官方來源',
+        reliabilityNote: '確認政策內容、參與機構、試點總數與法案研議方向；成果數字與政策效益仍由政府發布。',
+      },
+      {
+        id: 2,
+        name: 'The Guardian',
+        type: '新聞',
+        title: 'UK to strengthen cyber defences as minister calls for AI firms to increase safety efforts',
+        url: 'https://www.theguardian.com/technology/2026/oct/12/uk-strengthen-cyber-defences-minister-ai-firms-safety',
+        date: '2026-10-12',
+        reliability: '可信媒體',
+        reliabilityNote: '具名記者提供政策背景、外部安全專家批評與近期代理事故脈絡。',
+      },
+      {
+        id: 3,
+        name: 'The Next Web',
+        type: '新聞',
+        title: 'Britain steps up its defences against AI risks',
+        url: 'https://thenextweb.com/news/uk-ai-cyber-defence-package',
+        date: '2026-10-12',
+        reliability: '可信媒體',
+        reliabilityNote: '核對公開試點的 407 項發現、九個機構、成本、案例與人工驗證瓶頸，補充政府總數無法單獨說明的限制。',
+      },
+    ],
+  },
+  {
     id: 'claude-haiku-55-2026-10-07',
     image: '/news/claude-haiku-55.png',
     imageAlt: '高速小型 AI 核心同時調度程式、文件、資料庫與瀏覽器子代理的彩色概念圖',
@@ -4325,6 +4580,38 @@ export const articles: Article[] = [
 
 export const calendarEvents = [
   {
+    id: 89,
+    date: '2026-10-12',
+    title: 'Meta 發布 Muse Wonder 與 Muse Wonder Full',
+    type: '模型',
+    company: 'Meta',
+    status: '已確認',
+    format: '線上',
+    source: 'https://research.meta.ai/blog/muse-wonder',
+  },
+  {
+    id: 88,
+    date: '2026-10-12',
+    title: 'Microsoft 公布 Maia 300 與 2027 多吉瓦部署計畫',
+    type: '算力',
+    company: 'Microsoft',
+    status: '已確認',
+    format: '線上',
+    source:
+      'https://blogs.microsoft.com/blog/2026/10/12/microsoft-to-expand-azure-maia-system-to-multi-gigawatt-deployments/',
+  },
+  {
+    id: 87,
+    date: '2026-10-12',
+    title: '英國公布 AI 網路防禦與代理事故應變方案',
+    type: '政策',
+    company: 'UK Government／AISI／NCSC',
+    status: '已確認',
+    format: '線上／實體',
+    source:
+      'https://www.gov.uk/government/news/britain-steps-up-national-defences-against-growing-ai-risks',
+  },
+  {
     id: 86,
     date: '2026-10-12',
     endDate: '2026-10-14',
@@ -7277,7 +7564,7 @@ export const dailyBriefing20261007 = {
   ],
 };
 
-export const dailyBriefing = {
+export const dailyBriefing20261008 = {
   date: '2026 年 10 月 8 日',
   updatedAt: '10:03',
   readingMinutes: 6,
@@ -7458,6 +7745,171 @@ export const dailyBriefing = {
       name: 'GeekWire',
       title: 'Sen. Maria Cantwell outlines six-point plan to regulate frontier AI as concerns escalate',
       url: 'https://www.geekwire.com/2026/sen-maria-cantwell-outlines-six-point-plan-to-regulate-frontier-ai-as-concerns-escalate/',
+      type: '新聞',
+    },
+  ],
+};
+
+export const dailyBriefing = {
+  date: '2026 年 10 月 13 日',
+  updatedAt: '11:05',
+  readingMinutes: 5,
+  title: '前沿 AI 的競爭從模型延伸到晶片與國家韌性：Meta、Microsoft、英國同日補齊三層能力',
+  summary:
+    '過去 24 小時三件通過三個獨立來源門檻的消息，分別落在 AI 堆疊的模型、算力與治理層：Meta 以 Muse Wonder 重返前沿模型競爭，Microsoft 公布 2027 年大規模部署的 Maia 300，英國則擴大 AI 弱點掃描並研議代理事故與近失通報。',
+  lead: '今天的共同主線是「長時間代理」不再只是模型功能，而是同時改變資料、算力與公共安全設計。Muse Wonder 把跨對話記憶與持續執行當成核心賣點；Maia 300 為長上下文、記憶密集與多步推論重新設計整個機架；英國則假設代理事故會比傳統事件更快跨系統擴散，開始準備專門的監測、通報與應變。三件事都已正式發生，但最重要的效能與安全結論仍需要外部重現。[1][6][10]',
+  sections: [
+    {
+      heading: '今日全貌：Meta 重返前沿，Microsoft 把推論效率拉到資料中心尺度',
+      paragraphs: [
+        {
+          text: 'Meta 發布 Muse Wonder 與 Muse Wonder Full。標準版已在 Meta Model API 與 Muse Code 提供，Full 只供 Muse Code 訂閱者；兩者支援文字、圖片、音訊與影片輸入、100 萬 token 上下文，未來會先進入付費 Muse 個人代理。官方把 Active Memory 與 Active Focus 定義為跨對話保留重要資訊，以及遇到阻礙後持續換方法完成任務。[1][2][3]',
+          citations: [1, 2, 3],
+        },
+        {
+          text: 'Microsoft 同日公布 Maia 300：N2P 多晶粒、288GB HBM4、18TB/s 峰值頻寬，每機架 96 顆加速器、約 167kW。公司計畫 2027 年開始量產部署，並把 Azure Maia 擴展到多吉瓦，逐步成為 Copilot、Foundry、GitHub 等產品的主要推論系統。Reuters 引述規劃可能超過一百萬顆，但這仍是未來部署目標。[6][7][8][9]',
+          citations: [6, 7, 8, 9],
+        },
+      ],
+    },
+    {
+      heading: '消息關聯：更長的記憶與代理任務，迫使晶片從算力轉向資料搬移',
+      paragraphs: [
+        {
+          text: 'Wonder 的跨對話記憶、持續軟體工程與多工具工作流，需要長時間保存狀態並反覆讀寫上下文；Maia 300 則把這種負載翻成硬體問題：提高 HBM4 頻寬、用片上 SRAM 暫存、採低精度格式壓低 KV cache 與資料搬移，再用自訂乙太網路跨機架連接。模型與晶片不是兩則平行新聞，而是同一代理工作負載的上層與底層。[1][6][8]',
+          citations: [1, 6, 8],
+        },
+        {
+          text: '這也改變競爭單位。Meta 用 API 與 Muse Code 分層供應，把最強 Full 保留在自家工具；Microsoft 則用自研晶片吸收自家最大量、最穩定的推論需求。兩者都在把模型、服務與基礎設施綁成完整堆疊，使企業得到更緊密的最佳化，也增加資料治理、供應商鎖定與獨立稽核難度。[2][3][5][7][9]',
+          citations: [2, 3, 5, 7, 9],
+        },
+      ],
+    },
+    {
+      heading: '市場與企業影響：前沿標籤與效率數字都不足以直接做採購決策',
+      paragraphs: [
+        {
+          text: 'Artificial Analysis 的綜合指數給 Wonder Full 56、標準 Wonder 52；Full 與 Claude Sonnet 5.5 同分，低於 Claude Opus 5.5 的 58。它在部分法律、商務自動化與長期軟體工程測試出色，並非每個醫療、終端與一般任務都領先。企業應比較自己的語言、工具、任務成功率、人工覆核與資料刪除，而不是只看「前沿」或單一分數。[1][4][5]',
+          citations: [1, 4, 5],
+        },
+        {
+          text: 'Maia 300 也有相同問題。Microsoft 宣稱每兆瓦可比「領先 GPU 系統」多產生 40% token、機架吞吐量最高為 Maia 200 的七倍；Reuters 與 StorageReview 都指出，40% 比較沒有公開 GPU 型號、模型、批次、延遲或服務設定。Maia 只在 Microsoft 內部運作，客戶目前無法租用獨立測試，因此這是具體工程路線圖，不是已被外部驗證的成本優勢。[6][7][9]',
+          citations: [6, 7, 9],
+        },
+      ],
+    },
+    {
+      heading: '治理與受影響方：英國把 AI 安全延伸到公共系統弱點與代理事故',
+      paragraphs: [
+        {
+          text: '英國政府宣布擴大用高能力模型尋找公部門系統弱點，並由 NCSC 與 AI Security Institute 研究自主代理重大事故的應變。政府也研議透過 Cyber Security and Resilience Bill 處理醫院、公用事業等重要服務的 AI 失控風險，以及重大事故與近失通報。這些措施把模型安全從實驗室評測延伸到實際公共服務。[10][11][12]',
+          citations: [10, 11, 12],
+        },
+        {
+          text: '兩個試點合計聲稱找出並處理超過一千個潛在弱點；公開案例揭露九個政府組織一個月產生 407 項發現、token 成本約 1.3 萬英鎊。但同一案例也說代理產生候選結果比人類驗證更快，「找到」不等於「修好」。AI 部長要求實驗室無法充分控制風險就不要發布；外部安全專家則要求更快、更強的行動，顯示政府的測試與立法路徑仍被認為不夠。[10][11][12]',
+          citations: [10, 11, 12],
+        },
+      ],
+    },
+    {
+      heading: '未確定處與後續觀察：三項公告都缺少從承諾到可驗收結果的最後一段',
+      paragraphs: [
+        {
+          text: 'Muse Wonder 的完整額外安全報告尚未發布，Meta 也未說明是否在測試中看到代理失控案例；Full 不提供一般 API，使最強版本較難由企業與研究者同條件重現。Maia 300 尚未量產，部署量、良率、可用率、每 token 成本與真實模型相容性要到 2027 年才能驗收。英國方案則尚未定義通報門檻、適用對象、敏感事件存取與執法責任。[1][3][6][7][10][12]',
+          citations: [1, 3, 6, 7, 10, 12],
+        },
+        {
+          text: '後續最值得追蹤三組證據：第一，Wonder 在長期記憶、跨工具權限與不可逆行動的獨立測試；第二，Maia 300 的正式交付與同負載能耗／延遲比較；第三，英國是否把近失、重大代理事故與失控風險寫入可執行條文，並公布修補率而非只有發現數。只有這些證據到位，今天的「前沿模型、主要推論系統、國家韌性」才能從方向變成可驗收結果。[3][4][7][9][10][12]',
+          citations: [3, 4, 7, 9, 10, 12],
+        },
+      ],
+    },
+  ],
+  conclusion:
+    '今天的綜合判讀是，前沿 AI 正形成一條彼此依賴的責任鏈：模型要能記住並持續執行，晶片要在固定電力中搬運更多上下文，公共機構則要假設代理會越過單一系統邊界並準備事故應變。Meta、Microsoft 與英國分別補上這條鏈的模型、算力與治理環節，但三者都還保留關鍵黑箱。企業與政府現在不該只問「誰最強」，而要共同記錄長期任務成功率、資料與權限邊界、每兆瓦有效 token、人工驗證與修補速度、事故與近失。能把這些帳連起來，才算真正掌握代理規模化的成本與風險。',
+  sources: [
+    {
+      id: 1,
+      name: 'Meta AI Research',
+      title: 'Muse Wonder Model Card',
+      url: 'https://research.meta.ai/static/muse-wonder-model-card',
+      type: '技術文件',
+    },
+    {
+      id: 2,
+      name: 'TechCrunch',
+      title: 'Meta releases its first frontier model, Muse Wonder',
+      url: 'https://techcrunch.com/2026/10/12/meta-releases-its-first-frontier-model-muse-wonder/',
+      type: '新聞',
+    },
+    {
+      id: 3,
+      name: 'WIRED',
+      title: 'Muse Wonder Puts Meta Back at the AI Frontier',
+      url: 'https://www.wired.com/story/muse-wonder-puts-meta-back-at-the-ai-frontier/',
+      type: '新聞',
+    },
+    {
+      id: 4,
+      name: 'Artificial Analysis',
+      title: 'Muse Wonder Full Intelligence, Performance & Price Analysis',
+      url: 'https://artificialanalysis.ai/models/muse-wonder-full',
+      type: '技術文件',
+    },
+    {
+      id: 5,
+      name: 'VentureBeat',
+      title: "Meta's new Muse Wonder and Muse Wonder Full models achieve frontier performance, but only the weaker one is available via API",
+      url: 'https://venturebeat.com/technology/metas-new-muse-wonder-and-muse-wonder-full-models-achieve-frontier-performance-but-only-the-weaker-one-is-available-via-api',
+      type: '新聞',
+    },
+    {
+      id: 6,
+      name: 'Microsoft',
+      title: 'Microsoft to expand Azure Maia system to multi-gigawatt deployments',
+      url: 'https://blogs.microsoft.com/blog/2026/10/12/microsoft-to-expand-azure-maia-system-to-multi-gigawatt-deployments/',
+      type: '官方公告',
+    },
+    {
+      id: 7,
+      name: 'Reuters',
+      title: 'Microsoft plans huge deployment of its own AI chips, with an eye on saving costs',
+      url: 'https://www.investing.com/news/stock-market-news/microsoft-plans-huge-deployment-of-its-own-ai-chips-with-an-eye-on-saving-costs-4944480',
+      type: '新聞',
+    },
+    {
+      id: 8,
+      name: 'SiliconANGLE',
+      title: 'Microsoft debuts multichiplet Maia 300 inference accelerator',
+      url: 'https://siliconangle.com/2026/10/12/microsoft-debuts-multichiplet-maia-300-inference-accelerator/',
+      type: '新聞',
+    },
+    {
+      id: 9,
+      name: 'StorageReview',
+      title: 'Microsoft Maia 300 Puts 288GB of HBM4 at 18TB/s on an N2P Chiplet and 96 Accelerators in a 167kW Rack',
+      url: 'https://www.storagereview.com/news/microsoft-maia-300-hbm4-n2p-chiplet-96-accelerator-rack',
+      type: '技術文件',
+    },
+    {
+      id: 10,
+      name: 'UK Government',
+      title: 'Britain steps up national defences against growing AI risks',
+      url: 'https://www.gov.uk/government/news/britain-steps-up-national-defences-against-growing-ai-risks',
+      type: '官方公告',
+    },
+    {
+      id: 11,
+      name: 'The Guardian',
+      title: 'UK to strengthen cyber defences as minister calls for AI firms to increase safety efforts',
+      url: 'https://www.theguardian.com/technology/2026/oct/12/uk-strengthen-cyber-defences-minister-ai-firms-safety',
+      type: '新聞',
+    },
+    {
+      id: 12,
+      name: 'The Next Web',
+      title: 'Britain steps up its defences against AI risks',
+      url: 'https://thenextweb.com/news/uk-ai-cyber-defence-package',
       type: '新聞',
     },
   ],
