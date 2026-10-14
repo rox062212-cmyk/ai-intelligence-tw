@@ -2,6 +2,36 @@
 
 此檔只保存尚未達到正式發布門檻的事件。事件取得至少三個彼此獨立、免費且能直接閱讀的來源前，不得進入首頁或每日 AI 重點。
 
+## 2026-10-14 檢查（10:07 CST）
+
+檢查範圍：2026-10-13 09:52 至 2026-10-14 09:52（台北時間）；交叉搜尋官方公告、可信媒體、研究／技術來源及具名產業線索，排除付費牆、內容農場、同一通訊社轉載與無法核對原文的摘要。來源後續更新時間只用來判斷是否有新資訊，不把窗口外原始事件重新包裝成今日消息。
+
+本次有五件事通過門檻並發布：Gemini 4 Argon 擴大供應（Google、VentureBeat、9to5Google、Artificial Analysis、Vals AI）、Google Play 私人 AI App 安裝（Google、TechCrunch、Ars Technica）、Character.AI Chapter 11（公司公告、TechCrunch、CBS、Ars Technica、Bloomberg Law）、Anthropic Scion 版本控制（Anthropic、GitLab、Simon Willison），以及嵌入式 AI 評估合約的公開控制爭議（Reuters、OpenAI、IAPS、TechCrunch）。模型性能、App 安全、Scion 效能與評估合約均明確區分已確認事實、供應商自報數字、匿名消息與待公開文件。
+
+### American Express Intent Intelligence Framework
+
+- 狀態：官方產品與 TechCrunch 採訪可直接閱讀，但第三個獨立且具實質查證價值的來源不足；不發布。
+- 已有：American Express 公開以 Create Intent API、Intent ID、Proof of Intent Token 與安全付款憑證驗證代理購買意圖；TechCrunch 核對產品方向及公司稱目前尚未觀察到代理購物爭議增加。
+- 缺口：需要商戶、支付網路、安全研究者或監管者的獨立實作與威脅模型，核對重播攻擊、憑證撤銷、跨商戶互通、爭議責任與消費者可見性；不以公司設計稿直接寫成已能阻止未授權交易。
+
+### 歐盟 AI Office 的「失控風險」資訊徵詢
+
+- 狀態：主文件與徵詢啟動日期早於本次固定窗口；10 月 13 日的二手整理未形成新的正式決定，不發布。
+- 已有：歐盟執委會公開徵詢與既有法規脈絡可核對 AI Office 正蒐集前沿模型失控風險、評估與緩解資訊。
+- 後續：等待回覆截止、技術指南、實務守則或執委會正式執法文件；若出現新決定，再以新事件重新評估。
+
+### 其他來源不足或不合格線索
+
+- Apple／Huxe 合作或收購、未具名模型發布與多筆融資線索仍依單一採訪、付費牆或同稿轉載，缺少公司文件與三個獨立免費來源。
+- 聚合型每日簡報、社群轉貼、搜尋摘要與無署名內容只用於發現線索，不列為正式證據；同一公司多個產品頁也沒有拆成獨立來源。
+- Scion 的公開日期只有日級資訊，Anthropic 頁面於窗口內更新、GitLab 於 10 月 13 日 12:00 UTC 發表同事件回應；文章保留時間粒度限制，不把自報效能視為已獨立驗證。
+
+### AI 日曆核對
+
+- 新增 10 月 13 日 Gemini 4 Argon、Google Play 私人 AI App、Character.AI Chapter 11、Anthropic Scion 與 Reuters 嵌入式評估合約報導五筆事件；後者的「已確認」只表示報導已公開，不代表匿名消息內容已有文件定案。
+- European AI Innovation Month 官方仍列 10 月 14 日至 11 月 17 日；NVIDIA GTC Berlin 仍列 10 月 20–22 日；TEDAI Vienna 仍列 10 月 28–30 日；NVIDIA AI Day Seoul 仍列 11 月 9–10 日。
+- NeurIPS 官方仍列 Sydney 12 月 6–12 日、Atlanta／Paris 12 月 9–13 日；IEEE QAI 仍列 12 月 13–16 日；AAAI-27 維持 2027 年 2 月 16–23 日；MWC Barcelona 維持 2027 年 3 月 1–4 日。已核對執行日前後各 180 天的既有事件，未發現延期或取消。
+
 ## 2026-10-13 檢查（11:05 CST）
 
 檢查範圍：2026-10-12 11:05 至 2026-10-13 11:05（台北時間）；交叉搜尋官方公告、可信媒體、研究／技術來源及具名產業／社群線索，排除付費牆、內容農場、同稿轉載與窗口外舊事件。原始事件時間而非聚合頁收錄時間用來判斷是否進入窗口。

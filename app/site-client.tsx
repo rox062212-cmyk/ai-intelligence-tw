@@ -251,11 +251,11 @@ const allFeaturedArticles = [...publishableArticles].sort(
     b.publishedAt.localeCompare(a.publishedAt),
 );
 const featuredIds = new Set(featuredArticles.map((article) => article.id));
-// 「更多情報」同時是歷史資料庫入口；保留早期尚未補齊三方來源的文章，
-// 避免它們因新版刊登門檻而從首頁消失。三方來源門檻仍用於焦點推薦與新文章。
-const moreArticles = [...articles, ...calendarArticles]
-  .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt))
-  .filter((article) => !featuredIds.has(article.id));
+// 「更多情報」只收錄通過三方來源門檻、且未進入熱門焦點的正式文章；
+// 舊資料仍完整保留在 articles 與搜尋中，日曆事件則留在專屬日曆頁。
+const moreArticles = chronologicallySorted.filter(
+  (article) => !featuredIds.has(article.id),
+);
 
 function evidenceLabel(article: Article) {
   return article.evidenceLevel ?? (article.verified ? '多方證實' : '傳聞追蹤');
