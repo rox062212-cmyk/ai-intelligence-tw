@@ -2,6 +2,51 @@
 
 此檔只保存尚未達到正式發布門檻的事件。事件取得至少三個彼此獨立、免費且能直接閱讀的來源前，不得進入首頁或每日 AI 重點。
 
+## 2026-10-16 檢查（10:05 CST）
+
+檢查範圍：以 2026-10-15 09:03 至 2026-10-16 09:03（台北時間）為固定 24 小時產出窗口；交叉搜尋官方公告、可信媒體、研究／技術來源及具名社群與產業線索，排除付費牆、無署名轉載、內容農場、同一通訊社稿件的重複刊登與無法核對原文的摘要。
+
+本次有五件事通過門檻並發布：Meta Muse Spark Open（Meta、Hugging Face、Apple、VentureBeat、Axios）、FTC 向 OpenAI 與 Anthropic 發出傳票（Axios、FTC 向 CBS News 的直接確認、TechRepublic、Ars Technica）、CERN 與 Mistral 的大型物理模型合作（CERN、Reuters、Alliancy、BIGCHANGE）、NVIDIA Nemotron 3.5 Super VL（NVIDIA、Plotly、Trajectory／Harvey），以及 Anthropic IPO 投資人簡報（Reuters、Axios、Euronews）。模型效能、監管責任、科學成果與財務數字均明確區分已確認事實、供應商或公司自報、第三方早期測試與尚未公開的文件。
+
+### Mistral Timestral 時序模型
+
+- 狀態：模型與權重已由 Mistral AI 正式發布，列入 AI 日曆；正式情報文章待獨立評測，不發布。
+- 已有：Mistral 官方公告、GitHub 與 Hugging Face 模型卡可核對架構、權重與使用方式。
+- 缺口：三個頁面都由同一發布方控制，不能拆成三個獨立來源；尚缺至少兩個具實質價值的獨立時序預測基準、實作或受影響產業分析。
+- 官方來源：https://mistral.ai/news/timestral/
+
+### Microsoft MAI-Base-2 預訓練模型
+
+- 狀態：Microsoft AI 已確認模型發布並列入 AI 日曆；來源仍集中於公司自述，不發布正式文章。
+- 已有：Microsoft AI 技術文說明預訓練方向、資料與規模設計。
+- 缺口：尚缺兩個彼此獨立、可直接閱讀的模型卡／權重查核、第三方基準或研究分析；不把官方多個頁面與同稿改寫計為不同來源。
+- 官方來源：https://microsoft.ai/news/frontier-pre-training-at-microsoft-ai/
+
+### xAI Grok Voice 3.0
+
+- 狀態：xAI 官方產品更新可直接閱讀，但未達三個獨立來源門檻；不發布。
+- 已有：xAI 公告列出語音功能與產品方向，少數科技站有當日整理。
+- 缺口：次級文章多沿用同一公告，缺少可重現延遲、語音品質、安全性與可用地區測試，也缺第三個具編輯或技術查證價值的來源。
+- 官方來源：https://x.ai/news/grok-voice-3
+
+### Apple Intelligence 中國市場 12 月推出計畫
+
+- 狀態：可信媒體引述知情人士，但不是已確認日期；不發布，也不列入日曆的單一確定日期。
+- 已有：Bloomberg 路線的消息與 SCMP 等市場報導指向 Apple 可能在 12 月推進中國版 Apple Intelligence。
+- 缺口：多篇內容依賴相同匿名消息鏈，Apple 與中國主管機關沒有公開日期、合作架構或核准文件；月份不能被改寫成確切日。
+
+### Meta 致美國眾議院的 AI 稅務政策信
+
+- 狀態：Semafor 原始報導與信件內容形成一個可信線索，但獨立查證不足；不發布。
+- 已有：具名媒體披露 Meta 對 AI 投資稅務處理的政策主張。
+- 缺口：缺少公開完整信件、主管機關或國會回應，以及兩個不依賴 Semafor 的獨立採訪來源；不把轉述稿當成新證據。
+
+### AI 日曆核對
+
+- 新增 10 月 15 日 Muse Spark Open、FTC 傳票確認、CERN／Mistral 合作、Nemotron 3.5 Super VL、Anthropic 投資人簡報報導、Timestral 與 MAI-Base-2 七筆事件；「已確認」只表示發布、調查、合作或報導事件已發生，不替供應商能力、違法責任或財務數字背書。
+- European AI Innovation Month 仍列 10 月 14 日至 11 月 17 日；NVIDIA GTC Berlin 仍列 10 月 20–22 日，10 月 21 日 keynote；TEDAI Vienna 仍列 10 月 28–30 日；NVIDIA AI Day Seoul 仍列 11 月 9–10 日。
+- NeurIPS 官方仍列 Sydney 12 月 6–12 日、Atlanta／Paris 12 月 9–13 日；IEEE QAI 仍列 12 月 13–16 日；AAAI-27 維持 2027 年 2 月 16–23 日；MWC Barcelona 維持 2027 年 3 月 1–4 日。已核對執行日前後各 180 天的既有主要活動，未發現延期或取消。
+
 ## 2026-10-15 檢查（18:02 CST）
 
 檢查範圍：以 2026-10-14 09:03 至 2026-10-15 09:03（台北時間）為固定 24 小時產出窗口，並於部署前補搜至 18:02；交叉搜尋官方公告、可信媒體、研究／技術來源及具名社群與產業線索。補搜時段出現的線索只有在同一事件取得三個彼此獨立、免費且可直接閱讀的來源時才納入，否則留待次日續查。
