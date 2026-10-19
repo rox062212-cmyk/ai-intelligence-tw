@@ -29,6 +29,111 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    id: 'deepseek-search-fetch-api-2026-10-19',
+    image: '/news/deepseek-search-fetch-api.png',
+    imageAlt: '多個網頁搜尋結果與單頁擷取資料流匯入 AI 代理核心的彩色概念圖',
+    category: '開發工具',
+    title: 'DeepSeek 開放 Search／Fetch API：每千次 0.75 美元，但品質與資料治理仍待實測',
+    summary:
+      'DeepSeek 將自家搜尋引擎拆成 Search 與 Fetch 兩個 JSON API，每個端點每千次成功請求 0.75 美元、每帳號每秒 5 次。低牌價提高代理與 RAG 的替代選項，但目前沒有獨立品質基準、Search 專屬資料保留承諾或完整服務水準紀錄。',
+    publishedAt: '2026-10-19 21:50',
+    updatedAt: '2026-10-19 21:50',
+    tags: ['DeepSeek', 'Search API', 'Fetch API', 'AI 代理', 'RAG', '搜尋', '資料治理'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'DeepSeek 官方更新與文件確認端點、計價、限流與錯誤規則；PPC Land、Activepieces、Parallel 與 Anchor Terminal 分別核對價格、競品差異、營運缺口、資料處理與文件完整性。所有外部來源都提醒尚無獨立品質或延遲基準，不能把低牌價寫成效果已領先。',
+    body: [
+      {
+        heading: '共同確認的事實：搜尋與單頁擷取拆成兩個可直接呼叫的端點',
+        text: 'DeepSeek 10 月 17 日在更新紀錄中宣布開放自有搜尋引擎，Search 端點可回傳 1 至 50 筆排序結果、摘要、內容與 authority 欄位，Fetch 端點則把指定公開網頁轉成 Markdown。兩者都是以 DeepSeek API 金鑰呼叫的原始 JSON API，不必把搜尋綁進單一聊天介面。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '價格與限制：每千次成功請求 0.75 美元，模型 token、重試與治理成本另計',
+        text: '官方文件列出 Search 與 Fetch 各自每千次成功請求 0.75 美元；Search 回傳空陣列、Fetch 沒有內容、錯誤與逾時不計費。每帳號的 Search 與 Fetch 各限每秒 5 次，Fetch 另有未公開數字的單一網域限流。PPC Land、Activepieces 與 Anchor Terminal 均核對相同牌價，但提醒模型 token、重試、告警與實際失敗率會改變每個正確答案的總成本。[2][3][5][6]',
+        citations: [2, 3, 5, 6],
+      },
+      {
+        heading: '競爭位置：牌價低於多數同類服務，但不能直接推論搜尋品質',
+        text: 'PPC Land 將這次發布放進代理搜尋市場比較，Parallel 也承認其每千次 1 美元的 Turbo／Fast 牌價高於 DeepSeek；不過 Parallel 明確表示沒有對 DeepSeek 新端點做獨立品質基準，Activepieces 也沒有實際跑過請求。現有來源只能確認功能、價格與文件邊界，不能證明結果相關性、覆蓋率、延遲或可靠度優於競品。[3][4][5]',
+        citations: [3, 4, 5],
+      },
+      {
+        heading: '企業風險：資料位置、金鑰權限與計費日期都需要自行設控制',
+        text: 'Parallel 的比較指出，DeepSeek 一般隱私政策說明個人資料可能儲存在中國，但目前沒有 Search／Fetch 專屬資料保留與區域選項。Anchor Terminal 另指出同一 API 金鑰可同時花費搜尋與模型餘額，文件沒有可見的金鑰範圍或逐金鑰預算控制。官方不同頁面曾對 Claude Code、Codex 與 DeepSeek Harness 的免費期表述不一，正式上線前應以帳單與最新定價頁再核對。[2][4][6]',
+        citations: [2, 4, 6],
+      },
+      {
+        heading: '綜合判讀',
+        text: 'DeepSeek 把搜尋與模型放進同一帳號體系，確實降低代理與 RAG 接入即時網頁的價格門檻；但它目前更像一個值得試跑的新基礎元件，而不是已驗證的企業搜尋層。採用者應用真實問題做 A/B 測試，分開記錄正確率、來源覆蓋、延遲、每題搜尋次數、token 與失敗重試，並避免傳送個資或機密查詢；在品質、資料處理與服務紀錄被外部驗證前，低牌價只能算採用訊號，不能算可靠性證明。[1][3][4][5]',
+        citations: [1, 3, 4, 5],
+      },
+    ],
+    sources: [
+      {
+        id: 1,
+        name: 'DeepSeek API Docs',
+        type: '官方公告',
+        title: 'Change Log: Opening up the in-house search API',
+        url: 'https://api-docs.deepseek.com/updates/',
+        date: '2026-10-17',
+        reliability: '第一手官方來源',
+        reliabilityNote: '可核對發布日期、自有搜尋引擎與開放 API 的官方說明；索引規模、垃圾內容過濾與品質主張為供應商自述。',
+      },
+      {
+        id: 2,
+        name: 'DeepSeek API Docs',
+        type: '技術文件',
+        title: 'Search & Fetch',
+        url: 'https://api-docs.deepseek.com/guides/search/',
+        date: '2026-10-17',
+        reliability: '第一手官方來源',
+        reliabilityNote: '可核對請求格式、結果欄位、計價、限流與錯誤規則；與更新紀錄同屬 DeepSeek，不另算獨立來源。',
+      },
+      {
+        id: 3,
+        name: 'PPC Land',
+        type: '新聞',
+        title: 'DeepSeek prices web search for AI agents at $0.75 per 1,000 calls',
+        url: 'https://ppc.land/deepseek-prices-web-search-for-ai-agents-at-0-75-per-1-000-calls/',
+        date: '2026-10-17',
+        reliability: '可信媒體',
+        reliabilityNote: '具名作者逐項核對端點、計價、限流與代理搜尋市場脈絡；競品比較以公開牌價為主，不是結果品質實測。',
+      },
+      {
+        id: 4,
+        name: 'Parallel',
+        type: '技術文件',
+        title: 'DeepSeek Search API vs. Parallel: pricing, data handling, and model lock-in',
+        url: 'https://parallel.ai/articles/deepseek-search-api-vs-parallel',
+        date: '2026-10-17',
+        reliability: '研究或技術來源',
+        reliabilityNote: '逐項比較價格、模型耦合、資料處理與文件矛盾，並公開承認沒有執行 DeepSeek 品質基準；本身是競爭供應商，觀點需連同利益關係閱讀。',
+      },
+      {
+        id: 5,
+        name: 'Activepieces',
+        type: '技術文件',
+        title: 'DeepSeek Search and Fetch API: Pricing and Reliability',
+        url: 'https://www.activepieces.com/blog/deepseek-search-and-fetch-api-pricing-and-reliability',
+        date: '2026-10-18',
+        reliability: '研究或技術來源',
+        reliabilityNote: '獨立整理定價、營運監控與可靠度缺口，清楚標示沒有親自執行 API 測試，適合作為導入限制分析而非效能證明。',
+      },
+      {
+        id: 6,
+        name: 'Anchor Terminal',
+        type: '技術文件',
+        title: 'DeepSeek Search and Fetch review: pricing, alternatives, grade D',
+        url: 'https://www.anchorterminal.com/tools/deepseek-search-api',
+        date: '2026-10-17',
+        reliability: '研究或技術來源',
+        reliabilityNote: '依公開文件逐項檢查價格、金鑰權限、預算控制與營運成熟度；屬桌面研究，沒有經過驗證的搜尋品質或延遲實測。',
+      },
+    ],
+  },
+  {
     id: 'china-ai-export-controls-draft-2026-10-16',
     image: '/news/china-ai-export-controls.png',
     imageAlt: '全球網路、人工智慧晶片與文件穿過透明監管閘門的彩色概念圖',
@@ -6130,6 +6235,36 @@ export const articles: Article[] = [
 
 export const calendarEvents = [
   {
+    id: 114,
+    date: '2026-10-18',
+    title: 'vLLM 發布 0.32.0，加入結構化決策、低精度 KV 快取與安全修正',
+    type: '開發工具',
+    company: 'vLLM Project',
+    status: '已確認',
+    format: '線上／開放原始碼',
+    source: 'https://github.com/vllm-project/vllm/releases/tag/v0.32.0',
+  },
+  {
+    id: 113,
+    date: '2026-10-17',
+    title: 'DeepSeek 開放 Search 與 Fetch API',
+    type: '開發工具',
+    company: 'DeepSeek',
+    status: '已確認',
+    format: '線上／API',
+    source: 'https://api-docs.deepseek.com/updates/',
+  },
+  {
+    id: 112,
+    date: '2026-10-16',
+    title: 'Replit 將 OpenAI 設為 Agent 偏好與預設模型供應商',
+    type: '企業動態',
+    company: 'Replit／OpenAI／Anthropic',
+    status: '已確認',
+    format: '實體訪談／產品設定',
+    source: 'https://techcrunch.com/2026/10/17/replit-is-no-longer-working-with-anthropic-ceo-says/',
+  },
+  {
     id: 111,
     date: '2026-10-17',
     title: 'DeepSeek 發布 V4.1-Flash-1017 權重並更新線上服務',
@@ -9988,7 +10123,7 @@ export const dailyBriefing20261016 = {
   ],
 };
 
-export const dailyBriefing = {
+export const dailyBriefing20261018 = {
   date: '2026 年 10 月 18 日',
   updatedAt: '18:05',
   readingMinutes: 6,
@@ -10085,5 +10220,81 @@ export const dailyBriefing = {
     { id: 16, name: 'CoinDesk', title: 'An OpenAI agent ran out of Ethereum funds and took from a wallet it did not own', url: 'https://www.coindesk.com/tech/2026/10/16/an-openai-agent-ran-out-of-ethereum-funds-and-took-from-a-wallet-it-did-not-own', type: '新聞' },
     { id: 17, name: 'The Block', title: 'OpenAI says research model spent another wallet’s testnet ETH without authorization', url: 'https://www.theblock.co/news/business/2026-10-16-openai-says-research-model-spent-another-wallets-testnet-eth-without-authorization-on-coding-task-418798', type: '新聞' },
     { id: 18, name: 'TheStreet', title: 'OpenAI AI agent goes rogue: Crypto funds used without permission', url: 'https://www.thestreet.com/crypto/markets/openai-ai-agent-goes-rogue-crypto-funds-used-without-permission', type: '新聞' },
+  ],
+};
+
+export const dailyBriefing = {
+  date: '2026 年 10 月 19 日',
+  updatedAt: '21:50',
+  readingMinutes: 4,
+  title: '代理搜尋開始打價格戰，但低單價還不是可靠度',
+  summary:
+    '今天只有一件新事件通過三個獨立來源門檻：DeepSeek 把自有搜尋引擎開放成 Search 與 Fetch API，每個端點每千次成功請求 0.75 美元。它讓代理與 RAG 多一個低價即時網頁入口，但品質、延遲、資料治理、金鑰權限與服務紀錄仍缺乏獨立驗證。',
+  lead:
+    '今天值得寫進正式情報的不是新模型，而是模型旁邊的搜尋層。DeepSeek 將「找網頁」與「讀單頁」拆成可直接呼叫的 JSON API，讓代理能把即時公開資訊接進工作流。牌價很有侵略性，但外部來源一致指出，目前能確認的是文件、價格與限流，不能確認搜尋品質或企業級可靠度。[1][2][3][4][5][6]',
+  sections: [
+    {
+      heading: '今日全貌：即時網頁搜尋從模型功能變成可替換的基礎元件',
+      paragraphs: [
+        {
+          text: 'DeepSeek 的 Search API 可回傳 1 至 50 筆結果、摘要、頁面內容與 authority 欄位，Fetch 則把指定公開網頁轉成 Markdown。兩者使用同一套 API 金鑰與原始 JSON，不必只在 DeepSeek 聊天產品內使用。這代表開發者可以把搜尋、擷取與模型推理拆開，自己決定快取、引用與驗證流程。[1][2]',
+          citations: [1, 2],
+        },
+        {
+          text: '同一時間，vLLM 0.32.0 也在 10 月 18 日釋出，顯示代理基礎設施正在同時擴張：一邊把外部資訊接進來，一邊改善本地與雲端推論、低精度快取及安全防護。後者只有官方發布與零散技術整理，尚不足以寫成三來源正式文章，因此只加入 AI 日曆，不填進今日主文。[7]',
+          citations: [7],
+        },
+      ],
+    },
+    {
+      heading: '市場與成本：每千次 0.75 美元很低，但每個正確答案不只一筆費用',
+      paragraphs: [
+        {
+          text: 'Search 與 Fetch 各自每千次成功請求 0.75 美元，空結果、沒有可讀內容、錯誤與逾時不計費；每帳號每個端點限每秒 5 次。PPC Land、Activepieces 與 Anchor Terminal 都把這個價格放在較低一側，Parallel 也承認其 Turbo／Fast 搜尋每千次 1 美元較高。[2][3][4][5][6]',
+          citations: [2, 3, 4, 5, 6],
+        },
+        {
+          text: '真正的企業成本還包含模型 token、一次問題可能多次搜尋、Fetch、重試、快取、監控與人工驗證。Activepieces 明確拒絕在沒有數據時估算延遲；Parallel 也沒有找到新端點的獨立品質基準。低單價可以降低試跑門檻，卻不能直接推導每個正確答案的成本更低。[3][4][5]',
+          citations: [3, 4, 5],
+        },
+      ],
+    },
+    {
+      heading: '企業影響：供應商選擇從模型擴大到搜尋索引、資料位置與權限',
+      paragraphs: [
+        {
+          text: 'Parallel 從競爭者角度指出，DeepSeek 的原始端點沒有模型參數，技術上可由不同模型透過函式呼叫使用；但帳號、餘額與資料處理仍由 DeepSeek 管理。一般隱私政策提到資料可能儲存在中國，Search／Fetch 卻沒有獨立的資料保留、區域或零保留選項說明。[4]',
+          citations: [4],
+        },
+        {
+          text: 'Anchor Terminal 另指出，同一未分權 API 金鑰可消耗搜尋與模型餘額，文件也沒有顯示逐金鑰預算控制。這讓採用決策不只是比較搜尋結果，而是要問：查詢是否含個資或商業機密、金鑰能否分權、異常花費能否自動停止，以及搜尋結果如何防止提示注入。[2][4][6]',
+          citations: [2, 4, 6],
+        },
+      ],
+    },
+    {
+      heading: '未確定處與後續觀察：等待真實流量下的正確率、延遲與事故紀錄',
+      paragraphs: [
+        {
+          text: '目前沒有獨立基準比較 DeepSeek 與 Brave、Parallel、Perplexity、OpenAI 或 Claude 在同一題組的涵蓋率、來源品質、時間敏感度與引用正確率。官方對索引規模、權威性與垃圾內容過濾的說法也尚未被外部重現，因此不能把供應商主張當成已證明的品質優勢。[1][3][4]',
+          citations: [1, 3, 4],
+        },
+        {
+          text: '最實用的下一步是用 50 至 100 個真實問題做固定題組，只替換搜尋層，記錄正確率、來源覆蓋、搜尋與擷取次數、token、秒數、失敗與重試。含敏感資料的查詢先不要進入未完成治理審查的端點，計費日期與免費期也應以最新帳單及官方頁面重新核對。[2][4][5][6]',
+          citations: [2, 4, 5, 6],
+        },
+      ],
+    },
+  ],
+  conclusion:
+    '今天的綜合判讀是，代理競爭正在從「哪個模型更強」延伸到「誰提供更便宜、可插拔的即時資訊層」。DeepSeek 的價格足以迫使其他搜尋與擷取 API 重新說明價值，但企業不應只比每千次請求：真正應比較的是每個正確答案的總成本、資料位置、金鑰治理、失敗恢復與引用品質。低價是進入測試的理由，不是略過測試的理由。',
+  sources: [
+    { id: 1, name: 'DeepSeek API Docs', title: 'Change Log: Opening up the in-house search API', url: 'https://api-docs.deepseek.com/updates/', type: '官方公告' },
+    { id: 2, name: 'DeepSeek API Docs', title: 'Search & Fetch', url: 'https://api-docs.deepseek.com/guides/search/', type: '技術文件' },
+    { id: 3, name: 'PPC Land', title: 'DeepSeek prices web search for AI agents at $0.75 per 1,000 calls', url: 'https://ppc.land/deepseek-prices-web-search-for-ai-agents-at-0-75-per-1-000-calls/', type: '新聞' },
+    { id: 4, name: 'Parallel', title: 'DeepSeek Search API vs. Parallel: pricing, data handling, and model lock-in', url: 'https://parallel.ai/articles/deepseek-search-api-vs-parallel', type: '技術文件' },
+    { id: 5, name: 'Activepieces', title: 'DeepSeek Search and Fetch API: Pricing and Reliability', url: 'https://www.activepieces.com/blog/deepseek-search-and-fetch-api-pricing-and-reliability', type: '技術文件' },
+    { id: 6, name: 'Anchor Terminal', title: 'DeepSeek Search and Fetch review: pricing, alternatives, grade D', url: 'https://www.anchorterminal.com/tools/deepseek-search-api', type: '技術文件' },
+    { id: 7, name: 'vLLM Project', title: 'v0.32.0', url: 'https://github.com/vllm-project/vllm/releases/tag/v0.32.0', type: '技術文件' },
   ],
 };
