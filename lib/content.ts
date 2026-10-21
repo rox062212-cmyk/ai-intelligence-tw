@@ -29,6 +29,319 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    id: 'openai-orchestra-bio-2026-10-20',
+    image: '/news/openai-orchestra-bio.png',
+    imageAlt: '分子研究、臨床資料與多個 AI 代理在生技實驗室中協同運作的彩色概念圖',
+    category: '產業與應用',
+    title: 'OpenAI 收購 Orchestra Bio：把 AI 代理帶進藥物研發營運，但尚未證明能縮短臨床時程',
+    summary:
+      'OpenAI 將收購 Orchestra Bio，並把團隊與技術整合到生命科學平台 Rosalind。交易瞄準藥物計畫規劃、跨團隊協作與分析，而非直接宣稱發現新藥；價格、交割時間、客戶遷移與臨床成效都未公開。',
+    publishedAt: '2026-10-21 09:48',
+    updatedAt: '2026-10-21 09:48',
+    tags: ['OpenAI', 'Orchestra Bio', 'Rosalind', '生技', '藥物研發', 'AI 代理', '併購'],
+    verified: true,
+    evidenceLevel: '官方確認',
+    evidenceNote:
+      'OpenAI 與 Orchestra Bio 直接確認交易及整合方向；Axios、TechCrunch 與 SiliconANGLE 獨立核對交易定位、既有融資與未揭露條件。公開資料沒有成交價、交割日、監管審查、客戶轉移或縮短研發時間的臨床證據。',
+    body: [
+      {
+        heading: '共同確認的事實：團隊與技術將進入 Rosalind，交易條件沒有公開',
+        text: 'OpenAI 10 月 20 日宣布收購 Orchestra Bio，計畫把其團隊與平台技術整合進生命科學產品 Rosalind。Orchestra Bio 也確認加入 OpenAI；Axios、TechCrunch 與 SiliconANGLE 均核對交易，但各方沒有公布價格、交割日期與監管條件。[1][2][3][4][5]',
+        citations: [1, 2, 3, 4, 5],
+      },
+      {
+        heading: '產品定位：先改善藥物計畫的規劃與協作，不是替代實驗或審查',
+        text: '兩家公司把 Orchestra Bio 描述為用代理協助規劃、協調與分析生物醫藥計畫，讓研究團隊在多個工具與資料來源之間工作。OpenAI 引用藥物開發常需 10 至 15 年作為問題背景，但沒有聲稱這筆收購已讓任何候選藥進入臨床、通過監管或縮短上市時程。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '產業影響：模型公司往垂直工作流延伸，資料權與責任邊界更重要',
+        text: '這筆交易顯示大型模型供應商正從通用助理走向高價值產業的工作流控制層。藥廠與生技公司可能得到更一致的專案記憶、實驗脈絡與跨部門協作，但也必須重新審查機密研究資料、模型輸出驗證、稽核紀錄、既有客戶合約，以及 Rosalind 與 Orchestra 平台之間的資料遷移。[1][4][5]',
+        citations: [1, 4, 5],
+      },
+      {
+        heading: '綜合判讀',
+        text: '真正值得觀察的不是「AI 已經會做藥」，而是 OpenAI 是否能把代理變成可稽核的研發協作基礎設施。成敗應由客戶留存、整合時程、實驗重現率、決策追溯、資料隔離與每個研發里程碑的時間成本衡量；在這些結果出現前，收購只能證明策略方向，不能證明臨床突破。[1][2][3][4][5]',
+        citations: [1, 2, 3, 4, 5],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'OpenAI', type: '官方公告', title: 'OpenAI to acquire Orchestra Bio', url: 'https://openai.com/index/openai-to-acquire-orchestra-bio/', date: '2026-10-20', reliability: '第一手官方來源', reliabilityNote: '直接確認收購、Rosalind 整合與產品方向；未披露價格、交割條件及量化成效。' },
+      { id: 2, name: 'Orchestra Bio', type: '官方公告', title: 'Orchestra Bio is joining OpenAI', url: 'https://orchestra.bio/', date: '2026-10-20', reliability: '第一手官方來源', reliabilityNote: '被收購方直接確認加入及代理工作流定位；屬交易當事方陳述。' },
+      { id: 3, name: 'Axios', type: '新聞', title: 'Exclusive: OpenAI acquires biotech startup Orchestra Bio', url: 'https://www.axios.com/2026/10/20/exclusive-openai-biotech-startup-drug-development', date: '2026-10-20', reliability: '可信媒體', reliabilityNote: '獨立報導交易及 AI 實驗室進入科學軟體的產業脈絡；部分條件仍未公開。' },
+      { id: 4, name: 'TechCrunch', type: '新聞', title: 'OpenAI acquires startup Orchestra Bio to beef up its biotech business', url: 'https://techcrunch.com/2026/10/20/openai-acquires-startup-orchestra-bio%E2%81%A0-to-beef-up-its-biotech-business/', date: '2026-10-20', reliability: '可信媒體', reliabilityNote: '獨立核對交易、未披露條件與公司先前融資；融資額為媒體整理，非成交價。' },
+      { id: 5, name: 'SiliconANGLE', type: '新聞', title: 'OpenAI acquires Orchestra Bio to bring AI agents into drug development', url: 'https://siliconangle.com/2026/10/20/openai-acquires-orchestra-bio-to-bring-ai-agents-into-drug-development/', date: '2026-10-20', reliability: '可信媒體', reliabilityNote: '補充代理式藥物研發平台定位與市場影響；尚無獨立臨床成效資料。' },
+    ],
+  },
+  {
+    id: 'llmd-10-production-inference-2026-10-20',
+    image: '/news/llmd-10-inference.png',
+    imageAlt: '多個伺服器叢集透過路由與共享快取協同處理模型推論的彩色概念圖',
+    category: '產業與基礎建設',
+    title: 'llm-d 1.0 進入生產版：開源分散式推論補上多租戶與升級控制，但還不是通用標準',
+    summary:
+      'CNCF 沙盒專案 llm-d 發布 1.0，以 Kubernetes 編排 vLLM、SGLang 等推論引擎，新增穩定 API、多租戶服務品質、無停機升級及代理工作負載支援。它降低平台拼裝成本，但跨硬體可攜性、實際節省與業界採用仍待驗證。',
+    publishedAt: '2026-10-21 09:47',
+    updatedAt: '2026-10-21 09:47',
+    tags: ['llm-d', 'CNCF', 'Kubernetes', 'vLLM', 'SGLang', '推論', '開放原始碼'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'IBM、Google Cloud 與 llm-d 專案文件確認 1.0 功能；TechTarget 與 SiliconANGLE 獨立核對產業採用、成本目標與技術限制。供應商效能數據並非同一硬體與工作負載的完整獨立基準，1.0 也不等於已成為通用標準。',
+    body: [
+      {
+        heading: '共同確認的事實：1.0 把分散式推論的控制面固定下來',
+        text: 'llm-d 1.0 於 10 月 20 日發布，定位為 Kubernetes 原生的分散式推論堆疊，可協調 vLLM、SGLang 等引擎，並提供穩定 v1 API、多租戶服務品質、零停機升級、工作負載感知路由、KV 快取與代理式推論支援。專案仍在 CNCF 沙盒階段。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '成本價值：把路由、快取與資源配置集中，但節省幅度依工作負載而變',
+        text: '大型模型推論的成本不只由單張加速器決定，也受提示長度、批次、模型平行、快取命中與服務等級影響。llm-d 把這些控制放在共同平台，理論上能提高加速器利用率與尾端延遲穩定性；不過 Google 與 IBM 的效能敘述來自各自環境，不能直接外推成所有企業的固定節省率。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '限制與質疑：有共同 API，不代表硬體核心與營運能力已可互換',
+        text: 'TechTarget 指出，雲端與晶片供應商參與能擴大生態，卻不等於企業已把 llm-d 當成既定標準。底層核心仍可能依賴特定 GPU、TPU 或編譯器最佳化，部署團隊也要具備 Kubernetes、網路、儲存與模型效能工程能力；SiliconANGLE 同樣把 1.0 描述為企業自管模型的新控制層，而不是免維運的產品。[4][5]',
+        citations: [4, 5],
+      },
+      {
+        heading: '綜合判讀',
+        text: 'llm-d 1.0 的意義是讓推論控制面出現較穩定的開源契約，企業因此更容易把引擎、模型與硬體分層比較。採用時仍應用真實提示分布測量每個成功請求成本、首 token、尾延遲、快取命中、升級回滾與多租戶隔離，並保留不同硬體後端的壓測；「開放」降低鎖定風險，但不會自動消除硬體依賴。[1][2][3][4][5]',
+        citations: [1, 2, 3, 4, 5],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'IBM', type: '官方公告', title: 'llm-d 1.0 advances open, cost-efficient AI inference for production scale', url: 'https://newsroom.ibm.com/2026-10-20-llm-d-1-0-advances-open%2C-cost-efficient-ai-inference-for-production-scale', date: '2026-10-20', reliability: '第一手官方來源', reliabilityNote: '共同維護方確認版本、功能與治理位置；成本與效能屬供應商主張。' },
+      { id: 2, name: 'IBM Research', type: '技術文件', title: 'llm-d 1.0 is ready for production inference serving', url: 'https://research.ibm.com/blog/llmd-1-0-is-ready-for-production-inference-serving', date: '2026-10-20', reliability: '研究或技術來源', reliabilityNote: '提供架構、升級、多租戶與代理工作負載技術細節；實測環境由參與方控制。' },
+      { id: 3, name: 'Google Cloud', type: '技術文件', title: 'llm-d 1.0: An open source stack for distributed inference', url: 'https://cloud.google.com/blog/topics/ai-infrastructure/llm-d-1-0-an-open-source-stack-for-distributed-inference', date: '2026-10-20', reliability: '第一手官方來源', reliabilityNote: '共同維護方說明 TPU／GPU 整合與技術路線；效能數據需在相同條件下獨立重現。' },
+      { id: 4, name: 'TechTarget', type: '新聞', title: "CNCF's llm-d 1.0 tackles high AI inference costs", url: 'https://www.techtarget.com/it-infrastructure/news/366652343/CNCFs-llm-d-10-tackles-high-AI-inference-costs', date: '2026-10-20', reliability: '可信媒體', reliabilityNote: '獨立採訪分析企業採用與標準化邊界，明確區分廠商支持與實際普及。' },
+      { id: 5, name: 'SiliconANGLE', type: '新聞', title: 'IBM-backed llm-d framework adds controls for running AI models in-house', url: 'https://siliconangle.com/2026/10/20/ibm-backed-llm-d-framework-adds-controls-for-running-ai-models-in-house/', date: '2026-10-20', reliability: '可信媒體', reliabilityNote: '補充自管部署、多租戶與控制面的企業脈絡；沒有獨立完成跨硬體基準。' },
+    ],
+  },
+  {
+    id: 'google-torchtpu-open-source-2026-10-20',
+    image: '/news/google-torchtpu-open.png',
+    imageAlt: '開放神經網路運算圖跨橋連到雲端 TPU 晶片陣列的彩色概念圖',
+    category: '開發工具',
+    title: 'Google 與 Meta 開源 TorchTPU：PyTorch 原生接上 TPU，挑戰的是 CUDA 軟體黏著度',
+    summary:
+      'TorchTPU 以標準 PyTorch API、ATen 到 StableHLO 的編譯路徑與 DeferAndFuse 執行方式，讓訓練與推論框架較少改碼即可用 TPU。vLLM、TorchTitan、Hugging Face 已整合，但公開版成熟度、硬體可得性與跨平台成本仍是採用門檻。',
+    publishedAt: '2026-10-21 09:46',
+    updatedAt: '2026-10-21 09:46',
+    tags: ['TorchTPU', 'PyTorch', 'Google TPU', 'Meta', 'vLLM', 'TorchTitan', '開放原始碼'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'Google Cloud、PyTorch、vLLM、Hugging Face 與公開原始碼倉庫確認架構與整合；TechCrunch 提供獨立競爭脈絡。公開資料尚不足以證明大規模工作負載可無痛移轉或總成本普遍低於 GPU。',
+    body: [
+      {
+        heading: '共同確認的事實：TorchTPU 是 PyTorch 的原生開源後端',
+        text: 'Google 與 Meta 在 10 月 20 日公開 TorchTPU，讓程式以 PyTorch API 對 Google TPU 執行。技術路徑包含 ATen 到 StableHLO 的降低、DeferAndFuse 自動融合，以及另一條利用 XLA 與 SparseCore 的大規模路徑；原始碼已公開，並與 vLLM、SGLang、llm-d、TorchTitan、Ray、Hugging Face 和 LiteRT 等生態串接。[1][2][3][4][5]',
+        citations: [1, 2, 3, 4, 5],
+      },
+      {
+        heading: '競爭意義：晶片之外，Google 要降低開發者離開 CUDA 生態的改寫成本',
+        text: 'TechCrunch 把這次發布視為 Google 與其他自研晶片供應商爭取 PyTorch 開發者的重要一步。企業通常不只被晶片價格綁定，也被核心、除錯、效能工具與既有程式碼綁定；讓 PyTorch 模型保留熟悉的介面，能降低第一次試跑 TPU 的摩擦。[1][6]',
+        citations: [1, 6],
+      },
+      {
+        heading: '限制：API 相似不等於效能、可用性與營運條件完全相同',
+        text: '公開後端仍要面對算子覆蓋、動態形狀、編譯延遲、除錯、分散式通訊與自訂核心成熟度。TPU 的取得也主要依賴 Google Cloud 及合作環境；Hugging Face 與 vLLM 的整合能擴大測試，但不能證明所有既有 GPU 服務可直接搬移或獲得相同延遲、成本與容量。[3][4][5][6]',
+        citations: [3, 4, 5, 6],
+      },
+      {
+        heading: '綜合判讀',
+        text: 'TorchTPU 真正改變的是加速器評估流程：PyTorch 團隊現在更容易在不重寫整個模型堆疊的前提下做 TPU 試驗。採用者應建立同一模型、同一精度與流量下的 GPU／TPU 對照，量測編譯時間、可用算子、吞吐、尾延遲、失敗恢復、工程工時與區域容量；只有這些總體數據，才能判斷它是議價籌碼還是生產替代方案。[1][2][3][4][5][6]',
+        citations: [1, 2, 3, 4, 5, 6],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Google Cloud', type: '官方公告', title: 'TorchTPU is now open source: Run native PyTorch on TPUs', url: 'https://cloud.google.com/blog/topics/ai-infrastructure/torchtpu-is-now-open-source-run-native-pytorch-on-tpus', date: '2026-10-20', reliability: '第一手官方來源', reliabilityNote: '直接確認開源、技術架構與整合範圍；效能與遷移難度是供應商觀點。' },
+      { id: 2, name: 'PyTorch Foundation', type: '技術文件', title: 'Introducing TorchTPU', url: 'https://pytorch.org/', date: '2026-10-20', reliability: '研究或技術來源', reliabilityNote: 'PyTorch 官方首頁確認 Google／Meta 合作及原生後端定位；首頁連結可能隨更新下移。' },
+      { id: 3, name: 'vLLM Project', type: '技術文件', title: 'vLLM on TorchTPU', url: 'https://vllm-project.github.io/2026/10/20/vllm-torchtpu.html', date: '2026-10-20', reliability: '研究或技術來源', reliabilityNote: '直接說明 vLLM 整合與推論路徑；由合作專案提供，不是獨立成本比較。' },
+      { id: 4, name: 'Hugging Face', type: '技術文件', title: 'Hugging Face and TorchTPU', url: 'https://huggingface.co/blog/hf-torchtpu', date: '2026-10-20', reliability: '研究或技術來源', reliabilityNote: '說明模型與工具生態的實際整合；早期支援不能代表所有模型已成熟。' },
+      { id: 5, name: 'Google PyTorch', type: '技術文件', title: 'TorchTPU source repository', url: 'https://github.com/google-pytorch/torch_tpu', date: '2026-10-20', reliability: '研究或技術來源', reliabilityNote: '可直接檢視程式碼、授權、問題與版本狀態；不提供獨立商業成效。' },
+      { id: 6, name: 'TechCrunch', type: '新聞', title: "Google has joined Amazon in attacking Nvidia's stronghold with AI app developers", url: 'https://techcrunch.com/2026/10/20/google-has-joined-amazon-in-attacking-nvidias-stronghold-with-ai-app-developers/', date: '2026-10-20', reliability: '可信媒體', reliabilityNote: '提供開發者生態、CUDA 鎖定與加速器競爭的獨立分析；長期採用仍是推論。' },
+    ],
+  },
+  {
+    id: 'meta-muse-ghostshares-2026-10-20',
+    image: '/news/meta-muse-ghostshares.png',
+    imageAlt: 'AI 對話分享連結在公開網路留下可搜尋軌跡並由隱私盾牌攔截的彩色概念圖',
+    category: '安全與風險',
+    title: 'Meta 暫停 Muse 對話分享：GhostShares 揭露「知道連結才可見」仍會被 DNS 紀錄找出',
+    summary:
+      '安全研究者從被動 DNS 找到逾 6,800 個 Muse 分享主機名，少數頁面含個人與商業敏感內容；Meta 收到通報後暫停分享功能。這不是帳號入侵，也沒有濫用證據，但顯示不可索引的公開連結不等於私密。',
+    publishedAt: '2026-10-21 09:45',
+    updatedAt: '2026-10-21 09:45',
+    tags: ['Meta', 'Muse', 'GhostShares', '隱私', 'DNS', 'AI 代理', '分享連結'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'Claroc 公開方法、時間線、樣本與限制；Ars Technica 取得 Meta 暫停功能的直接回應，Quartz 另行核對。6,800 是可發現的分享主機名，不是 6,800 件敏感外洩；研究者只檢視數百頁中的少數敏感案例，沒有發現第三方濫用證據。',
+    body: [
+      {
+        heading: '共同確認的事實：公開分享頁的完整主機名被動 DNS 留存',
+        text: 'Claroc 研究者發現 Muse 把對話標題與隨機識別碼放入分享頁子網域；頁面第一次被解析後，完整主機名可能進入被動 DNS 資料。研究者用單一查詢找到 6,800 多個主機名，再只開啟其中數百頁，確認少數頁面含個人、工作或商業敏感內容。[1][2][4]',
+        citations: [1, 2, 4],
+      },
+      {
+        heading: 'Meta 的處置：暫停分享功能並檢討設計，歷史 DNS 紀錄不會因此消失',
+        text: 'Claroc 表示 10 月 8 日通報 Meta，Meta 在 20 日前後停用分享。Ars Technica 取得 Meta 回應，確認公司暫停功能、審查報告並考慮修改；研究者重新檢查 40 個分享頁時已無法開啟。不過既有 DNS 歷史仍可能保留，停用頁面不會倒轉先前的可發現性。[1][2]',
+        citations: [1, 2],
+      },
+      {
+        heading: '重要邊界：使用者主動建立公開連結，不是 Muse 帳號或聊天資料庫遭攻破',
+        text: '這次問題的核心是「持有連結即可讀取」的頁面能被基礎網路遙測反向發現，而不是攻擊者繞過登入或竊取未分享聊天。Claroc 明確說沒有證據顯示資料被濫用，也沒有宣稱所有 6,800 個主機名都含敏感資訊。Meta 先前強調 Muse 的代理安全設計，但分享層的隱私模型需要另行驗證。[1][3][4]',
+        citations: [1, 3, 4],
+      },
+      {
+        heading: '綜合判讀',
+        text: 'AI 對話分享最容易犯的錯，是把「沒有列在搜尋引擎」當成「私密」。產品應避免在 DNS 名稱放可讀標題、提供登入或到期控制、預覽將公開的資料並建立撤回後的快取處理；企業也不應用無驗證公開連結分享機密提示、客戶資訊或代理輸出。後續要看 Meta 是否更換 URL 架構、加入存取控制並通知受影響使用者。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Claroc', type: '研究', title: 'GhostShares: How Muse conversation links leaked through passive DNS', url: 'https://blog.claroc.io/ghostshares-muse-passive-dns/', date: '2026-10-20', reliability: '研究或技術來源', reliabilityNote: '原始研究公開方法、時間線、抽樣與限制；未全面開啟所有分享頁，也沒有濫用證據。' },
+      { id: 2, name: 'Ars Technica', type: '新聞', title: "Meta Muse exposes users' personal and business secrets when they share conversations", url: 'https://arstechnica.com/security/2026/10/meta-muse-exposes-users-personal-and-business-secrets-when-they-share-conversations/', date: '2026-10-20', reliability: '可信媒體', reliabilityNote: '獨立核對研究並取得 Meta 暫停功能的直接回應；敏感案例來自有限抽樣。' },
+      { id: 3, name: 'Meta AI', type: '技術文件', title: 'Security and safety for AI agents: Our approach with Muse', url: 'https://research.meta.ai/blog/security-and-safety-for-ai-agents-our-approach-with-muse', date: '2026-09-29', reliability: '第一手官方來源', reliabilityNote: '提供 Muse 原設計與安全宣稱的第一手脈絡；不是對 GhostShares 的事後技術報告。' },
+      { id: 4, name: 'Quartz', type: '新聞', title: 'Meta pauses Muse sharing after AI chats surfaced through DNS records', url: 'https://qz.com/meta-muse-ai-shared-conversation-links-dns-102026', date: '2026-10-20', reliability: '可信媒體', reliabilityNote: '獨立整理研究與公司處置，並區分公開分享與帳號入侵；部分細節依原始研究。' },
+    ],
+  },
+  {
+    id: 'synaptics-coral-npu-sr200-2026-10-20',
+    image: '/news/coral-npu-sr200.png',
+    imageAlt: '一顆低功耗邊緣 AI 晶片連接穿戴裝置、智慧攝影機與工業感測器的彩色概念圖',
+    category: '產業與基礎建設',
+    title: 'Google Coral NPU 首度進入 Synaptics Astra SR200：開放工具鏈把端側 AI 推向量產晶片',
+    summary:
+      'Synaptics 發布三款 Astra SR200 xMCU，整合 Google Coral NPU，鎖定穿戴、攝影機、語音與工業感測。Coral 架構與工具採 Apache 2.0、無授權費，但晶片供貨、OEM 採用、實際功耗與模型相容性仍待產品落地驗證。',
+    publishedAt: '2026-10-21 09:44',
+    updatedAt: '2026-10-21 09:44',
+    tags: ['Google Coral', 'Synaptics', 'Astra SR200', 'NPU', '邊緣 AI', '穿戴裝置', '工業物聯網'],
+    verified: true,
+    evidenceLevel: '官方確認',
+    evidenceNote:
+      'Synaptics 與 Google Developers 確認晶片系列、Coral NPU、授權與目標市場；公開原始碼可直接核對工具鏈，VentureBeat 提供競品與市場脈絡。尚無零售產品、大量出貨或第三方功耗／效能測試。',
+    body: [
+      {
+        heading: '共同確認的事實：三款 SR200 xMCU 把 Coral NPU 放進端側處理器',
+        text: 'Synaptics 10 月 20 日推出 Astra SR200 系列三款多模態邊緣 AI 處理器，整合 Google Coral NPU，支援片上及外接記憶體配置，目標涵蓋穿戴裝置、智慧攝影機、語音介面與工業視覺／感測。Google 同日公布 Coral 的開放架構、編譯器與軟體整合方向。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '開放策略：無授權費的架構與工具鏈，試圖降低每家晶片各做一套軟體的碎片化',
+        text: 'Google 的 Coral 產品簡介與公開倉庫把架構、工具鏈及相關軟體列為 Apache 2.0，並表示不收授權費或權利金。這使晶片商能在相同軟體抽象下採用 NPU，開發者也有機會在不同端側裝置重用模型部署流程；但實際晶片實作、記憶體與周邊仍可形成差異。[2][3][4]',
+        citations: [2, 3, 4],
+      },
+      {
+        heading: '市場與限制：方向符合在地處理需求，公開發布不等於已量產成功',
+        text: 'VentureBeat 指出，端側 AI 正被隱私、延遲、斷線可用性與雲端成本推動，Coral 的共同軟體層有機會降低碎片化。不過目前沒有 OEM 出貨量、終端價格、實際電池續航、散熱、模型覆蓋或第三方基準；SR200 是否能和既有 MCU、手機 NPU 與專用視覺晶片競爭，仍取決於量產支援。[1][4]',
+        citations: [1, 4],
+      },
+      {
+        heading: '綜合判讀',
+        text: '這次發布的重要性在於 Coral 從 Google 自有開發板走向外部晶片商的正式產品路線。企業應等到評估板與量產樣品後，用自己的模型測量準確率、記憶體、耗電、熱設計、喚醒時間、OTA 更新與離線失敗模式；開放工具鏈能降低前期綁定，但只有第二家晶片商、實際裝置與長期維護出現，才算形成可攜生態。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Synaptics', type: '官方公告', title: 'Synaptics unveils Astra SR200 series multimodal edge AI processors', url: 'https://www.synaptics.com/company/news/synaptics-astra-sr200-series-multimodal-edge-ai-processors', date: '2026-10-20', reliability: '第一手官方來源', reliabilityNote: '直接確認產品型號、目標市場與 Coral 整合；效能與市場主張由供應商提出。' },
+      { id: 2, name: 'Google Developers', type: '技術文件', title: 'Unifying edge AI: How Coral NPU’s open standard brings portable intelligence from model to silicon', url: 'https://developers.googleblog.com/unifying-edge-ai-how-coral-npus-open-standard-brings-portable-energy-viable-intelligence-from-model-to-silicon/', date: '2026-10-20', reliability: '第一手官方來源', reliabilityNote: '說明 Coral 架構、軟體與合作定位；功耗與可攜性仍需終端實測。' },
+      { id: 3, name: 'Google Coral', type: '技術文件', title: 'Coral NPU open-source repository', url: 'https://github.com/google-coral/coralnpu', date: '2026-10-20', reliability: '研究或技術來源', reliabilityNote: '可直接核對開放原始碼、授權與工具狀態；不代表商用晶片已大量出貨。' },
+      { id: 4, name: 'VentureBeat', type: '新聞', title: 'Google and Synaptics unveil new AI chips for wearables and industrial devices powered by open-source Coral technology', url: 'https://venturebeat.com/infrastructure/google-and-synaptics-unveil-new-ai-chips-for-wearables-and-industrial-devices-powered-by-open-source-coral-technology', date: '2026-10-20', reliability: '可信媒體', reliabilityNote: '獨立比較端側市場與競爭格局，並指出實際產品採用仍待觀察。' },
+    ],
+  },
+  {
+    id: 'gemini-personal-intelligence-cars-2026-10-20',
+    image: '/news/gemini-cars-personal-intelligence.png',
+    imageAlt: '車載 AI 助理選擇性連接導航、行事曆、郵件與照片資料的彩色概念圖',
+    category: '模型與產品',
+    title: 'Gemini Personal Intelligence 上車：Android Auto 先推，便利性把郵件、照片與位置風險帶進車廂',
+    summary:
+      'Google 將 Personal Intelligence 推向全球 Android Auto，之後數月擴及 Google built-in 車款；使用者可選擇連接 Gmail、Calendar、Photos、Maps、YouTube 與 Search。功能採主動開啟，但共享車輛、語音揭露與駕駛分心仍需實測。',
+    publishedAt: '2026-10-21 09:43',
+    updatedAt: '2026-10-21 09:43',
+    tags: ['Gemini', 'Android Auto', 'Google built-in', 'Personal Intelligence', '車載 AI', '隱私', '語音助理'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'Google 官方確認功能、資料來源、選擇加入、地區與帳號限制；TechCrunch、Ars Technica、Android Authority 與 Android Central 獨立核對推出節奏及隱私／車載使用邊界。尚無真實道路上的錯誤率、語音私密性或駕駛分心數據。',
+    body: [
+      {
+        heading: '共同確認的事實：Android Auto 即日起推出，Google built-in 車款稍後跟進',
+        text: 'Google 10 月 20 日宣布，Gemini Personal Intelligence 開始推向 Android Auto，並將在未來數月進入搭載 Google built-in 的車款。它可在使用者授權後連接 Gmail、Calendar、Photos、Maps、YouTube 與 Search，回答航班、目的地、先前照片與個人偏好等跨來源問題。[1][2][3][4][5]',
+        citations: [1, 2, 3, 4, 5],
+      },
+      {
+        heading: '供應邊界：18 歲以上個人帳號先行，多個地區與 Workspace 帳號不在首波',
+        text: '官方說明首波適用已符合資格、年滿 18 歲的個人 Google 帳號，不含 Workspace 商務、企業或教育帳號，也排除歐洲經濟區、瑞士、英國與奈及利亞。若使用者已在 Gemini App 開啟 Personal Intelligence，Android Auto 會沿用設定；未開啟時一般導航、音樂與通話仍可使用。[1][3][4]',
+        citations: [1, 3, 4],
+      },
+      {
+        heading: '隱私與安全：主動開啟是必要條件，但車內是一個多人、可被旁聽的環境',
+        text: 'Google 強調應用程式不會在使用者選擇前連接，並可隨時關閉；Google built-in 只有在手機連接時才提供個人化回覆。Ars 與 Android Authority 指出，車內語音回覆可能被乘客聽見，共享車輛、租車、家庭帳號、通知預覽與錯誤叫出敏感郵件都需要清楚控制。[1][3][4]',
+        citations: [1, 3, 4],
+      },
+      {
+        heading: '綜合判讀',
+        text: 'Personal Intelligence 在車上最有價值的不是一般問答，而是免手動搜尋的跨應用取用；同一特性也讓錯誤與過度揭露更有後果。採用者應先限制可連接資料、在共享或租用車輛登出、用耳機不適用的車況測試語音揭露，並把導航目的地與重要行程再確認。後續應看支援車款、地區擴張、錯誤率與分心研究，而不只看示範情境。[1][2][3][4][5]',
+        citations: [1, 2, 3, 4, 5],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Google', type: '官方公告', title: 'Personal Intelligence brings Gemini to cars globally', url: 'https://blog.google/products-and-platforms/platforms/android/android-auto-cars-with-google-built-in-gemini-personal-intelligence/', date: '2026-10-20', reliability: '第一手官方來源', reliabilityNote: '直接確認功能、資料來源、推出節奏及帳號／地區限制；安全與效益仍是產品方主張。' },
+      { id: 2, name: 'TechCrunch', type: '新聞', title: 'Google is bringing a more personal version of its Gemini AI assistant to your car', url: 'https://techcrunch.com/2026/10/20/google-is-bringing-a-more-personal-version-of-its-gemini-ai-assistant-to-your-car/', date: '2026-10-20', reliability: '可信媒體', reliabilityNote: '獨立核對推出計畫與產品定位，補充車載 AI 競爭脈絡。' },
+      { id: 3, name: 'Ars Technica', type: '新聞', title: "Gemini's Personal Intelligence is coming to cars", url: 'https://arstechnica.com/google/2026/10/geminis-personal-intelligence-is-coming-to-cars/', date: '2026-10-20', reliability: '可信媒體', reliabilityNote: '獨立分析跨應用便利與車內隱私邊界；尚無長期道路測試。' },
+      { id: 4, name: 'Android Authority', type: '新聞', title: 'Gemini Personal Intelligence arrives on Android Auto', url: 'https://www.androidauthority.com/gemini-personal-intelligence-on-android-auto-3725650/', date: '2026-10-20', reliability: '可信媒體', reliabilityNote: '核對支援範圍、選擇加入與車載使用方式；部分內容依官方示範。' },
+      { id: 5, name: 'Android Central', type: '新聞', title: 'Personal Intelligence hits the road as Google brings tailored Gemini assistance to Android Auto', url: 'https://www.androidcentral.com/apps-software/android-auto/personal-intelligence-hits-the-road-google-brings-gemini-tailored-assistance-to-android-auto', date: '2026-10-20', reliability: '可信媒體', reliabilityNote: '補充 rollout 與實際問句場景；尚未提供錯誤率或分心測試。' },
+    ],
+  },
+  {
+    id: 'unidir-military-ai-forum-2026-10-20',
+    image: '/news/unidir-military-ai-forum.png',
+    imageAlt: '多國代表在圓桌上討論軍事 AI、人類監督與早期預警系統的彩色概念圖',
+    category: '政策與治理',
+    title: 'UNIDIR 啟動軍事 AI 多方論壇：先做自願產業準則，離具約束力規則仍有距離',
+    summary:
+      '聯合國裁軍研究所將於 10 月 22 日開放 AI、和平與安全論壇的參與意向，並就軍事 AI 產業責任框架展開諮詢。它能連接政府、軍工、軟體、投資人與公民社會，但目前是論壇與自願指南，不是條約或執法機制。',
+    publishedAt: '2026-10-21 09:42',
+    updatedAt: '2026-10-21 09:42',
+    tags: ['UNIDIR', '聯合國', '軍事 AI', 'AI 治理', '自主武器', '國際法', '產業責任'],
+    verified: true,
+    evidenceLevel: '官方確認',
+    evidenceNote:
+      'UNIDIR 官方活動頁確認 10 月 22 日論壇與 23 日產業責任框架討論；AP 報導 UNIDIR 記者會與自願指南方向，Anadolu 獨立報導所長對具約束力自主武器規則的主張。論壇任務細節、會員、時程與指南執行力尚未確定。',
+    body: [
+      {
+        heading: '共同確認的事實：10 月 22 日開放論壇參與，23 日討論產業責任框架',
+        text: 'UNIDIR 將在紐約聯合國總部正式開放其 AI、和平與安全卓越中心論壇的參與意向，讓政府、產業、研究與公民社會交換資料與政策意見；隔日另有活動討論軍事 AI 的負責任產業行為框架。AP 報導，UNIDIR 也將諮詢國防科技公司、軟體開發商、承包商與投資人。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '風險焦點：早期預警、情報與作戰速度壓縮人類判斷空間',
+        text: 'UNIDIR 所長 Robin Geiss 在記者會指出，AI 正進入早期預警、情報、偵察、規劃與後勤，特別在核領域可能讓人類判斷時間縮短。研究所也把非國家武裝團體的使用列入工作，顯示治理對象不限於致命自主武器本身。[2][3][4]',
+        citations: [2, 3, 4],
+      },
+      {
+        heading: '立場與限制：產業框架是自願工具，具約束力條約仍需國家談判',
+        text: 'AP 將產業框架描述為依國際法與人權原則設計的實務、自願指南；Anadolu 則報導 Geiss 另行呼籲各國就致命自主武器達成具約束力協議。兩者不是同一件事：UNIDIR 可召集、研究與提出框架，卻不能單方面建立條約、稽核企業或執法。[2][4]',
+        citations: [2, 4],
+      },
+      {
+        heading: '綜合判讀',
+        text: '這項倡議的價值在於把軍事 AI 的設計者、採購者與受影響方放入同一治理流程，補足政府談判常追不上軟體迭代的缺口；風險則是自願承諾停在原則。後續應追蹤論壇會員是否包含全球南方與民間專家、產業框架是否要求測試與事件通報，以及具約束力自主武器談判能否與這些實務指南銜接。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'UNIDIR', type: '官方公告', title: "UNIDIR's Centre of Excellence on AI, Peace and Security: Forum launch", url: 'https://unidir.org/event/unidirs-centre-of-excellence-on-ai-peace-and-security-forum-launch/', date: '2026-10-22', reliability: '第一手官方來源', reliabilityNote: '直接確認時間、地點、論壇目的與開放參與意向；具體工作計畫仍有限。' },
+      { id: 2, name: 'Associated Press', type: '新聞', title: 'New UN initiative will aim to tackle the military uses of AI', url: 'https://apnews.com/article/e0a3c48c91a9de89cab72609d185f658', date: '2026-10-20', reliability: '可信媒體', reliabilityNote: '直接報導 UNIDIR 記者會、論壇與自願產業指南，並指出倡議內容仍模糊。' },
+      { id: 3, name: 'UNIDIR', type: '技術文件', title: 'Industry responsibility in developing military AI', url: 'https://unidir.org/industry-responsibility-in-developing-military-ai/', date: '2026-10-19', reliability: '研究或技術來源', reliabilityNote: '提供產業責任研究與 10 月諮詢脈絡；由倡議機構自行發布。' },
+      { id: 4, name: 'Anadolu Agency', type: '新聞', title: 'UN calls for binding agreement to regulate military artificial intelligence', url: 'https://aa.com.tr/tr/dunya/bmden-askeri-yapay-zekanin-duzenlenmesi-icin-baglayici-anlasma-yapilmasi-cagrisi/4095063', date: '2026-10-20', reliability: '可信媒體', reliabilityNote: '獨立報導 UNIDIR 所長對具約束力自主武器規則的立場；與自願產業框架需分開理解。' },
+    ],
+  },
+  {
     id: 'flux-3-max-video-2026-10-19',
     image: '/news/flux-3-max-video.png',
     imageAlt: '靜態影格通過高速生成核心後化為連續影片與同步音訊波形的彩色概念圖',
@@ -6660,6 +6973,76 @@ export const articles: Article[] = [
 
 export const calendarEvents = [
   {
+    id: 126,
+    date: '2026-10-22',
+    title: 'UNIDIR 正式開放 AI、和平與安全卓越中心論壇參與意向',
+    type: 'AI 治理',
+    company: 'UNIDIR／聯合國',
+    status: '已確認',
+    format: '紐約實體活動／多方論壇',
+    source: 'https://unidir.org/event/unidirs-centre-of-excellence-on-ai-peace-and-security-forum-launch/',
+  },
+  {
+    id: 125,
+    date: '2026-10-20',
+    title: 'Gemini Personal Intelligence 開始推向 Android Auto',
+    type: '產品更新',
+    company: 'Google',
+    status: '已確認',
+    format: '分批線上推出',
+    source: 'https://blog.google/products-and-platforms/platforms/android/android-auto-cars-with-google-built-in-gemini-personal-intelligence/',
+  },
+  {
+    id: 124,
+    date: '2026-10-20',
+    title: 'Synaptics 推出整合 Google Coral NPU 的 Astra SR200 系列',
+    type: '硬體',
+    company: 'Synaptics／Google',
+    status: '已確認',
+    format: '產品發布／邊緣 AI 晶片',
+    source: 'https://www.synaptics.com/company/news/synaptics-astra-sr200-series-multimodal-edge-ai-processors',
+  },
+  {
+    id: 123,
+    date: '2026-10-20',
+    title: 'Meta 暫停 Muse 對話分享並檢討 GhostShares 風險',
+    type: '安全事件',
+    company: 'Meta／Muse',
+    status: '已確認',
+    format: '功能暫停／安全修正',
+    source: 'https://arstechnica.com/security/2026/10/meta-muse-exposes-users-personal-and-business-secrets-when-they-share-conversations/',
+  },
+  {
+    id: 122,
+    date: '2026-10-20',
+    title: 'Google 與 Meta 開源 TorchTPU',
+    type: '開發工具',
+    company: 'Google／Meta／PyTorch',
+    status: '已確認',
+    format: '線上／開放原始碼',
+    source: 'https://cloud.google.com/blog/topics/ai-infrastructure/torchtpu-is-now-open-source-run-native-pytorch-on-tpus',
+  },
+  {
+    id: 121,
+    date: '2026-10-20',
+    title: 'CNCF 沙盒專案 llm-d 發布 1.0',
+    type: '開發工具',
+    company: 'llm-d／CNCF',
+    status: '已確認',
+    format: '線上／開放原始碼',
+    source: 'https://llm-d.ai/',
+  },
+  {
+    id: 120,
+    date: '2026-10-20',
+    title: 'OpenAI 宣布收購 Orchestra Bio',
+    type: '企業動態',
+    company: 'OpenAI／Orchestra Bio',
+    status: '已確認',
+    format: '併購／交易條件未公開',
+    source: 'https://openai.com/index/openai-to-acquire-orchestra-bio/',
+  },
+  {
     id: 119,
     date: '2026-10-20',
     title: 'fal 與 Black Forest Labs 推出 FLUX 3 Max 影片模型',
@@ -10778,7 +11161,7 @@ export const dailyBriefing20261019 = {
   ],
 };
 
-export const dailyBriefing = {
+export const dailyBriefing20261020 = {
   date: '2026 年 10 月 20 日',
   updatedAt: '19:45',
   readingMinutes: 6,
@@ -10881,5 +11264,133 @@ export const dailyBriefing = {
     { id: 18, name: 'Artificial Analysis', title: 'AA-Video-I2V v1.1 Leaderboard', url: 'https://artificialanalysis.ai/video/leaderboard/image-to-video', type: '研究' },
     { id: 19, name: 'VentureBeat', title: 'fal launches FLUX 3 Max, claiming 22× faster AI video generation than Seedance 2.5', url: 'https://venturebeat.com/technology/fal-launches-flux-3-max-claiming-22-faster-ai-video-generation-than-seedance-2-5', type: '新聞' },
     { id: 20, name: 'Promptowy', title: 'FLUX 3 Max: 10 s wideo w 12 s? Mój pomiar', url: 'https://promptowy.com/flux-3-max-10-sekund-wideo-w-12-sekund/', type: '技術文件' },
+  ],
+};
+
+export const dailyBriefing = {
+  date: '2026 年 10 月 21 日',
+  updatedAt: '09:50',
+  readingMinutes: 6,
+  title: 'AI 從晶片一路進入藥物與車廂：開放堆疊擴張，資料邊界成為共同風險',
+  summary:
+    '最近 24 小時有七件事通過三個獨立來源門檻：OpenAI 收購 Orchestra Bio、llm-d 1.0、TorchTPU 開源、Coral NPU 進入 Synaptics 晶片、Gemini 個人情報上車、Meta 暫停 Muse 分享，以及 UNIDIR 啟動軍事 AI 多方論壇。主線是 AI 能力正沿硬體、推論、代理與垂直產品往外擴張，而資料可攜、隱私與問責必須同步設計。',
+  lead:
+    '今天不是單一模型發布日，而是一條從底層到場景的完整供應鏈：Coral NPU 把開放端側架構帶進商用晶片，TorchTPU 與 llm-d 讓訓練、推論與硬體選擇更模組化；上層則由 OpenAI 把代理併入藥物研發、Google 把跨應用個人資料帶入車廂。Meta 的分享事故與 UNIDIR 的軍事 AI 論壇同時提醒，能力越深入現實環境，可發現性、存取權與人類控制就越不能留到事後處理。[1][6][11][17][22][27][31]',
+  sections: [
+    {
+      heading: '今日全貌：開放介面正在鬆動硬體與平台鎖定，卻沒有消除底層差異',
+      paragraphs: [
+        {
+          text: 'llm-d 1.0 把工作負載路由、KV 快取、多租戶服務品質與無停機升級整理成 Kubernetes 原生控制面；TorchTPU 則用 PyTorch API、ATen 到 StableHLO 與 DeferAndFuse，把 Google TPU 接進開發者熟悉的模型生態。兩者都在降低「換引擎或換硬體就重做整套系統」的成本，並與 vLLM、SGLang、TorchTitan、Hugging Face 等專案互通。[6][7][8][9][11][12][13][14][15]',
+          citations: [6, 7, 8, 9, 11, 12, 13, 14, 15],
+        },
+        {
+          text: '但開放 API 並不會讓不同硬體的核心、編譯延遲、算子覆蓋、區域容量與維運能力自動一致。TechTarget 指出 llm-d 仍不是普遍標準，TechCrunch 也把 TorchTPU 的意義放在挑戰 CUDA 軟體黏著，而不是宣告 TPU 已全面勝出。企業應以同一模型、精度與真實流量測量總成本和失敗恢復，而非把參與廠商或公開原始碼當成可攜性的完成證明。[9][10][16]',
+          citations: [9, 10, 16],
+        },
+      ],
+    },
+    {
+      heading: '端側硬體：Coral NPU 走進第三方晶片，開放工具鏈開始接受量產考驗',
+      paragraphs: [
+        {
+          text: 'Synaptics 的三款 Astra SR200 xMCU 整合 Google Coral NPU，目標涵蓋穿戴、智慧攝影機、語音與工業感測。Google 公開 Coral 架構與工具鏈，採 Apache 2.0 且不收授權費，試圖讓模型到晶片的部署流程跨裝置重用，減少每家 NPU 都有獨立編譯器與軟體棧的碎片化。[17][18][19][20]',
+          citations: [17, 18, 19, 20],
+        },
+        {
+          text: '這項發布仍停在晶片與生態承諾階段：沒有終端產品出貨量、價格、電池續航、散熱或第三方效能數據。真正驗收要等評估板和量產裝置，測量自己的模型準確率、記憶體、耗電、OTA 更新與離線失敗；若後續沒有更多晶片商與長期維護，開放規格仍可能只是單一供應鏈的另一種入口。[17][18][20]',
+          citations: [17, 18, 20],
+        },
+      ],
+    },
+    {
+      heading: '垂直應用與市場：OpenAI 買的是藥物研發協作層，不是臨床成功證明',
+      paragraphs: [
+        {
+          text: 'OpenAI 將收購 Orchestra Bio，把團隊與代理式規劃、協調及分析能力整合進生命科學平台 Rosalind。交易顯示模型公司正從通用助理向高價值產業的工作流與資料層延伸；對藥廠與生技公司而言，價值可能在專案記憶、跨部門協作與決策追溯，而不只是在單次生成答案。[1][2][3][4][5]',
+          citations: [1, 2, 3, 4, 5],
+        },
+        {
+          text: '公開資料沒有收購價、交割日、客戶遷移、臨床里程碑或縮短開發時程的證據。藥物研發平均需多年只是問題背景，不能改寫成 AI 已加速核准。企業應追蹤 Rosalind 的資料隔離、稽核、實驗重現、模型輸出驗證與客戶留存；在可量測結果出現前，這筆交易證明的是戰略方向，不是醫療突破。[1][3][4][5]',
+          citations: [1, 3, 4, 5],
+        },
+      ],
+    },
+    {
+      heading: '個人化上車：跨應用取用能減少操作，也把私密回覆帶入多人空間',
+      paragraphs: [
+        {
+          text: 'Google 開始把 Gemini Personal Intelligence 推向 Android Auto，未來數月再進入 Google built-in 車款。使用者選擇開啟後，Gemini 可連接 Gmail、Calendar、Photos、Maps、YouTube 與 Search，從郵件找航班、從照片找地點或依偏好規劃沿途選項。首波為 18 歲以上個人帳號，Workspace 與若干地區不在範圍內。[22][23][24][25][26]',
+          citations: [22, 23, 24, 25, 26],
+        },
+        {
+          text: '車內同時是免手操作最有價值、也最容易被乘客旁聽的環境。主動開啟與可關閉是必要保護，卻未回答共享車輛、租車、語音誤觸、錯誤叫出敏感郵件與駕駛分心的真實表現。使用者應縮小連接資料、離開共享車輛時登出，重要行程再確認；產品是否安全需靠錯誤率與道路研究，不是只靠示範問句。[22][24][25]',
+          citations: [22, 24, 25],
+        },
+      ],
+    },
+    {
+      heading: '隱私事故：Muse 證明「只有連結的人能看」不是安全控制',
+      paragraphs: [
+        {
+          text: 'Claroc 從被動 DNS 找到 6,800 多個 Muse 分享主機名，並在有限抽樣中看到少數個人與商業敏感內容。原因不是帳號被駭，而是含對話標題與識別碼的公開分享子網域在解析後留下完整 DNS 紀錄，使本來以為難以發現的連結可被反向搜尋。Meta 收到通報後暫停分享功能並檢討設計。[27][28][29][30]',
+          citations: [27, 28, 29, 30],
+        },
+        {
+          text: '數字不能誇大：6,800 是主機名，不是 6,800 件敏感外洩；研究者只查看數百頁，也沒有發現第三方濫用。可是設計教訓很明確：不可索引不等於私密。AI 產品應避免把可讀標題放進 DNS 名稱，加入登入、到期與撤回控制，企業則不應用無驗證公開連結傳遞客戶資料、機密提示或代理輸出。[27][28][30]',
+          citations: [27, 28, 30],
+        },
+      ],
+    },
+    {
+      heading: '治理與後續觀察：軍事 AI 論壇補上協作場域，但自願指南不是法律',
+      paragraphs: [
+        {
+          text: 'UNIDIR 將於 10 月 22 日開放 AI、和平與安全論壇參與意向，隔日討論軍事 AI 的負責任產業行為框架，納入政府、國防科技、軟體、承包商、投資人、研究與公民社會。關注範圍從早期預警、情報與偵察，到非國家武裝團體的規劃與後勤使用，核心問題是決策速度正在壓縮人類判斷空間。[31][32][33][34]',
+          citations: [31, 32, 33, 34],
+        },
+        {
+          text: '現階段框架是依國際法與人權設計的自願指南；UNIDIR 所長另行呼籲各國就致命自主武器達成具約束力協議，兩者不能混寫。接下來要看論壇會員是否具代表性、指南是否要求測試與事件通報，以及國家談判能否產生真正的法律義務。同時，企業也要追蹤 llm-d／TorchTPU 的跨硬體實測、Coral 終端出貨、Orchestra 客戶整合、車載錯誤率與 Meta 分享功能重啟條件。[9][16][20][28][31][32][34]',
+          citations: [9, 16, 20, 28, 31, 32, 34],
+        },
+      ],
+    },
+  ],
+  conclusion:
+    '今天的綜合判讀是，AI 產業正在同時拆開與重新綁定：開源控制面和後端讓模型較容易跨引擎、晶片與裝置移動，垂直收購與個人化服務又把能力更深地綁進企業資料、健康研發、車輛與日常帳號。這兩股力量的共同驗收標準不是發布數量，而是可攜、可控、可量測、可撤回。誰能證明跨硬體的總成本、端側的真實功耗、代理的決策追溯、分享的存取控制與軍事系統的人類責任，誰才真正把今天的發布變成可用制度。',
+  sources: [
+    { id: 1, name: 'OpenAI', title: 'OpenAI to acquire Orchestra Bio', url: 'https://openai.com/index/openai-to-acquire-orchestra-bio/', type: '官方公告' },
+    { id: 2, name: 'Orchestra Bio', title: 'Orchestra Bio is joining OpenAI', url: 'https://orchestra.bio/', type: '官方公告' },
+    { id: 3, name: 'Axios', title: 'Exclusive: OpenAI acquires biotech startup Orchestra Bio', url: 'https://www.axios.com/2026/10/20/exclusive-openai-biotech-startup-drug-development', type: '新聞' },
+    { id: 4, name: 'TechCrunch', title: 'OpenAI acquires startup Orchestra Bio to beef up its biotech business', url: 'https://techcrunch.com/2026/10/20/openai-acquires-startup-orchestra-bio%E2%81%A0-to-beef-up-its-biotech-business/', type: '新聞' },
+    { id: 5, name: 'SiliconANGLE', title: 'OpenAI acquires Orchestra Bio to bring AI agents into drug development', url: 'https://siliconangle.com/2026/10/20/openai-acquires-orchestra-bio-to-bring-ai-agents-into-drug-development/', type: '新聞' },
+    { id: 6, name: 'IBM', title: 'llm-d 1.0 advances open, cost-efficient AI inference for production scale', url: 'https://newsroom.ibm.com/2026-10-20-llm-d-1-0-advances-open%2C-cost-efficient-ai-inference-for-production-scale', type: '官方公告' },
+    { id: 7, name: 'IBM Research', title: 'llm-d 1.0 is ready for production inference serving', url: 'https://research.ibm.com/blog/llmd-1-0-is-ready-for-production-inference-serving', type: '技術文件' },
+    { id: 8, name: 'Google Cloud', title: 'llm-d 1.0: An open source stack for distributed inference', url: 'https://cloud.google.com/blog/topics/ai-infrastructure/llm-d-1-0-an-open-source-stack-for-distributed-inference', type: '技術文件' },
+    { id: 9, name: 'TechTarget', title: "CNCF's llm-d 1.0 tackles high AI inference costs", url: 'https://www.techtarget.com/it-infrastructure/news/366652343/CNCFs-llm-d-10-tackles-high-AI-inference-costs', type: '新聞' },
+    { id: 10, name: 'SiliconANGLE', title: 'IBM-backed llm-d framework adds controls for running AI models in-house', url: 'https://siliconangle.com/2026/10/20/ibm-backed-llm-d-framework-adds-controls-for-running-ai-models-in-house/', type: '新聞' },
+    { id: 11, name: 'Google Cloud', title: 'TorchTPU is now open source: Run native PyTorch on TPUs', url: 'https://cloud.google.com/blog/topics/ai-infrastructure/torchtpu-is-now-open-source-run-native-pytorch-on-tpus', type: '官方公告' },
+    { id: 12, name: 'PyTorch Foundation', title: 'Introducing TorchTPU', url: 'https://pytorch.org/', type: '技術文件' },
+    { id: 13, name: 'vLLM Project', title: 'vLLM on TorchTPU', url: 'https://vllm-project.github.io/2026/10/20/vllm-torchtpu.html', type: '技術文件' },
+    { id: 14, name: 'Hugging Face', title: 'Hugging Face and TorchTPU', url: 'https://huggingface.co/blog/hf-torchtpu', type: '技術文件' },
+    { id: 15, name: 'Google PyTorch', title: 'TorchTPU source repository', url: 'https://github.com/google-pytorch/torch_tpu', type: '技術文件' },
+    { id: 16, name: 'TechCrunch', title: "Google has joined Amazon in attacking Nvidia's stronghold with AI app developers", url: 'https://techcrunch.com/2026/10/20/google-has-joined-amazon-in-attacking-nvidias-stronghold-with-ai-app-developers/', type: '新聞' },
+    { id: 17, name: 'Synaptics', title: 'Synaptics unveils Astra SR200 series multimodal edge AI processors', url: 'https://www.synaptics.com/company/news/synaptics-astra-sr200-series-multimodal-edge-ai-processors', type: '官方公告' },
+    { id: 18, name: 'Google Developers', title: 'Unifying edge AI: How Coral NPU’s open standard brings portable intelligence from model to silicon', url: 'https://developers.googleblog.com/unifying-edge-ai-how-coral-npus-open-standard-brings-portable-energy-viable-intelligence-from-model-to-silicon/', type: '技術文件' },
+    { id: 19, name: 'Google Coral', title: 'Coral NPU open-source repository', url: 'https://github.com/google-coral/coralnpu', type: '技術文件' },
+    { id: 20, name: 'VentureBeat', title: 'Google and Synaptics unveil new AI chips for wearables and industrial devices powered by open-source Coral technology', url: 'https://venturebeat.com/infrastructure/google-and-synaptics-unveil-new-ai-chips-for-wearables-and-industrial-devices-powered-by-open-source-coral-technology', type: '新聞' },
+    { id: 22, name: 'Google', title: 'Personal Intelligence brings Gemini to cars globally', url: 'https://blog.google/products-and-platforms/platforms/android/android-auto-cars-with-google-built-in-gemini-personal-intelligence/', type: '官方公告' },
+    { id: 23, name: 'TechCrunch', title: 'Google is bringing a more personal version of its Gemini AI assistant to your car', url: 'https://techcrunch.com/2026/10/20/google-is-bringing-a-more-personal-version-of-its-gemini-ai-assistant-to-your-car/', type: '新聞' },
+    { id: 24, name: 'Ars Technica', title: "Gemini's Personal Intelligence is coming to cars", url: 'https://arstechnica.com/google/2026/10/geminis-personal-intelligence-is-coming-to-cars/', type: '新聞' },
+    { id: 25, name: 'Android Authority', title: 'Gemini Personal Intelligence arrives on Android Auto', url: 'https://www.androidauthority.com/gemini-personal-intelligence-on-android-auto-3725650/', type: '新聞' },
+    { id: 26, name: 'Android Central', title: 'Personal Intelligence hits the road as Google brings tailored Gemini assistance to Android Auto', url: 'https://www.androidcentral.com/apps-software/android-auto/personal-intelligence-hits-the-road-google-brings-gemini-tailored-assistance-to-android-auto', type: '新聞' },
+    { id: 27, name: 'Claroc', title: 'GhostShares: How Muse conversation links leaked through passive DNS', url: 'https://blog.claroc.io/ghostshares-muse-passive-dns/', type: '研究' },
+    { id: 28, name: 'Ars Technica', title: "Meta Muse exposes users' personal and business secrets when they share conversations", url: 'https://arstechnica.com/security/2026/10/meta-muse-exposes-users-personal-and-business-secrets-when-they-share-conversations/', type: '新聞' },
+    { id: 29, name: 'Meta AI', title: 'Security and safety for AI agents: Our approach with Muse', url: 'https://research.meta.ai/blog/security-and-safety-for-ai-agents-our-approach-with-muse', type: '技術文件' },
+    { id: 30, name: 'Quartz', title: 'Meta pauses Muse sharing after AI chats surfaced through DNS records', url: 'https://qz.com/meta-muse-ai-shared-conversation-links-dns-102026', type: '新聞' },
+    { id: 31, name: 'UNIDIR', title: "UNIDIR's Centre of Excellence on AI, Peace and Security: Forum launch", url: 'https://unidir.org/event/unidirs-centre-of-excellence-on-ai-peace-and-security-forum-launch/', type: '官方公告' },
+    { id: 32, name: 'Associated Press', title: 'New UN initiative will aim to tackle the military uses of AI', url: 'https://apnews.com/article/e0a3c48c91a9de89cab72609d185f658', type: '新聞' },
+    { id: 33, name: 'UNIDIR', title: 'Industry responsibility in developing military AI', url: 'https://unidir.org/industry-responsibility-in-developing-military-ai/', type: '技術文件' },
+    { id: 34, name: 'Anadolu Agency', title: 'UN calls for binding agreement to regulate military artificial intelligence', url: 'https://aa.com.tr/tr/dunya/bmden-askeri-yapay-zekanin-duzenlenmesi-icin-baglayici-anlasma-yapilmasi-cagrisi/4095063', type: '新聞' },
   ],
 };
