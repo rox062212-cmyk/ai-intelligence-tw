@@ -7153,6 +7153,17 @@ export const articles: Article[] = [
 
 export const calendarEvents = [
   {
+    id: 131,
+    date: '2026-10-24',
+    endDate: '2026-10-31',
+    title: 'AAAI-27 主技術軌作者回饋期延至 10/24–31',
+    type: '研究',
+    company: 'AAAI',
+    status: '已確認',
+    format: '線上／作者回饋期（原訂 10/19–25）',
+    source: 'https://aaai.org/conference/aaai/aaai-27/',
+  },
+  {
     id: 130,
     date: '2026-10-21',
     title: 'PHP 發布 PHP2Shell 兩項核心漏洞緊急安全更新',
