@@ -29,6 +29,54 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    id: 'google-deepmind-genie-4-2026-10-27',
+    image: '/news/google-genie-4-world-model.png',
+    imageAlt: '互動式模擬景觀由發光世界模型核心生成，視覺、聲音與機器人路徑同步變化的彩色概念圖',
+    category: '模型與研究',
+    title: 'Google DeepMind 發表 Genie 4：可即時改寫並生成聲音的世界模型，仍只向受信測試者開放',
+    summary:
+      'Genie 4 能依文字指令即時改變生成世界，並同步產生環境音、音樂與對話。Google 先以研究預覽提供受信測試者，未公布價格、公開 API 或普遍開放日期；短時段展示之外，物件持續性、複雜物理、聲音與文字仍會漂移。',
+    publishedAt: '2026-10-28 14:41',
+    updatedAt: '2026-10-28 14:41',
+    tags: ['Google DeepMind', 'Genie 4', '世界模型', '生成式 AI', '機器人', '模擬'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'Google DeepMind 的第一手公告與 TechCrunch、Ars Technica 兩家獨立媒體共同確認研究預覽、即時操控、原生聲音及目前限制。所有能力證據仍以廠商展示與有限測試為主，尚無公開 API、價格、一般使用者實測或獨立物理與長時穩定性基準。',
+    body: [
+      {
+        heading: '共同確認的事實：Genie 4 是有限研究預覽，不是已普遍上市的產品',
+        text: 'Google DeepMind 10 月 27 日發布 Genie 4，先提供受信測試者研究預覽；公司表示之後才會把體驗帶給 Google AI Ultra 使用者，並向部分開發者提供 Gemini API 與 Google AI Studio 的早期存取。TechCrunch 與 Ars Technica 都確認，目前沒有公開價格、一般開放日期或可自行驗證的廣泛 API。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '能力進展：世界可以邊生成邊被改寫，聲音也進入同一回饋迴路',
+        text: '相較只產生一段固定影片，Genie 4 讓使用者在模擬進行中輸入文字，改變場景、角色、天氣或事件，並原生生成環境音、音樂與對話。Google 說系統以 Gemini Omni 做多模態理解，以 Gemini 3.8 Flash 作為引導代理，也正用 Gemini 4 Argon 探索機器人訓練；這些架構與用途目前仍是公司公開的研究方向，不等於已證明可替代遊戲引擎或實體模擬器。[1][2]',
+        citations: [1, 2],
+      },
+      {
+        heading: '產業影響：創作原型與機器人資料更接近，但商業可用性仍未成形',
+        text: 'TechCrunch 將潛在用途放在遊戲、創意製作與機器人訓練，Ars Technica 則提醒，前代 Genie 3 從未擴大到有限 Project Genie 之外。Genie 4 若能把視覺、聲音與互動放進同一個低延遲模型，可能縮短概念驗證與合成訓練資料流程；可是沒有價格、延遲、運算成本、輸出權利或部署條件，企業現在只能把它視為技術訊號，而不是採購方案。[2][3]',
+        citations: [2, 3],
+      },
+      {
+        heading: '限制與不同觀點：兩分鐘連貫展示不等於長時、精準的物理世界',
+        text: '媒體核對的展示可維持約兩分鐘，比 Genie 3 更長，但 Google 也承認細節與物件會隨時間漂移，複雜物理、聲音準確度、可辨識文字、空間精度與長期一致性仍是研究問題。這表示模型擅長生成「看起來合理」的互動世界，卻尚未證明因果、尺度與碰撞等規則足以支撐安全關鍵的機器人訓練。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '綜合判讀',
+        text: 'Genie 4 的真正進展，是把生成媒體從一次性輸出推向持續回應使用者的模擬迴路；原生聲音讓世界狀態更完整，也提高創作與代理訓練的想像空間。但在獨立測試、公開存取、物理一致性、資料與輸出權利、成本及安全控制公開前，不宜把廠商展示直接解讀成通用世界模型已成熟。接下來最值得追蹤的是一般存取時間、每次互動成本、可穩定維持的時長，以及第三方對物件持續性與物理可靠度的重現。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Google DeepMind', type: '官方公告', title: 'Genie 4: A new generation of world simulation', url: 'https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/', date: '2026-10-27', reliability: '第一手官方來源', reliabilityNote: '直接說明模型能力、研究預覽、未來存取方式、架構與已知限制；展示與效能仍由開發者自述。' },
+      { id: 2, name: 'TechCrunch', type: '新聞', title: 'Google’s Genie 4 world model adds audio, more realistic worlds, and real-time steering', url: 'https://techcrunch.com/2026/10/27/googles-genie-4-world-model-adds-audio-more-realistic-worlds-and-real-time-steering/', date: '2026-10-27', reliability: '可信媒體', reliabilityNote: '獨立核對研究預覽、原生聲音、即時操控、約兩分鐘連貫展示與產品定位；未提供獨立基準測試。' },
+      { id: 3, name: 'Ars Technica', type: '新聞', title: 'DeepMind’s Genie 4 world model adds audio and more realistic people to simulations', url: 'https://arstechnica.com/google/2026/10/deepminds-genie-4-world-model-adds-audio-and-more-realistic-people-to-simulations/', date: '2026-10-27', reliability: '可信媒體', reliabilityNote: '獨立整理存取限制、價格未定、前代產品脈絡與生成世界的不穩定處，提供商業化邊界。' },
+    ],
+  },
+  {
     id: 'php2shell-ai-security-2026-10-21',
     image: '/news/php2shell-ai-security.png',
     imageAlt: '全球伺服器網路中的兩道紅色核心裂縫正由多層藍色安全盾牌協同封堵的彩色概念圖',
@@ -7153,6 +7201,56 @@ export const articles: Article[] = [
 
 export const calendarEvents = [
   {
+    id: 136,
+    date: '2026-10-27',
+    title: 'Google DeepMind 發布 Genie 4 世界模型研究預覽',
+    type: '模型發布',
+    company: 'Google DeepMind',
+    status: '已確認',
+    format: '受信測試者研究預覽／消費者與 API 存取待後續開放',
+    source: 'https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/',
+  },
+  {
+    id: 135,
+    date: '2026-10-27',
+    title: 'Wan 家屬就 GPT-4o 醫療建議對 OpenAI 提起訴訟',
+    type: 'AI 治理',
+    company: 'OpenAI／Wan 家屬',
+    status: '已確認',
+    format: '法院程序／訴狀主張尚待審理',
+    source: 'https://schenklawfirm.com/press/wan/',
+  },
+  {
+    id: 134,
+    date: '2026-10-27',
+    title: 'Opera 開始把本機 AI 模型直接帶進瀏覽器',
+    type: '產品更新',
+    company: 'Opera',
+    status: '已確認',
+    format: '分批推出／WebAI 標準提案',
+    source: 'https://press.opera.com/2026/10/27/opera-doubles-down-on-local-ai-shipping-models-directly-in-its-browsers/',
+  },
+  {
+    id: 133,
+    date: '2026-10-27',
+    title: 'General Compute 完成 1 億美元 A 輪融資',
+    type: '企業動態',
+    company: 'General Compute',
+    status: '已確認',
+    format: '融資／AI 基礎設施擴張',
+    source: 'https://www.generalcompute.com/blog/general-compute-100m-series-a',
+  },
+  {
+    id: 132,
+    date: '2026-10-27',
+    title: 'Oracle AI Data Platform 新增企業本體與語意推理能力',
+    type: '產品更新',
+    company: 'Oracle',
+    status: '已確認',
+    format: 'Oracle AI World 發表／分階段提供',
+    source: 'https://www.oracle.com/news/announcement/ai-world-oracle-ai-data-platform-brings-ai-assisted-business-context-to-enterprise-ai-2026-10-27/',
+  },
+  {
     id: 131,
     date: '2026-10-24',
     endDate: '2026-10-31',
@@ -11626,7 +11724,7 @@ export const dailyBriefing20261021 = {
   ],
 };
 
-export const dailyBriefing = {
+export const dailyBriefing20261022 = {
   date: '2026 年 10 月 22 日',
   updatedAt: '09:52',
   readingMinutes: 5,
@@ -11725,5 +11823,90 @@ export const dailyBriefing = {
     { id: 18, name: 'Associated Press', title: 'Nvidia CEO encourages Europe’s lagging AI sector and offers tools to accelerate data center buildout', url: 'https://apnews.com/article/a320db64110d99297381912605ebdc57', type: '新聞' },
     { id: 19, name: 'Axios', title: 'Nvidia’s global power play', url: 'https://www.axios.com/2026/10/21/nvidia-ceo-jensen-huang-europe-sovereign-ai-tour-bubble', type: '新聞' },
     { id: 20, name: 'ComputerBase', title: 'GTC Berlin: Google und Nvidia planen KI-Cluster mit bis zu 960.000 GPUs', url: 'https://www.computerbase.de/news/internet/gtc-berlin-google-cloud-baut-ki-infrastruktur-mit-nvidia-aus.99894/', type: '新聞' },
+  ],
+};
+
+export const dailyBriefing = {
+  date: '2026 年 10 月 28 日',
+  updatedAt: '14:41',
+  readingMinutes: 4,
+  title: 'Genie 4 把生成式 AI 推向可互動世界，但產品化與物理可靠度仍未過關',
+  summary:
+    '最近 24 小時只有 Google DeepMind 的 Genie 4 通過三個獨立、免費可讀來源門檻。它把即時文字操控、影像、聲音與代理引導放進同一個世界模擬迴路；但目前僅是受信測試者研究預覽，沒有公開價格、API、一般開放日期或獨立長時穩定性測試。其餘訴訟、融資與產品線索均因來源不足而未納入。',
+  lead:
+    '今天不是多則消息的數量競賽，而是一個技術方向開始變得具體：生成模型不再只交付一段固定文字或影片，而是持續接受指令、更新世界狀態並同步產生聲音。Genie 4 顯示「世界模型」正從研究概念靠近可操作的創作與訓練工具；同時，它的有限存取、兩分鐘左右展示與已知漂移也提醒市場，互動性不等於物理正確，更不等於可安全部署。[1][2][3]',
+  sections: [
+    {
+      heading: '今日全貌：只有 Genie 4 通過門檻，其餘線索不以不足證據填充',
+      paragraphs: [
+        {
+          text: 'Google DeepMind 10 月 27 日發布 Genie 4，官方公告、TechCrunch 與 Ars Technica 共同確認，它能在生成世界運作時接受文字指令，改變場景、角色或事件，並原生產生環境音、音樂與對話。存取仍限受信測試者；Google 只表示未來會帶給 AI Ultra 使用者與部分 API／AI Studio 開發者，沒有承諾普遍開放日期。[1][2][3]',
+          citations: [1, 2, 3],
+        },
+        {
+          text: '同一窗口內的 OpenAI 醫療訴訟、General Compute 融資、Opera 本機 AI 與 Oracle 企業 AI 平台皆有第一手文件，但沒有湊齊三個彼此獨立、免費且直接討論同一事件的來源，因此只保留在待查清單與已確認日曆，不寫成正式情報。這個差異很重要：日曆確認事件存在，不代表訴訟主張、產品效果或商業規模已被多方證實。',
+          citations: [],
+        },
+      ],
+    },
+    {
+      heading: '技術進展：從固定輸出轉向持續回應的世界狀態',
+      paragraphs: [
+        {
+          text: 'Genie 4 的核心變化不是畫面更精緻，而是使用者能在模擬過程持續介入。Google 說系統以 Gemini Omni 理解多模態情境，以 Gemini 3.8 Flash 作為引導代理，並用 Gemini 4 Argon 探索機器人訓練。視覺、聲音與控制若能共享同一個狀態，創作者可以更快測試場景，代理也可能在大量合成環境中學習。[1][2]',
+          citations: [1, 2],
+        },
+        {
+          text: '這種互動回饋也使評估比影片生成更難。單張畫面好看，不能回答角色轉身後物件是否仍在、碰撞是否遵守同一套規則、音效是否與事件同步，或使用者連續改寫場景後因果關係是否維持。世界模型的品質必須沿時間與行動序列量測，而不是只靠精選片段。[1][3]',
+          citations: [1, 3],
+        },
+      ],
+    },
+    {
+      heading: '市場與產業影響：原型、遊戲與機器人有機會，但目前還不是可採購產品',
+      paragraphs: [
+        {
+          text: 'TechCrunch 將直接用途放在遊戲、創意製作與機器人訓練。對內容團隊而言，文字操控和原生聲音可能把分鏡、氣氛與互動原型壓縮到同一流程；對機器人團隊而言，可改變條件的合成環境可能補足難以收集的邊緣案例。這些都是合理方向，卻還沒有價格、延遲、運算成本、權利條款或任務成功率支撐投資報酬估算。[2][3]',
+          citations: [2, 3],
+        },
+        {
+          text: 'Ars Technica 提醒，Genie 3 最後只停留在有限的 Project Genie，沒有成為普遍產品。Genie 4 也可能先成為研究與展示平台，而非可嵌入生產線的服務。企業現階段較好的做法是定義未來測試項目，包括穩定時長、控制延遲、每次成功任務成本、可重現性與輸出權利，而不是先依展示預留大量預算。[3]',
+          citations: [3],
+        },
+      ],
+    },
+    {
+      heading: '未確定處：兩分鐘連貫不等於長時模擬，畫面合理也不等於物理正確',
+      paragraphs: [
+        {
+          text: '媒體報導的展示可維持約兩分鐘連貫性，比前代更長；官方同時列出細節與物件持續性漂移、複雜物理、聲音準確度、可辨識文字、空間精度與長期一致性等限制。這些不是次要瑕疵：若模型用於機器人或安全訓練，錯誤物理可能讓代理學到現實世界不存在的捷徑。[1][2][3]',
+          citations: [1, 2, 3],
+        },
+        {
+          text: '目前也缺少第三方紅隊、獨立基準與一般使用者失敗案例。官方展示能證明系統確實存在並能完成特定範例，不能證明不同提示、長時段與複雜互動都有相同表現。對「更逼真人物」或「可訓練機器人」等說法，應保留為研究能力與潛在用途，而非已驗證成果。[1][2][3]',
+          citations: [1, 2, 3],
+        },
+      ],
+    },
+    {
+      heading: '後續觀察：存取、成本、穩定性與權利治理將決定是否跨出展示階段',
+      paragraphs: [
+        {
+          text: '接下來要看 Google 何時開放 AI Ultra 與 API／AI Studio、是否公布價格與區域、互動延遲和穩定時長能否由第三方重現，以及開發者能否取得可稽核的種子、狀態與失敗記錄。若只能看到輸出而不能重現生成條件，世界模型很難進入需要驗證的工程流程。[1][2][3]',
+          citations: [1, 2, 3],
+        },
+        {
+          text: '治理問題也會跟著放大：訓練資料與生成資產的權利、可辨識人物、虛假互動場景、代理在模擬與真實設備間的安全邊界，都需要在產品化前說清楚。今天可以確認的是互動世界生成向前一步；還不能確認的是它已成為可靠、可負擔且可治理的基礎設施。[1][2][3]',
+          citations: [1, 2, 3],
+        },
+      ],
+    },
+  ],
+  conclusion:
+    '今天的綜合判讀是，Genie 4 讓生成式 AI 的競爭從「做出一段內容」走向「維持一個可操作的世界」。原生聲音與即時改寫使它更接近創作工具和代理訓練環境，但已知漂移、有限存取與缺少獨立驗證，也把成熟度邊界畫得很清楚。真正的分水嶺不會是下一支更漂亮的展示，而是外部開發者能否用公開條件重現穩定互動、量測物理錯誤、控制成本，並在輸出權利與安全治理上得到可執行的承諾。',
+  sources: [
+    { id: 1, name: 'Google DeepMind', title: 'Genie 4: A new generation of world simulation', url: 'https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/', type: '官方公告' },
+    { id: 2, name: 'TechCrunch', title: 'Google’s Genie 4 world model adds audio, more realistic worlds, and real-time steering', url: 'https://techcrunch.com/2026/10/27/googles-genie-4-world-model-adds-audio-more-realistic-worlds-and-real-time-steering/', type: '新聞' },
+    { id: 3, name: 'Ars Technica', title: 'DeepMind’s Genie 4 world model adds audio and more realistic people to simulations', url: 'https://arstechnica.com/google/2026/10/deepminds-genie-4-world-model-adds-audio-and-more-realistic-people-to-simulations/', type: '新聞' },
   ],
 };
