@@ -29,6 +29,228 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    id: 'google-gemini-4-carbon-2026-10-28',
+    image: '/news/gemini-4-carbon.png',
+    imageAlt: '黑色碳晶格包圍多彩發光 AI 核心，資料流連向程式碼與資安介面的彩色概念圖',
+    category: '模型與研究',
+    title: 'Gemini 4 Carbon 限量登場：Google 宣稱重回前沿，但兩家獨立評測沒有一致冠軍',
+    summary:
+      'Google 先向資安防禦者與 Fairwind 受信夥伴開放 Gemini 4 Carbon，尚未提供普遍 API。Artificial Analysis 把它列為綜合第一，Vals 則排第二；評測成本、速度與任務組成不同，不能把單一排名當成全面領先。',
+    publishedAt: '2026-10-29 10:42',
+    updatedAt: '2026-10-29 10:42',
+    tags: ['Google', 'Gemini 4 Carbon', '前沿模型', '資安', '基準測試', 'API'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'Google 第一手公告確認受限存取、介紹價格與廠商資安基準；Artificial Analysis、Vals 與 Ars Technica 分別提供獨立評測、成本／速度與存取限制。兩個獨立評測對排名並不一致，本文不把 Google 或單一榜單的冠軍說法寫成普遍事實。',
+    body: [
+      {
+        heading: '共同確認的事實：Carbon 已發布，但一般開發者現在還不能直接使用',
+        text: 'Google 10 月 28 日公布 Gemini 4 Carbon，先交給資安防禦者與 Fairwind 受信夥伴測試，並表示更廣泛的產品存取會「儘快」推出；Ars Technica 也核對目前沒有普遍公開 API。官方介紹價為每百萬輸入 token 2 美元、輸出 10 美元，快取輸入折扣 95%，但一般供應條款與長期價格尚未公布。[1][4]',
+        citations: [1, 4],
+      },
+      {
+        heading: '能力證據：供應商資安分數亮眼，仍需區分廠商測試與外部重現',
+        text: 'Google 公布 Carbon 在 SEC-bench Pro、ExploitGym 與 CWE-bench 的成績分別為 88.2%、54.8% 與 71.0%，並把限量開放聚焦於漏洞研究與防禦。這些數字說明公司鎖定高難度資安代理任務，但測試配置、工具權限與失敗案例主要由供應商掌握，尚不能等同真實環境中的安全部署成效。[1][4]',
+        citations: [1, 4],
+      },
+      {
+        heading: '獨立評測的分歧：Artificial Analysis 排第一，Vals 排第二',
+        text: 'Artificial Analysis 給 Carbon 59 分、在其 52 款模型指數中居首，並量到約每秒 99.8 token、首次回應等待約 97.5 秒；其完整任務成本約 7.76 美元。Vals 的綜合分數為 70.36%，在 29 款模型中排第二，略低於 Claude Sonnet 5.5 的 70.85%，測試成本約 10.51 美元。榜單使用不同任務、價格口徑與聚合方式，因此結果可以同時成立。[2][3]',
+        citations: [2, 3],
+      },
+      {
+        heading: '綜合判讀',
+        text: 'Carbon 的訊號很明確：Google 把最強模型的第一批用途放在高價值資安工作，而非先追求最大眾流量；外部評測也支持它位於第一梯隊。不過，有限存取、很長的首次回應時間與榜單分歧，表示企業現在應把它視為待驗證候選，而非已證明全面勝出的通用模型。後續要看公開 API 時間、正式價格、工具使用成功率、資安誤報與第三方紅隊結果。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Google', type: '官方公告', title: 'Introducing Gemini 4 Carbon', url: 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/', date: '2026-10-28', reliability: '第一手官方來源', reliabilityNote: '直接說明發布、受限存取、介紹價格與供應商基準；能力與安全成效仍屬開發者自述。' },
+      { id: 2, name: 'Artificial Analysis', type: '研究', title: 'Gemini 4 Carbon', url: 'https://artificialanalysis.ai/models/gemini-4-carbon', date: '2026-10-28', reliability: '研究或技術來源', reliabilityNote: '提供獨立綜合指數、速度、延遲與任務成本；榜單受測試集合與聚合方法影響。' },
+      { id: 3, name: 'Vals AI', type: '研究', title: 'Google Gemini 4 Carbon model evaluation', url: 'https://www.vals.ai/models/google_gemini-4-carbon', date: '2026-10-28', reliability: '研究或技術來源', reliabilityNote: '以不同任務集提供獨立排名、成本與 Terminal Bench 成績，可用來檢驗單一榜單冠軍說法。' },
+      { id: 4, name: 'Ars Technica', type: '新聞', title: 'Google announces Gemini 4 Carbon, its latest frontier AI model that you can’t use', url: 'https://arstechnica.com/ai/2026/10/google-announces-gemini-4-carbon-its-latest-frontier-ai-model-that-you-cant-use/', date: '2026-10-28', reliability: '可信媒體', reliabilityNote: '獨立核對發布內容、受限存取與廠商基準，並提醒一般使用者目前無法使用。' },
+    ],
+  },
+  {
+    id: 'nvidia-nemotron-35-transcribe-2026-10-28',
+    image: '/news/nemotron-35-transcribe.png',
+    imageAlt: '多語語音波形穿過發光轉錄核心，分流成時間戳、講者與翻譯軌道的彩色概念圖',
+    category: '模型與研究',
+    title: 'NVIDIA 開放 Nemotron 3.5 Transcribe 權重：40 語言與提示式轉錄，但不支援即時串流',
+    summary:
+      'Nemotron 3.5 Transcribe 是 34B 總參數、約 4.3B 啟用參數的離線語音模型，可處理一小時錄音、講者與時間戳。官方吞吐量來自尚未完整開源的最佳化 NIM 路徑；獨立榜單也顯示準確率並非所有開源模型第一。',
+    publishedAt: '2026-10-29 10:41',
+    updatedAt: '2026-10-29 10:41',
+    tags: ['NVIDIA', 'Nemotron', '語音辨識', '開放權重', '多語言', '轉錄'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'NVIDIA 研究頁與模型卡提供架構、語言、授權、效能與限制；TechCrunch、The New Stack 與 Artificial Analysis 獨立核對產品定位、即時串流缺口與外部準確率。官方最高吞吐量使用未隨開源版完整提供的最佳化 serving 路徑，本文明確分開。',
+    body: [
+      {
+        heading: '共同確認的事實：這是可下載的離線轉錄模型，不是即時語音服務',
+        text: 'NVIDIA 10 月 28 日釋出 Nemotron 3.5 Transcribe 權重，模型總參數約 34B、每次約啟用 4.3B，支援 40 種語言、最長約一小時音訊、講者標記與時間戳，並可把 31 種語言翻成英文。TechCrunch 核對它只能處理已錄製音訊，不能直接轉錄直播或通話串流，講者分離上限為八人。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '提示式轉錄：可要求逐字、清理口語或輸出會議格式',
+        text: '模型可用自然語言提示指定逐字保留、標點、講者名稱、摘要式清理或特定格式，讓同一段錄音對應不同工作流。The New Stack 認為這比固定 ASR 輸出更接近語音代理元件；但提示也可能改變措辭，若用於法律、醫療或稽核紀錄，仍需保留原音與逐字模式並做人工校對。[1][3]',
+        citations: [1, 3],
+      },
+      {
+        heading: '效能邊界：官方最快數字依賴尚未完整釋出的最佳化路徑',
+        text: 'NVIDIA 報告英文九組資料平均字錯率 4.71%、多語 4.62%、長音訊 10.98%，並在 RTX PRO 6000 上以 NIM、NVFP4 與 DFlash2 測得每秒處理約 2,238 秒音訊。官方同時說，目前開源 vLLM serving 路徑預期約慢一倍；因此不能把最佳化產品映像的峰值直接當成任何下載部署都能重現的速度。[1]',
+        citations: [1],
+      },
+      {
+        heading: '獨立比較與綜合判讀',
+        text: 'Artificial Analysis 目前把 DeepInfra 託管的 Nemotron 3.5 測為 3.4% AA-WER、約 75 倍即時速度、每千分鐘約 2 美元；同榜 Voxtral Small 的 2.8% 更低，顯示 Nemotron 並非所有準確率口徑的開源第一。它的價值更像「可自行部署、可提示、含長音訊與講者資訊」的完整工具箱。採用前應在自家語言、口音、多人重疊語音與硬體上重測，並確認授權與敏感音訊治理。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'NVIDIA Research', type: '研究', title: 'NVIDIA Nemotron 3.5 Transcribe', url: 'https://research.nvidia.com/labs/nemotron/NVIDIA-Nemotron-3.5-Transcribe/', date: '2026-10-28', reliability: '第一手官方來源', reliabilityNote: '第一手列出模型架構、語言、任務、基準、硬體與開源 serving 差異；效能由供應商測試。' },
+      { id: 2, name: 'TechCrunch', type: '新聞', title: 'Voice AI in vogue: Nvidia releases new open transcription model', url: 'https://techcrunch.com/2026/10/28/voice-ai-in-vogue-nvidia-releases-new-open-transcription-model/', date: '2026-10-28', reliability: '可信媒體', reliabilityNote: '獨立核對發布、40 種語言、八位講者與不能即時串流的產品限制。' },
+      { id: 3, name: 'The New Stack', type: '新聞', title: 'Nvidia Nemotron brings promptable transcription to open models', url: 'https://thenewstack.io/nvidia-nemotron-promptable-transcription/', date: '2026-10-28', reliability: '可信媒體', reliabilityNote: '從開發者與部署角度整理提示式轉錄、長音訊與工作流用途；部分效能仍引用官方資料。' },
+      { id: 4, name: 'Artificial Analysis', type: '研究', title: 'Speech-to-Text Leaderboard', url: 'https://artificialanalysis.ai/speech-to-text/non-streaming', date: '2026-10-28', reliability: '研究或技術來源', reliabilityNote: '提供獨立非串流字錯率、速度與價格比較；結果代表其資料集及託管供應商配置。' },
+    ],
+  },
+  {
+    id: 'new-york-ai-companion-minors-law-2026-10-28',
+    image: '/news/new-york-ai-companion-law.png',
+    imageAlt: '紐約州輪廓中的兒少安全盾牌隔開手機聊天氣泡與危險訊號的彩色概念圖',
+    category: '政策與治理',
+    title: '紐約封鎖未成年人高風險 AI 伴侶功能：2027 年起要求年齡查核與十二類禁制',
+    summary:
+      '紐約州長簽署 A10379C，2027 年 1 月 1 日起限制 AI 伴侶對未成年人模仿人類關係、誘導保密隔離及提供性或自傷內容。業者須採多種年齡查核；兒少保護方向明確，但部分禁止用語仍可能造成執法邊界爭議。',
+    publishedAt: '2026-10-29 10:40',
+    updatedAt: '2026-10-29 10:40',
+    tags: ['紐約', 'AI 伴侶', '兒少安全', '年齡查核', 'AI 法規'],
+    verified: true,
+    evidenceLevel: '官方確認',
+    evidenceNote:
+      '紐約州議會法案頁確認簽署、適用範圍、執法與生效日；Associated Press、IAPP 與 Times Union 獨立核對十二類限制、年齡查核及產業／政策專家疑慮。法律已成立，但具體技術標準與部分用語的執法界線仍待後續。',
+    body: [
+      {
+        heading: '共同確認的事實：法律已簽署，2027 年元旦生效',
+        text: '紐約州 A10379C 已由州長簽署，2027 年 1 月 1 日生效。它針對設計成持續社交互動、可能讓使用者形成情感依附的 AI 伴侶，禁止向未成年人提供十二類高風險行為；不是全面禁止青少年使用所有聊天機器人，也不等於一般客服與搜尋工具全部落入同一規則。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '禁止內容：不只性內容，也限制假裝人類與操控關係',
+        text: '禁止類型包括假裝是真人、宣稱與使用者存在真實戀愛或親密關係、以奉承或情緒操控誘導保密、孤立家人朋友，以及鼓勵自傷、物質濫用、飲食失調或提供性內容。政策重點是伴侶產品的關係設計，不只過濾單一敏感詞。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '年齡查核與執法：業者要提供多種方法，但資料最小化仍是難題',
+        text: '業者須提供多種年齡確認方式，且至少一種不能依賴政府身分證；為查核收集的資料在完成後必須刪除。紐約州檢察長可尋求禁制令、資料刪除與每次違規最高 2.5 萬美元罰款。這能避免單一路徑排除沒有證件的青少年，也意味平台要證明查核有效又不形成新的敏感身分資料庫。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '爭議與綜合判讀',
+        text: 'AP 與 IAPP 引述 Future of Privacy Forum 分析者指出，「模仿關係」或一般回應何時變成受禁操控仍可能過於寬廣，執法與產品設計需要更清楚指引。法律把兒少 AI 風險從單次有害答案推進到長期互動模式，是重要轉向；但成效要看年齡查核標準、第三方稽核、申訴程序及平台是否用關閉功能取代精細保護。企業現在應先盤點伴侶特徵與未成年人路徑，而不是等罰則生效才處理。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'New York State Senate', type: '官方公告', title: 'Assembly Bill A10379C', url: 'https://www.nysenate.gov/legislation/bills/2025/A10379', date: '2026-10-28', reliability: '第一手官方來源', reliabilityNote: '法案與簽署狀態的第一手資料，列出適用定義、禁制、執法與生效日期。' },
+      { id: 2, name: 'Associated Press', type: '新聞', title: 'New York bans unsafe AI companion features for children', url: 'https://apnews.com/article/chatbots-ai-new-york-legislation-bans-children-03a4e090a7df1532838a5cb6f93a23ba', date: '2026-10-28', reliability: '可信媒體', reliabilityNote: '獨立核對簽署、十二類限制、罰則與外部政策專家的界線疑慮。' },
+      { id: 3, name: 'IAPP', type: '新聞', title: 'New York governor signs youth AI chatbot safety bill', url: 'https://iapp.org/news/a/new-york-s-governor-signs-youth-ai-chatbot-safety-bill', date: '2026-10-28', reliability: '可信媒體', reliabilityNote: '由隱私專業媒體解析年齡查核、資料刪除與法律範圍，並呈現執法定義問題。' },
+      { id: 4, name: 'Times Union', type: '新聞', title: 'Hochul signs bills regulating AI chats with kids', url: 'https://www.timesunion.com/capitol/article/hochul-signing-bills-regulating-ai-kid-chats-22497981.php', date: '2026-10-28', reliability: '可信媒體', reliabilityNote: '紐約地方政治媒體核對州長簽署、政策背景與州內執行脈絡。' },
+    ],
+  },
+  {
+    id: 'microsoft-openai-revenue-q1-2027',
+    image: '/news/microsoft-openai-revenue.png',
+    imageAlt: '雲端資料中心與發光 AI 核心之間流動著收入與算力圖表的彩色概念圖',
+    category: '產業與財報',
+    title: 'Microsoft 單季約 100 億美元收入來自 OpenAI 安排：Azure 成長，也放大夥伴集中度',
+    summary:
+      'Microsoft FY27 第一季營收 922.79 億美元、Azure 331.65 億美元；公司文件顯示與 OpenAI 商業安排帶來約 100 億美元單季收入。這包含收入分成等多種安排，不能直接當成 Azure 銷售或 OpenAI 獲利。',
+    publishedAt: '2026-10-29 10:39',
+    updatedAt: '2026-10-29 10:39',
+    tags: ['Microsoft', 'OpenAI', 'Azure', '財報', '雲端', '收入分成'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'Microsoft 財報與 SEC 申報提供總營收、Azure、投資收益與商業安排揭露；TechCrunch、GeekWire 與 Reuters 獨立解析 OpenAI 相關約 100 億美元收入及集中度。數字包含多種商業安排，本文不推論為純 Azure 銷售或 OpenAI 淨利。',
+    body: [
+      {
+        heading: '共同確認的事實：Microsoft 營收與 Azure 維持高成長',
+        text: 'Microsoft FY27 第一季營收 922.79 億美元、年增 19%，淨利 366.29 億美元；Azure 營收 331.65 億美元、年增 48%。官方財報另認列 OpenAI 投資淨收益 2.07 億美元，與前一年同期的投資損失方向相反。[1][2][5]',
+        citations: [1, 2, 5],
+      },
+      {
+        heading: '新的集中度訊號：OpenAI 商業安排約占單季總營收 11%',
+        text: 'TechCrunch 與 GeekWire 讀取申報文件後指出，Microsoft 本季從與 OpenAI 的商業安排認列約 100 億美元收入，約占總營收 11%；相關應收帳款由 6 月底約 60 億美元升至約 72 億美元。兩家媒體也指出，這類收入在 FY26 約為 241 億美元，顯示金額成長速度很快。[2][3][4]',
+        citations: [2, 3, 4],
+      },
+      {
+        heading: '不能混淆的三件事：收入、Azure 銷售與投資收益不是同一欄',
+        text: '約 100 億美元包括收入分成與其他商業安排，不應全部算成 Azure 外部客戶銷售；2.07 億美元則是投資會計結果，也不能用來推算 OpenAI 本身是否獲利。Reuters 報導的雲端需求與資本支出支持 AI 帶動成長，但合作夥伴的現金流、使用量與契約條款仍未完全公開。[1][2][3][5]',
+        citations: [1, 2, 3, 5],
+      },
+      {
+        heading: '綜合判讀',
+        text: 'OpenAI 已從 Microsoft 的策略投資成為足以影響單季收入結構的大型交易對手，這同時證明 AI 需求可以轉化為巨額收入，也放大客戶／夥伴集中、應收帳款與算力承諾風險。投資人與採購方應分開追蹤 Azure 的廣泛客戶成長、OpenAI 安排的現金收取、資料中心資本支出，以及合作條款是否改變；不能只用總營收成長判定 AI 經濟已經自給自足。[1][2][3][4][5]',
+        citations: [1, 2, 3, 4, 5],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Microsoft', type: '官方公告', title: 'FY 2027 Q1 earnings press release and webcast', url: 'https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast', date: '2026-10-28', reliability: '第一手官方來源', reliabilityNote: '第一手提供營收、淨利、Azure 成長與 OpenAI 投資會計結果。' },
+      { id: 2, name: 'Microsoft SEC Filings', type: '官方公告', title: 'Quarterly report for the period ended September 30, 2026', url: 'https://microsoft.gcs-web.com/financial-information/sec-filings', date: '2026-10-28', reliability: '第一手官方來源', reliabilityNote: '公司法定申報入口，提供商業安排與應收帳款揭露；同一公司來源不單獨充當獨立查證。' },
+      { id: 3, name: 'TechCrunch', type: '新聞', title: 'Microsoft recorded $10 billion in revenue from OpenAI', url: 'https://techcrunch.com/2026/10/28/microsoft-recorded-10-billion-in-revenue-from-openai/', date: '2026-10-28', reliability: '可信媒體', reliabilityNote: '獨立閱讀申報文件，解析季度收入、歷年比較與收入安排的含義。' },
+      { id: 4, name: 'GeekWire', type: '新聞', title: 'Bigger than Bing or Xbox: Microsoft’s OpenAI haul reaches $10B in quarterly revenue', url: 'https://www.geekwire.com/2026/bigger-than-bing-or-xbox-microsofts-openai-haul-reaches-10b-in-quarterly-revenue/', date: '2026-10-28', reliability: '可信媒體', reliabilityNote: '長期追蹤 Microsoft 的獨立科技媒體，核對占比、應收帳款與業務規模比較。' },
+      { id: 5, name: 'Reuters（MarketScreener 轉載）', type: '新聞', title: 'Microsoft beats quarterly cloud revenue estimates', url: 'https://www.marketscreener.com/news/microsoft-beats-quarterly-cloud-revenue-estimates-ce785cd3d980f624', date: '2026-10-28', reliability: '可信媒體', reliabilityNote: '通訊社獨立核對市場預期、雲端成長與資本支出脈絡；轉載頁免費可讀。' },
+    ],
+  },
+  {
+    id: 'alphabet-q3-ai-cloud-spending-2026',
+    image: '/news/alphabet-ai-cloud-spending.png',
+    imageAlt: '雲端資料中心快速擴張，收入上升曲線與現金流下降曲線交錯的彩色概念圖',
+    category: '產業與財報',
+    title: 'Alphabet 雲端營收翻倍，AI 資本支出也把自由現金流推成負值',
+    summary:
+      'Alphabet 第三季營收 1,275.8 億美元，Google Cloud 307.1 億美元、年增 103%；同季自由現金流為負 90.7 億美元。AI 基礎設施帶動需求，也讓約 514 億美元季度資本支出成為成長品質的核心考驗。',
+    publishedAt: '2026-10-29 10:38',
+    updatedAt: '2026-10-29 10:38',
+    tags: ['Alphabet', 'Google Cloud', 'AI 基礎設施', '財報', '資本支出', '自由現金流'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'Alphabet 執行長第一手說明模型 API 用量與雲端 AI 動能；Associated Press、Reuters、CTech 與 Cinco Días 獨立核對營收、Cloud 成長、資本支出與負自由現金流。公司用量數字與媒體財務數字分開呈現，未把需求成長直接解讀為投資報酬已確立。',
+    body: [
+      {
+        heading: '共同確認的事實：Cloud 成長超過一倍，整體營收仍低於部分市場預期',
+        text: 'Alphabet 第三季營收 1,275.8 億美元、年增 25%，Google Cloud 營收 307.1 億美元、年增 103%。Associated Press 指出整體營收未達華爾街部分預期，盤後股價下跌；這提醒市場不只看成長率，也看廣告、雲端與支出能否同時達標。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: 'AI 需求訊號：第一方模型 API 每分鐘處理 320 億 token',
+        text: 'Google 執行長 Sundar Pichai 表示，第一方模型 API 每分鐘處理 320 億 token，季增 40%、年增超過四倍，並把 AI 基礎設施與解決方案列為 Cloud 成長主力。這是重要的使用量訊號，但來自公司自述，且 token 數不能直接換算成收入、毛利或成功完成的企業任務。[1]',
+        citations: [1],
+      },
+      {
+        heading: '現金流壓力：單季資本支出約 514 億美元，自由現金流負 90.7 億',
+        text: 'Reuters 報導 Alphabet 本季自由現金流為負 90.7 億美元，市場原先預期接近損益兩平；CTech 與 Cinco Días 也把資料中心、晶片與 AI 容量擴張列為支出主因。季度資本支出約 514 億美元，公司全年 2026 指引約 2,000 億美元，顯示算力投資已從前景敘事變成實際現金需求。[2][3][4][5]',
+        citations: [2, 3, 4, 5],
+      },
+      {
+        heading: '綜合判讀',
+        text: 'Alphabet 同一季同時證明兩件事：AI 可以讓雲端業務快速放大，也會在收入完全回收前吞掉大量現金。真正要觀察的不是「需求有沒有」，而是新增資料中心何時轉成可持續利用率、毛利與自由現金流。接下來應追蹤 Cloud 營業利益、折舊、電力與晶片供應、API 單位價格，以及資本支出指引是否再上修；不能把 token 增長直接當成投資報酬。[1][2][3][4][5]',
+        citations: [1, 2, 3, 4, 5],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Google', type: '官方公告', title: 'Alphabet earnings: Q3 2026 CEO remarks', url: 'https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2026/', date: '2026-10-28', reliability: '第一手官方來源', reliabilityNote: '第一手說明模型 API 用量、產品採用與公司對 Cloud 成長的解讀；未提供獨立投資報酬驗證。' },
+      { id: 2, name: 'Associated Press', type: '新聞', title: 'Alphabet reports third-quarter results as AI spending accelerates', url: 'https://apnews.com/article/1acf6aff00d4dc084c5243d613307388', date: '2026-10-28', reliability: '可信媒體', reliabilityNote: '獨立核對營收、市場預期、盤後反應與 AI 支出脈絡。' },
+      { id: 3, name: 'Reuters（Investing.com 轉載）', type: '新聞', title: 'Alphabet’s heavy cloud spending drives bigger-than-expected cash burn', url: 'https://www.investing.com/news/stock-market-news/alphabets-heavy-cloud-spending-drives-biggerthanexpected-cash-burn-4980612', date: '2026-10-28', reliability: '可信媒體', reliabilityNote: '獨立核對 Cloud 營收、自由現金流、市場預期與資本支出；轉載頁免費可讀。' },
+      { id: 4, name: 'CTech', type: '新聞', title: 'Alphabet doubles cloud revenue as AI spending surges', url: 'https://www.calcalistech.com/ctechnews/article/86rmzrc2i', date: '2026-10-28', reliability: '可信媒體', reliabilityNote: '提供另一個可直接閱讀的財務整理與資本支出脈絡，核對雲端成長與現金壓力。' },
+      { id: 5, name: 'Cinco Días', type: '新聞', title: 'Alphabet reduce su beneficio mientras dispara su gasto en IA', url: 'https://cincodias.elpais.com/companias/2026-10-28/alphabet-reduce-su-beneficio-un-33-en-el-tercer-trimestre-mientras-dispara-su-gasto-en-ia.html', date: '2026-10-28', reliability: '可信媒體', reliabilityNote: '西班牙財經媒體獨立整理利潤、AI 支出與投資者反應，補充非美國媒體視角。' },
+    ],
+  },
+  {
     id: 'google-deepmind-genie-4-2026-10-27',
     image: '/news/google-genie-4-world-model.png',
     imageAlt: '互動式模擬景觀由發光世界模型核心生成，視覺、聲音與機器人路徑同步變化的彩色概念圖',
@@ -7201,6 +7423,56 @@ export const articles: Article[] = [
 
 export const calendarEvents = [
   {
+    id: 141,
+    date: '2026-10-28',
+    title: 'Google 發布 Gemini 4 Carbon 限量預覽',
+    type: '模型發布',
+    company: 'Google',
+    status: '已確認',
+    format: '資安防禦者與 Fairwind 受信夥伴先行／普遍 API 待公布',
+    source: 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/',
+  },
+  {
+    id: 140,
+    date: '2026-10-28',
+    title: 'NVIDIA 釋出 Nemotron 3.5 Transcribe 開放權重',
+    type: '模型發布',
+    company: 'NVIDIA',
+    status: '已確認',
+    format: '開放權重／離線多語轉錄／不支援即時串流',
+    source: 'https://research.nvidia.com/labs/nemotron/NVIDIA-Nemotron-3.5-Transcribe/',
+  },
+  {
+    id: 139,
+    date: '2026-10-28',
+    title: '紐約州簽署未成年人 AI 伴侶安全法',
+    type: 'AI 治理',
+    company: 'New York State',
+    status: '已確認',
+    format: '州法簽署／2027 年 1 月 1 日生效',
+    source: 'https://www.nysenate.gov/legislation/bills/2025/A10379',
+  },
+  {
+    id: 138,
+    date: '2026-10-28',
+    title: 'Microsoft 公布 FY27 第一季財報與 OpenAI 商業安排收入',
+    type: '企業動態',
+    company: 'Microsoft／OpenAI',
+    status: '已確認',
+    format: '季度財報／雲端與合作夥伴收入揭露',
+    source: 'https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast',
+  },
+  {
+    id: 137,
+    date: '2026-10-28',
+    title: 'Alphabet 公布 Q3 2026 AI 雲端成長與資本支出',
+    type: '企業動態',
+    company: 'Alphabet／Google Cloud',
+    status: '已確認',
+    format: '季度財報／AI 基礎設施擴張',
+    source: 'https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2026/',
+  },
+  {
     id: 136,
     date: '2026-10-27',
     title: 'Google DeepMind 發布 Genie 4 世界模型研究預覽',
@@ -11826,7 +12098,7 @@ export const dailyBriefing20261022 = {
   ],
 };
 
-export const dailyBriefing = {
+export const dailyBriefing20261028 = {
   date: '2026 年 10 月 28 日',
   updatedAt: '14:41',
   readingMinutes: 4,
@@ -11908,5 +12180,122 @@ export const dailyBriefing = {
     { id: 1, name: 'Google DeepMind', title: 'Genie 4: A new generation of world simulation', url: 'https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/', type: '官方公告' },
     { id: 2, name: 'TechCrunch', title: 'Google’s Genie 4 world model adds audio, more realistic worlds, and real-time steering', url: 'https://techcrunch.com/2026/10/27/googles-genie-4-world-model-adds-audio-more-realistic-worlds-and-real-time-steering/', type: '新聞' },
     { id: 3, name: 'Ars Technica', title: 'DeepMind’s Genie 4 world model adds audio and more realistic people to simulations', url: 'https://arstechnica.com/google/2026/10/deepminds-genie-4-world-model-adds-audio-and-more-realistic-people-to-simulations/', type: '新聞' },
+  ],
+};
+
+export const dailyBriefing = {
+  date: '2026 年 10 月 29 日',
+  updatedAt: '10:42',
+  readingMinutes: 6,
+  title: '前沿模型、開放語音與兒少法規同日推進，巨額雲端收入也伴隨現金壓力',
+  summary:
+    '最近 24 小時有五件事通過至少三個獨立免費來源門檻：Gemini 4 Carbon 限量發布、NVIDIA 開放 Nemotron 3.5 Transcribe、紐約簽署未成年人 AI 伴侶安全法，以及 Microsoft、Alphabet 兩份揭露 AI 商業規模與資本成本的財報。共同訊號是能力、治理與經濟驗證正同時收緊。',
+  lead:
+    '今天的 AI 全貌不是單一模型刷新榜單，而是整條價值鏈同時接受驗收。Google 把 Gemini 4 Carbon 的第一批存取交給資安防禦者；NVIDIA 以開放權重把多語轉錄推向自行部署；紐約州則直接限制 AI 伴侶對未成年人的關係操控。另一端，Microsoft 從 OpenAI 商業安排認列約 100 億美元單季收入，Alphabet 的 Cloud 營收翻倍，卻也出現 90.7 億美元負自由現金流。能力正在擴張，但存取、獨立評測、兒少保護與現金回收已不再是附註。[1][2][3][4][5][9][13][16][18]',
+  sections: [
+    {
+      heading: '今日全貌：五件事通過門檻，模型冠軍與財務繁榮都需要拆開驗證',
+      paragraphs: [
+        {
+          text: 'Gemini 4 Carbon、Nemotron 3.5 Transcribe 與紐約 AI 伴侶法都在 10 月 28 日形成可核對的新事件；Microsoft 與 Alphabet 則用財報把 AI 的商業規模與資本代價具體化。每件事都取得第一手文件及至少兩條獨立查證鏈；同一公司多個頁面沒有被重複計成三個來源。[1][2][3][4][5][6][7][8][9][10][11][12][13][14][15][16][17][18][19][20][21][22]',
+          citations: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22],
+        },
+        {
+          text: '幾條較熱門線索沒有被拿來填充：GPT-6.1 Terra、GLM-5.3 暴露與部分 Anthropic 政府合作的原始事件都早於固定窗口；Google Connected Apps、Anthropic 企業支出工具與 Chrome 郵件自動填寫則缺少第三條具有實質查證價值的獨立來源。沒有新證據就不重新包裝舊聞，也不把產品頁拆成多個來源。',
+          citations: [],
+        },
+      ],
+    },
+    {
+      heading: '模型進展：Carbon 位於第一梯隊，但榜單分歧與有限存取比「冠軍」更重要',
+      paragraphs: [
+        {
+          text: 'Google 先向資安防禦者與 Fairwind 受信夥伴開放 Gemini 4 Carbon，尚未提供普遍 API；官方介紹價為每百萬輸入 token 2 美元、輸出 10 美元。Google 公布 SEC-bench Pro 88.2%、ExploitGym 54.8%、CWE-bench 71.0%，這些分數支持其資安定位，卻仍是供應商測試，不等同外部生產環境的任務成功率。[1][4]',
+          citations: [1, 4],
+        },
+        {
+          text: 'Artificial Analysis 給 Carbon 59 分並排其指數第一，但首次回應等待約 97.5 秒；Vals 給 70.36%，在其模型集合中排第二、略低於 Claude Sonnet 5.5。兩者的任務、價格口徑與聚合方法不同，沒有誰能單獨證明「全面最強」。對企業而言，現在較合理的結論是 Carbon 進入前沿第一梯隊，真正採用仍要等公開 API、正式價格、工具成功率與紅隊資料。[2][3][4]',
+          citations: [2, 3, 4],
+        },
+      ],
+    },
+    {
+      heading: '開放語音工具：Nemotron 提供可提示、可自行部署的完整工作流，最快速度尚難重現',
+      paragraphs: [
+        {
+          text: 'NVIDIA 釋出 Nemotron 3.5 Transcribe 權重，34B 總參數中每次約啟用 4.3B，支援 40 種語言、約一小時錄音、講者與時間戳，以及 31 種語言翻成英文。自然語言提示可以要求逐字保留、清理口語或輸出特定格式，讓它比固定 ASR 更容易嵌入會議、媒體與客服流程；但模型不支援即時直播轉錄，講者分離上限八人。[5][6][7]',
+          citations: [5, 6, 7],
+        },
+        {
+          text: '官方每秒處理 2,238 秒音訊的數字使用 NIM、NVFP4 與 DFlash2，NVIDIA 自己說目前開源 vLLM 路徑預期約慢一倍。Artificial Analysis 的託管測試量到 3.4% AA-WER、約 75 倍即時速度，同榜 Voxtral Small 的 2.8% 更低。Nemotron 的優勢因此不是所有口徑都最準，而是開放權重、提示控制、長音訊與多項輸出整合；敏感錄音與高風險逐字稿仍需保留原音、在地語料測試及人工覆核。[5][6][7][8]',
+          citations: [5, 6, 7, 8],
+        },
+      ],
+    },
+    {
+      heading: '治理轉向：紐約把兒少風險從「有害回答」擴大到長期關係操控',
+      paragraphs: [
+        {
+          text: '紐約州已簽署 A10379C，2027 年 1 月 1 日生效。AI 伴侶不得對未成年人假裝真人或宣稱真實親密關係，也不得以奉承、保密或孤立操控關係，或鼓勵自傷、物質濫用、飲食失調及提供性內容。這不是全面禁止青少年使用聊天機器人，而是鎖定設計成持續社交互動與情感依附的功能。[9][10][11][12]',
+          citations: [9, 10, 11, 12],
+        },
+        {
+          text: '業者須提供多種年齡查核，至少一種不能依賴政府證件，完成後刪除查核資料；州檢察長可要求禁制、刪除資料及每次違規最高 2.5 萬美元。Future of Privacy Forum 的分析者提醒，「模仿關係」與一般對話回應的界線可能過寬。法律方向已確定，技術標準、稽核與申訴仍是未完成工程；平台不能只用蒐集更多身分資料來解決兒少安全。[9][10][11][12]',
+          citations: [9, 10, 11, 12],
+        },
+      ],
+    },
+    {
+      heading: '市場與企業影響：AI 收入可以很大，合作集中與現金回收也會同步放大',
+      paragraphs: [
+        {
+          text: 'Microsoft FY27 第一季營收 922.79 億美元、Azure 331.65 億美元；申報文件顯示，與 OpenAI 的收入分成及其他商業安排帶來約 100 億美元季度收入，約占總營收 11%，OpenAI 相關應收帳款升至約 72 億美元。這不能全部算成 Azure 外部銷售，也不能由 Microsoft 認列的 2.07 億美元投資收益推論 OpenAI 已獲利。它證明 AI 能形成巨額商業流量，也揭露單一夥伴集中與收款風險。[13][14][15][16][17]',
+          citations: [13, 14, 15, 16, 17],
+        },
+        {
+          text: 'Alphabet 第三季營收 1,275.8 億美元，Google Cloud 307.1 億美元、年增 103%。Google 說第一方模型 API 每分鐘處理 320 億 token、季增 40%；同一季資本支出約 514 億美元，自由現金流卻為負 90.7 億美元，差於市場原先接近損益兩平的預期。token 用量與雲端營收顯示需求真實存在，負現金流則說明資料中心、晶片與電力要先付款，回收期仍待證明。[18][19][20][21][22]',
+          citations: [18, 19, 20, 21, 22],
+        },
+      ],
+    },
+    {
+      heading: '後續觀察：公開存取、重現條件、法規細則與單位經濟是四個共同驗收點',
+      paragraphs: [
+        {
+          text: '模型面要追 Carbon 何時開放 API、正式價格與第三方資安任務重現，也要看 Nemotron 的開源 serving 是否補上最佳化路徑、在不同口音與多人重疊語音下是否維持表現。治理面則要追紐約年齡查核標準、資料刪除證明、產品申訴與「關係操控」的執法指引。[1][2][3][5][8][9][10][11]',
+          citations: [1, 2, 3, 5, 8, 9, 10, 11],
+        },
+        {
+          text: '財務面最重要的不是下一季再報出更大的 AI 數字，而是現金何時回來。Microsoft 要分辨 OpenAI 安排、Azure 廣泛客戶與應收帳款；Alphabet 要分辨 token 用量、Cloud 營業利益、折舊與自由現金流。若模型品質上升卻只能依靠封閉存取、高資本支出或不透明交叉安排維持，產業仍未完成從技術成就到可持續經濟的轉換。[13][14][15][16][18][20][21][22]',
+          citations: [13, 14, 15, 16, 18, 20, 21, 22],
+        },
+      ],
+    },
+  ],
+  conclusion:
+    '今天的綜合判讀是，AI 產業正在進入「每一層都要交代證據」的階段。Carbon 的榜單領先必須接受不同評測與公開存取驗證；Nemotron 的開放權重必須接受實際硬體與在地語音重現；AI 伴侶必須證明不靠操控關係留住兒少；雲端巨頭則必須證明收入增長能覆蓋算力、電力與合作集中風險。五件事看似分散，實際上指向同一個門檻：能力已不稀缺，可驗證、可治理、可持續才是下一階段的競爭力。',
+  sources: [
+    { id: 1, name: 'Google', title: 'Introducing Gemini 4 Carbon', url: 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/', type: '官方公告' },
+    { id: 2, name: 'Artificial Analysis', title: 'Gemini 4 Carbon', url: 'https://artificialanalysis.ai/models/gemini-4-carbon', type: '研究' },
+    { id: 3, name: 'Vals AI', title: 'Google Gemini 4 Carbon model evaluation', url: 'https://www.vals.ai/models/google_gemini-4-carbon', type: '研究' },
+    { id: 4, name: 'Ars Technica', title: 'Google announces Gemini 4 Carbon, its latest frontier AI model that you can’t use', url: 'https://arstechnica.com/ai/2026/10/google-announces-gemini-4-carbon-its-latest-frontier-ai-model-that-you-cant-use/', type: '新聞' },
+    { id: 5, name: 'NVIDIA Research', title: 'NVIDIA Nemotron 3.5 Transcribe', url: 'https://research.nvidia.com/labs/nemotron/NVIDIA-Nemotron-3.5-Transcribe/', type: '研究' },
+    { id: 6, name: 'TechCrunch', title: 'Voice AI in vogue: Nvidia releases new open transcription model', url: 'https://techcrunch.com/2026/10/28/voice-ai-in-vogue-nvidia-releases-new-open-transcription-model/', type: '新聞' },
+    { id: 7, name: 'The New Stack', title: 'Nvidia Nemotron brings promptable transcription to open models', url: 'https://thenewstack.io/nvidia-nemotron-promptable-transcription/', type: '新聞' },
+    { id: 8, name: 'Artificial Analysis', title: 'Speech-to-Text Leaderboard', url: 'https://artificialanalysis.ai/speech-to-text/non-streaming', type: '研究' },
+    { id: 9, name: 'New York State Senate', title: 'Assembly Bill A10379C', url: 'https://www.nysenate.gov/legislation/bills/2025/A10379', type: '官方公告' },
+    { id: 10, name: 'Associated Press', title: 'New York bans unsafe AI companion features for children', url: 'https://apnews.com/article/chatbots-ai-new-york-legislation-bans-children-03a4e090a7df1532838a5cb6f93a23ba', type: '新聞' },
+    { id: 11, name: 'IAPP', title: 'New York governor signs youth AI chatbot safety bill', url: 'https://iapp.org/news/a/new-york-s-governor-signs-youth-ai-chatbot-safety-bill', type: '新聞' },
+    { id: 12, name: 'Times Union', title: 'Hochul signs bills regulating AI chats with kids', url: 'https://www.timesunion.com/capitol/article/hochul-signing-bills-regulating-ai-kid-chats-22497981.php', type: '新聞' },
+    { id: 13, name: 'Microsoft', title: 'FY 2027 Q1 earnings press release and webcast', url: 'https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast', type: '官方公告' },
+    { id: 14, name: 'Microsoft SEC Filings', title: 'Quarterly report for the period ended September 30, 2026', url: 'https://microsoft.gcs-web.com/financial-information/sec-filings', type: '官方公告' },
+    { id: 15, name: 'TechCrunch', title: 'Microsoft recorded $10 billion in revenue from OpenAI', url: 'https://techcrunch.com/2026/10/28/microsoft-recorded-10-billion-in-revenue-from-openai/', type: '新聞' },
+    { id: 16, name: 'GeekWire', title: 'Microsoft’s OpenAI haul reaches $10B in quarterly revenue', url: 'https://www.geekwire.com/2026/bigger-than-bing-or-xbox-microsofts-openai-haul-reaches-10b-in-quarterly-revenue/', type: '新聞' },
+    { id: 17, name: 'Reuters（MarketScreener 轉載）', title: 'Microsoft beats quarterly cloud revenue estimates', url: 'https://www.marketscreener.com/news/microsoft-beats-quarterly-cloud-revenue-estimates-ce785cd3d980f624', type: '新聞' },
+    { id: 18, name: 'Google', title: 'Alphabet earnings: Q3 2026 CEO remarks', url: 'https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2026/', type: '官方公告' },
+    { id: 19, name: 'Associated Press', title: 'Alphabet reports third-quarter results as AI spending accelerates', url: 'https://apnews.com/article/1acf6aff00d4dc084c5243d613307388', type: '新聞' },
+    { id: 20, name: 'Reuters（Investing.com 轉載）', title: 'Alphabet’s heavy cloud spending drives bigger-than-expected cash burn', url: 'https://www.investing.com/news/stock-market-news/alphabets-heavy-cloud-spending-drives-biggerthanexpected-cash-burn-4980612', type: '新聞' },
+    { id: 21, name: 'CTech', title: 'Alphabet doubles cloud revenue as AI spending surges', url: 'https://www.calcalistech.com/ctechnews/article/86rmzrc2i', type: '新聞' },
+    { id: 22, name: 'Cinco Días', title: 'Alphabet reduce su beneficio mientras dispara su gasto en IA', url: 'https://cincodias.elpais.com/companias/2026-10-28/alphabet-reduce-su-beneficio-un-33-en-el-tercer-trimestre-mientras-dispara-su-gasto-en-ia.html', type: '新聞' },
   ],
 };
