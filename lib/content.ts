@@ -29,6 +29,96 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    id: 'mistral-large-4-open-weights-2026-10-29',
+    image: '/news/mistral-large-4-open.png',
+    imageAlt: '模組化 AI 核心把程式碼資料流送入防禦盾牌與修復節點的彩色概念圖',
+    category: '模型與研究',
+    title: 'Mistral Large 4 正式開放權重：編碼與資安能力躍升，但雙重用途風險同步下放',
+    summary:
+      'Mistral 釋出一兆參數、每次約啟用 49B 的 Large 4 權重，支援自行部署與三種推理強度。獨立榜單支持它進入開放權重第一梯隊，卻未證明全面領先；可下載、可修改也讓防禦自主與濫用風險同時增加。',
+    publishedAt: '2026-10-30 11:58',
+    updatedAt: '2026-10-30 11:58',
+    tags: ['Mistral AI', 'Mistral Large 4', '開放權重', '程式編碼', '資安', '主權 AI'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'Mistral 第一手公告與 Hugging Face 技術頁確認權重、架構、授權與部署方式；Artificial Analysis 提供獨立榜單，Wired 與 TechCrunch 核對發布並引入外部資安專家對雙重用途及國別敘事的質疑。供應商自報的部分基準與拒絕率尚待第三方完整重現。',
+    body: [
+      {
+        heading: '共同確認的事實：預覽三週後，權重已可下載與自行部署',
+        text: 'Mistral 10 月 29 日正式釋出 Mistral Large 4（Le Chonk）權重；Hugging Face 列出約一兆總參數、每次約啟用 49B、100 萬 token 上下文、文字與影像輸入，以及 FP8、NVFP4 和社群量化版本。它可透過 vLLM、llama.cpp 與託管端點部署，也可使用 Mistral API。這次的新事件是權重真正可取得，不只是 10 月 6 日的託管預覽。[1][2][4][5]',
+        citations: [1, 2, 4, 5],
+      },
+      {
+        heading: '能力證據：編碼與資安進入開放模型前列，但榜單不是全面冠軍證明',
+        text: 'Mistral 報告 Large 4 在 Artificial Analysis Coding Agent Index 得 48%，與 GLM-5.3 接近且平均少用 47% token；Cyber Index 得 51%，Terminal-Bench 4.0 自報 41%。Hugging Face 對照 Artificial Analysis 的綜合 Intelligence Index，則把它列為當日第五名開放權重模型。這表示專項能力很強，但不能把「編碼領先」推廣成所有任務都勝過中國或封閉模型。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '授權與部署邊界：可以商用與修改，模型服務轉售另有條件',
+        text: '權重採 Mistral Ecosystem Open-Weight License，可免費使用、修改、微調及一般商業化；若企業把它作為 Model-as-a-Service 對外供應，則須另取得商業授權。價格方面，官方 API 為每百萬輸入 token 0.70 美元、快取輸入 0.07 美元、輸出 2.10 美元。自行部署也不是免費：一兆參數模型需要多 GPU、量化、推理框架與持續安全維護。[1][2]',
+        citations: [1, 2],
+      },
+      {
+        heading: '雙重用途與綜合判讀',
+        text: 'Wired 引述 Sophos 專家指出，能下載與改寫的資安模型既可修補漏洞，也可能被攻擊者利用；所有國別的先進模型都需要監控與權限控制，不能把風險簡化為中國模型問題。Mistral 自己也承認觀察到真實攻擊能力可能上升，將持續調整護欄。Large 4 的真正價值是讓組織保留部署、資料與存取控制，而不是證明開放權重天然更安全。採用前應重測自家程式庫、惡意請求拒絕率、工具權限、記錄與事故停用機制。[1][4][5]',
+        citations: [1, 4, 5],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Mistral AI', type: '官方公告', title: 'Mistral Large 4 (Le Chonk) is now open weight', url: 'https://mistral.ai/news/mistral-large-4-oss/', date: '2026-10-29', reliability: '第一手官方來源', reliabilityNote: '直接說明權重發布、專項基準、授權、價格、部署與供應商安全觀察；效能與拒絕率部分屬廠商自報。' },
+      { id: 2, name: 'Hugging Face', type: '技術文件', title: 'Welcome Le Chonk: Mistral Large 4 on Hugging Face', url: 'https://huggingface.co/blog/mistral-large4', date: '2026-10-29', reliability: '研究或技術來源', reliabilityNote: '獨立模型平台確認可下載檢查點、架構、量化、推理框架與授權限制；能力敘述部分引用 Mistral 與榜單。' },
+      { id: 3, name: 'Artificial Analysis', type: '研究', title: 'Mistral Large 4', url: 'https://artificialanalysis.ai/models/mistral-large-4', date: '2026-10-29', reliability: '研究或技術來源', reliabilityNote: '以一致測試框架提供綜合、編碼、token 效率與資安比較；結果受其任務集合、代理框架與推理設定影響。' },
+      { id: 4, name: 'Wired', type: '新聞', title: 'Mistral Says Its AI Model “Le Chonk” Has Leapfrogged China in the Open-Weight Race', url: 'https://www.wired.com/story/mistral-says-le-chonk-surpasses-chinese-models-cybersecurity/', date: '2026-10-29', reliability: '可信媒體', reliabilityNote: '獨立核對權重發布與定位，並引入外部資安專家對雙重用途與國別風險敘事的質疑。' },
+      { id: 5, name: 'TechCrunch', type: '新聞', title: 'Mistral releases weights for its trillion-parameter AI model, targeting cybersecurity', url: 'https://techcrunch.com/2026/10/29/mistral-releases-weights-for-its-trillion-parameter-ai-model-targeting-cybersecurity/', date: '2026-10-29', reliability: '可信媒體', reliabilityNote: '核對正式開放權重、Hugging Face 與 API 存取、token 效率及企業自部署主張。' },
+    ],
+  },
+  {
+    id: 'amazon-aws-ai-spending-q3-2026',
+    image: '/news/amazon-ai-spending-q3.png',
+    imageAlt: '藍金色雲端資料中心成長曲線與紅橙色建設和能源投入交錯的彩色概念圖',
+    category: '產業與財報',
+    title: 'AWS 季增 39% 仍擋不住現金壓力：Amazon 今年資本支出 2,200 億美元，明年還要更高',
+    summary:
+      'Amazon 第三季營收 2,019 億美元，AWS 460 億美元、年增 39.3%；但過去十二個月自由現金流轉為負 424 億美元。AI 雲端需求正在加速，投資回收時間、電力與供應能力卻仍是最大驗收點。',
+    publishedAt: '2026-10-30 11:57',
+    updatedAt: '2026-10-30 11:57',
+    tags: ['Amazon', 'AWS', 'AI 基礎設施', '財報', '資本支出', '自由現金流'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'Amazon 財報與電話會議提供營收、AWS、資本支出與公司展望；AP、Reuters 與 Axios 獨立核對現金流、分析師預期與市場反應。AWS 未單獨揭露 AI 收入，未來 40% 成長及兆美元規模皆為管理層前瞻，不寫成已實現成果。',
+    body: [
+      {
+        heading: '共同確認的事實：AWS 加速至 39.3%，仍是 Amazon 的主要獲利引擎',
+        text: 'Amazon 第三季總營收 2,019 億美元、年增 12%，營業利益 281 億美元；AWS 營收 460 億美元、年增 39.3%，為近五年最快，AWS 營業利益 178 億美元。這證明雲端與 AI 需求正在擴張，但 Amazon 沒有把 AWS 中的 AI 訓練、推理與一般雲端收入分開揭露，不能把整個 39.3% 都算成生成式 AI。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '現金流反面：設備採購增加 948 億美元，十二個月自由現金流轉負',
+        text: '過去十二個月營業現金流增至 1,683 億美元，但自由現金流由一年前正 148 億美元轉為負 424 億美元。Axios 指出，主要差額來自與 AI 投資相關的不動產與設備採購增加 948 億美元；Reuters 也報導單季資本支出約 772.6 億美元，高於市場估計。營運能產生大量現金，卻仍被資料中心、晶片、冷卻與能源先行支出吞沒。[1][3][4][5]',
+        citations: [1, 3, 4, 5],
+      },
+      {
+        heading: '管理層展望：今年 2,200 億美元不是上限，2027 年還會增加',
+        text: 'Amazon 維持 2026 年約 2,200 億美元現金資本支出展望，多數用於 AWS；執行長 Andy Jassy 表示 2027 年支出將「顯著更高」，並預測 AWS 2027、2028 年都能成長超過 40%，五至十年內可能成為兆美元年營收事業。這些展望反映訂單與容量信心，卻仍受電力、記憶體、晶片供應、交付進度與客戶使用量影響。[1][2][3][5]',
+        citations: [1, 2, 3, 5],
+      },
+      {
+        heading: '市場反應與綜合判讀',
+        text: '財報後 Amazon 盤後一度下跌約 7%；媒體與投資人不是否認 AWS 成長，而是要求證明資本支出能在設備壽命內變成可持續現金回報。這份財報同時支持兩個結論：AI 基礎設施需求真實且快速，回收風險也真實且快速。後續應追 AWS 實際增量營收、折舊、在建容量上線、AI 晶片利用率、電力限制與自由現金流何時改善，而不是只看總 token 或資料中心數量。[2][3][4][5]',
+        citations: [2, 3, 4, 5],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Amazon', type: '官方公告', title: 'Amazon Q3 2026 earnings report', url: 'https://www.aboutamazon.com/news/company-news/amazon-earnings-q3-2026-report', date: '2026-10-29', reliability: '第一手官方來源', reliabilityNote: '第一手提供總營收、AWS、營業利益、自由現金流、資本支出與公司展望；未來成長屬管理層預測。' },
+      { id: 2, name: 'Amazon Earnings Call', type: '官方公告', title: 'Amazon Q3 2026 earnings call transcript', url: 'https://stockanalysis.com/stocks/amzn/transcripts/720308-q3-2026/', date: '2026-10-29', reliability: '第一手官方來源', reliabilityNote: '提供 AWS 由核心與 AI 服務共同帶動、2027 年支出及長期規模的管理層原話；前瞻陳述不是已實現結果。' },
+      { id: 3, name: 'Associated Press', type: '新聞', title: 'Amazon misses Wall Street targets, offers cautious Q4 outlook as shares slide', url: 'https://apnews.com/article/amazon-q3-earnings-amazon-web-services-2de72b65d63006a7ce85eab441e2d6b7', date: '2026-10-29', reliability: '可信媒體', reliabilityNote: '獨立核對 AWS 成長、資本支出、自由現金流與盤後反應，並區分 AI 與其他科技投資。' },
+      { id: 4, name: 'Axios', type: '新聞', title: 'Amazon earnings: Shares fall as AI spending continues', url: 'https://www.axios.com/2026/10/29/amazon-stock-earnings-ai', date: '2026-10-29', reliability: '可信媒體', reliabilityNote: '聚焦現金流轉負、設備採購增加、分析師預期與投資回收壓力。' },
+      { id: 5, name: 'Reuters（Euronext 轉載）', type: '新聞', title: 'Amazon sinks as AI spending eclipses fastest cloud growth in five years', url: 'https://live.euronext.com/en/financial-news/amazon-sinks-ai-spending-eclipses-fastest-cloud-growth-five-years', date: '2026-10-30', reliability: '可信媒體', reliabilityNote: '獨立核對 AWS、資本支出、自由現金流與管理層展望，並提供外部投資組合經理及分析師評價。' },
+    ],
+  },
+  {
     id: 'google-gemini-4-carbon-2026-10-28',
     image: '/news/gemini-4-carbon.png',
     imageAlt: '黑色碳晶格包圍多彩發光 AI 核心，資料流連向程式碼與資安介面的彩色概念圖',
@@ -7423,6 +7513,26 @@ export const articles: Article[] = [
 
 export const calendarEvents = [
   {
+    id: 143,
+    date: '2026-10-29',
+    title: 'Mistral 正式釋出 Mistral Large 4 開放權重',
+    type: '模型發布',
+    company: 'Mistral AI',
+    status: '已確認',
+    format: '開放權重／API／自行部署；模型服務轉售另需授權',
+    source: 'https://mistral.ai/news/mistral-large-4-oss/',
+  },
+  {
+    id: 142,
+    date: '2026-10-29',
+    title: 'Amazon 公布 Q3 2026 財報與 AWS／AI 投資展望',
+    type: '企業動態',
+    company: 'Amazon／AWS',
+    status: '已確認',
+    format: '季度財報／AI 基礎設施與資本支出',
+    source: 'https://www.aboutamazon.com/news/company-news/amazon-earnings-q3-2026-report',
+  },
+  {
     id: 141,
     date: '2026-10-28',
     title: 'Google 發布 Gemini 4 Carbon 限量預覽',
@@ -12183,7 +12293,7 @@ export const dailyBriefing20261028 = {
   ],
 };
 
-export const dailyBriefing = {
+export const dailyBriefing20261029 = {
   date: '2026 年 10 月 29 日',
   updatedAt: '10:42',
   readingMinutes: 6,
@@ -12297,5 +12407,110 @@ export const dailyBriefing = {
     { id: 20, name: 'Reuters（Investing.com 轉載）', title: 'Alphabet’s heavy cloud spending drives bigger-than-expected cash burn', url: 'https://www.investing.com/news/stock-market-news/alphabets-heavy-cloud-spending-drives-biggerthanexpected-cash-burn-4980612', type: '新聞' },
     { id: 21, name: 'CTech', title: 'Alphabet doubles cloud revenue as AI spending surges', url: 'https://www.calcalistech.com/ctechnews/article/86rmzrc2i', type: '新聞' },
     { id: 22, name: 'Cinco Días', title: 'Alphabet reduce su beneficio mientras dispara su gasto en IA', url: 'https://cincodias.elpais.com/companias/2026-10-28/alphabet-reduce-su-beneficio-un-33-en-el-tercer-trimestre-mientras-dispara-su-gasto-en-ia.html', type: '新聞' },
+  ],
+};
+
+export const dailyBriefing = {
+  date: '2026 年 10 月 30 日',
+  updatedAt: '11:58',
+  readingMinutes: 5,
+  title: '開放模型與雲端資本戰同時加速：控制權增加，安全與現金回收壓力也同步上升',
+  summary:
+    '最近 24 小時有兩件事通過至少三個獨立免費來源門檻：Mistral Large 4 正式釋出權重，Amazon 則公布 AWS 近五年最快成長與大幅負自由現金流。兩件事共同指出，AI 能力與需求確實擴大，但模型控制、安全治理、硬體投入及現金回收已成為下一輪競爭核心。',
+  lead:
+    '今天的 AI 產業同時出現「把能力交給使用者」與「為能力先付巨額成本」兩條主線。Mistral 把一兆參數 Large 4 的權重交給開發者與企業，使自行部署、微調與資安防禦不必完全依賴遠端 API；Amazon 的 AWS 則以 39.3% 成長證明雲端需求很強，卻讓過去十二個月自由現金流轉為負 424 億美元。控制權與供應能力正在擴張，能否安全操作並在設備壽命內收回投資，才是更難的問題。[1][2][3][4][5][6][7][8][9][10]',
+  sections: [
+    {
+      heading: '今日全貌：兩件事通過門檻，單一更新與未完成調查不以熱度補證據',
+      paragraphs: [
+        {
+          text: 'Mistral Large 4 的新事件不是月初模型預覽，而是 10 月 29 日權重正式可下載；Amazon 的新事件則是第三季財報與管理層對 2027 年更高支出的展望。兩者都有第一手文件、獨立技術或財務資料及至少兩家可信媒體交叉核對，並能呈現支持與限制，而非只並排新聞稿摘要。[1][2][3][4][5][6][7][8][9][10]',
+          citations: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+        },
+        {
+          text: '同一窗口內，OpenAI 更新 GPT-6 Luna 的簡潔度與過度迎合表現，但目前主要證據仍是官方系統卡與沿用該文件的整理；Wired 報導的五角大廈承包商個人 AI 代理事件有當事公司否認且缺少公開事故文件；Wabi、Deepgram／Daily 等交易也缺第三條獨立查證鏈。這些線索保留待查，不填入正式首頁。',
+          citations: [],
+        },
+      ],
+    },
+    {
+      heading: '開放模型：Large 4 把部署主權交給組織，也把持續防護責任一起交出去',
+      paragraphs: [
+        {
+          text: 'Mistral Large 4 約有一兆總參數、每次約啟用 49B，支援文字與影像輸入、100 萬 token 上下文及 low／medium／high 三種推理強度。權重提供 FP8、NVFP4 與社群量化版本，可用 vLLM、llama.cpp 或 Hugging Face 端點部署。一般使用、修改、微調與商業化可行，但經營 Model-as-a-Service 需要另外取得 Mistral 商業授權。[1][2]',
+          citations: [1, 2],
+        },
+        {
+          text: '能力上，Mistral 引用 Artificial Analysis Coding Agent Index 的 48%，稱與 GLM-5.3 接近且平均少用 47% token；Cyber Index 為 51%。Hugging Face 對照同一平台綜合指數時，則把 Large 4 列為第五名開放權重模型。這個落差不是矛盾，而是提醒市場：它在編碼與防禦任務很有競爭力，卻沒有證明所有通用任務都全面領先。[1][2][3][4][5]',
+          citations: [1, 2, 3, 4, 5],
+        },
+      ],
+    },
+    {
+      heading: '資安與治理：可下載模型不會被遠端切斷，但護欄也不再由單一供應商維持',
+      paragraphs: [
+        {
+          text: 'Mistral 把權重開放定位成「主權 AI」：事件處理期間不會因 API 政策或服務中斷失去能力，敏感程式碼也可留在自有環境。Wired 引述 Sophos 專家提醒，這同時是清楚的雙重用途技術；攻擊者也能下載、量化、微調並移除限制。風險關鍵不是模型來自哪一國，而是工具權限、隔離、監控、日誌與回應流程是否有效。[1][2][4][5]',
+          citations: [1, 2, 4, 5],
+        },
+        {
+          text: '官方報告惡意資安請求平均拒絕率 96.6%，也承認觀察到真實攻擊能力可能上升並會繼續調整護欄。這些數字尚未被完整外部重現，而且自行部署後的 system prompt、量化、微調與工具串接都可能改變安全表現。企業採用時必須把基準重跑、最小權限、網路出口控制、可追溯記錄與緊急停用一起視為產品的一部分。[1][4]',
+          citations: [1, 4],
+        },
+      ],
+    },
+    {
+      heading: '雲端需求與現金代價：AWS 加速，但 Amazon 仍先承擔極重的設備與能源成本',
+      paragraphs: [
+        {
+          text: 'Amazon 第三季總營收 2,019 億美元，AWS 營收 460 億美元、年增 39.3%，營業利益 178 億美元，速度為近五年最快。管理層說成長由核心與 AI 服務共同推動，並預測 2027、2028 年都能超過 40%。AWS 沒有單獨揭露生成式 AI 收入，所以這些數字證明雲端需求強勁，不能精確證明每一美元 AI 投資的回報。[6][7][8][10]',
+          citations: [6, 7, 8, 10],
+        },
+        {
+          text: '另一面是現金：過去十二個月自由現金流由正 148 億美元轉為負 424 億美元，與 AI 投資相關的不動產與設備採購增加 948 億美元。Amazon 維持 2026 年約 2,200 億美元資本支出，並預告 2027 年「顯著更高」。資料中心、晶片、記憶體、冷卻與電力要先建成，收入與折舊則分多年實現，投資人因此把問題從「有沒有需求」改成「何時收回現金」。[6][7][8][9][10]',
+          citations: [6, 7, 8, 9, 10],
+        },
+      ],
+    },
+    {
+      heading: '市場與產業影響：模型自主與基礎設施規模正在分化企業策略',
+      paragraphs: [
+        {
+          text: '對受監管產業與政府，Large 4 提供在地部署、資料駐留與不受遠端停用影響的選項，但一兆參數規模意味著推理硬體與運維門檻很高。較小團隊可能仍以 API 或託管端點為主，只有高敏感、高利用率或需要客製護欄的工作負載，才可能合理化自行部署成本。[1][2][3]',
+          citations: [1, 2, 3],
+        },
+        {
+          text: '對雲端業者，AWS 的成長支持 AI 需求並非只有概念；對採購方，Amazon 的現金壓力也暗示算力、電力與資本成本終究會反映在價格、承諾用量與服務條件。開放權重降低了模型存取鎖定，卻不會消除硬體供應與能源鎖定。未來競爭可能分成「誰能控制模型」與「誰能負擔長期運算」兩條軸線。[1][6][8][10]',
+          citations: [1, 6, 8, 10],
+        },
+      ],
+    },
+    {
+      heading: '後續觀察：第三方重現、實際部署成本、容量上線與自由現金流是四個關鍵',
+      paragraphs: [
+        {
+          text: 'Large 4 接下來要看完整技術報告、不同量化的能力損失、實際多 GPU 記憶體需求、第三方資安紅隊與惡意請求拒絕率重現；也要追模型服務授權如何執行，以及企業微調後能否保留原有防護。只有「權重可下載」仍不足以證明它容易部署、便宜或安全。[1][2][3][4]',
+          citations: [1, 2, 3, 4],
+        },
+        {
+          text: 'Amazon 則要追 2027 年實際資本支出、已建容量上線速度、電力與記憶體限制、AWS AI 與核心雲端收入拆分、折舊年限及自由現金流改善。若 AWS 維持 40% 左右成長並逐步回收現金，這波投資會成為規模優勢；若供給先建、使用量或價格未跟上，負現金流與資產效率壓力就會繼續放大。[6][7][8][9][10]',
+          citations: [6, 7, 8, 9, 10],
+        },
+      ],
+    },
+  ],
+  conclusion:
+    '今天的綜合判讀是，AI 產業已跨過「有沒有強模型與需求」的階段，進入「誰能控制能力、守住風險並負擔長期成本」的階段。Mistral Large 4 讓模型權重不再依賴單一遠端供應商，卻把硬體、護欄與事故處理責任移到部署者；AWS 的高速成長證明市場願意用算力，負自由現金流則證明供給不能免費出現。開放與規模都不是終點，能被第三方重現、能安全運行、能把資本轉回現金，才是兩條主線共同的最後驗收。',
+  sources: [
+    { id: 1, name: 'Mistral AI', title: 'Mistral Large 4 (Le Chonk) is now open weight', url: 'https://mistral.ai/news/mistral-large-4-oss/', type: '官方公告' },
+    { id: 2, name: 'Hugging Face', title: 'Welcome Le Chonk: Mistral Large 4 on Hugging Face', url: 'https://huggingface.co/blog/mistral-large4', type: '技術文件' },
+    { id: 3, name: 'Artificial Analysis', title: 'Mistral Large 4', url: 'https://artificialanalysis.ai/models/mistral-large-4', type: '研究' },
+    { id: 4, name: 'Wired', title: 'Mistral Says Its AI Model “Le Chonk” Has Leapfrogged China in the Open-Weight Race', url: 'https://www.wired.com/story/mistral-says-le-chonk-surpasses-chinese-models-cybersecurity/', type: '新聞' },
+    { id: 5, name: 'TechCrunch', title: 'Mistral releases weights for its trillion-parameter AI model, targeting cybersecurity', url: 'https://techcrunch.com/2026/10/29/mistral-releases-weights-for-its-trillion-parameter-ai-model-targeting-cybersecurity/', type: '新聞' },
+    { id: 6, name: 'Amazon', title: 'Amazon Q3 2026 earnings report', url: 'https://www.aboutamazon.com/news/company-news/amazon-earnings-q3-2026-report', type: '官方公告' },
+    { id: 7, name: 'Amazon Earnings Call', title: 'Amazon Q3 2026 earnings call transcript', url: 'https://stockanalysis.com/stocks/amzn/transcripts/720308-q3-2026/', type: '官方公告' },
+    { id: 8, name: 'Associated Press', title: 'Amazon misses Wall Street targets, offers cautious Q4 outlook as shares slide', url: 'https://apnews.com/article/amazon-q3-earnings-amazon-web-services-2de72b65d63006a7ce85eab441e2d6b7', type: '新聞' },
+    { id: 9, name: 'Axios', title: 'Amazon earnings: Shares fall as AI spending continues', url: 'https://www.axios.com/2026/10/29/amazon-stock-earnings-ai', type: '新聞' },
+    { id: 10, name: 'Reuters（Euronext 轉載）', title: 'Amazon sinks as AI spending eclipses fastest cloud growth in five years', url: 'https://live.euronext.com/en/financial-news/amazon-sinks-ai-spending-eclipses-fastest-cloud-growth-five-years', type: '新聞' },
   ],
 };
