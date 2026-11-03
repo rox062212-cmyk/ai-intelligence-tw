@@ -29,6 +29,185 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    id: 'openai-grid-protectors-2026-11-02',
+    image: '/news/openai-grid-protectors.png',
+    imageAlt: '大型 AI 資料中心在電網尖峰時由電池與備援能源協助調節負載的彩色概念圖',
+    category: 'AI 基礎設施',
+    title: 'OpenAI 推出 Grid Protectors：承諾尖峰降載，但不能取代新電力與輸電建設',
+    summary:
+      'OpenAI 宣布未來美國資料中心將在電網壓力升高時減少用電，喬治亞州先行。方案可用電池、現場發電與排程移轉負載，但細節仍按場址協商，減費與保護用戶的效果尚待實際調度資料驗證。',
+    publishedAt: '2026-11-03 10:32',
+    updatedAt: '2026-11-03 10:32',
+    tags: ['OpenAI', 'Grid Protectors', '資料中心', '電網', '需求反應', '能源'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'OpenAI 第一手公告確認全美方案、喬治亞先行及可用技術；Axios、The Next Web、Georgia Power、Georgia PSC 與 CBS Atlanta 分別提供場址規模、費率承諾及消費者保護質疑。方案屬未來承諾，各場址降載量、觸發條件與成效尚未公開。',
+    body: [
+      {
+        heading: '共同確認的事實：喬治亞先行，未來場址要能在電網緊張時降載',
+        text: 'OpenAI 11 月 2 日公布 Grid Protectors，表示未來美國資料中心會與公用事業單位約定，在高溫、極端天氣或系統壓力升高時降低電力需求；喬治亞州是第一個明確場址。可行手段包括電池儲能、現場發電及把可延後的運算移到非尖峰時段，但容量、觸發條件與持續時間仍按場址協商。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '支持方的價值：讓大型負載不只被動用電，也能參與需求反應',
+        text: 'OpenAI 主張資料中心可像大型工業用戶一樣，在系統最吃緊時提供可預測的負載彈性；Georgia Power 先前為該案提出專屬合約，聲稱新負載可分攤固定成本，並預估自 2029 年起帶來年度節省。這些數字是公用事業的模型與監管承諾，並非已實現的帳單結果。[1][4][6]',
+        citations: [1, 4, 6],
+      },
+      {
+        heading: '反方與限制：降載不等於新增供電，成本轉嫁仍須由監管資料檢驗',
+        text: 'OpenAI 自己承認彈性用電不能取代新發電與輸電建設。Georgia PSC 收到的反對意見擔心，3.2GW 級場址的建設、燃料與備援風險仍可能落到一般用戶；CBS Atlanta 也報導合約雖可要求最高約 1GW 降載，但場址其餘需求仍十分龐大。真正關鍵是誰支付新增資產、降載是否可執行，以及尖峰事件中有多少負載真的移除。[1][5][6]',
+        citations: [1, 5, 6],
+      },
+      {
+        heading: '綜合判讀',
+        text: 'Grid Protectors 把 AI 資料中心的競爭從「拿到多少電」推進到「能否成為可調度負載」，方向合理，也比只承諾購買再生能源更貼近電網運作；但目前仍是制度框架，不是績效證明。後續應追各州合約、實際可中斷 MW、觸發次數、電池與現場機組排放、用戶費率，以及是否同步增加乾淨電源與輸電。[1][2][3][5][6]',
+        citations: [1, 2, 3, 5, 6],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'OpenAI', type: '官方公告', title: 'Introducing the Grid Protectors program', url: 'https://openai.com/index/grid-protectors-program/', date: '2026-11-02', reliability: '第一手官方來源', reliabilityNote: '直接說明計畫範圍、技術選項、喬治亞先行與「不能取代新供應」的限制；成效屬未來承諾。' },
+      { id: 2, name: 'Axios', type: '新聞', title: 'OpenAI says it will cut data center power during grid emergencies', url: 'https://www.axios.com/2026/11/02/openai-data-center-power-cuts', date: '2026-11-02', reliability: '可信媒體', reliabilityNote: '獨立核對方案、公共反彈與喬治亞場址脈絡，並區分承諾與已執行結果。' },
+      { id: 3, name: 'The Next Web', type: '新聞', title: 'OpenAI launches Grid Protectors demand-response program', url: 'https://thenextweb.com/news/openai-grid-protectors-program-demand-response-georgia', date: '2026-11-02', reliability: '可信媒體', reliabilityNote: '獨立整理需求反應機制、3.2GW 場址規模與仍待公開的執行細節。' },
+      { id: 4, name: 'Georgia Power', type: '官方公告', title: 'Contract with OpenAI approved as part of portfolio delivering projected customer savings', url: 'https://www.georgiapower.com/news-hub/press-releases/contract-openai-approved-part-portfolio-delivering-950-million-annual-savings.html', date: '2026-08-20', reliability: '第一手官方來源', reliabilityNote: '提供公用事業合約與費率模型主張；節省金額是供應商預測，不是獨立驗證的實績。' },
+      { id: 5, name: 'Georgia Public Service Commission', type: '官方公告', title: 'Joint letter opposing the OpenAI special contract', url: 'https://psc.ga.gov/search/facts-document/?documentId=227554', date: '2026-08-13', reliability: '第一手官方來源', reliabilityNote: '監管卷宗中的具名反對意見，呈現成本轉嫁與消費者保護疑慮；屬立場文件，不等同最終裁定。' },
+      { id: 6, name: 'CBS News Atlanta', type: '新聞', title: 'Georgia Power gets clearance to serve OpenAI’s massive AI data center', url: 'https://www.cbsnews.com/atlanta/news/georgia-power-gets-clearance-to-serve-openais-massive-ai-data-center-in-effingham-county/', date: '2026-08-20', reliability: '可信媒體', reliabilityNote: '獨立核對最高約 3.2GW 需求、約 1GW 可降載條款與監管爭議。' },
+    ],
+  },
+  {
+    id: 'openai-abu-dhabi-ai-agreements-2026-11-02',
+    image: '/news/openai-abu-dhabi-ai-agreements.png',
+    imageAlt: '海灣城市政府、能源設施與投資機構透過主權 AI 網路連結的彩色概念圖',
+    category: '企業與治理',
+    title: 'OpenAI 與阿布達比簽四組協議：AI 走進法規、能源與投資流程，成果仍待驗收',
+    summary:
+      '阿布達比政府、ADNOC、G42 與 Mubadala 體系同日擴大 OpenAI 合作，涵蓋機器可讀政策、能源代理、投資分析與五年採用計畫。範圍很大，但多數仍是試點或框架協議，財務、稽核與成效指標未完整公開。',
+    publishedAt: '2026-11-03 10:31',
+    updatedAt: '2026-11-03 10:31',
+    tags: ['OpenAI', '阿布達比', 'ADNOC', 'G42', 'Mubadala', 'AI 治理'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      '阿布達比政府與 ADNOC 第一手資料確認政府規則試點及能源代理合作；Reuters 與 The Next Web 獨立核對 OpenAI 執行長訪問期間的四組協議。協議與試點已確認，但未公開完整財務條件、外部稽核與量化成果。',
+    body: [
+      {
+        heading: '共同確認的事實：四條合作線在同一次訪問中成形',
+        text: '11 月 2 日公布的合作包括：把指定政策與法規轉成機器可讀規則的政府試點；OpenAI、ADNOC 與 G42 在能源營運建立代理平台；Mubadala、Inception42 與 OpenAI 探索投資分析；以及 Inception42 與 OpenAI 的五年政府、企業與教育採用計畫。Reuters 與 The Next Web 均核對至少能源案及整體合作脈絡。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '政府與企業的價值：讓模型讀得懂規則，也讓代理進入高價值工作流',
+        text: '政府試點先從食品進口規則著手，目的不是生成一段摘要，而是把條件、例外與流程轉成可由系統檢查的結構；ADNOC 案則從油田總體規劃開始，嘗試把跨資料源分析由數月縮短到數小時。這些目標若可重現，會把 AI 從聊天介面推進到決策前的工作流程。[1][2]',
+        citations: [1, 2],
+      },
+      {
+        heading: '限制與不同立場：速度敘事尚未等於可稽核成果',
+        text: 'ADNOC 的「數小時而非數月」來自合作方描述，尚無公開基線、錯誤率或第三方評估；機器可讀法規也可能把原本需要解釋的法律裁量壓成看似確定的規則。四組協議未公開完整金額、模型選擇、資料保留、申訴機制與外部監督，主權運算與本地部署並不能自動解決權力集中或問責問題。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '綜合判讀',
+        text: '這批合作的重要性在於「國家級採用組合」：政府規則、國營能源、主權投資與教育同時接入同一 AI 生態系，能快速累積資料與使用經驗，也提高供應商與制度鎖定。後續應看試點是否公開準確率、人工覆核與申訴資料，ADNOC 是否量化安全與生產改善，以及投資與公共決策是否有獨立稽核。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Abu Dhabi Government', type: '官方公告', title: 'OpenAI and Abu Dhabi Government launch machine-readable government initiative', url: 'https://www.zawya.com/en/press-release/companies-news/openai-and-abu-dhabi-government-launch-worlds-first-ai-native-machine-readable-government-initiative-1869353', date: '2026-11-02', reliability: '第一手官方來源', reliabilityNote: '政府新聞稿確認政策／法規機器可讀試點與食品進口用例；「全球首創」屬發布方定位。' },
+      { id: 2, name: 'ADNOC', type: '官方公告', title: 'ADNOC signs landmark partnership agreement with OpenAI', url: 'https://www.adnoc.ae/media-center/news/2026/11/ADNOC-Signs-Landmark-Partnership-Agreement-with-OpenAI', date: '2026-11-02', reliability: '第一手官方來源', reliabilityNote: '直接確認 OpenAI、G42、ADNOC 多年合作、首個場景與本地運算；效率數字是合作方目標。' },
+      { id: 3, name: 'Reuters（Boursorama 轉載）', type: '新聞', title: 'ADNOC and G42 sign OpenAI deal during Sam Altman UAE visit', url: 'https://www.boursorama.com/bourse/actualites/l-adnoc-d-abou-dhabi-et-g42-signent-un-accord-avec-openai-alors-que-sam-altman-se-rend-aux-emirats-arabes-unis-a7cccc80514898866ba202a978948534', date: '2026-11-02', reliability: '可信媒體', reliabilityNote: '獨立核對能源合作與訪問脈絡，並避免把廠商效率主張當成已實現成果。' },
+      { id: 4, name: 'The Next Web', type: '新聞', title: 'OpenAI signs four Abu Dhabi deals spanning government, energy, and investment', url: 'https://thenextweb.com/news/openai-abu-dhabi-deals-machine-readable-government-mubadala', date: '2026-11-02', reliability: '可信媒體', reliabilityNote: '獨立整理四組協議、合作方與部署範圍，並指出多數細節及成果尚待驗證。' },
+    ],
+  },
+  {
+    id: 'athenapatient-claude-health-records-2026-11-02',
+    image: '/news/athenapatient-claude-records.png',
+    imageAlt: '病患授權後把結構化健康紀錄安全連至 AI 助理並可隨時撤銷的彩色概念圖',
+    category: '醫療 AI',
+    title: 'athenaPatient 把病歷接上 Claude：患者可選擇分享，但醫療建議與隱私仍有邊界',
+    summary:
+      '美國 Claude Pro／Max 使用者可透過 athenaPatient MCP 授權 Claude 讀取選定的檢驗、藥物、生命徵象與病況資料。連線採患者主動同意且可撤銷，但目前沒有臨床成效證據，也不能把模型回答視為診斷。',
+    publishedAt: '2026-11-03 10:30',
+    updatedAt: '2026-11-03 10:30',
+    tags: ['athenahealth', 'Anthropic', 'Claude', 'MCP', '電子病歷', '醫療隱私'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'athenahealth 公告與 Anthropic 連接器頁確認產品、範圍及患者控制；Fierce Healthcare 與 Becker’s Hospital Review 獨立核對推出、驗證流程與醫療限制。安全與不訓練資料主張來自供應商，尚無公開第三方臨床或隱私稽核。',
+    body: [
+      {
+        heading: '共同確認的事實：美國付費 Claude 用戶可主動連接自己的 athenaPatient 紀錄',
+        text: 'athenahealth 11 月 2 日推出 athenaPatient MCP 連接器，Claude Pro 與 Max 的美國使用者可用 athenaPatient 憑證驗證身分，選擇把檢驗、藥物、生命徵象、病況等資料交給 Claude 讀取，之後也能撤銷連線。Anthropic 市集頁與兩家醫療媒體都確認連接器已上線。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '實際價值：讓患者直接用自己的縱向紀錄提問，而不是手動複製片段',
+        text: '患者可要求 Claude 解釋檢驗趨勢、整理藥物清單或準備看診問題，降低在入口網站間切換與手動貼資料的負擔。Fierce Healthcare 報導，驗證憑證不交給 Claude，傳輸採加密；athenahealth 也表示資料不會用於訓練或改善產品。這些是重要設計，但目前主要仍由合作方陳述。[1][3]',
+        citations: [1, 3],
+      },
+      {
+        heading: '限制與風險：能讀紀錄不代表能診斷，選擇性資料也可能造成錯誤信心',
+        text: '連接器不取代醫師，也沒有證據證明能改善診斷或健康結果。患者只分享部分紀錄、病歷本身出錯、缺少影像與臨床脈絡，或模型把相關性說成因果，都可能產生誤導。公開資料也尚未完整說明所有留存、稽核、資料處理角色與醫療機構責任邊界。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '綜合判讀',
+        text: '這次推出顯示 MCP 正從一般工作軟體進入高敏感個人資料，患者控制比由醫院全面開啟更保守，也更容易理解；但「可撤銷」不能回收已進入對話或衍生摘要的內容。後續應看獨立安全測試、資料刪除與稽核記錄、錯誤回報、醫療專業覆核，以及其他模型是否能在相同標準下接入。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'athenahealth（Business Wire／Yahoo Finance）', type: '官方公告', title: 'athenahealth launches solution to let patients connect health records to Claude', url: 'https://finance.yahoo.com/healthcare/articles/athenahealth-launches-solution-let-patients-140000784.html', date: '2026-11-02', reliability: '第一手官方來源', reliabilityNote: '確認上線、適用用戶、資料種類、授權與撤銷；安全與不訓練主張來自供應商。' },
+      { id: 2, name: 'Anthropic', type: '技術文件', title: 'athenahealth connector for Claude', url: 'https://claude.com/es/marketplace/connectors/athenahealth', date: '2026-09-30', reliability: '第一手官方來源', reliabilityNote: '官方市集確認連接器身分、用途與安裝入口；不提供臨床效能或獨立隱私驗證。' },
+      { id: 3, name: 'Fierce Healthcare', type: '新聞', title: 'athenahealth launches tool to bring patient health records to Anthropic’s Claude', url: 'https://www.fiercehealthcare.com/ai-and-machine-learning/athenahealth-launches-tool-bring-patient-health-records-anthropics-claude', date: '2026-11-02', reliability: '可信媒體', reliabilityNote: '具名記者獨立採訪並核對驗證、加密、資料控制與未來擴充，同時說明尚無臨床結果。' },
+      { id: 4, name: 'Becker’s Hospital Review', type: '新聞', title: 'athenahealth, Anthropic connect patient records to Claude', url: 'https://www.beckershospitalreview.com/healthcare-information-technology/ehrs/athenahealth-anthropic-connect-patient-records-to-claude/', date: '2026-11-03', reliability: '可信媒體', reliabilityNote: '獨立醫療產業媒體核對產品範圍、患者授權及不可替代醫療專業的限制。' },
+    ],
+  },
+  {
+    id: 'google-skilling-africa-2026-11-02',
+    image: '/news/google-skilling-africa.png',
+    imageAlt: '非洲城市與鄉村的多元學習者以手機和電腦下載 AI 課程並離線學習的彩色概念圖',
+    category: '人才與教育',
+    title: 'Google 推出 Skilling Africa：免費低頻寬 AI 課程上線，三百萬人目標尚非成果',
+    summary:
+      'Skilling Africa with Google 整合 175 多門 AI、資料、雲端與資安課程，支援低頻寬、入門手機與離線下載，目標 2030 年前觸及三百萬人。平台已可使用，但招生、完成率、證書條件與就業成效尚未公布。',
+    publishedAt: '2026-11-03 10:29',
+    updatedAt: '2026-11-03 10:29',
+    tags: ['Google', 'Skilling Africa', 'AI 教育', '數位技能', '離線學習', '非洲'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'Google 第一手公告與可操作平台確認課程數、免費入口及低頻寬設計；BusinessDay、OkayNews 與 TSN Media 分別核對目標、在地脈絡並指出三百萬人是未來目標而非成果。沒有公開完成率、就業或獨立成效評估。',
+    body: [
+      {
+        heading: '共同確認的事實：平台已上線，整合 175 多門短課與 15 項以上計畫',
+        text: 'Google 11 月 2 日推出 Skilling Africa with Google，提供 AI、資料、雲端、資安與數位行銷等 175 多門課程，內容可切成短單元，並針對低頻寬、入門智慧手機與離線下載設計。Google 設定 2030 年前觸及三百萬人的目標，平台目前可直接瀏覽與開始學習。[1][2][3][4][5]',
+        citations: [1, 2, 3, 4, 5],
+      },
+      {
+        heading: '可近性價值：把分散課程集中，並把斷線情境納入產品設計',
+        text: '相較只提供高速網路桌面課程，新平台把離線下載、低資料量與手機操作放在核心，並加入 SCOUT AI 學習助理。BusinessDay 指出這回應企業與工作者對 AI 技能的迫切需求；OkayNews 則強調統一入口能降低尋找不同 Google 計畫的成本。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '限制與質疑：觸及人數不是完成率，更不是就業成果',
+        text: '三百萬人是 2030 年目標，並非已註冊或結業數。TSN Media 指出，Google 尚未公開新平台的註冊、完成、證書或就業改善資料；部分技能缺口與經濟價值數字也源自企業調查或預測。雖然入口標示免費，個別證書、考試或進階計畫條件仍應逐項核對。[1][3][4][5]',
+        citations: [1, 3, 4, 5],
+      },
+      {
+        heading: '綜合判讀',
+        text: 'Skilling Africa 的直接進步是把「連線不足」當成學習產品需求，而不是把低參與歸咎於個人；但平台規模不能只用課程數與觸及目標衡量。後續應公開國別與性別參與、離線下載使用、完成率、證書成本、在地語言、無障礙設計與就業／創業追蹤，並由非洲教育與勞動機構獨立評估。[1][2][3][4][5]',
+        citations: [1, 2, 3, 4, 5],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Google Africa', type: '官方公告', title: 'Unlocking Africa’s AI potential: Introducing Skilling Africa with Google', url: 'https://blog.google/intl/en-africa/unlocking-africas-ai-potential-introducing-skilling-africa-with-google/', date: '2026-11-02', reliability: '第一手官方來源', reliabilityNote: '直接說明平台、設計、課程與 2030 年目標；過往觸及與效益為公司自報。' },
+      { id: 2, name: 'Skilling Africa with Google', type: '技術文件', title: 'Skilling Africa learning platform', url: 'https://skillingafrica.withgoogle.com/', date: '2026-11-02', reliability: '第一手官方來源', reliabilityNote: '可直接操作的平台，確認 175 多門課、短單元、下載與證書入口；與 Google 公告屬同一公司，不單獨計為獨立來源。' },
+      { id: 3, name: 'BusinessDay Nigeria', type: '新聞', title: 'Google targets 3m Africans for AI training', url: 'https://businessday.ng/technology/article/google-targets-3m-africans-for-ai-training-as-skills-gap-threatens-2-9trn-opportunity/', date: '2026-11-02', reliability: '可信媒體', reliabilityNote: '具名在地記者核對推出、目標與非洲技能脈絡；宏觀價值數字仍依賴產業預測。' },
+      { id: 4, name: 'OkayNews', type: '新聞', title: 'Google launches offline-ready Skilling Africa AI learning hub', url: 'https://www.okaynews.com/google-skilling-africa-offline-ai-learning-hub/', date: '2026-11-02', reliability: '可信媒體', reliabilityNote: '獨立核對平台與低頻寬設計，並提醒三百萬是目標、個別證書條件尚待釐清。' },
+      { id: 5, name: 'TSN Media', type: '新聞', title: 'Skilling Africa with Google launches with offline AI learning', url: 'https://tsnmedia.org/skilling-africa-google/', date: '2026-11-02', reliability: '可信媒體', reliabilityNote: '提供批判性分析，明確區分目標與成果，指出缺少註冊、完成率及就業資料。' },
+    ],
+  },
+  {
     id: 'mistral-large-4-open-weights-2026-10-29',
     image: '/news/mistral-large-4-open.png',
     imageAlt: '模組化 AI 核心把程式碼資料流送入防禦盾牌與修復節點的彩色概念圖',
@@ -7513,6 +7692,148 @@ export const articles: Article[] = [
 
 export const calendarEvents = [
   {
+    id: 157,
+    date: '2027-01-06',
+    title: 'OpenAI 停止既有自助微調客戶建立新訓練工作',
+    type: '產品變更',
+    company: 'OpenAI',
+    status: '已確認',
+    format: 'API／舊自助微調流程退場',
+    source: 'https://developers.openai.com/api/docs/deprecations',
+  },
+  {
+    id: 156,
+    date: '2026-12-11',
+    title: 'OpenAI 移除舊版 GPT-5 與 o3 API 快照',
+    type: '產品變更',
+    company: 'OpenAI',
+    status: '已確認',
+    format: 'API 模型退場／開發者需遷移',
+    source: 'https://developers.openai.com/api/docs/deprecations',
+  },
+  {
+    id: 155,
+    date: '2026-12-02',
+    title: '歐盟 AI 生成內容透明度簡化方案期限',
+    type: '政策',
+    company: 'European Union',
+    status: '預計',
+    format: '法規方案／最終文字與實施細節待定',
+    source: 'https://www.consilium.europa.eu/en/press/press-releases/2026/06/29/artificial-intelligence-council-gives-final-green-light-to-simplify-and-streamline-rules/',
+  },
+  {
+    id: 154,
+    date: '2026-12-01',
+    title: 'Gemini 4 Argon API 介紹價格結束',
+    type: '產品變更',
+    company: 'Google',
+    status: '已確認',
+    format: 'API 定價調整',
+    source: 'https://ai.google.dev/gemini-api/docs/pricing',
+  },
+  {
+    id: 153,
+    date: '2026-12-01',
+    title: 'OpenAI 舊版 GPT Image 端點退場',
+    type: '產品變更',
+    company: 'OpenAI',
+    status: '已確認',
+    format: 'API 模型退場／開發者需遷移',
+    source: 'https://developers.openai.com/api/docs/deprecations',
+  },
+  {
+    id: 152,
+    date: '2026-11-30',
+    endDate: '2026-12-04',
+    title: 'AWS re:Invent 2026（11/30–12/4）',
+    type: '產業',
+    company: 'Amazon Web Services',
+    status: '已確認',
+    format: '實體／拉斯維加斯',
+    source: 'https://reinvent.awsevents.com/index.html',
+  },
+  {
+    id: 151,
+    date: '2026-11-30',
+    title: 'OpenAI Agent Builder 與 reusable prompts 關閉',
+    type: '產品變更',
+    company: 'OpenAI',
+    status: '已確認',
+    format: '開發工具退場／需遷移至替代流程',
+    source: 'https://developers.openai.com/api/docs/deprecations',
+  },
+  {
+    id: 150,
+    date: '2026-11-17',
+    endDate: '2026-11-20',
+    title: 'Microsoft Ignite 2026（11/17–20）',
+    type: '產業',
+    company: 'Microsoft',
+    status: '已確認',
+    format: '實體與線上／舊金山',
+    source: 'https://ignite.microsoft.com/en-US/home',
+  },
+  {
+    id: 149,
+    date: '2026-11-12',
+    title: 'Anthropic 2026 Usage Policy 更新生效',
+    type: 'AI 治理',
+    company: 'Anthropic',
+    status: '已確認',
+    format: '使用政策更新',
+    source: 'https://www.anthropic.com/news/2026-usage-policy-update',
+  },
+  {
+    id: 148,
+    date: '2026-11-02',
+    title: 'OpenAI 公布 LifeVal 真實生活任務評估',
+    type: '研究',
+    company: 'OpenAI',
+    status: '已確認',
+    format: '研究評估／完整資料與外部重現待補',
+    source: 'https://openai.com/index/lifeval/',
+  },
+  {
+    id: 147,
+    date: '2026-11-02',
+    title: 'SemiAnalysis 公布 GDPx 經濟工作基準',
+    type: '研究',
+    company: 'SemiAnalysis',
+    status: '已確認',
+    format: '私有任務基準／獨立重現待補',
+    source: 'https://gdpx.semianalysis.com/',
+  },
+  {
+    id: 146,
+    date: '2026-11-02',
+    title: 'Google 推出 Skilling Africa 免費學習平台',
+    type: '教育',
+    company: 'Google',
+    status: '已確認',
+    format: '線上／低頻寬與離線下載',
+    source: 'https://blog.google/intl/en-africa/unlocking-africas-ai-potential-introducing-skilling-africa-with-google/',
+  },
+  {
+    id: 145,
+    date: '2026-11-02',
+    title: 'athenahealth 推出 athenaPatient Claude 連接器',
+    type: '產品發布',
+    company: 'athenahealth／Anthropic',
+    status: '已確認',
+    format: '美國 Claude Pro／Max／患者主動授權',
+    source: 'https://finance.yahoo.com/healthcare/articles/athenahealth-launches-solution-let-patients-140000784.html',
+  },
+  {
+    id: 144,
+    date: '2026-11-02',
+    title: 'OpenAI 公布 Grid Protectors 與阿布達比四組協議',
+    type: '企業動態',
+    company: 'OpenAI',
+    status: '已確認',
+    format: '電網需求反應／政府、能源與投資合作',
+    source: 'https://openai.com/index/grid-protectors-program/',
+  },
+  {
     id: 143,
     date: '2026-10-29',
     title: 'Mistral 正式釋出 Mistral Large 4 開放權重',
@@ -12410,7 +12731,7 @@ export const dailyBriefing20261029 = {
   ],
 };
 
-export const dailyBriefing = {
+export const dailyBriefing20261030 = {
   date: '2026 年 10 月 30 日',
   updatedAt: '11:58',
   readingMinutes: 5,
@@ -12512,5 +12833,130 @@ export const dailyBriefing = {
     { id: 8, name: 'Associated Press', title: 'Amazon misses Wall Street targets, offers cautious Q4 outlook as shares slide', url: 'https://apnews.com/article/amazon-q3-earnings-amazon-web-services-2de72b65d63006a7ce85eab441e2d6b7', type: '新聞' },
     { id: 9, name: 'Axios', title: 'Amazon earnings: Shares fall as AI spending continues', url: 'https://www.axios.com/2026/10/29/amazon-stock-earnings-ai', type: '新聞' },
     { id: 10, name: 'Reuters（Euronext 轉載）', title: 'Amazon sinks as AI spending eclipses fastest cloud growth in five years', url: 'https://live.euronext.com/en/financial-news/amazon-sinks-ai-spending-eclipses-fastest-cloud-growth-five-years', type: '新聞' },
+  ],
+};
+
+export const dailyBriefing = {
+  date: '2026 年 11 月 3 日',
+  updatedAt: '10:32',
+  readingMinutes: 5,
+  title: 'AI 從螢幕走進電網、政府、病歷與教育：規模擴張後，驗收與問責成為主戰場',
+  summary:
+    '最近 24 小時有四件事通過至少三個獨立免費來源門檻：OpenAI 提出資料中心尖峰降載計畫並在阿布達比擴大國家級合作；athenahealth 讓患者把紀錄連至 Claude；Google 推出低頻寬、可離線的非洲技能平台。共同趨勢是 AI 開始接入真實制度與基礎設施，而廠商目標與可驗證成果之間仍有距離。',
+  lead:
+    '今天的四則消息看似分散，實際上都在回答同一個問題：當 AI 不再只是聊天介面，而是碰到電力、法規、病歷與教育資源，誰能控制資料、承擔錯誤並證明成效？OpenAI 的 Grid Protectors 承諾電網緊張時降低資料中心需求；阿布達比四組協議把模型接進政府規則、能源規劃與投資；athenaPatient 讓患者主動授權 Claude 讀取個人紀錄；Skilling Africa 則把低頻寬與離線學習放入產品設計。四案都有真實上線或協議，也都尚未完成最重要的結果驗收。[1][2][3][4][5][6][7][8][9][10][11][12][13][14][15][16][17]',
+  sections: [
+    {
+      heading: '今日全貌：四件事通過門檻，研究榜單與晶片傳聞仍留待查',
+      paragraphs: [
+        {
+          text: '本次正式內容都同時具備第一手文件、兩個以上獨立可讀來源，以及能補充背景、限制或受影響方立場的資料。Grid Protectors 由 OpenAI、兩家媒體、公用事業與監管爭議交叉核對；阿布達比由政府、ADNOC、Reuters 與 The Next Web 核對；athenaPatient 與 Skilling Africa 也都有產品端、產業媒體及批判性分析。[1][2][3][4][5][6][7][8][9][10][11][12][13][14][15][16][17]',
+          citations: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17],
+        },
+        {
+          text: 'OpenAI LifeVal 與 SemiAnalysis GDPx 都有可確認的研究發布，但缺少獨立重現；OpenAI 採購 Google TPU 仍依賴匿名付費報導的轉述；DeepSeek SuperAgent 只是未獲官方確認的原型站。這些線索已進入待查清單，不用熱度補成正式新聞。',
+          citations: [],
+        },
+      ],
+    },
+    {
+      heading: '電網：資料中心開始承諾可調度，但降載方案不能取代新增乾淨供電',
+      paragraphs: [
+        {
+          text: 'OpenAI 11 月 2 日公布 Grid Protectors，未來美國場址將與公用事業約定，在極端天氣或電網緊張時減少需求，喬治亞州先行。技術可包括電池、現場發電與把可延後運算移到非尖峰；但每個場址的 MW、觸發門檻與持續時間仍要另談。這是需求反應框架，不是已完成的全國部署。[1][2][3]',
+          citations: [1, 2, 3],
+        },
+        {
+          text: 'Georgia Power 稱大型新負載可分攤成本並在 2029 年後帶來節省；監管卷宗與 CBS Atlanta 則提醒，約 3.2GW 場址即使能降載約 1GW，剩餘需求、燃料、輸電與備援資產仍可能影響一般用戶。OpenAI 也承認彈性不能取代新發電與輸電。因此真正驗收不是「有沒有計畫名稱」，而是尖峰時實際移除多少負載、由誰付費、現場機組排放多少。[1][4][5][6]',
+          citations: [1, 4, 5, 6],
+        },
+      ],
+    },
+    {
+      heading: '國家級採用：阿布達比同時押注政府規則、能源代理與投資分析',
+      paragraphs: [
+        {
+          text: 'OpenAI 在阿布達比一次形成四條合作線：把指定政策與法規轉成機器可讀規則；與 ADNOC、G42 建能源代理平台；與 Mubadala、Inception42 探索投資分析；並展開五年政府、企業與教育採用。食品進口規則與油田總體規劃是首批場景，顯示 AI 正從通用助理走向具有制度權限的工作流。[7][8][9][10]',
+          citations: [7, 8, 9, 10],
+        },
+        {
+          text: '合作方宣稱可把部分能源規劃從數月縮短為數小時，但沒有公開基線、錯誤率或外部評估；機器可讀法規也可能把法律裁量包裝成看似確定的規則。四案未完整公布金額、資料保留、模型替換、申訴與外部稽核。主權運算可改善資料控制，卻不會自動解決制度鎖定與問責集中。[7][8][9][10]',
+          citations: [7, 8, 9, 10],
+        },
+      ],
+    },
+    {
+      heading: '醫療資料：患者可主動把紀錄交給 Claude，但可撤銷不等於可回收所有衍生內容',
+      paragraphs: [
+        {
+          text: 'athenahealth 的新 MCP 連接器讓美國 Claude Pro／Max 使用者以 athenaPatient 身分驗證，選擇分享檢驗、藥物、生命徵象與病況資料，並可在之後撤銷。患者可用自己的縱向紀錄要求解釋趨勢、整理清單或準備看診問題，比手動複製片段更完整，也把開啟權留在個人手上。[11][12][13][14]',
+          citations: [11, 12, 13, 14],
+        },
+        {
+          text: '供應商表示憑證不交給 Claude、傳輸加密且資料不拿來訓練產品，但尚未看到公開第三方稽核或臨床成效研究。部分病歷、缺少影像與臨床脈絡、來源紀錄錯誤及模型過度解釋都可能製造錯誤信心；撤銷連線也不能自然回收已產生的對話與摘要。這應是看診準備工具，不是診斷或治療替代品。[11][12][13][14]',
+          citations: [11, 12, 13, 14],
+        },
+      ],
+    },
+    {
+      heading: '教育可近性：Skilling Africa 把離線與低頻寬納入設計，但三百萬人只是目標',
+      paragraphs: [
+        {
+          text: 'Skilling Africa with Google 已上線，整合 175 多門 AI、資料、雲端、資安與數位行銷課程，支援短單元、入門手機、低頻寬與離線下載，並加入 SCOUT AI 學習助理。這項設計的價值不只是多一個課程庫，而是把斷線與設備限制當成產品需求，讓分散的 15 項以上計畫有統一入口。[15][16][17]',
+          citations: [15, 16, 17],
+        },
+        {
+          text: 'Google 設定 2030 年前觸及三百萬人的目標，但沒有公布新平台的註冊、完成、證書成本、就業改善或獨立評估。BusinessDay 提供技能缺口脈絡，OkayNews 與 TSN Media 則明確提醒「觸及」不是「完成」，企業預測的經濟價值也不是平台實績。後續應看在地語言、性別與地區分布、離線使用率和就業追蹤。[15][16][17]',
+          citations: [15, 16, 17],
+        },
+      ],
+    },
+    {
+      heading: '市場與產業影響：AI 供應商開始承擔垂直領域的營運責任',
+      paragraphs: [
+        {
+          text: '對資料中心業者，競爭條件增加「可中斷性」與電網服務能力；對政府與大型企業，採購焦點從聊天模型轉成規則表示、代理權限、資料駐留與稽核；對醫療平台，MCP 讓資料互通更快，也把授權、刪除與錯誤責任推到前線；對教育平台，低頻寬和手機支援成為真正的市場進入條件。[1][7][11][15]',
+          citations: [1, 7, 11, 15],
+        },
+        {
+          text: '這四案也顯示同一風險：合作方可以快速宣布目標，受影響者卻要等到營運資料出現，才知道成本、準確度與公平性。市場接下來會更看重可驗證的 SLA、第三方稽核、退出與資料可攜、事件通報及公開績效，而不只是模型名稱或協議數量。[1][3][7][10][11][13][15][17]',
+          citations: [1, 3, 7, 10, 11, 13, 15, 17],
+        },
+      ],
+    },
+    {
+      heading: '後續觀察：四組量化資料決定這些計畫是基礎設施，還是宣傳層',
+      paragraphs: [
+        {
+          text: 'Grid Protectors 要追各場址合約、實際可降載 MW、觸發次數、用戶費率與新增乾淨供電；阿布達比要追規則轉換錯誤、人工覆核、申訴、能源安全與投資稽核；athenaPatient 要追資料保留、刪除、第三方安全測試、錯誤回報與臨床覆核；Skilling Africa 要追註冊、完成率、證書條件、在地語言與就業結果。[1][5][7][8][11][13][15][17]',
+          citations: [1, 5, 7, 8, 11, 13, 15, 17],
+        },
+        {
+          text: '日曆方面，已補入 11 月的 Anthropic 政策生效、Microsoft Ignite、OpenAI 開發工具退場與 AWS re:Invent，以及 12 月的 API 定價、模型退場與歐盟透明度方案期限；既有 NVIDIA AI Day Seoul、NeurIPS、IEEE QAI、AAAI-27 與 MWC Barcelona 官方日期未發現延期或取消。沒有兩個獨立可信來源的退場傳聞不加入日曆。',
+          citations: [],
+        },
+      ],
+    },
+  ],
+  conclusion:
+    '今天的綜合判讀是，AI 的下一階段不是再多一個聊天視窗，而是進入需要真實責任的系統。電網要能在尖峰被調度，政府規則要能被覆核與申訴，病歷連接要能被理解和撤銷，教育平台要證明學習真的完成並改善機會。四個計畫都比概念展示更接近落地，也都還沒有足夠結果證明最宏大的承諾。把目標、試點與成果分開，要求公開可比較的營運資料，會比追逐發布數量更能判斷誰真正建立了可靠的 AI 基礎設施。',
+  sources: [
+    { id: 1, name: 'OpenAI', title: 'Introducing the Grid Protectors program', url: 'https://openai.com/index/grid-protectors-program/', type: '官方公告' },
+    { id: 2, name: 'Axios', title: 'OpenAI says it will cut data center power during grid emergencies', url: 'https://www.axios.com/2026/11/02/openai-data-center-power-cuts', type: '新聞' },
+    { id: 3, name: 'The Next Web', title: 'OpenAI launches Grid Protectors demand-response program', url: 'https://thenextweb.com/news/openai-grid-protectors-program-demand-response-georgia', type: '新聞' },
+    { id: 4, name: 'Georgia Power', title: 'Contract with OpenAI approved as part of projected customer savings', url: 'https://www.georgiapower.com/news-hub/press-releases/contract-openai-approved-part-portfolio-delivering-950-million-annual-savings.html', type: '官方公告' },
+    { id: 5, name: 'Georgia Public Service Commission', title: 'Joint letter opposing the OpenAI special contract', url: 'https://psc.ga.gov/search/facts-document/?documentId=227554', type: '官方公告' },
+    { id: 6, name: 'CBS News Atlanta', title: 'Georgia Power gets clearance to serve OpenAI’s massive AI data center', url: 'https://www.cbsnews.com/atlanta/news/georgia-power-gets-clearance-to-serve-openais-massive-ai-data-center-in-effingham-county/', type: '新聞' },
+    { id: 7, name: 'Abu Dhabi Government', title: 'OpenAI and Abu Dhabi Government launch machine-readable government initiative', url: 'https://www.zawya.com/en/press-release/companies-news/openai-and-abu-dhabi-government-launch-worlds-first-ai-native-machine-readable-government-initiative-1869353', type: '官方公告' },
+    { id: 8, name: 'ADNOC', title: 'ADNOC signs landmark partnership agreement with OpenAI', url: 'https://www.adnoc.ae/media-center/news/2026/11/ADNOC-Signs-Landmark-Partnership-Agreement-with-OpenAI', type: '官方公告' },
+    { id: 9, name: 'Reuters（Boursorama 轉載）', title: 'ADNOC and G42 sign OpenAI deal during Sam Altman UAE visit', url: 'https://www.boursorama.com/bourse/actualites/l-adnoc-d-abou-dhabi-et-g42-signent-un-accord-avec-openai-alors-que-sam-altman-se-rend-aux-emirats-arabes-unis-a7cccc80514898866ba202a978948534', type: '新聞' },
+    { id: 10, name: 'The Next Web', title: 'OpenAI signs four Abu Dhabi deals spanning government, energy, and investment', url: 'https://thenextweb.com/news/openai-abu-dhabi-deals-machine-readable-government-mubadala', type: '新聞' },
+    { id: 11, name: 'athenahealth', title: 'athenahealth launches solution to let patients connect health records to Claude', url: 'https://finance.yahoo.com/healthcare/articles/athenahealth-launches-solution-let-patients-140000784.html', type: '官方公告' },
+    { id: 12, name: 'Anthropic', title: 'athenahealth connector for Claude', url: 'https://claude.com/es/marketplace/connectors/athenahealth', type: '技術文件' },
+    { id: 13, name: 'Fierce Healthcare', title: 'athenahealth launches tool to bring patient health records to Anthropic’s Claude', url: 'https://www.fiercehealthcare.com/ai-and-machine-learning/athenahealth-launches-tool-bring-patient-health-records-anthropics-claude', type: '新聞' },
+    { id: 14, name: 'Becker’s Hospital Review', title: 'athenahealth, Anthropic connect patient records to Claude', url: 'https://www.beckershospitalreview.com/healthcare-information-technology/ehrs/athenahealth-anthropic-connect-patient-records-to-claude/', type: '新聞' },
+    { id: 15, name: 'Google Africa', title: 'Introducing Skilling Africa with Google', url: 'https://blog.google/intl/en-africa/unlocking-africas-ai-potential-introducing-skilling-africa-with-google/', type: '官方公告' },
+    { id: 16, name: 'BusinessDay Nigeria', title: 'Google targets 3m Africans for AI training', url: 'https://businessday.ng/technology/article/google-targets-3m-africans-for-ai-training-as-skills-gap-threatens-2-9trn-opportunity/', type: '新聞' },
+    { id: 17, name: 'TSN Media', title: 'Skilling Africa with Google launches with offline AI learning', url: 'https://tsnmedia.org/skilling-africa-google/', type: '新聞' },
   ],
 };
