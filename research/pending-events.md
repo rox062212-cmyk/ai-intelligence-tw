@@ -2,6 +2,41 @@
 
 此檔只保存尚未達到正式發布門檻的事件。事件取得至少三個彼此獨立、免費且能直接閱讀的來源前，不得進入首頁或每日 AI 重點。
 
+## 2026-11-04 檢查（10:12 CST）
+
+檢查範圍：2026-11-03 10:15 至 2026-11-04 10:12（台北時間）。交叉搜尋第一手公司公告、具編輯制度媒體、研究／技術審閱與具名產業線索；同一採訪的轉述、同一公司多頁、付費牆片段、搜尋摘要與內容農場不重複計數。
+
+本次有兩件事通過正式門檻並發布：Google K–12 AI／Search 控制政策，以及 Anthropic FlashProve 可驗證推論原型。Google 一案由官方公告、AP、Ars Technica 與受影響方批評交叉核對；FlashProve 的原始研究在前一日發布，但 TechCrunch 報導與 AI Proof Watch 技術審閱於本次窗口內補足獨立分析與限制，使事件首次達到三來源門檻。兩篇均把公司主張、外部確認、未重現部分與綜合判讀分開。
+
+### OpenAI 稱 ChatGPT 搜尋型查詢約為 Google 的五分之一
+
+- 狀態：待第三條真正獨立資料與計數口徑；不發布。
+- 已有：Big Technology 在 OpenAI 主辦的記者餐會直接訪問 ChatGPT 消費產品主管 Adam Fry；The Verge 亦報導同一記者活動。9to5Google 等後續頁面主要引用 Big Technology 與 The Verge，不能另算獨立來源。
+- 缺口：OpenAI 沒有公布分子、Google 查詢量來源、地域／裝置範圍或可稽核方法；Google 也未確認。ChatGPT 每次觸發 web search 的問題與 Google 一次搜尋不是同一計數單位，因此只能寫成公司宣稱，不能寫成已驗證市占。
+- 第一手採訪：https://www.bigtechnology.com/p/openai-chatgpt-search-is-about-20
+
+### Google DeepMind Agentic Cheminformatics
+
+- 狀態：官方研究與工作流程示範可確認，缺兩條獨立技術審閱；不發布。
+- 已有：Google DeepMind 官方文章說明在 Antigravity 中以代理調用確定性化學工具的做法。
+- 缺口：目前未取得兩個彼此獨立、免費且能重跑或檢查同一工作流程的研究／產業來源；需要公開程式、任務集、失敗案例、成本與化學專家評估。
+- 官方來源：https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity
+
+### Palantir Q3、Salesforce／Cresta 與 Anthropic 財務跟進
+
+- 狀態：保留背景，不列為本次 24 小時新事件。
+- 原因：三件事的正式財報、交易公告或 SEC 更新均在本次固定窗口之前形成；11 月 3 日後續分析沒有新的申報、交易條件或公司決定。避免因較晚評論重新包裝舊事件。
+
+### OpenAI Bug Bounty 與 Google／Mandiant LLMJacking 報告
+
+- 狀態：保留安全背景，不列為本次 24 小時新事件。
+- 原因：兩份第一手公告日期均為 11 月 2 日，早於本次窗口；11 月 3 日媒體報導主要解讀既有材料，沒有新漏洞、攻擊事件或政策變更。後續若出現受害方文件、獨立事故報告或賞金制度執行資料再重新評估。
+
+### AI 日曆核對
+
+- 重新核對執行日前後 180 天並保留全部歷史。新增 11 月 3 日 Google 校園 AI 控制政策與 11 月 2 日 FlashProve 研究；另依 OpenAI 官方 deprecations 頁補入 2027 年 1 月 6 日舊 TTS、1 月 14 日指定 GPT-4 快照、1 月 20 日舊 Audio／Realtime／部分 Transcribe、2 月 26 日 Whisper 1／舊 Transcribe 與 4 月 1 日 GPT-5.3-Codex／GPT-5.1／GPT-5.4-Nano 退場。
+- NVIDIA 官方仍列 AI Day Seoul 為 11 月 9–10 日；Microsoft Ignite 維持 11 月 17–20 日；AWS re:Invent 維持 11 月 30 日至 12 月 4 日；NeurIPS 維持 Sydney 12 月 6–12 日、Atlanta／Paris 12 月 9–13 日；AAAI-27 維持 2027 年 2 月 16–23 日；MWC Barcelona 維持 2027 年 3 月 1–4 日。未發現延期或取消。
+
 ## 2026-11-03 檢查（10:32 CST）
 
 檢查範圍：2026-11-02 10:15 至 2026-11-03 10:15（台北時間）。交叉搜尋第一手公司與政府公告、具編輯制度媒體、研究／技術來源及具名產業線索；同一通訊社轉載、同一公司多頁、付費牆摘要、搜尋摘要與無法核對原文的改寫不重複計數。

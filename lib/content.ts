@@ -29,6 +29,92 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    id: 'google-school-ai-controls-2026-11-03',
+    image: '/news/google-school-ai-controls.png',
+    imageAlt: '教師在教室中控制搜尋與 AI 引導學習工具開關的彩色概念圖',
+    category: '教育與治理',
+    title: 'Google 讓校園 AI 預設關閉，但拒用 AI 也會失去 Search：控制權與綁定爭議並存',
+    summary:
+      'Google 將讓 K–12 管理員明確開啟 Gemini、Notebook、Classroom AI 與 Search，並把 Guided Learning 帶入 Classroom 與部分美國學校的 Search 試點；但完全拒用 AI 的學校也無法保留傳統 Google Search，引發教育自主與市場綁定質疑。',
+    publishedAt: '2026-11-04 10:12',
+    updatedAt: '2026-11-04 10:12',
+    tags: ['Google', 'K-12', 'AI 教育', 'Guided Learning', 'Google Search', '兒少治理'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'Google 官方公告確認預設關閉、管理員明確啟用與 Guided Learning 推出範圍；AP 與 Ars Technica 獨立核對 Search 與 AI 的綁定，AP 並納入教育倡議者及前監管官員批評。Google 尚未公布完整管理細節與長期學習成效。',
+    body: [
+      {
+        heading: '共同確認的事實：K–12 帳號先關閉，學校管理員再決定是否開啟',
+        text: 'Google 11 月 3 日宣布，Gemini、Gemini Notebook、Gemini in Classroom 與 Google Search 將對 K–12 學生帳號預設關閉，直到學校管理員明確啟用。Guided Learning 已在 Google Classroom 全球上線；Search 版本將先在部分美國學校試點，再依教育者回饋擴大。三個來源對這些基本事實一致。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '產品方向：從直接答案改成逐步提示，但成效證據仍由 Google 主導',
+        text: 'Google 把 Guided Learning 描述為以問題、步驟與課堂資料引導學生思考，而不是直接交出答案；教師也能看到班級需要額外協助的地方。這回應了「AI 代做作業」的疑慮，但目前公開的學習增益與測試主要由 Google 自己提出，尚不足以證明不同年齡、科目與地區都能得到相同效果。[1][2]',
+        citations: [1, 2],
+      },
+      {
+        heading: '主要爭議：完全拒用生成式 AI，也無法保留傳統 Google Search',
+        text: 'AP 與 Ars Technica 都指出，Google 已把 Search 視為與 AI 深度整合的產品；如果學校不啟用 AI，學生也不能只保留沒有生成式功能的 Search。前 FTC 主席 Lina Khan 與兒少倡議團體 Fairplay 批評，這可能利用搜尋與校園市場地位迫使學校接受 AI，並建議改用更重視隱私的搜尋與研究方式。[2][3]',
+        citations: [2, 3],
+      },
+      {
+        heading: '綜合判讀',
+        text: '把 AI 從預設開啟改為學校明確選擇，是治理上的實質改善；但選項若是「整套 AI 加 Search」或「連 Search 一起失去」，控制權仍受到產品綁定限制。後續要看管理介面是否真的能逐項開關、家長與學生能否知情退出、搜尋資料與課堂內容如何留存，以及 Guided Learning 是否有獨立、長期且分齡的學習成效研究。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Google', type: '官方公告', title: 'Designing responsible AI for learning', url: 'https://blog.google/products-and-platforms/products/education/ai-learning-era-updates-2026/', date: '2026-11-03', reliability: '第一手官方來源', reliabilityNote: '直接確認 Guided Learning、試點與 K–12 預設關閉政策；學習成效與產品價值屬公司自述。' },
+      { id: 2, name: 'Associated Press', type: '新聞', title: 'Google will cut off search access for students at schools that reject AI', url: 'https://apnews.com/article/ai-schools-classroom-students-google-7ba4219e505db1c11d672f6eefe7155a', date: '2026-11-03', reliability: '可信媒體', reliabilityNote: '具名記者核對政策、校園採用背景與 Search 綁定，並納入教育倡議者及前監管官員的反方立場。' },
+      { id: 3, name: 'Ars Technica', type: '新聞', title: 'Google will let schools skip AI tools, but they have to give up search, too', url: 'https://arstechnica.com/ai/2026/11/google-will-let-schools-skip-ai-tools-but-they-have-to-give-up-search-too/', date: '2026-11-03', reliability: '可信媒體', reliabilityNote: '獨立分析 Google 把 Search 定義為 AI 產品後的實際選擇邊界，並指出沒有無 AI Search 的替代方案。' },
+    ],
+  },
+  {
+    id: 'anthropic-flashprove-2026-11-02',
+    image: '/news/anthropic-flashprove.png',
+    imageAlt: '大型 AI 模型輸出經過密碼學證明與形式驗證的彩色概念圖',
+    category: '模型與研究',
+    title: 'Anthropic 開源 FlashProve：可證明是哪個模型作答，但距離全面部署仍有約百倍成本',
+    summary:
+      'FlashProve 以零知識證明讓供應商在不公開權重下證明特定模型產生了回答，官方在 Llama 4 Maverick 上展示單張 H100 生成證明；獨立技術審閱認為進展重要，但快速實作、批次零知識與效能數字仍未完整外部驗證。',
+    publishedAt: '2026-11-04 10:11',
+    updatedAt: '2026-11-04 10:11',
+    tags: ['Anthropic', 'FlashProve', '可驗證推論', 'zkSNARK', '形式驗證', 'AI 稽核'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'Anthropic 研究文與開源程式確認原型、測試條件及限制；TechCrunch 獨立核對用途與尚無部署計畫；AI Proof Watch 逐項審閱測試口徑與形式化覆蓋範圍，評為部分技術驗證。沒有獨立團隊公開重跑完整 400B 模型流程。',
+    body: [
+      {
+        heading: '共同確認的事實：回覆可綁定特定權重，不必把權重交給驗證者',
+        text: 'Anthropic 與 EPFL、MIT、StarkWare、Succinct 等研究者發布 FlashProve，讓模型供應商先公布權重承諾，再為每次回覆產生可由一般 CPU 驗證的零知識證明。驗證者能確認回答來自承諾的模型，而不取得私有權重。程式、Lean 形式化與技術報告以開源形式提供；目前是研究原型，Anthropic 沒有宣布部署到 Claude。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '官方效能：能處理完整 MoE 模型，但「110 token／秒」需要讀懂測試口徑',
+        text: '官方在 4-bit、整數化的 Llama 4 Maverick 上，以一張 H100、批次 24 個各 1,024-token 請求，報告約 110 個處理上下文 token／秒，單一請求證明約 19MB、CPU 可在數秒驗證。AI Proof Watch 指出，這個數字計算的是上下文處理；若按每個被檢查 token 計算，該實驗約為 39.1 token／秒，且不同舊系統的模型與硬體不同，不能直接宣稱固定倍數領先。[1][3]',
+        citations: [1, 3],
+      },
+      {
+        heading: '限制與不同觀點：它證明計算來源，不證明回答正確',
+        text: 'FlashProve 能證明指定計算由指定權重產生，不能證明回答內容真實、安全或公平。官方估計證明開銷約為一般推論的 70–95 倍，且目前只覆蓋特定整數模型與貪婪解碼。獨立審閱也指出，快速 C++ 驗證器與 GPU prover 是否完全等價於 Lean 中的窄版協定尚未被形式化證明，批次零知識也不在完整保證內。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '綜合判讀',
+        text: '這項工作的價值不是讓每個聊天回覆立刻附上 19MB 證明，而是把模型稽核從「相信供應商說用了哪個模型」推向可驗證承諾。短期較可能用於抽查、外部評測、高風險交易或監管證明，而非所有消費者請求。後續應看第三方重跑、更多架構與解碼方式、實作與形式模型的一致性、證明大小與額外能源成本，以及其他模型供應商是否採用共同承諾格式。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Anthropic', type: '研究', title: 'Progress on provable inference for large language models', url: 'https://www.anthropic.com/research/provable-inference', date: '2026-11-02', reliability: '第一手官方來源', reliabilityNote: '研究團隊公開協定、程式、測試設定、效能與限制；效能仍是作者自報，尚未外部重跑。' },
+      { id: 2, name: 'TechCrunch', type: '新聞', title: 'Anthropic is working on a system to prove AI models’ identity', url: 'https://techcrunch.com/2026/11/03/anthropic-is-working-on-a-system-to-prove-ai-models-identity/', date: '2026-11-03', reliability: '可信媒體', reliabilityNote: '具名記者獨立核對原型用途、模型指紋、開源狀態及尚無實際部署計畫。' },
+      { id: 3, name: 'AI Proof Watch', type: '研究', title: 'FlashProve: an open-source library for provable inference', url: 'https://aiproofwatch.com/updates/flashprove-an-open-source-library-for-provable-inference-85e22e80', date: '2026-11-03', reliability: '研究或技術來源', reliabilityNote: '具名維護的技術審閱依方法評估測試口徑、形式化範圍與限制，明確評為部分驗證；未自行重跑完整硬體測試。' },
+    ],
+  },
+  {
     id: 'openai-grid-protectors-2026-11-02',
     image: '/news/openai-grid-protectors.png',
     imageAlt: '大型 AI 資料中心在電網尖峰時由電池與備援能源協助調節負載的彩色概念圖',
@@ -7692,6 +7778,56 @@ export const articles: Article[] = [
 
 export const calendarEvents = [
   {
+    id: 164,
+    date: '2027-04-01',
+    title: 'OpenAI 移除 GPT-5.3-Codex、GPT-5.1 與 GPT-5.4-Nano 舊模型',
+    type: '產品變更',
+    company: 'OpenAI',
+    status: '已確認',
+    format: 'API 模型退場／開發者需遷移',
+    source: 'https://developers.openai.com/api/docs/deprecations',
+  },
+  {
+    id: 163,
+    date: '2027-02-26',
+    title: 'OpenAI 移除 Whisper 1 與舊版 GPT-4o Transcribe 系列',
+    type: '產品變更',
+    company: 'OpenAI',
+    status: '已確認',
+    format: 'API 轉錄模型與舊翻譯端點退場',
+    source: 'https://developers.openai.com/api/docs/deprecations',
+  },
+  {
+    id: 162,
+    date: '2027-01-20',
+    title: 'OpenAI 移除舊版 Audio、Realtime 與部分 Transcribe 模型',
+    type: '產品變更',
+    company: 'OpenAI',
+    status: '已確認',
+    format: 'API 音訊與即時模型退場／開發者需遷移',
+    source: 'https://developers.openai.com/api/docs/deprecations',
+  },
+  {
+    id: 161,
+    date: '2027-01-14',
+    title: 'OpenAI 移除指定 GPT-4 系列 API 快照',
+    type: '產品變更',
+    company: 'OpenAI',
+    status: '已確認',
+    format: 'API 模型退場／開發者需遷移',
+    source: 'https://developers.openai.com/api/docs/deprecations',
+  },
+  {
+    id: 160,
+    date: '2027-01-06',
+    title: 'OpenAI 移除舊版文字轉語音模型',
+    type: '產品變更',
+    company: 'OpenAI',
+    status: '已確認',
+    format: 'API TTS 模型退場／遷移至 Realtime 2.1 Mini',
+    source: 'https://developers.openai.com/api/docs/deprecations',
+  },
+  {
     id: 157,
     date: '2027-01-06',
     title: 'OpenAI 停止既有自助微調客戶建立新訓練工作',
@@ -7782,6 +7918,26 @@ export const calendarEvents = [
     status: '已確認',
     format: '使用政策更新',
     source: 'https://www.anthropic.com/news/2026-usage-policy-update',
+  },
+  {
+    id: 159,
+    date: '2026-11-03',
+    title: 'Google 公布 K–12 AI 預設關閉與 Guided Learning 更新',
+    type: '教育',
+    company: 'Google',
+    status: '已確認',
+    format: '校園產品政策／Classroom 已上線、Search 小規模試點',
+    source: 'https://blog.google/products-and-platforms/products/education/ai-learning-era-updates-2026/',
+  },
+  {
+    id: 158,
+    date: '2026-11-02',
+    title: 'Anthropic 發布 FlashProve 可驗證推論研究原型',
+    type: '研究',
+    company: 'Anthropic',
+    status: '已確認',
+    format: '開源研究原型／完整外部重現待補',
+    source: 'https://www.anthropic.com/research/provable-inference',
   },
   {
     id: 148,
@@ -12836,7 +12992,7 @@ export const dailyBriefing20261030 = {
   ],
 };
 
-export const dailyBriefing = {
+export const dailyBriefing20261103 = {
   date: '2026 年 11 月 3 日',
   updatedAt: '10:32',
   readingMinutes: 5,
@@ -12958,5 +13114,93 @@ export const dailyBriefing = {
     { id: 15, name: 'Google Africa', title: 'Introducing Skilling Africa with Google', url: 'https://blog.google/intl/en-africa/unlocking-africas-ai-potential-introducing-skilling-africa-with-google/', type: '官方公告' },
     { id: 16, name: 'BusinessDay Nigeria', title: 'Google targets 3m Africans for AI training', url: 'https://businessday.ng/technology/article/google-targets-3m-africans-for-ai-training-as-skills-gap-threatens-2-9trn-opportunity/', type: '新聞' },
     { id: 17, name: 'TSN Media', title: 'Skilling Africa with Google launches with offline AI learning', url: 'https://tsnmedia.org/skilling-africa-google/', type: '新聞' },
+  ],
+};
+
+export const dailyBriefing = {
+  date: '2026 年 11 月 4 日',
+  updatedAt: '10:12',
+  readingMinutes: 5,
+  title: 'AI 進入「可選擇、可證明」階段：校園控制權與模型身分成為新治理邊界',
+  summary:
+    '最近 24 小時有兩件事通過至少三個獨立免費來源門檻：Google 將 K–12 的 AI 與 Search 改為預設關閉、由學校明確啟用；Anthropic 則開源 FlashProve，嘗試用密碼學證明特定模型確實產生了回答。兩案都增加可控制性，也都留下產品綁定、成本與外部驗證問題。',
+  lead:
+    '今天的兩則消息分別處理 AI 治理的入口與出口。Google 回應教育界壓力，讓 K–12 管理員在開啟 Gemini、Notebook、Classroom AI 與 Search 前先做明確決定，但完全拒用 AI 的學校也無法只保留傳統 Search；Anthropic 的 FlashProve 則把「這段回答到底是哪個模型產生」轉成可驗證的密碼學問題。前者問誰有權讓 AI 進入教室，後者問誰能證明模型在後端沒有被替換。兩者都比口頭承諾更具體，卻還不是治理終點。[1][2][3][4][5][6]',
+  sections: [
+    {
+      heading: '今日全貌：兩件事通過門檻，其餘高熱度宣稱仍不補證據',
+      paragraphs: [
+        {
+          text: 'Google 校園政策由官方公告、AP 與 Ars Technica 交叉核對，並包含教育倡議者與前監管官員的反方立場；FlashProve 則由原始研究、TechCrunch 與 AI Proof Watch 的獨立技術審閱共同確認，後者明確拆解效能口徑與形式化缺口。兩案都有原始事實、外部分析與限制，不是把三篇摘要並排。[1][2][3][4][5][6]',
+          citations: [1, 2, 3, 4, 5, 6],
+        },
+        {
+          text: 'OpenAI 稱 ChatGPT 搜尋型查詢約為 Google 的五分之一，但 Google 查詢量來源、兩邊計數單位與第三方驗證都不明；Anthropic 財務、Salesforce 收購 Cresta、Palantir 財報等核心事件則早於本次固定窗口。這些內容保留待查或背景使用，不為了湊篇數重新包裝。',
+          citations: [],
+        },
+      ],
+    },
+    {
+      heading: '校園入口：預設關閉是實質進步，但「AI 或 Search」仍不是完全自由選擇',
+      paragraphs: [
+        {
+          text: 'Google 將 Gemini、Gemini Notebook、Gemini in Classroom 與 Google Search 對 K–12 學生帳號設為預設關閉，管理員要明確啟用才可使用。Guided Learning 已在 Classroom 全球上線，Search 版本則先在部分美國學校試點，主張以問題、步驟與課堂資料協助學生思考，而不是直接給答案。這比先開啟再要求學校關閉更符合教育治理的知情選擇。[1][2][3]',
+          citations: [1, 2, 3],
+        },
+        {
+          text: '爭議在於 Google 已把 Search 定義為 AI 產品的一部分；學校若完全拒用 AI，學生也不能保留沒有生成式功能的 Google Search。Lina Khan 與 Fairplay 認為這可能利用搜尋與校園市場地位迫使採用，並讓兒少更早進入單一供應商生態。真正的控制權應包含逐項開關、替代工具、知情退出與不因拒絕生成式功能而失去基礎資訊服務。[2][3]',
+          citations: [2, 3],
+        },
+      ],
+    },
+    {
+      heading: '模型出口：FlashProve 讓「用了哪個模型」可以驗證，但不替內容背書',
+      paragraphs: [
+        {
+          text: 'FlashProve 要求供應商先對一組模型權重做承諾，再為輸出附上零知識證明；驗證者不需要取得私有權重，也能確認回答來自承諾的模型。這可用於防止路由服務偷換便宜模型、讓外部評測確認前後版本一致，或讓高風險系統證明使用了獲准模型。它解決的是計算來源與完整性，不是回答的真實性、安全性或公平性。[4][5][6]',
+          citations: [4, 5, 6],
+        },
+        {
+          text: '官方在整數化的 Llama 4 Maverick 上報告一張 H100 約 110 個處理上下文 token／秒、每個 1,024-token 請求約 19MB 證明；AI Proof Watch 指出，若按被檢查 token 計算約為 39.1 token／秒。一般推論的額外成本約 70–95 倍，快速 C++／GPU 實作與 Lean 形式模型也尚未全部證明等價。因此短期更適合抽查、評測與高風險稽核，而非每次消費者聊天都附證明。[4][5][6]',
+          citations: [4, 5, 6],
+        },
+      ],
+    },
+    {
+      heading: '消息關聯與產業影響：治理正從政策文字移向產品開關與可驗證證據',
+      paragraphs: [
+        {
+          text: 'Google 與 Anthropic 的共同方向，是把抽象治理要求轉成技術介面。學校管理員需要能看見並操作 AI 開關；模型採購方需要能驗證後端實際使用的權重。這會影響教育科技採購、模型路由、外部評測、受監管產業與政府稽核：合約不只寫「可控」或「使用指定模型」，還可能要求留下可驗證的設定與證明。[1][4]',
+          citations: [1, 4],
+        },
+        {
+          text: '但控制介面也能製造新的鎖定。Google 的開關把 Search 與 AI 打包；FlashProve 則需要供應商公布可信的權重承諾、維持證明基礎設施並承擔額外算力與網路成本。若標準只由單一平台定義，使用者得到的可能是「在某一家生態內可控制、可驗證」，而不是能跨供應商比較與移轉的公共能力。[2][3][4][6]',
+          citations: [2, 3, 4, 6],
+        },
+      ],
+    },
+    {
+      heading: '未確定處與後續觀察：獨立成效、細粒度選擇與第三方重現是三道驗收線',
+      paragraphs: [
+        {
+          text: '校園政策要追管理員是否能逐項開啟產品、Search 是否真的沒有無生成式 AI 的模式、家長與學生如何知情、課堂資料與對話保留多久，以及 Guided Learning 是否能在不同年齡、科目與學習需求下由獨立團隊重現成效。若只有公司自己的學習增益研究，仍不足以決定大規模採用。[1][2][3]',
+          citations: [1, 2, 3],
+        },
+        {
+          text: 'FlashProve 要追外部團隊完整重跑 400B 模型流程、更多模型與解碼方式、快速實作和形式模型的一致性、證明壓縮及能源成本；也要看其他供應商是否採用共同承諾格式。AI 日曆已補入 Google 校園政策、FlashProve，以及 OpenAI 2027 年 1 月至 4 月的 TTS、GPT-4、Audio／Realtime、Transcribe、GPT-5.3-Codex 等官方退場日期；既有 NVIDIA AI Day Seoul、Ignite、re:Invent、NeurIPS、AAAI-27 與 MWC 日期未發現延期或取消。[4][5][6]',
+          citations: [4, 5, 6],
+        },
+      ],
+    },
+  ],
+  conclusion:
+    '今天的綜合判讀是，AI 治理正在從「平台保證會負責」轉向兩種可檢查的機制：使用前要有人明確開啟，使用後要能證明系統做了什麼。Google 的改動證明預設值本身就是權力，但 Search 綁定也顯示選擇仍可能被商業架構限制；FlashProve 證明模型身分可以進入密碼學稽核，卻還要付出很高成本並補上外部重現。下一階段真正有價值的 AI 基礎設施，不只要能力強，還要讓人能拒絕、能驗證、能更換供應商，並讓第三方有足夠資料檢查承諾。',
+  sources: [
+    { id: 1, name: 'Google', title: 'Designing responsible AI for learning', url: 'https://blog.google/products-and-platforms/products/education/ai-learning-era-updates-2026/', type: '官方公告' },
+    { id: 2, name: 'Associated Press', title: 'Google will cut off search access for students at schools that reject AI', url: 'https://apnews.com/article/ai-schools-classroom-students-google-7ba4219e505db1c11d672f6eefe7155a', type: '新聞' },
+    { id: 3, name: 'Ars Technica', title: 'Google will let schools skip AI tools, but they have to give up search, too', url: 'https://arstechnica.com/ai/2026/11/google-will-let-schools-skip-ai-tools-but-they-have-to-give-up-search-too/', type: '新聞' },
+    { id: 4, name: 'Anthropic', title: 'Progress on provable inference for large language models', url: 'https://www.anthropic.com/research/provable-inference', type: '研究' },
+    { id: 5, name: 'TechCrunch', title: 'Anthropic is working on a system to prove AI models’ identity', url: 'https://techcrunch.com/2026/11/03/anthropic-is-working-on-a-system-to-prove-ai-models-identity/', type: '新聞' },
+    { id: 6, name: 'AI Proof Watch', title: 'FlashProve: an open-source library for provable inference', url: 'https://aiproofwatch.com/updates/flashprove-an-open-source-library-for-provable-inference-85e22e80', type: '研究' },
   ],
 };
