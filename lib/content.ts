@@ -29,6 +29,138 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    id: 'openai-images-26-2026-11-04',
+    image: '/news/openai-images-26.png',
+    imageAlt: '彩色數位創作工作室將單張插畫延展為動畫影格與可編輯素材的概念圖',
+    category: '模型與產品',
+    title: 'OpenAI 推出 Images 2.6：GIF、SVG 與標記編修進入同一流程，速度與一致性仍待獨立實測',
+    summary:
+      'Images 2.6 已進入 ChatGPT、Codex 與 API，新增原生 GIF、SVG 輸出、標記式編修與 complexity 控制；OpenAI 稱生成快 50%，但外部媒體實測顯示推出仍分批，品質、速度與四十億張週用量目前主要是公司數字。',
+    publishedAt: '2026-11-05 10:05',
+    updatedAt: '2026-11-05 10:05',
+    tags: ['OpenAI', 'Images 2.6', 'GPT Image', 'GIF', 'SVG', '影像生成'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'OpenAI 公告、API 文件與系統卡確認模型、功能、價格口徑與安全措施；The Verge、The Next Web 與 Decrypt 獨立核對推出內容，Decrypt 並實際測試但當時尚未取得 GIF 功能。50% 速度、編修一致性與每週四十億張使用量仍是公司自報，尚無完整第三方基準。',
+    body: [
+      {
+        heading: '共同確認的事實：兩個 API 模型與原生 GIF 同步上線',
+        text: 'OpenAI 11 月 4 日公布 Images 2.6，ChatGPT 與 Codex 版本支援由文字或上傳照片生成 GIF、調整播放速度與逐格編修；API 提供偏速度的 GPT-Image-2.6 Flare 與偏細節的 Sunburst。官方、The Verge、The Next Web 與 Decrypt 對產品名稱、主要功能與跨網頁／桌面／行動端推出方向一致。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '創作流程：從生成圖片延伸到標記修改、向量輸出與短動畫',
+        text: 'API 新增以影像標記指定修改位置、SVG 輸出，以及用 complexity 調整模型規劃量；GIF 則把短動態內容直接放進原本的圖片編修介面。這讓行銷、商品視覺、角色素材與簡單動態草稿可在同一工作流完成，但 SVG 是否結構乾淨、GIF 影格是否穩定，仍需要實際專案檢驗。[1][2][5]',
+        citations: [1, 2, 5],
+      },
+      {
+        heading: '限制與不同觀察：全球可用不等於每個帳號立即看到',
+        text: 'OpenAI 表示 Images 2.6 已全球提供，並稱速度比前代快 50%、低品質 Flare 最快約六秒；但 Decrypt 在報導時未能於自家帳號取得 GIF，只能看到靜態影格，顯示消費者端仍可能分批開放。系統卡也承認 GIF 帶來新的動態內容風險，沿用輸入拒絕、輸出監測與兒少安全分類器；這些是防護設計，不是零風險保證。[1][3][5]',
+        citations: [1, 3, 5],
+      },
+      {
+        heading: '綜合判讀',
+        text: '真正重要的不是「聊天機器人會做 GIF」，而是生成、局部修改、向量交付與短動畫逐漸被收進同一介面，壓縮創作工具之間的切換成本。採用者應用固定提示與參考圖比較 2.5／2.6 的延遲、文字準確、角色漂移、SVG 可編輯性及單張成本；在獨立測試出現前，50% 加速與一致性提升只能視為供應商主張。[1][2][3][4][5]',
+        citations: [1, 2, 3, 4, 5],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'OpenAI', type: '官方公告', title: 'Introducing Images 2.6', url: 'https://openai.com/index/introducing-images-2-6/', date: '2026-11-04', reliability: '第一手官方來源', reliabilityNote: '直接確認產品功能、可用範圍與公司效能數字；速度、品質與使用量屬供應商自報。' },
+      { id: 2, name: 'The Verge', type: '新聞', title: 'ChatGPT will now make you animated GIFs', url: 'https://www.theverge.com/ai-artificial-intelligence/1026474/openai-chatgpt-animated-gifs-images-2-6', date: '2026-11-04', reliability: '可信媒體', reliabilityNote: '具名記者獨立核對 GIF 介面、逐格編修、速度控制與推出範圍。' },
+      { id: 3, name: 'Decrypt', type: '新聞', title: 'ChatGPT Is Getting a GIF Maker Powered by OpenAI’s Images 2.6 Model', url: 'https://decrypt.co/382574/chatgpt-gif-maker-openai-unannounced-images-2-6-model', date: '2026-11-04', reliability: '可信媒體', reliabilityNote: '具名編輯報導並嘗試實測；當時帳號尚未取得 GIF，提供分批推出的反證與限制。' },
+      { id: 4, name: 'The Next Web', type: '新聞', title: 'ChatGPT can now make animated GIFs with OpenAI’s Images 2.6', url: 'https://thenextweb.com/news/chatgpt-animated-gifs-images-2-6-openai', date: '2026-11-04', reliability: '可信媒體', reliabilityNote: '獨立整理兩個 API 模型、GIF 編修與跨平台推出，並清楚標示四十億張為 OpenAI 自述。' },
+      { id: 5, name: 'OpenAI Deployment Safety Hub', type: '技術文件', title: 'ChatGPT Images 2.6 System Card', url: 'https://deploymentsafety.openai.com/chatgpt-images-2-6/safety-evaluations', date: '2026-11-04', reliability: '第一手官方來源', reliabilityNote: '提供訓練資料類型、安全堆疊與 GIF 額外防護；屬公司自評，並非獨立安全稽核。' },
+    ],
+  },
+  {
+    id: 'meta-conductor-acquisition-2026-11-04',
+    image: '/news/meta-conductor-acquisition.png',
+    imageAlt: '多個平行程式開發工作區匯入中央協作與版本控制堆疊的彩色概念圖',
+    category: '企業與開發工具',
+    title: 'Meta 收購 Conductor：搶進多代理程式開發，雲端服務 11 月 20 日關閉',
+    summary:
+      'Meta 收購可同時協調多個 AI coding agents 的 Conductor；交易金額未公開，新產品預告明年初出現。既有使用者須先處理資料遷移：Cloud 11 月 13 日唯讀、20 日關閉並開始刪除資料，本機版暫時延續。',
+    publishedAt: '2026-11-05 10:04',
+    updatedAt: '2026-11-05 10:04',
+    tags: ['Meta', 'Conductor', 'AI coding agents', '多代理', '開發工具', '收購'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'Conductor 第一手公告確認加入 Meta、服務退場與資料匯出時程；Axios 由知情人士報導交易與策略，TechCrunch 另向 Meta 取得直接確認。三方均未提供交易金額、整合產品細節或正式上線日期。',
+    body: [
+      {
+        heading: '共同確認的事實：Meta 買下多代理協作工具，金額沒有公開',
+        text: 'Conductor 11 月 4 日宣布加入 Meta；Axios 報導交易已完成，TechCrunch 另向 Meta 取得確認。Conductor 的核心不是自建模型，而是讓開發者在平行工作區調度來自不同供應商的 coding agents，分頭處理同一軟體專案。交易條件與團隊整併細節未公開。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '使用者影響：Cloud 先退場，資料匯出期限比新產品更確定',
+        text: 'Conductor 已停止新註冊與下載，Cloud 會在 11 月 13 日轉唯讀、11 月 20 日關閉並開始刪除雲端資料；使用者可把工作區移到本機或匯出完整檔案。Local 版將繼續取得模型與關鍵修補到 2027 年初，之後才逐步退場。這些日期是現有客戶最需要立即處理的資訊。[1][3]',
+        citations: [1, 3],
+      },
+      {
+        heading: '策略意義：競爭從模型能力轉向誰掌握代理協作介面',
+        text: 'Axios 將 Conductor 與 OpenAI 同日宣布收購 Pierre 並列：前者偏向多代理協調，後者偏向程式碼儲存與審查。Meta 已有 Muse Code，收購 Conductor 顯示大型模型公司正往開發者入口、工作區與版本流程延伸；但「明年初的新介面」仍只是公司預告，沒有功能清單、價格或可攜承諾。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '綜合判讀',
+        text: '收購證明多代理開發的競爭焦點正在從單次補全，轉向如何隔離任務、合併變更與讓人審查大量代理產出。對 Meta，這能補上產品體驗與協作層；對使用者，短期卻先帶來服務終止與遷移成本。後續應看新產品是否支援多模型、既有資料能否完整移轉、代理衝突如何處理，以及 Meta 是否把開放的調度層變成單一模型生態入口。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Conductor', type: '官方公告', title: 'Conductor is joining Meta', url: 'https://www.conductor.build/announcement', date: '2026-11-04', reliability: '第一手官方來源', reliabilityNote: '直接確認加入 Meta、服務退場、退款、匯出與資料刪除時程；未揭露交易條件。' },
+      { id: 2, name: 'Axios', type: '新聞', title: 'Exclusive: Meta acquires AI coding startup Conductor', url: 'https://www.axios.com/2026/11/04/meta-acquires-ai-coding-startup-conductor', date: '2026-11-04', reliability: '可信媒體', reliabilityNote: '具名記者依獨立消息來源報導收購與產品定位，並說明交易金額未公開。' },
+      { id: 3, name: 'TechCrunch', type: '新聞', title: 'Meta acquires AI coding startup Conductor', url: 'https://techcrunch.com/2026/11/04/meta-acquires-ai-coding-startup-conductor/', date: '2026-11-04', reliability: '可信媒體', reliabilityNote: '在 Axios 首報之外直接取得 Meta 確認，並核對 Cloud 關閉、模型來源與既有產品脈絡。' },
+    ],
+  },
+  {
+    id: 'us-data-center-ballot-2026-11-03',
+    image: '/news/us-data-center-ballot-2026.png',
+    imageAlt: '居民在大型資料中心與輸電設施前投票表決開發限制的彩色概念圖',
+    category: '政策與基礎設施',
+    title: '美國資料中心限制席捲地方選票：38 項暫時過關，AI 擴張轉向社區授權',
+    summary:
+      '11 月 3 日地方選舉中，追蹤資料顯示 44 項限制型資料中心措施已有 38 項通過，另僅一項偏向允許開發的措施勝出；但結果仍未認證，且候選人勝負不能全歸因於 AI。新建案將面臨更長審批、費率與水電條件。',
+    publishedAt: '2026-11-05 10:03',
+    updatedAt: '2026-11-05 10:03',
+    tags: ['美國選舉', 'AI 資料中心', '地方治理', '電力', '水資源', '社區'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'Redbud Consulting 追蹤器逐案連回地方選務來源並明確標示尚未認證；Axios、Wired 與 Ars Technica 分別核對候選人、容量與產業反應。38／44 是 11 月 5 日檢查時的暫時快照，不代表最終認證結果，也不能證明所有勝選都由反 AI 立場造成。',
+    body: [
+      {
+        heading: '共同確認的事實：地方措施明顯倒向限制，但數字仍是未認證快照',
+        text: 'Redbud Consulting 的逐案追蹤器彙整 Ballotpedia、地方選務機關與在地報導；Ars Technica 依 11 月 4 日快照指出，10 州 44 項限制資料中心的措施中已有 38 項通過，只有一項偏向允許開發的措施勝出。追蹤器明確提醒所有計票在地方認證前都屬非正式，郵寄票州仍可能變動。[1][4]',
+        citations: [1, 4],
+      },
+      {
+        heading: '措施內容：不只全面禁止，也包括功率上限、重劃與公投要求',
+        text: '各地選票涵蓋暫停或禁止新建、限制用電規模、否決特定土地重劃、要求開發前再次公投，以及要求公共聽證與獨立審查。Wired 指出十州提出四十多題，Ohio 就有 21 題；這表示反彈並非單一州或單一政黨，而是圍繞電價、水、噪音、污染、農地與租稅優惠的地方治理問題。[1][3]',
+        citations: [1, 3],
+      },
+      {
+        heading: '政治與產業分歧：建案可能延後，但「反 AI 授權」仍有爭論',
+        text: 'Axios 與 Wired 都觀察到多名主張資料中心暫停或加強規範的候選人勝選；Texas、Georgia、Ohio 等容量重鎮的新案可能面臨更長審批與更多條件。另一方面，科技產業團體主張結果主要反映生活成本與反執政黨浪潮，不能直接等同全民反 AI；已動工或已核准的 2027 年容量也不會立刻消失。[2][3][4]',
+        citations: [2, 3, 4],
+      },
+      {
+        heading: '綜合判讀',
+        text: '這次選舉最可靠的結論不是「美國拒絕 AI」，而是大型資料中心已從技術與招商議題變成需要地方授權的公共基礎設施。企業接下來不只要取得電與土地，也要證明費率不轉嫁、用水與排放可控、稅收與就業承諾可驗收。短期成本與時程會上升；長期若能把社區條件寫進可執行合約，反而可能降低訴訟、撤案與政治反覆。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Data Centers on the Ballot／Redbud Consulting', type: '研究', title: 'Data Centers on the Ballot · 2026 Results', url: 'https://datacentersontheballot.com/', date: '2026-11-04', reliability: '研究或技術來源', reliabilityNote: '逐案連回地方選務頁並說明分類與更新方法；結果尚未認證，屬動態追蹤資料。' },
+      { id: 2, name: 'Axios', type: '新聞', title: 'Voters deliver “AI earthquake,” rebuking tech and billionaires', url: 'https://www.axios.com/2026/11/04/ai-data-center-election-slowdown', date: '2026-11-04', reliability: '可信媒體', reliabilityNote: '具名記者交叉分析候選人、州級容量與可能延誤，並納入政治與產業觀點。' },
+      { id: 3, name: 'Wired', type: '新聞', title: 'The Results Are In: Voters Hate Data Centers', url: 'https://www.wired.com/story/the-results-are-in-voters-hate-data-centers/', date: '2026-11-04', reliability: '可信媒體', reliabilityNote: '具名記者核對跨州候選人與地方選票，並呈現跨黨派反對、產業資金與社區訴求。' },
+      { id: 4, name: 'Ars Technica', type: '新聞', title: 'Big Tech claims voters’ AI backlash is “anti-Trump” not “anti-tech”', url: 'https://arstechnica.com/tech-policy/2026/11/big-tech-claims-voters-ai-backlash-is-anti-trump-not-anti-tech/', date: '2026-11-04', reliability: '可信媒體', reliabilityNote: '核對 38／44 暫時結果、容量影響與科技產業反方說法，區分政治浪潮與 AI 政策授權。' },
+    ],
+  },
+  {
     id: 'google-school-ai-controls-2026-11-03',
     image: '/news/google-school-ai-controls.png',
     imageAlt: '教師在教室中控制搜尋與 AI 引導學習工具開關的彩色概念圖',
@@ -7778,6 +7910,36 @@ export const articles: Article[] = [
 
 export const calendarEvents = [
   {
+    id: 168,
+    date: '2026-11-04',
+    title: 'OpenAI 發布 Images 2.6 與原生 GIF／SVG 工作流',
+    type: '產品發表',
+    company: 'OpenAI',
+    status: '已確認',
+    format: 'ChatGPT、Codex 與 API 上線／消費者端可能分批開放',
+    source: 'https://openai.com/index/introducing-images-2-6/',
+  },
+  {
+    id: 167,
+    date: '2026-11-04',
+    title: 'Meta 收購多代理程式開發工具 Conductor',
+    type: '企業交易',
+    company: 'Meta',
+    status: '已確認',
+    format: '交易金額未公開／Conductor Cloud 11 月 20 日關閉',
+    source: 'https://www.conductor.build/announcement',
+  },
+  {
+    id: 166,
+    date: '2026-11-03',
+    title: '美國地方選舉大幅支持限制資料中心措施',
+    type: '政策與選舉',
+    company: '美國地方政府',
+    status: '已確認',
+    format: '非正式計票快照／待地方選務機關最終認證',
+    source: 'https://datacentersontheballot.com/',
+  },
+  {
     id: 164,
     date: '2027-04-01',
     title: 'OpenAI 移除 GPT-5.3-Codex、GPT-5.1 與 GPT-5.4-Nano 舊模型',
@@ -13117,7 +13279,7 @@ export const dailyBriefing20261103 = {
   ],
 };
 
-export const dailyBriefing = {
+export const dailyBriefing20261104 = {
   date: '2026 年 11 月 4 日',
   updatedAt: '10:12',
   readingMinutes: 5,
@@ -13202,5 +13364,112 @@ export const dailyBriefing = {
     { id: 4, name: 'Anthropic', title: 'Progress on provable inference for large language models', url: 'https://www.anthropic.com/research/provable-inference', type: '研究' },
     { id: 5, name: 'TechCrunch', title: 'Anthropic is working on a system to prove AI models’ identity', url: 'https://techcrunch.com/2026/11/03/anthropic-is-working-on-a-system-to-prove-ai-models-identity/', type: '新聞' },
     { id: 6, name: 'AI Proof Watch', title: 'FlashProve: an open-source library for provable inference', url: 'https://aiproofwatch.com/updates/flashprove-an-open-source-library-for-provable-inference-85e22e80', type: '研究' },
+  ],
+};
+
+export const dailyBriefing = {
+  date: '2026 年 11 月 5 日',
+  updatedAt: '10:28',
+  readingMinutes: 5,
+  title: 'AI 擴張跨過三道邊界：內容生成加速、開發入口整併，實體建設遭遇地方否決',
+  summary:
+    '最近 24 小時有三件事通過至少三個獨立免費來源門檻：OpenAI 推出 Images 2.6，把 GIF、SVG 與多輪影像編修納入 ChatGPT、Codex 與 API；Meta 收購多代理程式開發工具 Conductor，既有雲端服務將快速退場；美國地方選舉則讓多數限制資料中心的措施暫時領先。產品速度、平台整併與社區授權，正同時改寫 AI 的擴張成本。',
+  lead:
+    '今天的消息從螢幕一路延伸到土地。OpenAI 讓生成圖像更快、更適合動態與向量工作流；Meta 把協調多個 coding agents 的開發入口納入自身產品版圖；美國選民則在電價、用水、噪音與土地利用問題上，對資料中心提出更強的地方約束。三者共同說明：AI 的競爭已不只在模型能力，也在誰掌握工作介面、誰承擔退出成本，以及基礎設施能否取得社區授權。[1][2][3][4][5][6][7][8][9][10][11][12]',
+  sections: [
+    {
+      heading: '今日全貌：三件事通過門檻，兩項高熱度消息仍待補證據',
+      paragraphs: [
+        {
+          text: 'Images 2.6 由 OpenAI 官方公告、三家媒體的產品實測與安全評估交叉核對；Conductor 收購由公司公告、Axios 報導及 TechCrunch 向 Meta 取得的確認相互支持；資料中心選舉則以逐案追蹤器、地方選務連結、Axios、Wired 與 Ars Technica 的不同觀點整理。每案都有第一手事實、背景或受影響方立場，並把廠商數據、非正式計票與編輯判讀分開。[1][2][3][4][5][6][7][8][9][10][11][12]',
+          citations: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+        },
+        {
+          text: 'OpenAI 收購程式碼協作新創 Pierre 目前只有公司公告與 Axios 等有限獨立來源；OpenAI 所稱以 AI 找出 948 個 Linux 本機提權漏洞，則仍缺 Linux 維護者或第三方稽核對數量、嚴重度與修補狀態的完整確認。兩案保留在待查清單，不因熱度補成正式文章。',
+          citations: [],
+        },
+      ],
+    },
+    {
+      heading: '內容生成：Images 2.6 擴大工作流，但速度與普及率仍是廠商口徑',
+      paragraphs: [
+        {
+          text: 'OpenAI 11 月 4 日公布 Images 2.6，可在 ChatGPT、Codex 與 API 生成靜態圖、GIF 與 SVG，並改善文字排版、角色一致性、世界知識和多輪編修。官方稱整體速度提高約 50%，新的 Flare 端點在低品質設定可於約 6 秒完成；這些是公司測量，不是跨模型獨立基準。[1][2][4]',
+          citations: [1, 2, 4],
+        },
+        {
+          text: '實際可用性仍不完全一致。The Verge 與 TNW 描述了新的 GIF／SVG 工作流，Decrypt 在發布後測試時卻未於自己的帳號看到該功能，顯示消費者端可能分批開放。OpenAI 的安全評估也指出，產品仍需以 C2PA、浮水印、內容限制與監測處理來源辨識及濫用風險；能生成動畫不等於所有結果都可信或立即全面可用。[2][3][4][5]',
+          citations: [2, 3, 4, 5],
+        },
+      ],
+    },
+    {
+      heading: '開發入口：Meta 買下 Conductor，使用者先面對資料遷移與服務退場',
+      paragraphs: [
+        {
+          text: 'Conductor 的核心是讓開發者在平行工作區調度不同供應商的 coding agents，分頭處理同一專案。公司 11 月 4 日宣布加入 Meta；Axios 報導交易已完成，TechCrunch 另向 Meta 取得確認。交易金額、團隊整併方式與新產品規格都未公開，只預告明年初會有新的多代理程式開發介面。[6][7][8]',
+          citations: [6, 7, 8],
+        },
+        {
+          text: '對既有客戶最急迫的不是策略想像，而是退出時程：Conductor 已停止新註冊與下載，Cloud 11 月 13 日轉為唯讀、11 月 20 日關閉並開始刪除雲端資料；本機版只會維持模型與關鍵修補到 2027 年初。這顯示 AI 工具被大型平台收購時，模型可選性可能增加，但工作區、資料與服務持續性仍是採購風險。[6][8]',
+          citations: [6, 8],
+        },
+      ],
+    },
+    {
+      heading: '實體邊界：資料中心投票把 AI 成本從企業資產負債表推到地方政治',
+      paragraphs: [
+        {
+          text: 'Data Centers on the Ballot 逐案連結地方選務資料，顯示 10 州 44 項限制資料中心的措施中，暫有 38 項過關；結果仍屬非正式計票，需等地方選務機關認證。Axios 與 Wired 記錄居民對電價、用水、噪音、土地與稅務優惠的反彈；Ars Technica 同時指出，一項支持開發的措施也通過，不能把所有地方結果簡化成全國一致的反 AI 公投。[9][10][11][12]',
+          citations: [9, 10, 11, 12],
+        },
+        {
+          text: '產業團體主張資料中心能帶來稅收、工作與基礎設施投資，也把部分投票解讀為更廣泛的反執政情緒；反對者則要求開發商先說明電網、用水、噪音與社區補償。共同事實不是「資料中心被全面禁止」，而是許多地方政府將面對更嚴格的選址、許可、成本分攤與資訊揭露壓力。[9][10][11][12]',
+          citations: [9, 10, 11, 12],
+        },
+      ],
+    },
+    {
+      heading: '消息關聯與產業影響：模型之外的三種競爭成本同時上升',
+      paragraphs: [
+        {
+          text: 'Images 2.6 降低內容生產時間，Conductor 交易讓大型平台更接近開發者工作流，地方選票則提高算力基礎設施的協商成本。對企業而言，AI 投資的評估不再只看每百萬 token 或模型榜單，也要看工具資料能否匯出、服務退場通知、生成內容的來源標記，以及資料中心的電力、水資源與地方許可。[1][5][6][9]',
+          citations: [1, 5, 6, 9],
+        },
+        {
+          text: '三案也呈現同一種集中與反作用：產品更好用會增加需求，平台收購會集中入口，而需求最後轉成機房、電網與土地壓力。若供應商只談速度和規模、沒有移轉方案與地方成本分攤，成長越快，監管、社區與客戶端的反彈也可能越快。[6][8][10][11]',
+          citations: [6, 8, 10, 11],
+        },
+      ],
+    },
+    {
+      heading: '未確定處與後續觀察：分批開放、交易整合與最終選舉認證',
+      paragraphs: [
+        {
+          text: '後續應確認 Images 2.6 在不同帳號、地區與 API 層級的完整可用性，並等待第三方比較速度、文字正確率、動畫品質與成本；Conductor 則要追蹤雲端資料刪除是否按公告執行、匯出是否完整，以及 Meta 新介面能否保留多模型與資料可攜性。[1][3][6][8]',
+          citations: [1, 3, 6, 8],
+        },
+        {
+          text: '資料中心案需等待各地方選務機關完成認證，再分辨哪些措施是全面禁令、暫停令、分區限制或諮詢性投票。AI 日曆已加入這三件已確認事件；另重新核對 NVIDIA AI Day Seoul、Microsoft Ignite、AWS re:Invent、NeurIPS、AAAI-27 與 MWC Barcelona 的主辦方頁面，日期維持不變，未發現延期或取消。[9][10][11][12]',
+          citations: [9, 10, 11, 12],
+        },
+      ],
+    },
+  ],
+  conclusion:
+    '今天的綜合判讀是，AI 正同時突破內容、軟體開發與實體基礎設施三道邊界，但每一步都產生新的責任。更快的影像模型需要可驗證的來源與一致的開放狀態；更強的開發平台需要資料可攜與合理退場期；更多算力則需要把電力、水資源、噪音與財務風險透明地納入地方決策。接下來真正能持續擴張的公司，不會只證明產品能做什麼，也要證明客戶能離開、社區能監督，且成本沒有被隱藏地轉嫁。',
+  sources: [
+    { id: 1, name: 'OpenAI', title: 'Introducing Images 2.6', url: 'https://openai.com/index/introducing-images-2-6/', type: '官方公告' },
+    { id: 2, name: 'The Verge', title: 'OpenAI’s new ChatGPT image model can make animated GIFs', url: 'https://www.theverge.com/ai-artificial-intelligence/1026474/openai-chatgpt-animated-gifs-images-2-6', type: '新聞與實測' },
+    { id: 3, name: 'Decrypt', title: 'ChatGPT Gets a GIF Maker With OpenAI’s Unannounced Images 2.6 Model', url: 'https://decrypt.co/382574/chatgpt-gif-maker-openai-unannounced-images-2-6-model', type: '新聞與實測' },
+    { id: 4, name: 'The Next Web', title: 'ChatGPT gets animated GIFs with OpenAI Images 2.6', url: 'https://thenextweb.com/news/chatgpt-animated-gifs-images-2-6-openai', type: '新聞' },
+    { id: 5, name: 'OpenAI Deployment Safety Hub', title: 'ChatGPT Images 2.6 Safety Evaluations', url: 'https://deploymentsafety.openai.com/chatgpt-images-2-6/safety-evaluations', type: '安全評估' },
+    { id: 6, name: 'Conductor', title: 'Conductor is joining Meta', url: 'https://www.conductor.build/announcement', type: '官方公告' },
+    { id: 7, name: 'Axios', title: 'Exclusive: Meta acquires AI coding startup Conductor', url: 'https://www.axios.com/2026/11/04/meta-acquires-ai-coding-startup-conductor', type: '新聞' },
+    { id: 8, name: 'TechCrunch', title: 'Meta acquires AI coding startup Conductor', url: 'https://techcrunch.com/2026/11/04/meta-acquires-ai-coding-startup-conductor/', type: '新聞' },
+    { id: 9, name: 'Data Centers on the Ballot', title: '2026 Data Center Ballot Measure Results', url: 'https://datacentersontheballot.com/', type: '選舉追蹤與地方原始連結' },
+    { id: 10, name: 'Axios', title: 'Data center election backlash signals AI slowdown', url: 'https://www.axios.com/2026/11/04/ai-data-center-election-slowdown', type: '新聞' },
+    { id: 11, name: 'Wired', title: 'The Results Are In: Voters Hate Data Centers', url: 'https://www.wired.com/story/the-results-are-in-voters-hate-data-centers/', type: '新聞與社區觀點' },
+    { id: 12, name: 'Ars Technica', title: 'Big Tech claims voters’ AI backlash is anti-Trump, not anti-tech', url: 'https://arstechnica.com/tech-policy/2026/11/big-tech-claims-voters-ai-backlash-is-anti-trump-not-anti-tech/', type: '新聞與產業觀點' },
   ],
 };
