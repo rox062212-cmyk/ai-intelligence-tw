@@ -2,6 +2,88 @@
 
 此檔只保存尚未達到正式發布門檻的事件。事件取得至少三個彼此獨立、免費且能直接閱讀的來源前，不得進入首頁或每日 AI 重點。
 
+## 2026-11-09 檢查（01:43 CST）
+
+檢查範圍：2026-11-08 01:42 至 2026-11-09 01:42（台北時間）。交叉搜尋主要 AI 公司與政府公告、AP／Reuters／Axios／TechCrunch 等具編輯制度媒體、研究與技術來源、具名社群及產業線索；排除同一通訊社轉載、內容農場、無署名彙整、付費牆片段、搜尋摘要與無法核對原文的改寫。
+
+本次沒有新事件通過至少三個彼此獨立、免費且直接討論同一事件的來源門檻，因此不新增 11 月 9 日正式文章或每日 AI 重點，也不以舊聞或單一報導填充。11 月 6 日已完成、但先前未提交的四篇合格內容與當日每日重點保留，隨本次生產流程一併建置與發布。
+
+### 美國 CAISSI 人員非正式向白宮回報
+
+- 狀態：AP 於 11 月 8 日引述兩名前政府官員，報導 Center for Advancing Innovation and Standards for Super Intelligence（CAISSI）部分人員最近被要求非正式向白宮辦公室回報；AP 同時確認該中心缺乏常任領導、停止發布部分研究，以及行政部門與外部專家對獨立性、資源與國安保密的不同立場。
+- 不發布原因：新的白宮回報安排目前只有 AP 一條可直接閱讀的獨立報導。8 月眾院信函可證實常任領導與停止公開評估的疑問，NIST 官網可證實中心任務，OpenAI 文件可證實業界要求強化政府評估能力，但三者都沒有獨立確認這次新的回報安排，不能把背景資料充當三方證實。
+- 後續：等待白宮、商務部／NIST、CAISSI 或國會正式文件，以及至少另一家具名獨立媒體確認實際回報線、法律權限、是否改變報告發布審查與預算安排。
+- AP：https://apnews.com/article/d3318eb2cf011df53e9ddb3e03d25f13
+- 國會背景：https://democrats-selectcommitteeontheccp.house.gov/media/press-releases/khanna-raises-alarm-over-center-ai-standards-and-innovations-caisi-lack
+- NIST：https://www.nist.gov/caissi
+- OpenAI：https://openai.com/index/helping-build-shared-standards-for-advanced-ai/
+
+### Anthropic／OnePWR 34 億美元燃氣發電機協議
+
+- 狀態：Financial Times 11 月 8 日報導 Anthropic 擬以約 34 億美元向 OnePWR 取得 1.7GW 天然氣發電設備；Reuters 與 The Next Web 的可讀報導均明確回指同一篇 FT 報導，不能拆算成三條獨立證據鏈，不發布。
+- 缺口：需要 Anthropic、OnePWR、融資方、州級許可或設備訂單的第一手文件，以及至少兩個不依賴 FT 匿名來源的獨立查證；亦須確認交易簽署日、交付時程、場址、排放、燃料供應與實際運轉容量。
+- Reuters 轉述：https://new.streetinsider.com/Reuters/Anthropic%2Bsecures%2B%243.4%2Bbillion%2Bgenerator%2Bdeal%2Bfor%2BAI%2Bdata%2Bcenters%2C%2BFT%2Breports/27309458.html
+- The Next Web：https://thenextweb.com/news/anthropic-3-4bn-gas-generators-onepwr-ft
+
+### Claude Code「Don't Ask Again」明文憑證線索
+
+- 狀態：Apiiro 的原始研究形成於 11 月 5 日，早於本次窗口；11 月 8 日新增頁面多數直接重述 Apiiro 的 1,122 個公開檔案與 2,539 筆 secrets 數字，且尚未找到 Anthropic、GitHub 或受影響組織對範圍與修補狀態的公開確認，不重新包裝成今日事件。
+- 缺口：需要可重現的搜尋方法、去重資料、有效性與撤銷狀態、Anthropic／GitHub 回應、修補版本與受害方事故文件；公開檔案中出現疑似 secret 不等於每一筆都仍有效或已遭利用。
+
+### 其他排除線索
+
+- OpenAI 圖像生成 11 月 8 日短暫錯誤率升高已由狀態頁標示 mitigation／monitoring，但只有供應商事故頁，未形成需要三方整合的重大事件。
+- 11 月 8 日多數週報、日報與聚合站重述 11 月 5–7 日的 GPT-6 Cyber、METR／Anthropic、OpenAI 資料中心契約、AI 股票與募資消息；已發布事件不重複包裝，單一募資或估值傳聞亦未達三方門檻。
+- 「Ban Artificial Superintelligence Act」為 9 月已提出法案，11 月 8 日新文章僅為舊案解說，不列為最近 24 小時新事件。
+
+### AI 日曆核對
+
+- 重新核對執行日前後各 180 天並保留全部歷史。新增 OpenAI 官方退場頁已確認的 2027 年 2 月 1 日 `gpt-5.5-cyber-preview` API 停止服務；未把產品移轉建議誤寫成新模型發布。
+- NVIDIA 官方仍列 AI Day Seoul 為 11 月 9–10 日；Microsoft Ignite 維持 11 月 17–20 日；AWS re:Invent 維持 11 月 30 日至 12 月 4 日；NeurIPS 維持 Sydney 12 月 6–12 日、Atlanta／Paris 12 月 9–13 日；AAAI-27 維持 2027 年 2 月 16–23 日；MWC Barcelona 維持 2027 年 3 月 1–4 日，未發現取消或延期。
+- OpenAI 官方退場頁仍列 Agent Builder 11 月 30 日、舊版 GPT Image 12 月 1 日、舊版 GPT-5／o3 12 月 11 日、GPT-4 系列 2027 年 1 月 14 日與現有 fine-tuning 客戶 2027 年 1 月 6 日停止建立新工作的時程，未見本次檢查窗口內變動。
+
+## 2026-11-06 檢查（09:47 CST）
+
+檢查範圍：2026-11-05 09:47 至 2026-11-06 09:47（台北時間）。交叉搜尋第一手公司與政府公告、具編輯制度媒體、研究／技術文件、具名實測與產業線索；同一公司多頁、同一通訊社稿轉載、付費牆片段、搜尋摘要、內容農場與無法核對原文的改寫不重複計數。
+
+本次有四件事通過正式門檻並發布：OpenAI GPT‑6 Cyber、Google Gemini Omni 1.2 Flash、METR 對 Anthropic AI 研發加速的高存取評估，以及 OpenAI National Community Compact／Compute Campus Policy Blueprint。GPT‑6 Cyber 由公司文件、Reuters、Axios 與外部評估摘要交叉核對；Omni 1.2 Flash 由 Google、兩家媒體與 20 次具名 API 測試整理；METR 案由原始研究、AP 與受評公司具名回應呈現方法與刪節爭議；資料中心框架則由 OpenAI、Bloomberg、Axios 與資料中心專業媒體核對。文章均把廠商數字、自願承諾、外部驗證與不可重現部分分開。
+
+### Potential Sciences 八位數種子輪與英國 Sovereign AI 支持
+
+- 狀態：英國政府公告與 Wired 具名採訪可確認公司 11 月 5 日公開、八位數種子輪方向、政府投資與超算資源；目前只有兩條真正獨立且可直接閱讀的查證鏈，不發布。
+- 缺口：需要公司或領投方完整公告、監管／公司登記資料或另一家獨立媒體核對實際金額、估值、資金條件、模型可用性與 100 倍效率主張；募資與模擬計畫不等於已有藥物候選成果。
+- 政府來源：https://www.gov.uk/government/news/sovereign-ai-puts-cash-and-compute-behind-uk-startup-using-ai-to-redefine-chemistry
+- 獨立來源：https://www.wired.com/story/finding-new-drugs-is-laborious-this-ai-startup-is-skipping-the-lab-work/
+
+### NVIDIA Vera agent benchmark
+
+- 狀態：NVIDIA 11 月 5 日發布 Vera CPU 的 agent 工作負載數據，宣稱每瓦可支援的代理數高於最快 x86 CPU 約 1.6 倍；本次新數據主要來自供應商自測，沒有兩條獨立同條件 benchmark，不發布。
+- 缺口：需要公開硬體配置、功耗量測、軟體版本與可重現 workload，並由兩個獨立實驗室在 AMD、Intel、Arm 對照下重測延遲、吞吐、每瓦與成本。
+- 官方來源：https://blogs.nvidia.com/blog/vera-cpu-highest-throughput-fastest-agents/
+
+### NVIDIA Cosmos 互動式世界模擬論文
+
+- 狀態：arXiv 論文於 11 月 4 日 15:11 UTC 公開，換算台北時間已早於本次固定窗口；NVIDIA 相關框架公告更早於 11 月 2 日。窗口內只有後續彙整，不重包成 11 月 5 日新事件。
+- 後續：等待獨立重現互動延遲、物理一致性、長時漂移與機器人策略 transfer；若出現新模型權重、重大版本或外部評測再重新評估。
+- 論文：https://arxiv.org/abs/2611.06627
+
+### Anthropic vault particle 研究
+
+- 狀態：Anthropic 原始研究日期為 11 月 4 日，早於本次窗口；窗口內的 Science.report 與日報頁主要重述公司材料，沒有新的預印本、同行審查或獨立結構驗證，不發布。
+- 缺口：等待 bioRxiv 預印本、冷凍電顯資料、結構資料庫條目、獨立生物學家分析與功能驗證；「Claude 參與搜尋與流程優化」不能直接證明發現因 AI 才得以成立。
+- 官方來源：https://www.anthropic.com/research/investigating-vault-particles-with-claude
+
+### 其他排除線索
+
+- OpenAI 收購 Pierre 的協議於 11 月 4 日形成，早於本次窗口；後續頁面主要重述 OpenAI 與 Axios，且交易仍待監管與 customary closing conditions，不以 11 月 5 日整理重新發布。
+- Barclays／Anthropic 擴大合作的原始公告與 Bloomberg 報導日期均為 10 月 1 日，搜尋系統今日重新抓取不代表新事件。
+- NVIDIA Cosmos 3、Vera CPU 的產品發布與 Anthropic 藥物研發計畫早於窗口；本次只有基準或後續內容且尚未形成足夠獨立驗證。
+
+### AI 日曆核對
+
+- 重新核對執行日前後各 180 天並保留全部歷史；新增 11 月 5 日 OpenAI GPT‑6 Cyber、Gemini Omni 1.2 Flash、METR／Anthropic 研發加速評估與 OpenAI 資料中心社區契約四筆已確認事件。
+- NVIDIA 官方仍列 AI Day Seoul 為 11 月 9–10 日；Microsoft Ignite 維持 11 月 17–20 日；AWS re:Invent 維持 11 月 30 日至 12 月 4 日；NeurIPS 維持 Sydney 12 月 6–12 日、Atlanta／Paris 12 月 9–13 日；AAAI‑27 維持 2027 年 2 月 16–23 日；MWC Barcelona 維持 2027 年 3 月 1–4 日。OpenAI 官方退場頁與歐盟 12 月 2 日透明度期限未見新變動，亦未發現上述活動延期或取消。
+
 ## 2026-11-05 檢查（10:28 CST）
 
 檢查範圍：2026-11-04 10:18 至 2026-11-05 10:10（台北時間）。交叉搜尋第一手公司與選務資料、具編輯制度媒體、研究／技術文件及具名產業線索；同一通訊社轉載、同一公司多頁、付費牆摘要、搜尋摘要與無法核對原文的改寫不重複計數。

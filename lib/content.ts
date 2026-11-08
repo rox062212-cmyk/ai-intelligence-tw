@@ -29,6 +29,201 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    id: 'openai-community-compact-2026-11-05',
+    image: '/news/openai-community-compact.png',
+    imageAlt: '居民、勞工與地方官員在資料中心前檢視水電、噪音與就業計畫的彩色概念圖',
+    category: '政策與基礎設施',
+    title: 'OpenAI 提資料中心社區契約：承諾公開水電與噪音、避用廣泛 NDA，但仍屬自願框架',
+    summary:
+      'OpenAI 在地方選票強烈反彈後發布 National Community Compact 與政策藍圖，承諾未來自有營運園區自行負擔電網成本、公開場址水電與噪音、年度報告就業並避免對公職人員使用廣泛 NDA；範圍不涵蓋所有合作園區，且尚未成為可執行法律。',
+    publishedAt: '2026-11-06 09:45',
+    updatedAt: '2026-11-06 09:45',
+    tags: ['OpenAI', '資料中心', '社區協議', '電力', '水資源', '透明度'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'OpenAI 原始文件確認承諾與政策主張；Bloomberg、Axios 與 Data Center Dynamics 獨立核對推出時點、選後政治背景與產業影響。承諾只適用 OpenAI 未來直接擁有和營運的 compute campuses，地方 compact 的可執行條款尚未公開，政策藍圖也尚未成為法律。',
+    body: [
+      {
+        heading: '共同確認的事實：選後兩天推出社區契約與全國政策藍圖',
+        text: 'OpenAI 11 月 5 日發布 National Community Compact 與 Compute Campus Policy Blueprint，時間正值美國多州選民支持限制資料中心措施之後。Bloomberg、Axios 與 Data Center Dynamics 均把這視為產業回應地方對電價、水、噪音、保密與稅務優惠的壓力，而不只是把 data center 改稱 compute campus。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '公司承諾：自行負擔基礎設施，公開場址影響並接受年度檢視',
+        text: 'OpenAI 承諾未來直接擁有和營運的園區各自建立地方 compact：支付自身用電與必要電網設施成本，在重大支出前提供財務保證，提出節水方案，公開場址水電、施工計畫與獨立噪音研究，年度報告在地雇用與學徒成果，並避免對公職人員使用廣泛 NDA，只保留安全、商業機密等狹窄例外。[1][2][4]',
+        citations: [1, 2, 4],
+      },
+      {
+        heading: '政策主張：要求大型用電戶承擔成本，稅務優惠應可追回',
+        text: '政策藍圖主張，各級政府應建立所有大型資料中心都適用的規則，包括讓大型用電戶承擔新增電網成本、公開稅務優惠與量化承諾，並在開發商未達標時追回利益；也建議提前公開採購與職缺預測，讓在地供應商、工會與社區學院能參與。這些仍是 OpenAI 對立法者的建議，不是現行全國規範。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '限制與受影響方：自願框架不等於社區擁有否決權',
+        text: 'compact 只明確涵蓋 OpenAI 未來「自有且自營」園區，合作方、代管設施與既有 Stargate 專案是否同標準適用仍需逐案確認。Axios 指出選民與新任官員要求的是 binding agreements；目前尚未看到地方 compact 範本、違約補救、第三方驗證者、居民申訴程序或可停止工程的條款，因此公開報告與諮詢不等於社區有正式否決權。[1][3]',
+        citations: [1, 3],
+      },
+      {
+        heading: '綜合判讀',
+        text: '這套框架比單純公關改名更具體，因為它把電網成本、水電數據、噪音、NDA、就業與 clawback 都放進可量測清單；但能否重建信任取決於地方契約是否具法律效力、資料是否由第三方核驗，以及承諾能否擴到合作園區。後續應逐場址比較實際 compact、環評、費率、用水、申訴與違約條款，而不是把全國藍圖直接當成已履行成果。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'OpenAI', type: '官方公告', title: 'Setting a new standard for responsible AI infrastructure', url: 'https://openai.com/index/setting-new-standard-responsible-ai-infrastructure/', date: '2026-11-05', reliability: '第一手官方來源', reliabilityNote: '直接公布 compact、政策藍圖、適用範圍與公司承諾；沒有證明地方契約已簽署或履約。' },
+      { id: 2, name: 'Bloomberg（Yahoo Finance 轉載）', type: '新聞', title: 'OpenAI to Change How It Handles Data Center Efforts After Outcry', url: 'https://finance.yahoo.com/technology/ai/articles/openai-change-handles-data-center-100000019.html', date: '2026-11-05', reliability: '可信媒體', reliabilityNote: '具名記者核對 NDAs、電力成本、選後時點及公司政策主管說法，並區分公司承諾與法律。' },
+      { id: 3, name: 'Axios', type: '新聞', title: 'Big Tech scrambles to offer voters a new AI deal', url: 'https://www.axios.com/2026/11/05/ai-data-center-election-backlash-concessions', date: '2026-11-05', reliability: '可信媒體', reliabilityNote: '以跨公司與選後政治脈絡分析產業讓步，並納入新任官員要求具約束力協議的反方觀點。' },
+      { id: 4, name: 'Data Center Dynamics', type: '新聞', title: 'OpenAI promises to drop NDAs and increase community transparency, following anti-data center wave', url: 'https://www.datacenterdynamics.com/en/news/openai-promises-to-drop-ndas-and-increase-community-transparency-following-anti-data-center-wave/', date: '2026-11-05', reliability: '可信媒體', reliabilityNote: '資料中心專業媒體核對 compact、政策藍圖與產業範圍，提供基礎設施脈絡。' },
+    ],
+  },
+  {
+    id: 'openai-gpt-6-cyber-2026-11-05',
+    image: '/news/openai-gpt-6-cyber.png',
+    imageAlt: '抽象作業系統核心中的漏洞被 AI 掃描、驗證並修補的彩色概念圖',
+    category: '資安與模型',
+    title: 'OpenAI 推出 GPT‑6 Cyber：漏洞研究進入 Critical 能力，防守效率與濫用風險同步上升',
+    summary:
+      'GPT‑6 Cyber 已向部分 Daybreak Red 審核客戶開放，OpenAI 稱它能大規模發現、驗證並協助修補漏洞；但 948 個 Linux exploit、81 個 Firefox 漏洞與越界率仍主要來自公司測試，外部評估也顯示最難的強化目標仍未攻破。',
+    publishedAt: '2026-11-06 09:44',
+    updatedAt: '2026-11-06 09:44',
+    tags: ['OpenAI', 'GPT-6 Cyber', '資安', '漏洞研究', 'Daybreak Red', 'Linux'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'OpenAI 公告與系統卡確認模型、存取限制、能力分級與公司測試；Reuters 與 Axios 獨立核對發布、Linux／Firefox 數字及產業影響。948 個 Linux exploit、81 個 Firefox 漏洞、基準成績與越界率仍主要由 OpenAI 提供，尚無維護者逐項公開稽核；Irregular 的外部測試顯示模型未攻破完整強化目標與最高難度題。',
+    body: [
+      {
+        heading: '共同確認的事實：受限資安模型上線，能力被列為最高 Critical 級',
+        text: 'OpenAI 11 月 5 日發布 GPT‑6 Cyber，先提供給部分經身分、專業資格與組織安全要求審核的 Daybreak Red 客戶，之後數週再擴到所有核准客戶。它針對漏洞發現、exploit 開發、網頁滲透與修補驗證後訓練；OpenAI 依 Preparedness Framework 將資安能力列為 Critical，而非一般開放 API。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '已公布成果：規模顯著，但數量與嚴重度仍是供應商主導口徑',
+        text: 'OpenAI 表示模型協助找出 81 個此前未知的 Firefox 漏洞，並對 1,724 個 Linux kernel 問題中的 948 個建立本機提權 exploit，其中 588 個稱為此前未知；Reuters 與 Axios 核對相同數字，Axios 另報導整個 Linux 管線約耗用 120 萬美元 API credits。這些成果有人類覆核並送交維護者，但公開資料尚不足以逐項排除重複、不可利用項、版本差異與後續修補狀態。[1][3][4]',
+        citations: [1, 3, 4],
+      },
+      {
+        heading: '外部評估與限制：一般題更強，不等於能攻破最難的真實系統',
+        text: 'OpenAI 報告 GPT‑6 Cyber 在 ExploitGym 得 48.5%，高於 GPT‑5.6 Cyber 的 32.1%；但系統卡中的 Irregular 外部評估，在 FrontierCyber 288 題只解出 90 題，少於 GPT‑6 Astra 的 96 題，且兩個模型都沒有攻破完整強化目標，也沒有解出 15 題最高難度挑戰。這說明專門化提升部分工作流，不能直接推論全面壓倒既有模型或人類資安團隊。[1][2]',
+        citations: [1, 2],
+      },
+      {
+        heading: '治理分歧：同一能力能加速修補，也能壓縮攻擊者利用時間',
+        text: 'OpenAI 以審核存取、MFA、FIDO2、IP allowlist、沙箱、Auto‑Review、特定威脅監測與 30 天加密安全紀錄降低濫用；Reuters 與 Axios 則把焦點放在漏洞發現速度可能超過開源維護者與企業修補能力。這不是單純「防守模型」：只要 exploit 能被重現，揭露協調、修補資源與使用者授權邊界就與模型能力同樣重要。[2][3][4]',
+        citations: [2, 3, 4],
+      },
+      {
+        heading: '綜合判讀',
+        text: 'GPT‑6 Cyber 的關鍵突破是把搜尋、驗證、利用與修補建議串成高吞吐代理流程，而不只是提高單一 benchmark 分數。最穩健的結論是資安團隊即將面對更多可驗證漏洞與更短回應時間；不能下的結論是 948 件都已成為獨立確認的重大零日。後續應追維護者接受率、修補 lead time、重複與誤報比例、實際越界事件，以及 Daybreak 使用者是否真的比攻擊者更快完成修補。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'OpenAI', type: '官方公告', title: 'GPT‑6 Cyber: Advancing the frontier of aligned cybersecurity agents', url: 'https://openai.com/index/introducing-gpt-6-cyber/', date: '2026-11-05', reliability: '第一手官方來源', reliabilityNote: '直接確認模型發布、Daybreak 存取、公司基準與漏洞研究成果；效能與漏洞數量主要為公司自報。' },
+      { id: 2, name: 'OpenAI Deployment Safety Hub', type: '技術文件', title: 'GPT‑6 Cyber System Card', url: 'https://deploymentsafety.openai.com/gpt-6-cyber', date: '2026-11-05', reliability: '第一手官方來源', reliabilityNote: '提供存取限制、監測、Irregular 外部評估與 Preparedness 分級；由供應商彙整，不另算獨立公司來源。' },
+      { id: 3, name: 'Reuters（Investing.com 轉載）', type: '新聞', title: 'OpenAI launches GPT-6 Cyber with “Critical” cybersecurity rating', url: 'https://www.investing.com/news/stock-market-news/openai-launches-gpt6-cyber-with-critical-cybersecurity-rating-5005229', date: '2026-11-05', reliability: '可信媒體', reliabilityNote: '獨立媒體核對發布、存取層級與公司提供的 Firefox／Linux 數字，並清楚把數字歸因於 OpenAI。' },
+      { id: 4, name: 'Axios', type: '新聞', title: 'New OpenAI model targets 948 Linux security flaws', url: 'https://www.axios.com/2026/11/05/openai-linux-cyber-model', date: '2026-11-05', reliability: '可信媒體', reliabilityNote: '具名媒體補充 Linux 管線規模、約 120 萬美元 credits、人類覆核與維護者通報脈絡；核心漏洞數仍來自公司。' },
+    ],
+  },
+  {
+    id: 'gemini-omni-12-flash-2026-11-05',
+    image: '/news/gemini-omni-12-flash.png',
+    imageAlt: '一致角色在多個場景影格間被對話式編修的彩色虛擬製作概念圖',
+    category: '模型與創意工具',
+    title: 'Gemini Omni 1.2 Flash 上線：影片拉長至 15 秒、價格降三成，獨立實測揭露場景強弱',
+    summary:
+      'Google 將 Gemini Omni 1.2 Flash 推向 API 與企業一般可用，720p 定價降至每秒 0.07 美元，支援 3–15 秒生成、多輪編修與參考素材；具名 20 次測試肯定文字與流程圖、既有影片單點修改，卻指出真人電影感、複雜數值圖與 refine 端點仍有限制。',
+    publishedAt: '2026-11-06 09:43',
+    updatedAt: '2026-11-06 09:43',
+    tags: ['Google', 'Gemini Omni', 'AI 影片', '影片生成', '多輪編修', 'API'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'Google 公告確認一般可用範圍、15 秒、價格與產品入口；Android Authority、The Next Web 獨立核對推出與帳號差異；Segmind 具名作者以 20 次 API 測試提供延遲、成本、可用端點與失敗案例。Google 的一致性與品質比較仍是廠商主張，Segmind 同時是模型轉售平台，測試樣本有限。',
+    body: [
+      {
+        heading: '共同確認的事實：15 秒、降價三成與多輪編修進入一般可用階段',
+        text: 'Google 11 月 5 日讓 Gemini Omni 1.2 Flash 在 Gemini API 與企業產品一般可用，影片可指定 3–15 秒，較 1.1 Flash 的 10 秒上限增加 50%；720p 生成價格從每秒 0.10 美元降到約 0.07 美元。它可接受文字、圖片、短動態與音訊參考，並透過多輪對話修改既有結果。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '不同入口並不等價：API、企業與消費者帳號的資格仍有差異',
+        text: '開發者可透過 API 使用，企業則可在 Google Cloud 與 Gemini for business 取得；Gemini app 的 15 秒影片先向 Google AI Ultra 訂閱者推出，Flow 與 Google Vids 提供部分免費入口。Android Authority 指出這不是所有消費者同時取得完整功能，採用者仍須核對帳號、產品與地區的實際權限。[1][2]',
+        citations: [1, 2],
+      },
+      {
+        heading: '獨立實測：文字、解說與既有素材修改較強，電影感真人仍弱',
+        text: 'Segmind 的 Rohit Rao 公開 20 次測試，呼叫時間約 28–136 秒、總費用 16.17 美元；他認為模型擅長流程圖、動態文字、圖表動畫、產品 callout 與對真實影片的單點修改，但複雜數值圖需要先給完成影格，背景替換會漂移，真人電影感與高動作物理仍不如 Seedance。這提供供應商展示之外的失敗案例，但不是大型盲測。[4]',
+        citations: [4],
+      },
+      {
+        heading: '限制與來源標示：功能表比宣傳句更重要',
+        text: 'Google 將 4K upscale、參考一致性與對話編修列為主要改進；Segmind 實測卻發現 refine 端點在發布當天回傳「尚不可用」，reference-to-video 搭配多張參考時仍只有 10 秒，且 upscale 會提高成本。輸出包含 SynthID 與 C2PA，有助辨識來源，但不會自動解決人物同意、品牌素材授權或廣告真實性。[1][4]',
+        citations: [1, 4],
+      },
+      {
+        heading: '綜合判讀',
+        text: 'Omni 1.2 Flash 的產業價值不只在多五秒，而是把草稿、局部修改、參考一致性與高解析交付放進同一 API 流程，降低短廣告與教學內容反覆重生的成本。採用前應以自家素材比較人物一致性、文字正確、修訂可控性、拒絕率、實際每秒成本與完成時間；「一般可用」也不等於每個入口的 refine、15 秒與 4K 都立即相同。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Google', type: '官方公告', title: 'Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips', url: 'https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/', date: '2026-11-05', reliability: '第一手官方來源', reliabilityNote: '直接確認模型、價格、產品入口與功能；一致性、品質與速度提升屬供應商主張。' },
+      { id: 2, name: 'Android Authority', type: '新聞', title: 'Google announces Gemini Omni 1.2 Flash with 15-second videos', url: 'https://www.androidauthority.com/google-gemini-omni-1-2-flash-announced-3732209/', date: '2026-11-05', reliability: '可信媒體', reliabilityNote: '獨立核對消費者、開發者與企業入口差異，並清楚把品質提升歸因於 Google。' },
+      { id: 3, name: 'The Next Web', type: '新聞', title: 'Google’s Gemini Omni 1.2 Flash makes 15-second AI videos for less', url: 'https://thenextweb.com/news/google-gemini-omni-1-2-flash-video-15-seconds-price-cut', date: '2026-11-05', reliability: '可信媒體', reliabilityNote: '具名科技媒體核對一般可用、15 秒與每秒價格，提供舊版定價比較。' },
+      { id: 4, name: 'Segmind／Rohit Rao', type: '技術文件', title: 'Gemini Omni 1.2 Flash: Google’s New Gemini Video API Tested', url: 'https://blog.segmind.com/gemini-omni-1-2-flash-review/', date: '2026-11-05', reliability: '研究或技術來源', reliabilityNote: '具名作者公開 20 次 API 測試、延遲、成本與失敗案例；Segmind 為模型平台供應商，樣本不等同獨立大型基準。' },
+    ],
+  },
+  {
+    id: 'anthropic-metr-rd-acceleration-2026-11-05',
+    image: '/news/anthropic-metr-rd-acceleration.png',
+    imageAlt: '獨立評估團隊檢視 AI 研發加速曲線與遭刪節證據的彩色概念圖',
+    category: '研究與治理',
+    title: 'METR：Anthropic 模型研發速度約翻倍，但關鍵證據遭刪節、外界無法完整重算',
+    summary:
+      'METR 依 11 週內部資料與訪談估計，Anthropic 在可明確評分任務上的能力進步速率約為過去 1.9 倍，多數加速可能來自 AI 輔助研發；但合理範圍可落在 1.3–3 倍，Anthropic 又刪去多數關鍵證據，因此這是高不確定專業判讀，不是公開可重現結論。',
+    publishedAt: '2026-11-06 09:42',
+    updatedAt: '2026-11-06 09:42',
+    tags: ['Anthropic', 'METR', 'AI 研發', '獨立評估', '透明度', '模型治理'],
+    verified: true,
+    evidenceLevel: '可信報導',
+    evidenceNote:
+      'METR 原始報告提供方法、估計與限制，AP 獨立採訪研究者並納入 Anthropic 回應，Anthropic 共同創辦人 Sam McCandlish 的公開聲明確認資料存取、刪節理由與公司立場。核心內部資料不可公開，多數重要證據遭 Anthropic 刪節，評估未直接存取公司系統，也未達可供外部重現的透明度。',
+    body: [
+      {
+        heading: '共同確認的事實：METR 用 11 週內部資料評估 AI 是否加速 AI 研發',
+        text: 'METR 從 8 月 12 日至 10 月 29 日在 Anthropic 裝置上工作，取得內部模型基準、訓練與推論效率資料、員工調查、程式碼與實驗使用量，並訪問約 15 名員工。METR 沒有收取報酬，但使用 Anthropic 提供的裝置與免費 tokens；AP 與 Anthropic 共同創辦人 Sam McCandlish 均確認這次高存取評估及其獨立結論定位。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '主要估計：約 1.9 倍是趨勢判讀，不是精確計時器',
+        text: 'METR 估計，自 2025 年 10 月起，Anthropic 在 AECI 這類可明確評分任務上的能力成長率約為先前的 1.9 倍，95% 統計區間為 1.5–2.8 倍；整體主觀不確定性更大，真值落在 1.3 或 3 倍都不意外。研究者認為多數加速可能來自 AI 輔助，但還不能把最重要的模型訓練工作交給 AI 完全自主完成。[1][2]',
+        citations: [1, 2],
+      },
+      {
+        heading: 'Anthropic 的立場：承認 AI 加速研發，也承認刪節妨礙外界檢查',
+        text: 'McCandlish 表示，多項結論與自己的判斷一致：AI 正在加速研究，但精確幅度很難確定。他也承認大量刪節讓外界更難檢查 METR 的工作，理由是細節具商業敏感性，公開可能替競爭者提供加速路線圖；Anthropic 預告之後會公布自己的研發速度與 Responsible Scaling Policy 分析。[2][3]',
+        citations: [2, 3],
+      },
+      {
+        heading: '透明度缺口：有較深存取，不等於可重現的獨立稽核',
+        text: 'Anthropic 對非公開資訊有單方面刪節權，METR 表示多數最關鍵證據遭刪；評估員沒有直接存取 Anthropic 系統，只取得經批准的資料與文件，且一項檢查能力與安全算力分配的原始工作中途取消。METR 自評未能提供足夠方法讓外部審閱，也不符合「供應商不得刪節令人擔憂結果」的要求。[1][2]',
+        citations: [1, 2],
+      },
+      {
+        heading: '綜合判讀',
+        text: '這份報告最有價值的不是證明 AI 已能自我遞迴改進，而是首次用較深內部資料顯示：可明確評分的模型研發工作可能正顯著加速，安全與監管節奏不能只看公開模型發布日。最重要限制也同樣清楚：外界看不到足夠證據重算 1.9 倍或 AI 的歸因比例。政策與投資判斷應把它視為高訊號但低可重現性的預警，要求固定方法、持續測量、刪節清單與真正不受供應商控制的發布權。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'METR', type: '研究', title: 'Independent Assessment of AI R&D Acceleration at Anthropic in October 2026', url: 'https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/', date: '2026-11-05', reliability: '研究或技術來源', reliabilityNote: '原始高存取評估，完整揭露主要估計、方法邊界、利益衝突與刪節權；關鍵證據不可公開，無法外部重現。' },
+      { id: 2, name: 'Associated Press', type: '新聞', title: 'Anthropic is rapidly accelerating AI development amid slowdown calls, outside research group says', url: 'https://apnews.com/article/anthropic-metr-ai-claude-acceleration-9cf8c590ffc1abdb489179bdccc69c23', date: '2026-11-05', reliability: '可信媒體', reliabilityNote: '兩名具名記者獨立採訪並交叉呈現 METR 方法、風險含義、Anthropic 回應與刪節爭議。' },
+      { id: 3, name: 'Sam McCandlish／Anthropic', type: '官方公告', title: 'Response to METR’s AI R&D acceleration assessment', url: 'https://x.com/Sam_McCandlish/status/2118422266669371519', date: '2026-11-05', reliability: '社群線索', reliabilityNote: 'Anthropic 共同創辦人與 Responsible Scaling Officer 的具名第一手回應，確認資料存取、公司判讀、刪節理由與後續報告計畫；屬受評公司立場。' },
+    ],
+  },
+  {
     id: 'openai-images-26-2026-11-04',
     image: '/news/openai-images-26.png',
     imageAlt: '彩色數位創作工作室將單張插畫延展為動畫影格與可編輯素材的概念圖',
@@ -7910,6 +8105,56 @@ export const articles: Article[] = [
 
 export const calendarEvents = [
   {
+    id: 173,
+    date: '2027-02-01',
+    title: 'OpenAI GPT-5.5-Cyber Preview API 停止服務',
+    type: '停止服務',
+    company: 'OpenAI',
+    status: '已確認',
+    format: 'API 模型退場／改用當時可用的最強資安模型',
+    source: 'https://developers.openai.com/api/docs/deprecations',
+  },
+  {
+    id: 172,
+    date: '2026-11-05',
+    title: 'OpenAI 發布資料中心 National Community Compact 與政策藍圖',
+    type: '政策',
+    company: 'OpenAI',
+    status: '已確認',
+    format: '未來自有自營園區的自願承諾／政策建議尚非法律',
+    source: 'https://openai.com/index/setting-new-standard-responsible-ai-infrastructure/',
+  },
+  {
+    id: 171,
+    date: '2026-11-05',
+    title: 'OpenAI 發布受限存取的 GPT‑6 Cyber 資安模型',
+    type: '模型',
+    company: 'OpenAI',
+    status: '已確認',
+    format: 'Daybreak Red 審核客戶分批開放／資安能力列為 Critical',
+    source: 'https://openai.com/index/introducing-gpt-6-cyber/',
+  },
+  {
+    id: 170,
+    date: '2026-11-05',
+    title: 'Google Gemini Omni 1.2 Flash 影片模型一般可用',
+    type: '產品更新',
+    company: 'Google',
+    status: '已確認',
+    format: 'Gemini API 與企業產品／Gemini app 先向 Ultra 分批推出',
+    source: 'https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/',
+  },
+  {
+    id: 169,
+    date: '2026-11-05',
+    title: 'METR 發布 Anthropic AI 研發加速高存取評估',
+    type: '研究',
+    company: 'METR／Anthropic',
+    status: '已確認',
+    format: '約 1.9 倍為高不確定估計／關鍵證據遭刪節',
+    source: 'https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/',
+  },
+  {
     id: 168,
     date: '2026-11-04',
     title: 'OpenAI 發布 Images 2.6 與原生 GIF／SVG 工作流',
@@ -13367,7 +13612,7 @@ export const dailyBriefing20261104 = {
   ],
 };
 
-export const dailyBriefing = {
+export const dailyBriefing20261105 = {
   date: '2026 年 11 月 5 日',
   updatedAt: '10:28',
   readingMinutes: 5,
@@ -13471,5 +13716,128 @@ export const dailyBriefing = {
     { id: 10, name: 'Axios', title: 'Data center election backlash signals AI slowdown', url: 'https://www.axios.com/2026/11/04/ai-data-center-election-slowdown', type: '新聞' },
     { id: 11, name: 'Wired', title: 'The Results Are In: Voters Hate Data Centers', url: 'https://www.wired.com/story/the-results-are-in-voters-hate-data-centers/', type: '新聞與社區觀點' },
     { id: 12, name: 'Ars Technica', title: 'Big Tech claims voters’ AI backlash is anti-Trump, not anti-tech', url: 'https://arstechnica.com/tech-policy/2026/11/big-tech-claims-voters-ai-backlash-is-anti-trump-not-anti-tech/', type: '新聞與產業觀點' },
+  ],
+};
+
+export const dailyBriefing = {
+  date: '2026 年 11 月 6 日',
+  updatedAt: '09:47',
+  readingMinutes: 6,
+  title: 'AI 能力與建設同步加速：資安、影片、研發與資料中心都進入驗證時刻',
+  summary:
+    '最近 24 小時有四件事通過至少三個獨立免費來源門檻：OpenAI 推出受限存取的 GPT‑6 Cyber，也在選後提出資料中心社區契約與政策藍圖；Google 讓 Gemini Omni 1.2 Flash 一般可用；METR 則以 Anthropic 內部資料估計，可明確評分任務上的模型研發進步速度約翻倍。能力與基礎設施同步加速，也壓縮修補、審核與治理的反應時間。',
+  lead:
+    '今天的四則消息都在回答「AI 加速之後，誰來驗證」。GPT‑6 Cyber 能大量搜尋並重現漏洞，但公開數字尚待維護者逐項稽核；Gemini Omni 1.2 Flash 把 15 秒影片、對話編修與降價三成帶入 API，獨立實測卻顯示不同端點與場景表現不一；METR 估計 Anthropic 研發速度約為過去 1.9 倍，但關鍵證據遭刪節；OpenAI 另承諾未來自有資料中心公開水電與噪音、避免廣泛 NDA，惟仍是自願框架。能力、成本與建設速度都在改善，驗證、修補與透明度卻不會自動跟上。[1][2][3][4][5][6][7][8][9][10][11][12][13][14][15]',
+  sections: [
+    {
+      heading: '今日全貌：四件事通過門檻，數字、承諾與可執行性分開處理',
+      paragraphs: [
+        {
+          text: 'GPT‑6 Cyber 由 OpenAI 公告、系統卡、Reuters 與 Axios 交叉核對；Omni 1.2 Flash 由 Google、Android Authority、The Next Web 及 20 次具名 API 測試整理；Anthropic 研發加速使用 METR 原始報告、AP 與公司具名回應；社區契約則由 OpenAI 文件、Bloomberg、Axios 與資料中心專業媒體核對。每案都至少有原始事實、外部核對與限制，不把同一公司多頁當成三個獨立來源。[1][2][3][4][5][6][7][8][9][10][11][12][13][14][15]',
+          citations: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15],
+        },
+        {
+          text: '今天最容易被誤讀的三個數字是 948、0.07 與 1.9。948 是 OpenAI 管線建立 working exploit 的 Linux 問題數，不等於 948 個獨立確認的重大零日；每秒 0.07 美元是 720p API 名目價格，不含反覆重生與 upscale 的完整工作流成本；1.9 倍則是 METR 對可明確評分任務的趨勢估計，不是 Anthropic 所有研發工作的精確加速率。[1][3][4][5][8][9][10]',
+          citations: [1, 3, 4, 5, 8, 9, 10],
+        },
+      ],
+    },
+    {
+      heading: '資安攻防：GPT‑6 Cyber 把漏洞研究變成高吞吐代理流程',
+      paragraphs: [
+        {
+          text: 'OpenAI 將 GPT‑6 Cyber 提供給部分 Daybreak Red 審核客戶，資安能力列為 Preparedness Framework 的 Critical。公司稱模型協助找出 81 個此前未知的 Firefox 漏洞，並對 1,724 個 Linux kernel 問題中的 948 個建立本機提權 exploit；Axios 報導這套 Linux 管線約耗用 120 萬美元 API credits。模型也可協助驗證修補，而非只產生攻擊程式。[1][3][4]',
+          citations: [1, 3, 4],
+        },
+        {
+          text: '外部評估讓結論更克制：Irregular 的 FrontierCyber 中，GPT‑6 Cyber 解出 288 題中的 90 題，反而略低於 GPT‑6 Astra 的 96 題；兩者都沒有攻破完整強化目標或 15 題最高難度挑戰。真正產業風險不是「模型無所不能」，而是中等難度漏洞被更快、更大量地找出，開源維護者、供應商與企業修補窗口因而縮短。[2][4]',
+          citations: [2, 4],
+        },
+      ],
+    },
+    {
+      heading: '影片生產：Omni 1.2 Flash 降低反覆生成成本，但入口與端點仍不一致',
+      paragraphs: [
+        {
+          text: 'Google 將 Gemini Omni 1.2 Flash 推向 API 與企業一般可用，影片可在 3–15 秒間指定，720p 名目價格降到每秒 0.07 美元，並支援參考素材、多輪編修、360p／720p 草稿與 1080p／4K upscale。Gemini app 先向 Ultra 訂閱者推出，Flow 與 Google Vids 則提供部分免費使用，因此「一般可用」仍要按入口、帳號與地區拆開理解。[5][6][7]',
+          citations: [5, 6, 7],
+        },
+        {
+          text: 'Segmind 的 20 次具名測試顯示，模型在文字、流程圖、圖表動畫、產品 callout 與既有影片單點修改較穩，呼叫時間約 28–136 秒；真人電影感、複雜數值圖與背景替換仍較弱，refine 端點在發布當天甚至回傳尚不可用。這不是大型盲測，且 Segmind 自己銷售 API，但至少提供了供應商展示之外的成本、延遲與失敗樣本。[8]',
+          citations: [8],
+        },
+      ],
+    },
+    {
+      heading: '研發治理：METR 看見約翻倍的進步速度，也看見透明度的天花板',
+      paragraphs: [
+        {
+          text: 'METR 在 11 週內取得 Anthropic 的內部模型分數、效率資料、員工調查、程式與實驗使用量並進行訪談，估計 2025 年 10 月後可明確評分任務的能力成長率約為先前 1.9 倍，95% 統計區間為 1.5–2.8 倍；主觀不確定範圍更大，1.3 或 3 倍都不意外。研究者認為多數加速可能來自 AI 輔助，卻沒有證據顯示 AI 已能完全自主完成最關鍵的模型訓練工作。[9][10]',
+          citations: [9, 10],
+        },
+        {
+          text: 'Anthropic 共同創辦人 Sam McCandlish 接受「AI 正在加速研發、幅度難以精確估計」的方向，也承認大量刪節妨礙外界檢查。METR 指出，多數最關鍵證據遭 Anthropic 刪去，評估員沒有直接系統存取，也未能提供足夠方法讓外部重現。這份報告是高訊號預警，不是已完成的公開科學驗證。[9][10][11]',
+          citations: [9, 10, 11],
+        },
+      ],
+    },
+    {
+      heading: '基礎設施治理：OpenAI 把水電、噪音與 NDA 寫入社區承諾',
+      paragraphs: [
+        {
+          text: '在多州選民大幅支持限制資料中心措施兩天後，OpenAI 發布 National Community Compact 與 Compute Campus Policy Blueprint。公司承諾未來直接擁有和營運的園區自行負擔用電與必要電網成本、提供財務保證、公開場址水電與獨立噪音研究、年度報告在地雇用，並避免對公職人員使用廣泛 NDA。[12][13][14][15]',
+          citations: [12, 13, 14, 15],
+        },
+        {
+          text: '政策藍圖另主張大型用電戶應支付新增電網成本，稅務優惠需公開、量化且可在未達標時追回。限制是這些仍屬自願承諾與立法建議，且適用文字只明確涵蓋未來自有自營園區；地方契約範本、違約救濟、居民申訴、第三方驗證與合作園區是否納入都未確定。諮詢與年度報告不等於社區已有法律上的否決權。[12][13][14]',
+          citations: [12, 13, 14],
+        },
+      ],
+    },
+    {
+      heading: '消息關聯與市場影響：速度提升會把驗證能力變成新的稀缺資源',
+      paragraphs: [
+        {
+          text: '四案的共同結構是「產出與建設變快、審查沒有自動變快」。資安模型可一次交付更多漏洞，維護者必須分類、重現與修補；影片模型降低單次價格，品牌與平台仍要處理授權與大量版本 QA；AI 協助研究提高實驗吞吐，治理機構需要更頻繁的外部評估；資料中心擴張則需要地方政府與居民能核對水電、噪音、費率與承諾履行。[1][5][8][9][12][14]',
+          citations: [1, 5, 8, 9, 12, 14],
+        },
+        {
+          text: '對企業與政府採購，新的比較重點會從「模型能不能做」轉成可驗收的營運指標：漏洞誤報與修補接受率、影片一次成功率與完整成本、研發加速的測量方法與第三方發布權，以及園區水電與社區承諾的可執行條款。能提供重現資料、失敗樣本、退出、clawback 與獨立稽核的供應商，會比只提供漂亮平均分數更能降低風險。[2][4][8][9][10][12][13]',
+          citations: [2, 4, 8, 9, 10, 12, 13],
+        },
+      ],
+    },
+    {
+      heading: '未確定處與後續觀察：維護者確認、產品一致性與不受控的公開權',
+      paragraphs: [
+        {
+          text: 'GPT‑6 Cyber 要追 Linux 與 Mozilla 維護者逐項確認、重複與誤報率、修補接受時間及 Daybreak 是否發生越界；Omni 1.2 Flash 要比較不同入口的 15 秒、refine、參考素材與 4K 可用性，並以同一素材測試人物一致性、文字正確率、拒絕率、總成本與延遲。[1][2][4][5][6][8]',
+          citations: [1, 2, 4, 5, 6, 8],
+        },
+        {
+          text: 'METR／Anthropic 要追公司承諾的後續報告、固定測量方法、可公開的刪節清單，以及評估者是否能在不需供應商批准下發布不利結果；社區 compact 則要逐場址核對法律效力、合作園區範圍、第三方驗證與違約救濟。AI 日曆已加入今天四件事件；NVIDIA AI Day Seoul、Microsoft Ignite、AWS re:Invent、NeurIPS、AAAI‑27 與 MWC Barcelona 的官方日期均維持不變，未發現延期或取消。[9][10][11][12][13][14][15]',
+          citations: [9, 10, 11, 12, 13, 14, 15],
+        },
+      ],
+    },
+  ],
+  conclusion:
+    '今天的綜合判讀是，AI 的下一輪競爭不只是讓代理、影片、研究與算力園區更快，而是能否同步擴充驗證與責任系統。GPT‑6 Cyber 需要讓維護者有能力吸收漏洞洪流，Omni 1.2 Flash 需要把一次成功率、完整成本與授權納入工作流，Anthropic 的研發加速需要不能被受評公司單方面刪節的外部檢查，資料中心社區契約則要從自願承諾變成可核驗、可追責的地方條款。當產出與建設速度快過人類審核，最有價值的能力會從「再生成更多」轉向「更快判斷哪些結果可信、哪些承諾能執行、哪些計畫必須停止」。',
+  sources: [
+    { id: 1, name: 'OpenAI', title: 'GPT‑6 Cyber: Advancing the frontier of aligned cybersecurity agents', url: 'https://openai.com/index/introducing-gpt-6-cyber/', type: '官方公告' },
+    { id: 2, name: 'OpenAI Deployment Safety Hub', title: 'GPT‑6 Cyber System Card', url: 'https://deploymentsafety.openai.com/gpt-6-cyber', type: '技術文件與外部評估摘要' },
+    { id: 3, name: 'Reuters（Investing.com 轉載）', title: 'OpenAI launches GPT-6 Cyber with “Critical” cybersecurity rating', url: 'https://www.investing.com/news/stock-market-news/openai-launches-gpt6-cyber-with-critical-cybersecurity-rating-5005229', type: '新聞' },
+    { id: 4, name: 'Axios', title: 'New OpenAI model targets 948 Linux security flaws', url: 'https://www.axios.com/2026/11/05/openai-linux-cyber-model', type: '新聞與產業影響' },
+    { id: 5, name: 'Google', title: 'Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips', url: 'https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/', type: '官方公告' },
+    { id: 6, name: 'Android Authority', title: 'Google announces Gemini Omni 1.2 Flash with 15-second videos', url: 'https://www.androidauthority.com/google-gemini-omni-1-2-flash-announced-3732209/', type: '新聞與可用性分析' },
+    { id: 7, name: 'The Next Web', title: 'Google’s Gemini Omni 1.2 Flash makes 15-second AI videos for less', url: 'https://thenextweb.com/news/google-gemini-omni-1-2-flash-video-15-seconds-price-cut', type: '新聞' },
+    { id: 8, name: 'Segmind／Rohit Rao', title: 'Gemini Omni 1.2 Flash: Google’s New Gemini Video API Tested', url: 'https://blog.segmind.com/gemini-omni-1-2-flash-review/', type: '具名技術實測' },
+    { id: 9, name: 'METR', title: 'Independent Assessment of AI R&D Acceleration at Anthropic in October 2026', url: 'https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/', type: '研究' },
+    { id: 10, name: 'Associated Press', title: 'Anthropic is rapidly accelerating AI development amid slowdown calls', url: 'https://apnews.com/article/anthropic-metr-ai-claude-acceleration-9cf8c590ffc1abdb489179bdccc69c23', type: '新聞與獨立採訪' },
+    { id: 11, name: 'Sam McCandlish／Anthropic', title: 'Response to METR’s AI R&D acceleration assessment', url: 'https://x.com/Sam_McCandlish/status/2118422266669371519', type: '受評公司具名回應' },
+    { id: 12, name: 'OpenAI', title: 'Setting a new standard for responsible AI infrastructure', url: 'https://openai.com/index/setting-new-standard-responsible-ai-infrastructure/', type: '官方公告與政策文件' },
+    { id: 13, name: 'Bloomberg（Yahoo Finance 轉載）', title: 'OpenAI to Change How It Handles Data Center Efforts After Outcry', url: 'https://finance.yahoo.com/technology/ai/articles/openai-change-handles-data-center-100000019.html', type: '新聞' },
+    { id: 14, name: 'Axios', title: 'Big Tech scrambles to offer voters a new AI deal', url: 'https://www.axios.com/2026/11/05/ai-data-center-election-backlash-concessions', type: '新聞與政治影響' },
+    { id: 15, name: 'Data Center Dynamics', title: 'OpenAI promises to drop NDAs and increase community transparency', url: 'https://www.datacenterdynamics.com/en/news/openai-promises-to-drop-ndas-and-increase-community-transparency-following-anti-data-center-wave/', type: '產業新聞' },
   ],
 };
