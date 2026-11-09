@@ -8105,6 +8105,16 @@ export const articles: Article[] = [
 
 export const calendarEvents = [
   {
+    id: 174,
+    date: '2026-11-10',
+    title: 'Anthropic「The Briefing: Work at the Frontier」企業產品直播',
+    type: '產品活動',
+    company: 'Anthropic',
+    status: '已確認',
+    format: '線上直播／9:30 AM PST；產品內容待活動正式公布',
+    source: 'https://www.anthropic.com/events/the-briefing-work-at-the-frontier-ls',
+  },
+  {
     id: 173,
     date: '2027-02-01',
     title: 'OpenAI GPT-5.5-Cyber Preview API 停止服務',

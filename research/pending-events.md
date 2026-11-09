@@ -2,6 +2,21 @@
 
 此檔只保存尚未達到正式發布門檻的事件。事件取得至少三個彼此獨立、免費且能直接閱讀的來源前，不得進入首頁或每日 AI 重點。
 
+## 2026-11-09 補查（10:10 CST）
+
+補查範圍：承接 01:43 CST 的完整檢查，搜尋至 10:10 CST。重新檢視主要 AI 公司官方公告、AP／Reuters／Axios／TechCrunch／Ars Technica 等具編輯制度媒體、研究與資安來源，以及前次保留線索；仍沒有新事件取得至少三個彼此獨立、免費、可直接閱讀且確實討論同一事件的來源，因此不新增 11 月 9 日正式文章或每日 AI 重點。
+
+- 美國 CAISSI 非正式向白宮回報：新增頁面均為 AP 稿件轉載或明確依 AP 整理；白宮、商務部、NIST／CAISSI 與國會仍未發布能獨立確認新回報線的文件。維持未發布。
+- Anthropic／OnePWR：Piper Sandler 的第一手交易頁可確認 2026 年 9 月曾擔任 OnePWR 獨家財務顧問，以 34 億美元把發電平台出售給一間未具名 frontier AI lab；這提高交易存在的可信度，但沒有指出 Anthropic、1.7GW、Caterpillar 設備、場址或交付條件。Anthropic 身分與細節仍只有 FT 單一報導鏈，Reuters 也明載無法立即獨立核實，因此維持未發布。
+- 其他新頁面多為 11 月 5–7 日既有模型、融資、資安研究、Meta Muse Spaces、Crusoe／Google 資料中心交易與美國期中選舉後分析的延後整理；原始事件早於本次窗口，或沒有形成三條獨立證據鏈，不以搜尋收錄時間重新包裝。
+
+### 補查來源與日曆
+
+- Piper Sandler：https://www.pipersandler.com/investment-banking-transactions/onepwr-solutions-20260901
+- AP／CAISSI：https://apnews.com/article/d3318eb2cf011df53e9ddb3e03d25f13
+- AI 日曆新增 Anthropic 官方確認的 2026 年 11 月 10 日「The Briefing: Work at the Frontier」企業產品直播；官方活動頁顯示 9:30 AM PST，未把活動預告當成已發布產品。NVIDIA AI Day Seoul 仍於 11 月 9–10 日舉行；Ignite、re:Invent、NeurIPS、AAAI-27、MWC Barcelona 與既有模型退場日期未見延期或取消。
+- Anthropic 活動頁：https://www.anthropic.com/events/the-briefing-work-at-the-frontier-ls
+
 ## 2026-11-09 檢查（01:43 CST）
 
 檢查範圍：2026-11-08 01:42 至 2026-11-09 01:42（台北時間）。交叉搜尋主要 AI 公司與政府公告、AP／Reuters／Axios／TechCrunch 等具編輯制度媒體、研究與技術來源、具名社群及產業線索；排除同一通訊社轉載、內容農場、無署名彙整、付費牆片段、搜尋摘要與無法核對原文的改寫。
