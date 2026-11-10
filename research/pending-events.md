@@ -2,6 +2,34 @@
 
 此檔只保存尚未達到正式發布門檻的事件。事件取得至少三個彼此獨立、免費且能直接閱讀的來源前，不得進入首頁或每日 AI 重點。
 
+## 2026-11-10 檢查（10:14 CST）
+
+檢查範圍：2026-11-09 09:56 至 2026-11-10 10:14（台北時間）。交叉搜尋主要 AI 公司與研究機構公告、具編輯制度媒體、原始評測與產業報導；排除同一通訊社轉載、內容農場、無署名改寫、付費牆片段與無法核對原文的摘要。本次有四件事通過至少三個彼此獨立、免費且直接討論同一事件的來源門檻並發布：Anthropic Claude Fable／Mythos 5.2、Meta Muse Ember、Google TPU 8tx／8i Max，以及 NVIDIA 董事會獨立調查。每篇均納入第一手文件、獨立媒體、外部評測或受影響面向，並把供應商主張、外部驗證與未證實指控分開。
+
+### OpenAI Control Room
+
+- 狀態：OpenAI 已發布可在研究推理工作超出限制時中止執行的 Control Room，官方說明最長可在 35 秒內停止工作；目前能直接核對技術範圍與限制的內容仍以 OpenAI 第一手文件為主。
+- 不發布原因：尚未取得另外兩條彼此獨立、具實質技術查證且直接討論同一發布事件的免費來源。搜尋結果多為短篇改寫，沒有獨立測試中止延遲、權限隔離、失效模式或實際部署範圍，不能把轉述當成三方證實。
+- 官方來源：https://openai.com/index/introducing-control-room/
+
+### ChatGPT Enterprise 登上 AWS Marketplace
+
+- 狀態：OpenAI 已確認 ChatGPT Enterprise 可透過 AWS Marketplace 採購；這可證實通路與採購整合，但不等於產品能力或資料治理條款有新的實質變動。
+- 不發布原因：目前只有 OpenAI 公告與 Marketplace／合作通路資料，尚缺至少兩條彼此獨立、能核對合約、計價、區域、採購限制或企業影響的實質報導，因此只列入日曆，不發布正式文章。
+- 官方來源：https://openai.com/index/chatgpt-enterprise-aws-marketplace/
+
+### NVIDIA AI Day Seoul 與其他研究線索
+
+- NVIDIA AI Day Seoul 於 11 月 9–10 日進行中；本次可讀新內容主要是 NVIDIA 官方直播與產品展示，沒有形成三條獨立查證鏈。若會後出現可核對的新產品、客戶部署或基準，再依正式門檻評估。
+- 最近 24 小時新增的多篇 arXiv、機器人展示與單一公司研究公告仍只有論文／供應商本身，或只有一篇媒體解讀，未把單篇研究誤寫成已被外界共同確認的重大事件。
+- 前次待查的 CAISSI 非正式回報仍只有 AP 原始報導鏈；Anthropic／OnePWR 的買方身分、容量、場址與交付細節仍未獲買賣雙方或另一條獨立證據確認，均維持未發布。
+
+### AI 日曆核對
+
+- 重新核對執行日前後各 180 天並保留歷史；新增本日四件已發布事件，以及 OpenAI Control Room、ChatGPT Enterprise AWS Marketplace 兩筆已確認事件。日曆標記反映「事件已確認」，不把尚未達文章三方門檻的項目提升為正式情報文章。
+- NVIDIA 官方仍列 AI Day Seoul 為 11 月 9–10 日；Anthropic「The Briefing: Work at the Frontier」仍為 11 月 10 日 9:30–11:00 PST；Microsoft Ignite 維持 11 月 17–20 日；AWS re:Invent 維持 11 月 30 日至 12 月 4 日；NeurIPS 維持 Sydney 12 月 6–12 日、Atlanta／Paris 12 月 9–13 日；AAAI-27 維持 2027 年 2 月 16–23 日；MWC Barcelona 維持 2027 年 3 月 1–4 日。未發現取消、延期或相互矛盾的新官方資訊。
+- 日曆來源：https://www.nvidia.com/en-us/events/ai-day-seoul/ 、https://www.anthropic.com/events/the-briefing-work-at-the-frontier-ls 、https://ignite.microsoft.com/en-US/home 、https://neurips.cc/ 、https://aaai.org/conference/aaai/aaai-27/ 、https://www.mwcbarcelona.com/
+
 ## 2026-11-09 補查（10:10 CST）
 
 補查範圍：承接 01:43 CST 的完整檢查，搜尋至 10:10 CST。重新檢視主要 AI 公司官方公告、AP／Reuters／Axios／TechCrunch／Ars Technica 等具編輯制度媒體、研究與資安來源，以及前次保留線索；仍沒有新事件取得至少三個彼此獨立、免費、可直接閱讀且確實討論同一事件的來源，因此不新增 11 月 9 日正式文章或每日 AI 重點。
