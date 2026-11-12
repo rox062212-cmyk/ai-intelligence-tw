@@ -2,6 +2,37 @@
 
 此檔只保存尚未達到正式發布門檻的事件。事件取得至少三個彼此獨立、免費且能直接閱讀的來源前，不得進入首頁或每日 AI 重點。
 
+## 2026-11-12 檢查（09:52 CST）
+
+檢查範圍：2026-11-11 09:00 至 2026-11-12 09:52（台北時間）。交叉搜尋主要 AI 公司與研究機構公告、具編輯制度媒體、科學／技術來源、具名產業分析及受影響方觀點；排除同一通訊社轉載、同一公司多頁、內容農場、無署名改寫、付費牆片段、搜尋摘要與無法核對原文的彙整。本次五件事通過至少三個彼此獨立、免費、可直接閱讀且確實討論同一事件的來源門檻並發布：Google DeepMind AlphaGenome 2、Databricks always-on Genie、Alibaba Qwen4-Max Preview、Baidu ERNIE 5.5 Flash Preview，以及台積電董事會核准對 Anthropic／OpenAI 各最多投資 5 億美元。文章都把官方規格或主張、外部脈絡、限制與尚待驗證處分開。
+
+### Anthropic Claude 工作套件與 Meetings 狀態
+
+- 狀態：Anthropic 於 11 月 10 日公布 Claude in Sheets、Whiteboards、Data、Interactive Connectors 與 Meetings；官方原文將 Meetings 標為「coming soon」，部分媒體則以 beta／推出描述，兩者的可用狀態不能混寫。
+- 不發布原因：原始事件早於本次固定 24 小時窗口。此案已列入 AI 日曆，等待 Anthropic 確認 Meetings 實際開放範圍、方案、區域、資料保留與企業管理控制後再評估新事件。
+- 官方來源：https://www.anthropic.com/news
+
+### OpenAI Businesses in ChatGPT 與收購 Odessia
+
+- 狀態：Businesses in ChatGPT beta 與 OpenAI 收購旅遊新創 Odessia 的原始公告均為 11 月 10 日；可讀媒體報導足以支持事件背景，但不在本次嚴格窗口內。
+- 不發布原因：不以次日整理或搜尋重新收錄時間把舊事件包裝成今日新聞。兩案保留在日曆；後續若出現正式開放、交易完成、定價、資料使用條款或產品整合等新的可查證進展，再重新計算三方來源。
+
+### 紐約 RAISE Act 申報入口
+
+- 狀態：紐約州近期啟用 RAISE Act 相關申報入口，但本次能直接核對「入口已開」這個新事件的獨立報導主要只有 TechCrunch；既有法案文本與舊報導只能作背景，不能充作同一新事件的三條來源。
+- 不發布原因：缺少州政府具體操作公告與另一條獨立查證，無法確認適用主體、申報時點、資料欄位、豁免與執法流程。2027 年 1 月 1 日法案生效日已列入日曆。
+
+### 其他排除線索
+
+- OpenAI veterans 相關頁面屬 2025 年既有計畫的數字更新，沒有形成一個具三條獨立來源、可清楚界定的新發布事件，不列正式文章。
+- Qwen4-Max Preview 只短期開放、沒有權重、公開技術報告、正式價格與第三方基準；ERNIE 5.5 Flash Preview 是後訓練中間檢查點，速度與評測仍為供應商數據。兩案因「發布與可用性」本身有四條獨立來源而成文，但文章明確不把效能主張視為外部證實。
+
+### AI 日曆核對
+
+- 重新核對執行日前後各 180 天並保留歷史；新增本次五件正式事件，以及 Claude 工作套件、Businesses in ChatGPT、Odessia 收購與 2027 年 RAISE Act 生效日。日曆的「已確認」只代表事件或日期有來源，不代表未成文項目已達正式文章門檻。
+- Anthropic 更新後的 Usage Policy 已於 11 月 12 日生效；Microsoft Ignite 仍為 11 月 17–20 日；AWS re:Invent 仍為 11 月 30 日至 12 月 4 日；NeurIPS 官方仍列 Sydney 12 月 6–12 日、Atlanta／Paris 12 月 9–13 日；AAAI-27 仍為 2027 年 2 月 16–23 日；GSMA 仍列 MWC Barcelona 為 2027 年 3 月 1–4 日。未發現上述活動取消或延期。
+- 日曆來源：https://www.anthropic.com/news/2026-usage-policy-update 、https://ignite.microsoft.com/en-US/home 、https://aws.amazon.com/events/reinvent/ 、https://neurips.cc/ 、https://aaai.org/conference/aaai/aaai-27/ 、https://www.gsma.com/about-us/regions/europe/gsma_events/mwc27-barcelona/
+
 ## 2026-11-10 檢查（10:14 CST）
 
 檢查範圍：2026-11-09 09:56 至 2026-11-10 10:14（台北時間）。交叉搜尋主要 AI 公司與研究機構公告、具編輯制度媒體、原始評測與產業報導；排除同一通訊社轉載、內容農場、無署名改寫、付費牆片段與無法核對原文的摘要。本次有四件事通過至少三個彼此獨立、免費且直接討論同一事件的來源門檻並發布：Anthropic Claude Fable／Mythos 5.2、Meta Muse Ember、Google TPU 8tx／8i Max，以及 NVIDIA 董事會獨立調查。每篇均納入第一手文件、獨立媒體、外部評測或受影響面向，並把供應商主張、外部驗證與未證實指控分開。

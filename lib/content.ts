@@ -29,6 +29,250 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    id: 'alphagenome-2-2026-11-11',
+    image: '/news/alphagenome-2.png',
+    imageAlt: '同一段 DNA 在心肌、免疫與神經細胞中呈現不同作用的彩色科學概念圖',
+    category: 'AI 科學與生醫',
+    title: 'AlphaGenome 2 把 DNA 變異解析推進到細胞層級，但仍不是臨床診斷工具',
+    summary:
+      'Google DeepMind 的 AlphaGenome 2 以超過 1.07 億個單細胞資料、68 種組織訓練，可針對特定細胞類型預測 DNA 變異如何改變基因表現。Nature 訪問的科學家肯定其細胞特異性進展，也提醒預測仍須濕實驗驗證；官方明確限制為研究用途。',
+    publishedAt: '2026-11-12 09:52',
+    updatedAt: '2026-11-12 09:52',
+    tags: ['Google DeepMind', 'AlphaGenome 2', '基因體', '單細胞', '生醫研究', 'AI for Science'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'Google DeepMind 原始公告與 API 文件確認架構、訓練資料、存取和公司基準；Nature 以具名科學家採訪核對價值與限制；Financial News 與 Frontword 獨立整理發布、技術差異及商業存取。近兩倍變異辨識與 30%／16% 等數字仍主要來自開發團隊測試，尚缺廣泛外部重現與臨床驗證。',
+    body: [
+      {
+        heading: '共同確認的事實：從整體組織平均值走向特定細胞與狀態',
+        text: 'Google DeepMind 11 月 11 日發布 AlphaGenome 2。第一代一次輸出多種整體組織訊號；新版改為條件式模型，讓研究者輸入一段最長約 100 萬 DNA 字母及指定的組織、細胞類型或狀態，再預測基因表現、染色質可及性、組蛋白修飾與 DNA 甲基化等讀值。非商業研究可使用 API，商業研究仍是私有預覽。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '能力證據：細胞特異性更強，但核心成績仍由開發者提供',
+        text: '官方稱模型以人類與小鼠、超過 1.07 億個單細胞輪廓及 68 種組織訓練，在部分測試中找出的細胞基因表現相關變異接近前代兩倍；Nature 報導它在已知發炎性腸病機制上重現部分訊號，顯示模型能協助優先排序實驗。這些結果支持研究價值，卻不等於每種細胞、族群與疾病都同樣準確。[1][2]',
+        citations: [1, 2],
+      },
+      {
+        heading: '專業觀點與限制：縮小候選範圍，不取代實驗與臨床判讀',
+        text: 'Nature 訪問的研究者認為，補上細胞類型特異性解決了前代在實際研究中的重要缺口；同時，模型輸出仍是依訓練資料推算的分子層預測，會受資料覆蓋、細胞製備偏差與未見狀態影響。DeepMind 自己也明示，AlphaGenome 2 未經臨床或診斷核准。藥物標的或病因結論仍需遺傳學、細胞與動物實驗驗證。[1][2][4]',
+        citations: [1, 2, 4],
+      },
+      {
+        heading: '產業影響：生醫 AI 的競爭從通用模型轉向專業模型加代理工作台',
+        text: 'AlphaGenome 2 將進入 Google Antigravity 的 Skills，意味科學家未來可能由代理編排變異排序、查詢資料與實驗規劃。這可縮短研究前期，但也把資料授權、API 配額、結果可重現性與平台依賴帶入生醫流程。企業採用時應把外部基準、失敗樣本與實驗驗證成本一併納入，而不是只比較單一命中率。[1][3][4]',
+        citations: [1, 3, 4],
+      },
+      {
+        heading: '綜合判讀',
+        text: 'AlphaGenome 2 的實質進展，是把 DNA 變異的效果從「在哪個組織」細化到「在哪類細胞、何種狀態」；這對找出疾病機制與實驗優先順序很有價值。但目前證據最適合支持研究工具定位，不足以支持臨床診斷或藥物效果承諾。接下來應追第三方重現、不同族群與罕見細胞表現、校準與假陰性、API 可重現性，以及濕實驗能否持續確認其預測。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Google DeepMind', type: '官方公告', title: 'AlphaGenome 2: Deciphering how cells read DNA to better understand disease', url: 'https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/', date: '2026-11-11', reliability: '第一手官方來源', reliabilityNote: '直接確認模型架構、訓練資料、公司基準、API 存取與研究用途限制；效能結果由開發團隊提供。' },
+      { id: 2, name: 'Nature', type: '新聞', title: "DeepMind's ultra-powerful AI for genome mapping wows scientists", url: 'https://www.nature.com/articles/d41586-026-03673-0', date: '2026-11-11', reliability: '可信媒體', reliabilityNote: '科學新聞編輯制度與具名領域專家採訪，補充實際研究價值、前代缺口與仍需實驗驗證的限制。' },
+      { id: 3, name: 'Financial News', type: '新聞', title: 'Google unveils DNA analysis model AlphaGenome 2, which precisely predicts cell-specific variants', url: 'https://en.fnnews.com/news/202611120717379785', date: '2026-11-12', reliability: '可信媒體', reliabilityNote: '獨立核對發布、條件式模型、單細胞訓練與研究存取；多數效能數字仍源於 Google。' },
+      { id: 4, name: 'Frontword', type: '新聞', title: 'AlphaGenome 2 predicts DNA variant impact on cells', url: 'https://frontword.com/innovation/alphagenome-2-dna-variant-disease-model/', date: '2026-11-11', reliability: '可信媒體', reliabilityNote: '整理產品範圍、產業使用案例與計算限制，明確區分研究預測和臨床用途。' },
+    ],
+  },
+  {
+    id: 'databricks-always-on-genie-2026-11-11',
+    image: '/news/databricks-genie-2026.png',
+    imageAlt: '企業資料、文件與應用程式通過權限閘門匯入持續運作代理的彩色概念圖',
+    category: '企業 AI 與代理',
+    title: 'Databricks 推第二代 Genie：代理可長時間主動工作，治理重點轉向「能做什麼」',
+    summary:
+      '第二代 Genie 可接收目標、在背景執行長任務並主動送出結果；Genie Ontology 已一般可用，但 Always-on Genie、Search 與 Ontology Manager 仍將進入預覽或 beta。外部分析肯定企業語意層，也警告只有資料權限不夠，還需代理身分、行動上限、人工核准與完整稽核軌跡。',
+    publishedAt: '2026-11-12 09:51',
+    updatedAt: '2026-11-12 09:51',
+    tags: ['Databricks', 'Genie', 'AI 代理', '企業資料', 'Ontology', '治理'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'Databricks 公告確認產品範圍、可用性與公司客戶案例；TechCrunch 獨立採訪執行長使用情境；TechTarget 訪問三位產業分析者，補充語意層價值、競爭脈絡與行動治理缺口。91% 任務通過率與客戶成效為供應商安排或合作基準，尚無公開獨立重現。',
+    body: [
+      {
+        heading: '共同確認的事實：從問答助手轉成能接手目標的持續代理',
+        text: 'Databricks 11 月 11 日發布第二代 Genie，主打把一個目標交給代理後，由它持續監看資料、分解步驟、呼叫工具、在背景執行並透過 priority inbox 或電子郵件回報。Genie Ontology 已一般可用；Always-on Genie、Genie Search 與 Ontology Manager 則是即將進入 preview 或 beta，不能把整套功能都寫成已全面上線。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '資料脈絡：Ontology 與 Search 是能力基礎，不只是介面更新',
+        text: 'Genie Ontology 從資料表、查詢、指標、文件與使用方式整理企業定義，讓代理理解「活躍客戶」或「可信營收」在同一公司內代表什麼；Genie Search 則跨湖倉與 Google Drive、Jira、Confluence 等來源找資料。TechTarget 的分析者認為，這個語意層比「一直在線」本身更關鍵，因企業代理常敗在缺少脈絡而不是模型不夠大。[1][3]',
+        citations: [1, 3],
+      },
+      {
+        heading: '成效證據與競爭：客戶案例有方向性，但不能當作普遍保證',
+        text: 'Databricks 引述 HelloFresh 稱辨識廣告優勝者的時間縮短 75%，並公布與 Turing 建立的測試中，加入 Ontology 的 Genie 通過 91% 企業任務。這些數字說明可能效益，但測試集、部署條件與選樣由供應商參與；TechCrunch 的執行長案例也屬內部使用。外部客戶仍需以自己的權限、資料品質與失敗成本重做驗收。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '反方與限制：讀取治理不等於行動治理',
+        text: 'TechTarget 訪問的分析者指出，企業不只要控制代理能讀什麼，還要控制它能做什麼：每個代理需要清楚身分、可執行動作上限、重大操作人工核准，以及完整推理與行動稽核。主動推送的錯誤答案也可能在無人提問時擴散。Always-on 能提高效率，同時會增加錯誤傳播、權限外溢與不可預測成本的半徑。[3]',
+        citations: [3],
+      },
+      {
+        heading: '綜合判讀',
+        text: '第二代 Genie 代表企業 AI 正從「有人問才回答」轉向「接手持續責任」。Databricks 的優勢在於資料平台、語意與治理放在同一層，但真正成熟度要看代理行動是否能逐步授權、撤銷、停機與稽核。後續應追 preview 實際開放、計價與運算成本、錯誤自信提示、跨系統寫入回滾、代理身分和客戶事故資料，而不只看示範中的主動性。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Databricks', type: '官方公告', title: 'Databricks Launches New Always-on Genie: Autonomous AI for Complex Enterprise Work', url: 'https://www.databricks.com/company/newsroom/press-releases/databricks-launches-new-always-genie-autonomous-ai-complex', date: '2026-11-11', reliability: '第一手官方來源', reliabilityNote: '直接確認產品組件、一般可用與預覽範圍、公司基準及客戶案例；成效數字由供應商與合作方提供。' },
+      { id: 2, name: 'TechCrunch', type: '新聞', title: "Databricks' new AI agent tells CEO Ali Ghodsi the unvarnished truth", url: 'https://techcrunch.com/2026/11/11/databricks-new-ai-agent-tells-ceo-ali-ghodsi-the-unvarnished-truth/', date: '2026-11-11', reliability: '可信媒體', reliabilityNote: '具名採訪核對長任務、內部使用與市場定位；未提供獨立生產環境評測。' },
+      { id: 3, name: 'TechTarget', type: '新聞', title: 'Databricks turns Genie into always-on agent for complex work', url: 'https://www.techtarget.com/news/databricks-turns-genie-into-always-on-agent-for-complex-work/874354/', date: '2026-11-11', reliability: '可信媒體', reliabilityNote: '企業資料專業媒體訪問多位分析者，補充 Ontology 價值、競爭與行動治理、透明度缺口。' },
+    ],
+  },
+  {
+    id: 'qwen4-max-preview-2026-11-11',
+    image: '/news/qwen4-max-preview.png',
+    imageAlt: '多模態長上下文資料流穿過短期預覽模型並分流到代理工具的彩色概念圖',
+    category: '模型與開發工具',
+    title: 'Alibaba 開放 Qwen4‑Max 短期預覽：100 萬 token、多模態與工具鏈先行，沒有基準與正式定價',
+    summary:
+      'Qwen4‑Max Preview 支援文字、圖片、影片、工具呼叫、結構化輸出及 OpenAI／Anthropic API 相容介面，上下文 100 萬 token、最大輸出 393,216 token。預覽只到 11 月 25 日並隨即退場，沒有公開權重、獨立基準或 pay-as-you-go 價格。',
+    publishedAt: '2026-11-12 09:50',
+    updatedAt: '2026-11-12 09:50',
+    tags: ['Alibaba', 'Qwen4-Max', '多模態', '長上下文', 'API', '模型預覽'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'QwenCloud 原始文件確認模型 ID、能力、上下文、輸出上限、Token Plan 與退場日；PC Watch、TechNode 與 ArtificialWatch 分別核對公開存取、官方帳號訊息與第一手模型清單。發布時沒有技術報告、供應商基準或獨立測試，不能推論性能領先或正式版規格。',
+    body: [
+      {
+        heading: '共同確認的事實：第一個 Qwen4 旗艦預覽，只開放兩週',
+        text: 'Alibaba 11 月 11 日開放 `qwen4-max-preview`，可在 Qwen app、QwenStudio、QwenWork、Qoder 與 Model Studio Token Plan 使用。官方文件列出文字、圖片與影片輸入、深度推理、函式與內建工具、網路搜尋、JSON 結構化輸出，以及相容 OpenAI Responses／Chat Completions 和 Anthropic Messages 的介面。預覽於 11 月 25 日午夜結束後退場。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '規格與成本邊界：100 萬上下文不等於 100 萬 token 都能可靠推理',
+        text: '官方列出的上下文為 100 萬 token，最大輸出 393,216 token，推理 token 與最終答案共用上限。模型僅供 Token Plan，沒有 pay-as-you-go 單價；夜間折扣也不能直接換算成一般 API 每項任務成本。長上下文規格只表示可送入的容量，仍需針對不同位置、跨段推理與工具使用測量有效召回。[1][2][4]',
+        citations: [1, 2, 4],
+      },
+      {
+        heading: '證據缺口：沒有權重、技術報告與公開基準',
+        text: '發布當天沒有模型參數、訓練方法、公開權重、供應商基準或第三方榜單。ArtificialWatch 先從 Qwen Chat 第一手模型清單與前端變動確認模型出現，PC Watch 與 TechNode 後續核對官方公告與存取；這些證據能確認產品存在與規格，不能證明它超越前代或其他旗艦模型。[2][3][4]',
+        citations: [2, 3, 4],
+      },
+      {
+        heading: '產業影響：API 相容與短期試用在爭奪開發者遷移成本',
+        text: '同時相容兩套主流 API、整合 Qoder 與辦公產品，讓團隊能較低成本把既有代理搬進 Alibaba 生態試用。反面是兩週後模型直接退場，沒有穩定版本與價格承諾，測試成果未必能投入生產。企業應把這次預覽視為相容性與工作流探索，而非可簽 SLA 的長期模型。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '綜合判讀',
+        text: 'Qwen4‑Max Preview 最有價值的訊號是 Alibaba 已把下一代旗艦放入多模態、工具與跨 API 工作流，但證據仍停在「能存取、規格已列出」。沒有基準、技術報告與正式供應條件前，不宜把 Qwen4 寫成性能換代已完成。後續應追正式模型日期、權重與授權、每 token 價格、有效長上下文、工具可靠性、安全文件與第三方重現。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'QwenCloud', type: '官方公告', title: 'Latest model: Qwen4-Max-Preview', url: 'https://docs.qwencloud.com/developer-guides/getting-started/latest-model', date: '2026-11-11', reliability: '第一手官方來源', reliabilityNote: '直接列出模型 ID、能力、上下文、最大輸出、Token Plan、預覽與退場日期。' },
+      { id: 2, name: 'PC Watch', type: '新聞', title: '「Qwen4」早くも登場、最上位「Qwen4-Max」を無料でも試せる', url: 'https://pc.watch.impress.co.jp/docs/news/2155430.html', date: '2026-11-11', reliability: '可信媒體', reliabilityNote: '日本具編輯制度科技媒體核對公開試用、官方帳號與主要規格。' },
+      { id: 3, name: 'TechNode', type: '新聞', title: 'Alibaba opens Qwen4-Max preview with a million-token context window', url: 'https://technode.com/2026/11/11/alibaba-opens-qwen4-max-preview-with-a-million-token-context-window/', date: '2026-11-11', reliability: '可信媒體', reliabilityNote: '獨立中國科技媒體核對發布與市場脈絡；缺少自行基準。' },
+      { id: 4, name: 'ArtificialWatch', type: '技術文件', title: 'Qwen4-Max-Preview goes live in Qwen Chat and Alibaba Model Studio Token Plan', url: 'https://artificialwatch.com/wire/qwen4-max-preview-live-in-qwen-chat-and-model-studio-token-plan', date: '2026-11-11', reliability: '研究或技術來源', reliabilityNote: '以第一手模型清單與官方文件追蹤實際上線時間、存取與未公布項目，清楚限制可證明範圍。' },
+    ],
+  },
+  {
+    id: 'ernie-55-flash-preview-2026-11-11',
+    image: '/news/ernie-55-flash-preview.png',
+    imageAlt: '大型專家模組網格中只有少數節點被逐步點亮並輸出程式與設計的彩色概念圖',
+    category: '模型與開源',
+    title: 'Baidu 發布 ERNIE 5.5 Flash Preview：280B 稀疏模型上 API，Apache 2.0 權重仍待釋出',
+    summary:
+      'ERNIE 5.5 Flash Preview 共 280B 參數、每 token 啟用 14B，支援 100 萬 token 上下文並已上千帆 API。百度稱生成超過每秒 200 token、將以 Apache 2.0 開放權重；但官方明說這只是後訓練中間檢查點，部分能力仍不足，所有主要基準尚待外部重現。',
+    publishedAt: '2026-11-12 09:49',
+    updatedAt: '2026-11-12 09:49',
+    tags: ['Baidu', 'ERNIE 5.5 Flash', 'MoE', '開放權重', '長上下文', 'API'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'Baidu 原始公告確認模型規模、API、上下文、未完成訓練與開源承諾；數工科技、RuntimeWire 與 ArtificialWatch 獨立核對規格、價格、端點及公司基準限制。200 token/s、各項榜單與 Apache 2.0 權重發布時間仍未被獨立完整驗證。',
+    body: [
+      {
+        heading: '共同確認的事實：從基座權重走到可用 API 的後訓練預覽',
+        text: 'Baidu 11 月 11 日發布 ERNIE 5.5 Flash Preview，是 11 月 5 日 Flash Base 的第一個後訓練版本。模型採稀疏 MoE，總參數 280B、每個 token 啟用 14B，支援 100 萬 token 上下文；API 已在千帆平台提供，官方承諾稍後以 Apache 2.0 釋出權重。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '效能與價格：高吞吐是供應商主張，推理無法關閉會影響完整成本',
+        text: 'Baidu 稱模型生成速度超過每秒 200 token，並列出程式、3D 建模、研究與內容創作展示；千帆推出限時折扣。數工科技指出，預覽版固定開啟 high reasoning，隱藏推理會計入輸出，採購比較不能只看每百萬 token 的標價。RuntimeWire 與 ArtificialWatch 也把速度與基準清楚標為供應商數字。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '證據與限制：官方直接承認訓練尚未完成',
+        text: 'Baidu 把它定義為 post-training 中間檢查點，明說部分能力可能仍不足，正式版會再調整。官方圖表中的 Terminal‑Bench、AutomationBench 等分數沒有第三方重跑；模型展示也在代理 harness、外部工具與生成素材協助下完成。現在能確認的是存取、架構與公司測試，不是通用性能領先。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '開源與產業影響：真正可驗證性要等權重、程式與硬體測試',
+        text: '若 Apache 2.0 權重如期發布，開發者可在不同推理引擎與中國本土加速器上測試吞吐、記憶體、長上下文與微調；在那之前，API 使用者仍依賴千帆的端點與計價。開源承諾本身不等於權重已可下載，也不保證訓練資料、完整程式或所有服務功能同步公開。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '綜合判讀',
+        text: 'ERNIE 5.5 Flash Preview 的重要性，是用 14B 啟用參數把大型 MoE 帶到高吞吐、長上下文與代理展示；同時，開發者少見地在公告中明說它尚未訓練完成。穩健做法是把它視為可測的工程候選，而不是完成品。後續應追 11 月 25 日前後的權重、正式版差異、有效上下文、真實 token/s、不同硬體成本、安全文件與外部基準。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Baidu ERNIE', type: '官方公告', title: 'Introducing ERNIE 5.5 Flash Preview', url: 'https://ernie.baidu.com/release/ernie-5-5-flash-preview/', date: '2026-11-11', reliability: '第一手官方來源', reliabilityNote: '直接確認模型規模、用途、API、開源承諾及未完成後訓練；效能和展示由開發者自述。' },
+      { id: 2, name: '數工科技', type: '技術文件', title: '文心 5.5 Flash 上線後訓練預覽', url: 'https://www.digit.cn/news/ernie-55-flash-preview-2026/', date: '2026-11-11', reliability: '研究或技術來源', reliabilityNote: '逐項核對千帆規格、價格、推理設定與公司圖表，明確指出基準未經獨立重測。' },
+      { id: 3, name: 'RuntimeWire', type: '新聞', title: 'Baidu ships ERNIE 5.5 Flash Preview with 280B parameters on a 14B active path', url: 'https://runtimewire.com/article/baidu-ernie-5-5-flash-preview-280b-14b-active', date: '2026-11-11', reliability: '可信媒體', reliabilityNote: '獨立核對稀疏架構、API 與預定權重發布，區分供應商主張和未來可驗證項目。' },
+      { id: 4, name: 'ArtificialWatch', type: '技術文件', title: 'Baidu releases ERNIE 5.5 Flash Preview', url: 'https://artificialwatch.com/wire/baidu-ernie-5-5-flash-preview-1m-context-api-on-qianfan', date: '2026-11-11', reliability: '研究或技術來源', reliabilityNote: '以端點與官方文件確認 API、上下文、價格和開源承諾，未把公司基準當成獨立驗證。' },
+    ],
+  },
+  {
+    id: 'tsmc-openai-anthropic-investment-2026-11-10',
+    image: '/news/tsmc-openai-anthropic.png',
+    imageAlt: '晶圓代工核心以兩條資金與供應鏈路徑連接不同前沿 AI 實驗室的彩色概念圖',
+    category: '市場與半導體',
+    title: '台積電核准最多 10 億美元投資 Anthropic、OpenAI：供應商與客戶的資本關係更緊密',
+    summary:
+      '台積電董事會核准最多 5 億美元認購 Anthropic IPO 普通股，另最多 5 億美元認購 OpenAI 特別股。交易尚非全數完成，金額上限也遠小於兩家 AI 公司整體募資；但晶片製造商直接持股主要模型客戶，凸顯 AI 供應鏈的需求、資本與產能日益交織。',
+    publishedAt: '2026-11-12 09:48',
+    updatedAt: '2026-11-12 09:48',
+    tags: ['TSMC', 'Anthropic', 'OpenAI', '投資', 'AI 晶片', '供應鏈'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      '台積電董事會決議與 SEC 文件確認兩筆投資上限及股份類型；Reuters、公共電視與 Ars Technica 獨立核對交易、市場反應與循環融資脈絡。董事會核准不等於已全額投資，Anthropic 認購價依 IPO、OpenAI 交易條件與最終持股比例仍未完整公開。',
+    body: [
+      {
+        heading: '共同確認的事實：兩筆各 5 億美元上限，不是已支付 10 億美元',
+        text: '台積電 11 月 10 日董事會核准，最多以 5 億美元認購 Anthropic 普通股，價格依其首次公開發行決定；另最多以 5 億美元認購 OpenAI Group PBC 特別股。這是授權上限，不能寫成 10 億美元已全數投入或兩家公司各自已收到完整款項。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '市場反應與規模：訊號大於短期財務貢獻',
+        text: 'Reuters 指出台積電董事會此舉顯示對長期 AI 需求的信心；公共電視報導台積電股價與台股隔日上漲，但單日行情同時受營收、股利與整體市場影響，不能完全歸因於兩筆投資。Ars Technica 也提醒，10 億美元相較兩家前沿實驗室的募資與台積電資本支出仍小，對短期獲利影響有限。[2][3][4]',
+        citations: [2, 3, 4],
+      },
+      {
+        heading: '產業意義：晶圓供應商同時成為模型公司的股東',
+        text: 'OpenAI、Anthropic 需要先進製程與封裝支撐訓練、推理與自研晶片，台積電則依賴 AI 客戶維持長期高階產能需求。持股可讓雙方利益更一致，也可能讓供應預測、技術路線和資本回報更緊密；但它不代表台積電承諾排他產能，也不能證明兩家模型公司的需求或估值一定實現。[1][2][4]',
+        citations: [1, 2, 4],
+      },
+      {
+        heading: '反方與治理：循環投資會模糊真實終端需求',
+        text: '當晶片、雲端與模型公司彼此投資，再由被投資方採購算力，市場容易把資金承諾、訂單與終端營收混在一起。Ars 把本案放進 AI 循環融資脈絡；投資人與監管者需追蹤實際現金流、關係人揭露、採購是否附帶條件，以及模型公司募資是否用來購買投資方所依賴的晶片與服務。[2][4]',
+        citations: [2, 4],
+      },
+      {
+        heading: '綜合判讀',
+        text: '台積電的兩筆核准不是改變控制權的巨額併購，而是供應鏈核心對兩家模型平台同時下注。它強化「AI 需求可持續」的市場訊號，也提高資本與採購相互循環的透明度要求。後續應追實際認購金額與日期、最終股份條件、IPO 定價、任何產能或技術合作條款，以及台積電是否說明投資與客戶採購之間的治理防火牆。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+    ],
+    sources: [
+      { id: 1, name: '台積電', type: '官方公告', title: '台積公司董事會決議', url: 'https://pr.tsmc.com/chinese/news/3352', date: '2026-11-10', reliability: '第一手官方來源', reliabilityNote: '直接確認董事會核准金額上限、股份類型與 Anthropic IPO 定價條件；未說明最終執行比例。' },
+      { id: 2, name: 'Reuters（MarketScreener 轉載）', type: '新聞', title: 'TSMC to invest up to $1 billion in Anthropic, OpenAI', url: 'https://www.marketscreener.com/news/tsmc-to-invest-up-to-1-billion-in-anthropic-openai-ce785edadf8af724', date: '2026-11-10', reliability: '可信媒體', reliabilityNote: '具名通訊社核對董事會決議並補充 AI 支出、市場與供應鏈脈絡。' },
+      { id: 3, name: '公共電視', type: '新聞', title: '台積電宣布投資 AI 二巨頭 最多 10 億美元', url: 'https://news.pts.org.tw/article/835333', date: '2026-11-11', reliability: '可信媒體', reliabilityNote: '台灣公共媒體核對董事會內容、股價與本地市場反應，未把核准上限寫成已完成付款。' },
+      { id: 4, name: 'Ars Technica', type: '新聞', title: 'Taiwan’s chipmaking giant TSMC to invest $1B in Anthropic, OpenAI', url: 'https://arstechnica.com/ai/2026/11/taiwans-chipmaking-giant-tsmc-to-invest-1b-in-anthropic-openai/', date: '2026-11-11', reliability: '可信媒體', reliabilityNote: '獨立分析投資相對規模、供應鏈角色與 AI 循環融資風險。' },
+    ],
+  },
+  {
     id: 'anthropic-fable-mythos-52-2026-11-09',
     image: '/news/anthropic-fable-mythos-52.png',
     imageAlt: '同一個高階 AI 核心分流至具防護的公開路徑與受限研究路徑的彩色概念圖',
@@ -8302,6 +8546,97 @@ export const articles: Article[] = [
 
 export const calendarEvents = [
   {
+    id: 189,
+    date: '2026-11-11',
+    title: 'Google DeepMind 發布 AlphaGenome 2',
+    type: '研究',
+    company: 'Google DeepMind',
+    status: '已確認',
+    format: '非商業研究 API／商業研究私有預覽；非臨床診斷工具',
+    source: 'https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/',
+  },
+  {
+    id: 188,
+    date: '2026-11-11',
+    title: 'Databricks 發布第二代 Always-on Genie',
+    type: '產品更新',
+    company: 'Databricks',
+    status: '已確認',
+    format: 'Genie Ontology 已一般可用／Always-on Genie、Search 與 Manager 待預覽或 beta',
+    source: 'https://www.databricks.com/company/newsroom/press-releases/databricks-launches-new-always-genie-autonomous-ai-complex',
+  },
+  {
+    id: 187,
+    date: '2026-11-11',
+    endDate: '2026-11-25',
+    title: 'Alibaba 開放 Qwen4-Max Preview（11/11–25）',
+    type: '模型',
+    company: 'Alibaba／Qwen',
+    status: '已確認',
+    format: 'Token Plan 與 Alibaba 應用短期預覽／11 月 25 日退場',
+    source: 'https://docs.qwencloud.com/developer-guides/getting-started/latest-model',
+  },
+  {
+    id: 186,
+    date: '2026-11-11',
+    title: 'Baidu 發布 ERNIE 5.5 Flash Preview',
+    type: '模型',
+    company: 'Baidu',
+    status: '已確認',
+    format: '千帆 API／後訓練中間檢查點；Apache 2.0 權重日期待公布',
+    source: 'https://ernie.baidu.com/release/ernie-5-5-flash-preview/',
+  },
+  {
+    id: 185,
+    date: '2026-11-10',
+    title: '台積電核准投資 Anthropic 與 OpenAI',
+    type: '企業動態',
+    company: 'TSMC／Anthropic／OpenAI',
+    status: '已確認',
+    format: '兩筆各 5 億美元上限／最終認購金額與日期待定',
+    source: 'https://pr.tsmc.com/chinese/news/3352',
+  },
+  {
+    id: 184,
+    date: '2026-11-10',
+    title: 'Anthropic 發布 Claude Sheets、Whiteboards、Data 與 Interactive Connectors',
+    type: '產品更新',
+    company: 'Anthropic',
+    status: '已確認',
+    format: '部分 beta 與一般可用／官方頁面稱 Claude Meetings coming soon',
+    source: 'https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors',
+  },
+  {
+    id: 183,
+    date: '2026-11-10',
+    title: 'OpenAI 推出 Businesses in ChatGPT beta',
+    type: '產品更新',
+    company: 'OpenAI',
+    status: '已確認',
+    format: 'Business Hub／商家頁面、聚合洞察與美國部分商家代理',
+    source: 'https://openai.com/news/?display=list',
+  },
+  {
+    id: 182,
+    date: '2026-11-10',
+    title: 'OpenAI 收購 AI 旅遊代理 Odessia',
+    type: '企業交易',
+    company: 'OpenAI／Odessia',
+    status: '已確認',
+    format: '交易金額未公開／Odessia 獨立服務已關閉',
+    source: 'https://www.phocuswire.com/news/startups/openai-acquires-ai-travel-agent-odessia',
+  },
+  {
+    id: 181,
+    date: '2027-01-01',
+    title: '紐約州 RAISE Act 實質合規義務生效',
+    type: '政策',
+    company: 'New York State',
+    status: '已確認',
+    format: '大型前沿模型開發者登記、安全框架、透明度與 72 小時重大事故通報',
+    source: 'https://www.governor.ny.gov/news/governor-hochul-signs-nation-leading-legislation-require-ai-frameworks-ai-frontier-models',
+  },
+  {
     id: 180,
     date: '2026-11-09',
     title: 'ChatGPT Enterprise 上架 AWS Marketplace',
@@ -14109,7 +14444,7 @@ export const dailyBriefing20261106 = {
   ],
 };
 
-export const dailyBriefing = {
+export const dailyBriefing20261110 = {
   date: '2026 年 11 月 10 日',
   updatedAt: '10:22',
   readingMinutes: 6,
@@ -14231,5 +14566,132 @@ export const dailyBriefing = {
     { id: 15, name: 'Associated Press', title: 'Internal probe into CEO Jensen Huang and foreign intelligence weighs on Nvidia shares', url: 'https://apnews.com/article/63531dec0fe5c145afaac94dde31d478', type: '新聞' },
     { id: 16, name: 'Reuters（Euronext 轉載）', title: 'Nvidia shares slide as tech giant probes CEO Jensen Huang', url: 'https://live.euronext.com/en/financial-news/nvidias-shares-slide-after-hours-tech-giant-probes-ceo-jensen-huang', type: '新聞與市場分析' },
     { id: 17, name: 'CBS News', title: "Nvidia's stock slides as questions swirl around Jensen Huang's future as CEO", url: 'https://www.cbsnews.com/news/nvidia-jensen-huang-stock-board-investigation-spy/', type: '新聞與市場背景' },
+  ],
+};
+
+export const dailyBriefing = {
+  date: '2026 年 11 月 12 日',
+  updatedAt: '09:52',
+  readingMinutes: 6,
+  title: 'AI 從「更大」走向「更深與更常駐」：細胞模型、企業代理與亞洲旗艦同日推進',
+  summary:
+    '最近 24 小時有五件事通過至少三個獨立、免費且可直接閱讀來源門檻：Google DeepMind 推出 AlphaGenome 2，Databricks 把 Genie 升級為常駐代理，Alibaba 與 Baidu 分別開放 Qwen4‑Max、ERNIE 5.5 Flash 預覽，台積電則核准最多 10 億美元投資 Anthropic 與 OpenAI。共同趨勢是 AI 能力正嵌入專業資料、持續工作與資本供應鏈，驗證責任也隨之擴大。',
+  lead:
+    '今天的五則消息跨越基因體、企業資料、模型 API 與半導體資本，卻指向同一件事：AI 的競爭重點不再只是單一模型分數，而是能否深入特定領域、長時間接手工作、快速切換工具，並取得足夠算力與資金。AlphaGenome 2 把變異預測細化到細胞；Always-on Genie 讓代理在無人持續提問時工作；Qwen4‑Max 與 ERNIE 5.5 Flash 以短期預覽爭奪開發者；台積電則用股權投資把晶圓供應與模型公司成長更緊密地連在一起。[1][2][3][4][5][6][7][8][9][10][11][12][13][14][15][16][17][18][19]',
+  sections: [
+    {
+      heading: '今日全貌：五案通過三方門檻，產品存在與效果證明分開處理',
+      paragraphs: [
+        {
+          text: 'AlphaGenome 2 由 Google DeepMind、Nature、Financial News 與 Frontword 核對；Databricks Genie 由公司公告、TechCrunch 與 TechTarget 交叉驗證；Qwen4‑Max 和 ERNIE 5.5 Flash 都有第一手技術文件及至少兩條獨立技術或媒體來源；台積電投資則有董事會決議、Reuters、公共電視和 Ars Technica。每案都保留官方主張、外部觀點與尚未驗證處。[1][2][3][4][5][6][7][8][9][10][11][12][13][14][15][16][17][18][19]',
+          citations: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19],
+        },
+        {
+          text: 'Claude Meetings、OpenAI Businesses in ChatGPT 與 Odessia 併購雖已確認，但原始發布早於本次嚴格 24 小時窗口，已加入日曆與待查紀錄，不補寫成今日文章。紐約 RAISE Act 新登記入口目前主要只有一條即時獨立報導，也不以舊法規背景湊成三方事件。',
+          citations: [],
+        },
+      ],
+    },
+    {
+      heading: '科學模型：AlphaGenome 2 把基因變異預測拉到細胞類型',
+      paragraphs: [
+        {
+          text: 'AlphaGenome 2 以超過 1.07 億個單細胞輪廓、68 種組織訓練，讓研究者指定細胞或狀態，預測同一段 DNA 如何改變基因表現、染色質與甲基化等讀值。官方稱部分測試找出的細胞表現相關變異接近前代兩倍，Nature 報導的科學家認為，細胞特異性正是第一代在實際研究中的關鍵缺口。[1][2]',
+          citations: [1, 2],
+        },
+        {
+          text: '限制同樣清楚：非商業 API 是研究工具，商業存取仍是私有預覽，且模型未經臨床或診斷核准。真正價值是縮小候選變異與實驗順序，不是直接判定病因或療效；第三方重現、不同族群資料與濕實驗仍是採用門檻。[1][2][3][4]',
+          citations: [1, 2, 3, 4],
+        },
+      ],
+    },
+    {
+      heading: '企業代理：Always-on Genie 把風險從答案治理推到行動治理',
+      paragraphs: [
+        {
+          text: '第二代 Genie 可接收目標，在背景持續監看、分解任務、呼叫工具並主動回報；它以 Genie Ontology 整理企業指標與定義，再由 Search 跨湖倉、文件與外部應用找資料。Ontology 已一般可用，但 Always-on、Search 與 Ontology Manager 仍在等待 preview 或 beta，整套能力尚未全面上線。[5][6][7]',
+          citations: [5, 6, 7],
+        },
+        {
+          text: 'TechTarget 的分析者認為，企業不只要限制代理能讀什麼，也要限制它能做什麼：清楚代理身分、行動上限、重大操作人工核准與完整稽核軌跡都不可少。主動推送的錯誤比被動回答更可能在無人質疑時擴散，因此常駐代理的價值與風險會一起放大。[7]',
+          citations: [7],
+        },
+      ],
+    },
+    {
+      heading: '亞洲模型預覽：Qwen4‑Max 與 ERNIE 5.5 Flash 用不同方式爭奪開發者',
+      paragraphs: [
+        {
+          text: 'Qwen4‑Max Preview 提供 100 萬 token 上下文、393,216 token 最大輸出、多模態、工具與 OpenAI／Anthropic API 相容，但只在 Token Plan 和 Alibaba 應用短期開放，11 月 25 日即退場。發布時沒有技術報告、權重、正式價格與公開基準，現有證據只能確認存取與規格，不能證明性能換代完成。[8][9][10][11]',
+          citations: [8, 9, 10, 11],
+        },
+        {
+          text: 'ERNIE 5.5 Flash Preview 則公開 280B 總參數、每 token 啟用 14B、100 萬上下文與千帆 API。Baidu 稱速度超過每秒 200 token，並承諾稍後以 Apache 2.0 開放權重；但公司也直接承認這是後訓練中間檢查點，部分能力尚未完成。速度、基準與正式版差異都要等外部重測。[12][13][14][15]',
+          citations: [12, 13, 14, 15],
+        },
+      ],
+    },
+    {
+      heading: '資本與供應鏈：台積電同時押注兩家主要模型公司',
+      paragraphs: [
+        {
+          text: '台積電董事會核准最多 5 億美元認購 Anthropic IPO 普通股，另最多 5 億美元認購 OpenAI 特別股。這是投資上限，不等於 10 億美元已付清；最終認購比例、日期與 OpenAI 股份條件仍未完整公開。相對兩家模型公司的募資與台積電資本支出，金額的象徵意義大於短期財務貢獻。[16][17][18][19]',
+          citations: [16, 17, 18, 19],
+        },
+        {
+          text: '晶圓供應商同時成為模型客戶的股東，能讓產能需求與技術路線更一致，也增加循環融資疑慮：投資方提供資金，被投資方再購買依賴同一供應鏈的算力。市場需要更清楚區分資金承諾、晶片訂單、最終用戶需求與真正營收，並追蹤任何產能或採購附帶條件。[17][19]',
+          citations: [17, 19],
+        },
+      ],
+    },
+    {
+      heading: '消息關聯與市場影響：專業深度、常駐執行、API 相容與資本開始形成一條鏈',
+      paragraphs: [
+        {
+          text: '五案可視為同一條新生產鏈：專業模型提供更深領域理解，常駐代理把理解轉成持續工作，旗艦 API 提供跨工具與長上下文能力，晶圓與資本支撐規模化。競爭優勢會從「回答一次」轉向「能在特定資料、長時間與多系統中可靠完成責任」。[1][5][8][12][16]',
+          citations: [1, 5, 8, 12, 16],
+        },
+        {
+          text: '對企業而言，採購單位應從模型單價改成端到端任務：有效上下文、完整推理與工具成本、錯誤回滾、人工核准、資料授權、模型退場與供應商關係。Qwen 兩週退場、ERNIE 未完成訓練、Genie 預覽狀態與 AlphaGenome 非臨床限制都說明，規格與展示必須轉成可驗收條款。[1][5][7][8][12][13]',
+          citations: [1, 5, 7, 8, 12, 13],
+        },
+      ],
+    },
+    {
+      heading: '未確定處、日曆與後續觀察',
+      paragraphs: [
+        {
+          text: 'AlphaGenome 2 要追外部重現與濕實驗；Genie 要追 preview、計價、代理身分、行動回滾與事故；Qwen4‑Max 要追正式版、權重、價格與第三方基準；ERNIE 要追 Apache 2.0 權重、正式版差異與真實吞吐；台積電案則要追實際認購、股份條件及採購或產能關聯。[1][2][5][7][8][11][12][15][16][19]',
+          citations: [1, 2, 5, 7, 8, 11, 12, 15, 16, 19],
+        },
+        {
+          text: 'AI 日曆已加入五篇正式事件、Claude 工作套件、Businesses in ChatGPT、Odessia 併購與 2027 年 RAISE Act 生效。Microsoft Ignite、AWS re:Invent、NeurIPS、AAAI‑27、MWC Barcelona 與既有模型退場日期均保留；截至本次核對未發現主辦方宣布延期或取消。',
+          citations: [],
+        },
+      ],
+    },
+  ],
+  conclusion:
+    '今天的綜合判讀是，AI 正從通用聊天介面轉向一套更深入、更常駐、也更資本密集的系統。AlphaGenome 2 把專業模型推進到細胞層，Genie 把代理推進到持續責任，Qwen 與 ERNIE 把亞洲模型競爭推進到長上下文與工具相容，台積電則把算力供應與模型公司成長綁得更緊。這些進展都不是單純的「能力變強」：它們同時要求更嚴格的實驗驗證、行動治理、退場計畫、成本量測與資本透明度。真正能進入生產的方案，必須能說清楚何時可信、何時停止、如何回復，以及誰為跨系統錯誤負責。',
+  sources: [
+    { id: 1, name: 'Google DeepMind', title: 'AlphaGenome 2: Deciphering how cells read DNA to better understand disease', url: 'https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/', type: '官方公告' },
+    { id: 2, name: 'Nature', title: "DeepMind's ultra-powerful AI for genome mapping wows scientists", url: 'https://www.nature.com/articles/d41586-026-03673-0', type: '科學新聞與專家觀點' },
+    { id: 3, name: 'Financial News', title: 'Google unveils DNA analysis model AlphaGenome 2', url: 'https://en.fnnews.com/news/202611120717379785', type: '新聞' },
+    { id: 4, name: 'Frontword', title: 'AlphaGenome 2 predicts DNA variant impact on cells', url: 'https://frontword.com/innovation/alphagenome-2-dna-variant-disease-model/', type: '新聞與產業脈絡' },
+    { id: 5, name: 'Databricks', title: 'Databricks Launches New Always-on Genie', url: 'https://www.databricks.com/company/newsroom/press-releases/databricks-launches-new-always-genie-autonomous-ai-complex', type: '官方公告' },
+    { id: 6, name: 'TechCrunch', title: "Databricks' new AI agent tells CEO Ali Ghodsi the unvarnished truth", url: 'https://techcrunch.com/2026/11/11/databricks-new-ai-agent-tells-ceo-ali-ghodsi-the-unvarnished-truth/', type: '新聞與採訪' },
+    { id: 7, name: 'TechTarget', title: 'Databricks turns Genie into always-on agent for complex work', url: 'https://www.techtarget.com/news/databricks-turns-genie-into-always-on-agent-for-complex-work/874354/', type: '新聞與專家分析' },
+    { id: 8, name: 'QwenCloud', title: 'Latest model: Qwen4-Max-Preview', url: 'https://docs.qwencloud.com/developer-guides/getting-started/latest-model', type: '官方文件' },
+    { id: 9, name: 'PC Watch', title: '「Qwen4」早くも登場、最上位「Qwen4-Max」を無料でも試せる', url: 'https://pc.watch.impress.co.jp/docs/news/2155430.html', type: '新聞' },
+    { id: 10, name: 'TechNode', title: 'Alibaba opens Qwen4-Max preview with a million-token context window', url: 'https://technode.com/2026/11/11/alibaba-opens-qwen4-max-preview-with-a-million-token-context-window/', type: '新聞' },
+    { id: 11, name: 'ArtificialWatch', title: 'Qwen4-Max-Preview goes live in Qwen Chat and Model Studio', url: 'https://artificialwatch.com/wire/qwen4-max-preview-live-in-qwen-chat-and-model-studio-token-plan', type: '技術追蹤' },
+    { id: 12, name: 'Baidu ERNIE', title: 'Introducing ERNIE 5.5 Flash Preview', url: 'https://ernie.baidu.com/release/ernie-5-5-flash-preview/', type: '官方公告' },
+    { id: 13, name: '數工科技', title: '文心 5.5 Flash 上線後訓練預覽', url: 'https://www.digit.cn/news/ernie-55-flash-preview-2026/', type: '技術分析' },
+    { id: 14, name: 'RuntimeWire', title: 'Baidu ships ERNIE 5.5 Flash Preview with 280B parameters on a 14B active path', url: 'https://runtimewire.com/article/baidu-ernie-5-5-flash-preview-280b-14b-active', type: '新聞' },
+    { id: 15, name: 'ArtificialWatch', title: 'Baidu releases ERNIE 5.5 Flash Preview', url: 'https://artificialwatch.com/wire/baidu-ernie-5-5-flash-preview-1m-context-api-on-qianfan', type: '技術追蹤' },
+    { id: 16, name: '台積電', title: '台積公司董事會決議', url: 'https://pr.tsmc.com/chinese/news/3352', type: '官方公告' },
+    { id: 17, name: 'Reuters（MarketScreener 轉載）', title: 'TSMC to invest up to $1 billion in Anthropic, OpenAI', url: 'https://www.marketscreener.com/news/tsmc-to-invest-up-to-1-billion-in-anthropic-openai-ce785edadf8af724', type: '新聞' },
+    { id: 18, name: '公共電視', title: '台積電宣布投資 AI 二巨頭 最多 10 億美元', url: 'https://news.pts.org.tw/article/835333', type: '新聞' },
+    { id: 19, name: 'Ars Technica', title: 'Taiwan’s chipmaking giant TSMC to invest $1B in Anthropic, OpenAI', url: 'https://arstechnica.com/ai/2026/11/taiwans-chipmaking-giant-tsmc-to-invest-1b-in-anthropic-openai/', type: '新聞與分析' },
   ],
 };
