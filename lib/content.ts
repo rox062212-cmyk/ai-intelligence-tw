@@ -29,6 +29,154 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    id: 'nvidia-ceo-transition-2026-11-12',
+    image: '/news/nvidia-ceo-transition.png',
+    imageAlt: 'AI 晶片資料中心內的空執行長座椅、接任者剪影與持續流動的運算光束',
+    category: '企業治理與 AI 供應鏈',
+    title: '黃仁勳辭任 NVIDIA 執行長：Kress 暫代、供應鏈短期照常，接班治理進入壓力測試',
+    summary:
+      'NVIDIA 11 月 12 日確認共同創辦人黃仁勳辭任執行長與董事，由財務長 Colette Kress 暫代，Harvey C. Jones 出任首任董事長。董事會稱產品路線與客戶承諾不受影響，但外部報導顯示公司沒有已公布的永久接班人；股價盤中一度重挫後收跌約 4%，市場把關注轉向接班、治理與關鍵 AI 供應商集中風險。',
+    publishedAt: '2026-11-13 08:36',
+    updatedAt: '2026-11-13 08:36',
+    tags: ['NVIDIA', '黃仁勳', 'Colette Kress', '公司治理', 'AI 晶片', '供應鏈'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'NVIDIA 董事會公告確認辭任、暫代人選、董事長與接班搜尋；AP、Axios 與 The Register 分別核對市場反應、治理集中風險與 8-K 揭露。辭任背景涉及媒體報導的私生活與外國情報疑慮，相關細節並非本篇可獨立裁定的事實；文章只把已確認的人事、治理與市場結果寫成事實。',
+    body: [
+      {
+        heading: '共同確認的事實：共同創辦人離開 CEO 與董事會，財務長暫代',
+        text: 'NVIDIA 11 月 12 日宣布，黃仁勳已辭去總裁、執行長與董事職務並立即生效；2013 年加入公司的執行副總裁兼財務長 Colette Kress 暫代執行長，董事會同時啟動內外部永久人選搜尋，Harvey C. Jones 成為公司首任董事長。The Register 依 8-K 指出，公司在 11 月 11 日接受辭呈；這些人事變動均有公司文件與多家媒體交叉確認。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '背景要分層：辭任已確認，爭議細節仍是報導與指控',
+        text: 'AP、Axios 與 The Register 都把辭任放在董事會先前調查與連續私生活報導之後，並提到涉及疑似中國情報接觸的國安疑慮；但 NVIDIA 的交接公告沒有就這些細節下結論。可確認的是辭任與接班安排，不可把仍待調查或來自外部報導的關係、動機與機密受損程度寫成法院或監管機關已認定的事實。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '市場與營運：盤初衝擊大，收盤收斂；產品承諾尚未改變',
+        text: 'AP 報導 NVIDIA 股價開盤一度下跌 14%，之後收斂至收盤約跌 4%。董事會則表示營運、客戶承諾與產品路線預期不中斷，11 月 17 日財報與電話會議照常。這支持「短期營運延續」，卻不能證明中長期策略、政府關係、人才留任或大客戶談判完全不受影響。[1][2]',
+        citations: [1, 2],
+      },
+      {
+        heading: '產業影響：AI 供應鏈的單點風險不只在晶片，也在人與治理',
+        text: 'Axios 強調黃仁勳對 NVIDIA、AI 建置與資本市場的高度象徵性；AP 指出公司沒有已公布的永久接班人，Kress 同時兼任財務長與暫代執行長。對雲端商、模型公司與政府客戶而言，風險管理不能只檢查 GPU 配額，還要涵蓋關鍵人物依賴、董事會獨立性、國安通報、長約授權與管理權轉移。[2][3][4]',
+        citations: [2, 3, 4],
+      },
+      {
+        heading: '綜合判讀',
+        text: '這不是 NVIDIA 技術路線已改變的證據，而是全球 AI 基礎設施最重要供應商進入接班壓力測試。Kress 熟悉財務、訂單與大型客戶，適合維持短期連續性；真正未知是永久執行長、董事會監督、核心工程與銷售團隊留任，以及公司能否把創辦人高度集中的決策轉成制度。後續應追 11 月 17 日財報、董事會搜尋範圍、客戶與監管回應，以及任何可驗證的產品、供貨或國安變更。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'NVIDIA', type: '官方公告', title: 'NVIDIA Announces CEO Transition', url: 'https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-CEO-Transition/default.aspx', date: '2026-11-12', reliability: '第一手官方來源', reliabilityNote: '直接確認黃仁勳辭任、Kress 暫代、Jones 出任董事長、永久人選搜尋與財報時程；未說明爭議細節。' },
+      { id: 2, name: 'Associated Press', type: '新聞', title: 'Jensen Huang built the company that powers AI. Now Nvidia must find a way forward without him', url: 'https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f', date: '2026-11-12', reliability: '可信媒體', reliabilityNote: '獨立核對交接、市場反應、接班缺口與分析者觀點；爭議背景仍依採訪與既有報導。' },
+      { id: 3, name: 'Axios', type: '新聞', title: 'Jensen Huang, an architect of the AI boom, resigns as Nvidia CEO', url: 'https://www.axios.com/2026/11/12/nvidia-jensen-huang-out', date: '2026-11-12', reliability: '可信媒體', reliabilityNote: '獨立整理董事會安排、黃仁勳對 AI 產業與市場的集中影響及國會監督脈絡。' },
+      { id: 4, name: 'The Register', type: '新聞', title: 'Jensen Huang resigns as Nvidia chief executive', url: 'https://www.theregister.com/systems/2026/11/12/jensen_huang_resigns_as_nvidia_chief_executive/', date: '2026-11-12', reliability: '可信媒體', reliabilityNote: '依 NVIDIA 8-K 核對公司 11 月 11 日接受辭呈、立即生效與暫代安排，補充治理時間線。' },
+    ],
+  },
+  {
+    id: 'gemini-4-hydrogen-2026-11-12',
+    image: '/news/gemini-4-hydrogen.png',
+    imageAlt: '輕量發光核心把程式、文件、圖表、影像與聲音工作分派給多個代理的彩色概念圖',
+    category: '模型與代理工作流',
+    title: 'Google 推 Gemini 4 Hydrogen：百萬 token 平價執行層上線，安全完整報告仍待補',
+    summary:
+      'Gemini 4 Hydrogen 已進入 API、AI Studio、企業產品、Gemini app 與 Search，百萬 token 全區間定價每百萬輸入 1.50 美元、輸出 7.50 美元，定位是快速代理執行與多模型編排。Zapier 的 657 項任務測試顯示高推理通過率 51.1%、估算每項 0.82 美元，但工具呼叫與推理 token 隨層級急升；Google 也承認偶發慢速、逾時、幻覺與較多不必要拒答，完整安全報告尚未發布。',
+    publishedAt: '2026-11-13 08:35',
+    updatedAt: '2026-11-13 08:35',
+    tags: ['Google', 'Gemini 4 Hydrogen', 'AI 代理', '長上下文', '多模型編排', 'API'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'Google 發布文與模型卡確認可用範圍、價格、上下文、基準與限制；兩頁屬同一官方證據鏈。Ars Technica 核對產品定位與廣泛上線，Zapier 以 657 項模擬企業任務提供獨立可重現方法，Plotly 另以資料分析任務測試。供應商基準、合作夥伴數字與不同 harness 成績不可直接橫比；完整安全報告仍標示稍後提供。',
+    body: [
+      {
+        heading: '共同確認的事實：快速執行模型廣泛上線，定位不是最深推理',
+        text: 'Google 11 月 12 日推出 Gemini 4 Hydrogen，開放所有 Google AI Studio 層級、Gemini API、企業產品、Gemini app、Search 與 Antigravity 付費方案。它從 Carbon 調適而來，提供 low、medium、high 與 xhigh 四種思考層級，目標是日常程式開發、多模態知識工作與代理執行，也可在 Orchestrator 中與 Carbon 分工。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '價格與規格：百萬 token 全區間固定費率，但總任務成本仍取決於推理深度',
+        text: '官方定價為每百萬輸入 token 1.50 美元、輸出 7.50 美元，完整 100 萬 token 上下文不分階梯加價。這讓長文件和大型程式庫的標價更易估算，卻不代表工作成本固定：推理 token 計入輸出，代理也會反覆呼叫工具。企業應看每個成功任務的完整費用與延遲，而不是只看單一 token 單價。[1][4]',
+        citations: [1, 4],
+      },
+      {
+        heading: '外部測試：接近 Argon，但高推理把工具與 token 用量一起推高',
+        text: 'Zapier 在 AutomationBench 1.0.6 的 657 項模擬企業任務中，Hydrogen 高推理通過 336 項、51.1%，估算每項 0.82 美元，與 Argon 的 51.3% 接近；但從 low 到 high，平均工具呼叫超過兩倍、推理 token 增加 8.7 倍。Plotly 在自己的 43 題資料分析測試得到滿分與較低成本，顯示特定工作價值，也提醒單一任務集不能外推所有代理情境。[4][5]',
+        citations: [4, 5],
+      },
+      {
+        heading: '安全與限制：完整報告未到，內部自動評估也揭露退步項',
+        text: 'Google 模型卡明列幻覺、偶發慢速或逾時，以及高思考層級可能使用更多 token；內部自動評估顯示多模態安全改善，但拒答語氣略降、不必要拒答增加。Google 判定 Hydrogen 相對 Argon 沒有重大整體能力躍升，CBRN 與網路能力未達 critical capability level、但觸及警示門檻；完整 Safety & Security Report 當時仍標示「近日提供」。[2]',
+        citations: [2],
+      },
+      {
+        heading: '綜合判讀',
+        text: 'Hydrogen 的競爭力不是把最強模型再縮寫一次，而是把百萬 token、四層推理與代理執行放進廣泛可用的平價層，讓多模型系統能把規劃與執行分開。外部測試支持其成本／能力平衡，但也顯示提高思考層級會迅速增加工具與 token。正式採用前應驗收任務成功率、逾時、錯誤工具操作、提示注入、完整成本與回退模型，並等待安全報告與更多獨立長期測試。[1][2][3][4][5]',
+        citations: [1, 2, 3, 4, 5],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Google', type: '官方公告', title: 'Introducing Gemini 4 Hydrogen for Agentic Workflows', url: 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/', date: '2026-11-12', reliability: '第一手官方來源', reliabilityNote: '直接確認產品定位、可用範圍、百萬 token、定價、官方基準與 Orchestrator；效能數字多由 Google 或合作夥伴提供。' },
+      { id: 2, name: 'Google DeepMind', type: '技術文件', title: 'Gemini 4 Hydrogen Model Card', url: 'https://deepmind.google/models/model-cards/gemini-4-hydrogen/', date: '2026-11-12', reliability: '第一手官方來源', reliabilityNote: '揭露預期用途、基準、幻覺與逾時限制、內部自動安全評估及完整安全報告尚待發布；與 Google 公告屬同一證據鏈。' },
+      { id: 3, name: 'Ars Technica', type: '新聞', title: 'Google rolls out Gemini 4 Hydrogen, finally replacing 3.8 Flash', url: 'https://arstechnica.com/google/2026/11/google-rolls-out-gemini-4-hydrogen-finally-replacing-3-8-flash/', date: '2026-11-12', reliability: '可信媒體', reliabilityNote: '獨立核對 Hydrogen 的 Flash 替代定位、廣泛可用範圍與相較 Carbon／Argon 的發布策略。' },
+      { id: 4, name: 'Zapier', type: '研究', title: 'Gemini 4 Hydrogen AutomationBench Results: 51.1%', url: 'https://zapier.com/benchmarks/gemini-hydrogen-4-report', date: '2026-11-12', reliability: '研究或技術來源', reliabilityNote: '以 657 項、三種思考層級的模擬企業任務公開方法、通過數、工具呼叫與成本估算；在正式發布前測試且成本為牌價估算。' },
+      { id: 5, name: 'Plotly', type: '研究', title: 'Gemini 4 Hydrogen Benchmark Results for Data Analysis', url: 'https://plotly.com/blog/gemini-4-hydrogen-plotly-data-analytics-bench/', date: '2026-11-12', reliability: '研究或技術來源', reliabilityNote: '以資料分析題集提供另一獨立工作負載觀察；樣本僅 43 題且偏向 Plotly 使用情境，不宜外推通用能力。' },
+    ],
+  },
+  {
+    id: 'frontier-ai-freeze-lawsuit-2026-11-12',
+    image: '/news/ai-freeze-lawsuit.png',
+    imageAlt: '法院場景中的天平、神經網路球與安全盾，後方五道模型運算光流暫停在法律界線前',
+    category: 'AI 法律與治理',
+    title: '四個非營利組織起訴五家 AI 公司求凍結新模型：主張已成案，法院尚未裁定',
+    summary:
+      'Irreplaceable Education Fund、Public Citizen、Heat Initiative 與 Alliance for Secure AI 在舊金山州法院起訴 Anthropic、Google、Meta、OpenAI 與 SpaceXSI，援引加州不公平競爭法，要求停止開發或部署更先進模型。63 頁訴狀與兩家獨立通訊社確認請求內容，但案號、聽證與禁制令尚未公布，訴狀中的失控、資安與生物風險敘述都是原告主張，不是司法認定。',
+    publishedAt: '2026-11-13 08:34',
+    updatedAt: '2026-11-13 08:34',
+    tags: ['AI 訴訟', '前沿模型', 'Public Citizen', 'OpenAI', 'Anthropic', 'AI 安全'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'Platkin LLP 公開的 63 頁訴狀與 Public Citizen 聲明確認原告、被告、法律依據與請求；兩者屬同一原告證據鏈。AP 與 Reuters 獨立核對案件已提出及被告未即時回應。法院尚未核發禁制令、排期或判決，訴狀引用的失控事件與災難風險均須視為原告指控，不能寫成法院已查明。',
+    body: [
+      {
+        heading: '共同確認的事實：四個組織以加州不公平競爭法提告五家前沿模型公司',
+        text: '11 月 12 日，四個非營利組織在舊金山加州高等法院起訴 Anthropic、Google、Meta、OpenAI 與 SpaceX Super Intelligence 相關實體。63 頁訴狀列出原被告並主張違反加州不公平競爭法；Public Citizen、AP 與 Reuters 都確認，原告要求法院禁止進一步開發或部署它們認為可能脫離人類控制的先進模型。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '原告論點：把公司自己的風險警告轉成產品安全與公共妨害主張',
+        text: '訴狀引用 AI 公司領導者、風險文件與多起代理事故報導，主張被告明知模型可能助長網攻、生物武器或自主失控，仍持續提高能力，因此構成不公平商業行為與公共妨害。Public Citizen 說明其策略是要求法院在大規模傷害前介入。這些引述與請求確實存在，但對事故因果、發生範圍與未來風險的法律評價仍只是原告一方陳述。[1][2]',
+        citations: [1, 2],
+      },
+      {
+        heading: '程序邊界：沒有禁制令，沒有判決，被告答辯也尚未出現',
+        text: 'AP 與 Reuters 報導，被告在截稿時沒有即時回覆。公開訴狀封面案號仍留白，現階段也沒有可核對的聽證日期或法院命令。因此最準確的寫法是「原告請求凍結」，不是「AI 開發已被凍結」。法院仍可能處理管轄、原告適格、損害是否過於推測、州法是否適用及救濟範圍等門檻。[1][3][4]',
+        citations: [1, 3, 4],
+      },
+      {
+        heading: '產業影響：即使未勝訴，也把模型事故與高層風險說法帶進證據程序',
+        text: '這起案件的影響不只在最終是否全面停工。若進入實體審理或證據開示，模型事故紀錄、內部安全評估、發布決策與公司對外風險陳述可能成為爭點；反過來，被告也可能要求逐項區分測試事件、實際損害與推測性風險。企業風險溝通因此必須同時面對監管、產品責任與訴訟一致性。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '綜合判讀',
+        text: '目前可確認的是一個範圍極大的法律請求已提出，而不是原告已證明前沿模型必然造成災難。案件值得追蹤，因為它嘗試用既有消費者保護法直接限制模型能力開發；但全面凍結屬極端救濟，程序與證據門檻都高。後續應追正式案號、法官、緊急禁制令動議、被告答辯、是否移送聯邦法院，以及法院如何區分已發生事故與未來風險。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Platkin LLP', type: '技術文件', title: 'Complaint for Injunctive Relief for Violations of the Unfair Competition Law', url: 'https://www.platkinllp.com/2026/11/12/complaint-for-injunctive-relief-for-violations-of-the-unfair-competition-laws', date: '2026-11-12', reliability: '第一手官方來源', reliabilityNote: '63 頁原始訴狀，直接列出原被告、法律依據、事實主張與救濟請求；內容是原告陳述，不是法院認定。' },
+      { id: 2, name: 'Public Citizen', type: '官方公告', title: 'Coalition of Nonprofits Files Landmark Lawsuit to Stop Development of Advanced AI Systems', url: 'https://www.citizen.org/news/coalition-of-nonprofits-files-landmark-lawsuit-to-stop-development-of-advanced-ai-systems-at-anthropic-google-meta-openai-and-spacexsi-that-proliferate-bioweapons-and-cyberattacks/', date: '2026-11-12', reliability: '第一手官方來源', reliabilityNote: '原告組織聲明，確認提告、法律策略與立場；與訴狀屬同一原告證據鏈，不能視為獨立驗證。' },
+      { id: 3, name: 'Associated Press', type: '新聞', title: "Advocacy groups sue AI giants to freeze new models, warning of 'catastrophic' risks", url: 'https://apnews.com/article/artificial-intelligence-ai-lawsuit-cyberattacks-anthropic-openai-03ece37b96979fe834f60976648504ba', date: '2026-11-12', reliability: '可信媒體', reliabilityNote: '獨立取得並核對訴狀、法律依據、原告資源損害說法與被告未即時回應，清楚區分主張與事實。' },
+      { id: 4, name: 'Reuters（Investing.com 轉載）', type: '新聞', title: 'OpenAI, Google, Anthropic hit with lawsuit seeking halt to frontier AI development', url: 'https://www.investing.com/news/stock-market-news/openai-google-anthropic-hit-with-lawsuit-seeking-halt-to-frontier-ai-development-5022948', date: '2026-11-12', reliability: '可信媒體', reliabilityNote: '第二條獨立通訊社查證鏈，核對被告、法院、加州法依據與請求；沒有把原告風險主張當成裁判結果。' },
+    ],
+  },
+  {
     id: 'alphagenome-2-2026-11-11',
     image: '/news/alphagenome-2.png',
     imageAlt: '同一段 DNA 在心肌、免疫與神經細胞中呈現不同作用的彩色科學概念圖',
@@ -8546,6 +8694,56 @@ export const articles: Article[] = [
 
 export const calendarEvents = [
   {
+    id: 194,
+    date: '2027-02-10',
+    title: 'OpenAI GPT Image 2 API 停止服務',
+    type: '停止服務',
+    company: 'OpenAI',
+    status: '已確認',
+    format: 'API 模型退場／官方建議遷移至 GPT Image 2.6 Sunburst 或 Flare',
+    source: 'https://developers.openai.com/api/docs/deprecations',
+  },
+  {
+    id: 193,
+    date: '2026-11-12',
+    title: '黃仁勳辭任 NVIDIA 執行長，Colette Kress 暫代',
+    type: '企業治理',
+    company: 'NVIDIA',
+    status: '已確認',
+    format: '立即生效／永久執行長內外部搜尋；11 月 17 日財報照常',
+    source: 'https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-CEO-Transition/default.aspx',
+  },
+  {
+    id: 192,
+    date: '2026-11-12',
+    title: 'Google 發布 Gemini 4 Hydrogen',
+    type: '模型',
+    company: 'Google',
+    status: '已確認',
+    format: 'Gemini API／AI Studio／企業產品／Gemini app／Search；完整安全報告待補',
+    source: 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/',
+  },
+  {
+    id: 191,
+    date: '2026-11-12',
+    title: '四個非營利組織起訴五家前沿 AI 公司並請求凍結新模型',
+    type: 'AI 治理',
+    company: 'Public Citizen 等／Anthropic、Google、Meta、OpenAI、SpaceXSI',
+    status: '已確認',
+    format: '加州州法院程序／原告請求，尚無禁制令或法院裁定',
+    source: 'https://www.platkinllp.com/2026/11/12/complaint-for-injunctive-relief-for-violations-of-the-unfair-competition-laws',
+  },
+  {
+    id: 190,
+    date: '2026-11-12',
+    title: 'Aleph 成為 ChatGPT Ads 44 個市場的獨家轉售夥伴',
+    type: '企業合作',
+    company: 'OpenAI／Aleph',
+    status: '已確認',
+    format: '廣告主可在 44 個市場透過 Aleph 簽約、付款與取得在地支援；成效與需求待驗證',
+    source: 'https://www.bloomberglinea.com/latinoamerica/argentina/openai-eligio-a-la-argentina-aleph-para-vender-publicidad-en-chatgpt-negocio-millonario-y-wall-street/',
+  },
+  {
     id: 189,
     date: '2026-11-11',
     title: 'Google DeepMind 發布 AlphaGenome 2',
@@ -14569,7 +14767,7 @@ export const dailyBriefing20261110 = {
   ],
 };
 
-export const dailyBriefing = {
+export const dailyBriefing20261112 = {
   date: '2026 年 11 月 12 日',
   updatedAt: '09:52',
   readingMinutes: 6,
@@ -14693,5 +14891,117 @@ export const dailyBriefing = {
     { id: 17, name: 'Reuters（MarketScreener 轉載）', title: 'TSMC to invest up to $1 billion in Anthropic, OpenAI', url: 'https://www.marketscreener.com/news/tsmc-to-invest-up-to-1-billion-in-anthropic-openai-ce785edadf8af724', type: '新聞' },
     { id: 18, name: '公共電視', title: '台積電宣布投資 AI 二巨頭 最多 10 億美元', url: 'https://news.pts.org.tw/article/835333', type: '新聞' },
     { id: 19, name: 'Ars Technica', title: 'Taiwan’s chipmaking giant TSMC to invest $1B in Anthropic, OpenAI', url: 'https://arstechnica.com/ai/2026/11/taiwans-chipmaking-giant-tsmc-to-invest-1b-in-anthropic-openai/', type: '新聞與分析' },
+  ],
+};
+
+export const dailyBriefing = {
+  date: '2026 年 11 月 13 日',
+  updatedAt: '08:36',
+  readingMinutes: 6,
+  title: 'AI 的速度、供應鏈與法律邊界同日受測：NVIDIA 交接、Hydrogen 上線與凍結訴訟',
+  summary:
+    '最近 24 小時有三件事通過至少三個獨立、免費且可直接閱讀來源門檻：NVIDIA 共同創辦人黃仁勳辭任執行長、Google 推出 Gemini 4 Hydrogen，以及四個非營利組織起訴五家前沿 AI 公司並請求凍結更先進模型。三案共同指出，AI 競爭不只比模型能力，也在同時承受公司接班、任務成本、安全證據與法律責任的壓力。',
+  lead:
+    '今天的主線是「誰能讓 AI 繼續快速前進，以及誰能要求它停下來」。NVIDIA 要證明全球 AI 晶片供應不因創辦人離任而中斷；Google 把百萬 token、四層推理與多模型編排帶到廣泛可用的 Hydrogen，希望把代理執行做得更快、更便宜；另一邊，四個非營利組織直接請求法院凍結五家公司的更先進模型開發。這三件事分別從供應鏈、產品工程與法律責任，測試 AI 產業能否把個人、模型與風險轉成可治理的制度。[1][2][3][4][5][6][7][8][9][10][11][12][13]',
+  sections: [
+    {
+      heading: '今日全貌：三案通過門檻，已確認事實與高風險主張分開',
+      paragraphs: [
+        {
+          text: 'NVIDIA 案有董事會公告、AP、Axios 與 The Register；Hydrogen 有 Google 發布文與模型卡，再加 Ars Technica、Zapier 與 Plotly；訴訟有 63 頁原始訴狀、Public Citizen 聲明、AP 與 Reuters。Google 兩頁屬同一公司證據鏈，訴狀與原告聲明也屬同一方；正式門檻是由另外的獨立媒體與技術測試補足，而不是把同源頁面重複計數。[1][2][3][4][5][6][7][8][9][10][11][12][13]',
+          citations: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13],
+        },
+        {
+          text: 'OpenAI／Aleph 的 44 市場廣告轉售合作只有第一手聲明與一條獨立實質報導；AWS Emulator、United Airlines 代理限制與 OpenAI 季度營收的原始事件又早於固定窗口。因此這些項目只留在日曆或待查清單，不為湊篇數進入今日主文。',
+          citations: [],
+        },
+      ],
+    },
+    {
+      heading: 'NVIDIA 交接：營運連續性有安排，創辦人集中風險仍待制度化',
+      paragraphs: [
+        {
+          text: 'NVIDIA 確認黃仁勳辭去總裁、執行長與董事職務，財務長 Colette Kress 暫代，Harvey C. Jones 出任首任董事長，董事會同步搜尋永久接班人。公司表示產品路線、客戶承諾與 11 月 17 日財報照常；The Register 依 8-K 補充，公司在 11 月 11 日接受辭呈。[1][4]',
+          citations: [1, 4],
+        },
+        {
+          text: '市場先把事件視為關鍵人物風險：AP 報導股價開盤一度跌 14%，收盤收斂至約 4%。董事會聲明支持短期延續，卻不能回答永久執行長、核心團隊留任、政府關係與大客戶談判。相關辭任背景仍有私生活報導與國安疑慮在調查，本篇不把未獲正式認定的細節當成事實。[1][2][3][4]',
+          citations: [1, 2, 3, 4],
+        },
+      ],
+    },
+    {
+      heading: 'Gemini 4 Hydrogen：把代理執行做成平價層，但高思考不是免費',
+      paragraphs: [
+        {
+          text: 'Hydrogen 已進入 AI Studio、Gemini API、企業產品、Gemini app、Search 與 Antigravity，提供 low、medium、high、xhigh 四種思考層級，百萬 token 全區間定價每百萬輸入 1.50 美元、輸出 7.50 美元。Google 把它定位為快速執行模型，可單獨工作，也可由 Orchestrator 與 Carbon 分工。[5][6][7]',
+          citations: [5, 6, 7],
+        },
+        {
+          text: 'Zapier 在 657 項模擬企業任務中測到高推理通過率 51.1%，與 Argon 的 51.3% 接近，估算每項 0.82 美元；但從 low 升到 high，工具呼叫超過兩倍、推理 token 增加 8.7 倍。Plotly 的 43 題資料分析測試也顯示速度與成本優勢，但題集較小且偏特定工作。外部證據支持其性價比，不等於所有代理任務都可靠或便宜。[8][9]',
+          citations: [8, 9],
+        },
+        {
+          text: 'Google 模型卡同時揭露幻覺、偶發慢速或逾時、高思考層可能用更多 token、不必要拒答增加，以及完整安全報告仍待發布。官方判定它沒有比 Argon 出現重大整體能力躍升，CBRN 與網路能力未達 critical level、但已觸及警示門檻。企業驗收需把任務成功、逾時、工具誤用、提示注入與完整成本一起量。[6]',
+          citations: [6],
+        },
+      ],
+    },
+    {
+      heading: '凍結模型訴訟：法院被要求踩煞車，但現在還沒有任何煞車命令',
+      paragraphs: [
+        {
+          text: 'Irreplaceable Education Fund、Public Citizen、Heat Initiative 與 Alliance for Secure AI 在舊金山州法院起訴 Anthropic、Google、Meta、OpenAI 與 SpaceXSI。訴狀援引加州不公平競爭法，引用公司風險說法與多起代理事故報導，要求停止進一步開發或部署原告認為可能脫離人類控制的先進模型。[10][11][12][13]',
+          citations: [10, 11, 12, 13],
+        },
+        {
+          text: '程序狀態必須精確：公開訴狀封面案號仍留白，沒有可核對的禁制令、聽證或判決，被告在 AP 與 Reuters 截稿時也未即時回覆。訴狀中的自主網攻、生物風險與失控敘述都是原告主張，不是法院已查明。後續門檻包括管轄、原告適格、損害是否過於推測、州法適用與全面停工是否屬可接受救濟。[10][12][13]',
+          citations: [10, 12, 13],
+        },
+      ],
+    },
+    {
+      heading: '消息關聯與產業影響：AI 的瓶頸正在從能力轉向責任承接',
+      paragraphs: [
+        {
+          text: '三案可串成一條責任鏈：NVIDIA 提供訓練與推理基礎，Google 把模型變成多代理執行層，訴訟則追問當系統失控或造成損害時，誰有義務停下。供應鏈若高度依賴個人、代理若只追求通過率、公司若把風險警告和發布決策分開管理，都會把技術進展轉成治理負債。[1][3][5][6][8][10][11]',
+          citations: [1, 3, 5, 6, 8, 10, 11],
+        },
+        {
+          text: '對企業採購者，新的驗收單位應是端到端責任：供應商領導變動時是否能履約、模型在不同思考層的成功率與總成本、工具越權如何停止、事故證據是否保存，以及合約能否支持稽核與救濟。今天沒有一案能靠單一聲明或單一分數回答這些問題。[2][4][6][8][9][10][12][13]',
+          citations: [2, 4, 6, 8, 9, 10, 12, 13],
+        },
+      ],
+    },
+    {
+      heading: '未確定處、日曆與後續觀察',
+      paragraphs: [
+        {
+          text: 'NVIDIA 要追 11 月 17 日財報、永久人選與客戶／監管回應；Hydrogen 要追完整安全報告、獨立長任務、逾時、提示注入與實付成本；訴訟要追正式案號、法官、緊急禁制令、被告答辯、是否移送聯邦法院及證據開示。任何新報導都要區分公司說法、測試結果、原告指控與司法認定。[1][2][5][6][8][9][10][12][13]',
+          citations: [1, 2, 5, 6, 8, 9, 10, 12, 13],
+        },
+        {
+          text: 'AI 日曆已加入今天三件正式事件、OpenAI／Aleph 合作與 2027 年 2 月 10 日 GPT Image 2 API 退場。Anthropic Usage Policy 已按期生效；Microsoft Ignite、AWS re:Invent、NeurIPS、AAAI‑27、MWC Barcelona 與既有 OpenAI 退場日期均保留，截至核對未發現取消或延期。',
+          citations: [],
+        },
+      ],
+    },
+  ],
+  conclusion:
+    '今天的綜合判讀是，AI 產業正在同時面對三種成熟度考驗：關鍵供應商能不能在創辦人離開後穩定運作，代理模型能不能用可預測的成本完成任務，以及社會能不能用現有法律處理尚未完全發生的高衝擊風險。NVIDIA 的交接聲明、Hydrogen 的外部測試與原告的 63 頁訴狀都提供了重要證據，但都還沒替產業完成答案。真正可靠的 AI 系統需要把接班、成本、安全、停止機制與責任證據放在同一套治理裡；否則模型越快、供應鏈越集中，法律與營運的煞車距離就可能越長。',
+  sources: [
+    { id: 1, name: 'NVIDIA', title: 'NVIDIA Announces CEO Transition', url: 'https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-CEO-Transition/default.aspx', type: '官方公告' },
+    { id: 2, name: 'Associated Press', title: 'Jensen Huang built the company that powers AI. Now Nvidia must find a way forward without him', url: 'https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f', type: '新聞與市場分析' },
+    { id: 3, name: 'Axios', title: 'Jensen Huang, an architect of the AI boom, resigns as Nvidia CEO', url: 'https://www.axios.com/2026/11/12/nvidia-jensen-huang-out', type: '新聞與產業分析' },
+    { id: 4, name: 'The Register', title: 'Jensen Huang resigns as Nvidia chief executive', url: 'https://www.theregister.com/systems/2026/11/12/jensen_huang_resigns_as_nvidia_chief_executive/', type: '新聞與公司文件核對' },
+    { id: 5, name: 'Google', title: 'Introducing Gemini 4 Hydrogen for Agentic Workflows', url: 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/', type: '官方公告' },
+    { id: 6, name: 'Google DeepMind', title: 'Gemini 4 Hydrogen Model Card', url: 'https://deepmind.google/models/model-cards/gemini-4-hydrogen/', type: '官方技術文件' },
+    { id: 7, name: 'Ars Technica', title: 'Google rolls out Gemini 4 Hydrogen, finally replacing 3.8 Flash', url: 'https://arstechnica.com/google/2026/11/google-rolls-out-gemini-4-hydrogen-finally-replacing-3-8-flash/', type: '新聞' },
+    { id: 8, name: 'Zapier', title: 'Gemini 4 Hydrogen AutomationBench Results: 51.1%', url: 'https://zapier.com/benchmarks/gemini-hydrogen-4-report', type: '獨立評測' },
+    { id: 9, name: 'Plotly', title: 'Gemini 4 Hydrogen Benchmark Results for Data Analysis', url: 'https://plotly.com/blog/gemini-4-hydrogen-plotly-data-analytics-bench/', type: '獨立評測' },
+    { id: 10, name: 'Platkin LLP', title: 'Complaint for Injunctive Relief for Violations of the Unfair Competition Law', url: 'https://www.platkinllp.com/2026/11/12/complaint-for-injunctive-relief-for-violations-of-the-unfair-competition-laws', type: '原始訴狀' },
+    { id: 11, name: 'Public Citizen', title: 'Coalition of Nonprofits Files Landmark Lawsuit to Stop Development of Advanced AI Systems', url: 'https://www.citizen.org/news/coalition-of-nonprofits-files-landmark-lawsuit-to-stop-development-of-advanced-ai-systems-at-anthropic-google-meta-openai-and-spacexsi-that-proliferate-bioweapons-and-cyberattacks/', type: '原告聲明' },
+    { id: 12, name: 'Associated Press', title: 'Advocacy groups sue AI giants to freeze new models', url: 'https://apnews.com/article/artificial-intelligence-ai-lawsuit-cyberattacks-anthropic-openai-03ece37b96979fe834f60976648504ba', type: '新聞' },
+    { id: 13, name: 'Reuters（Investing.com 轉載）', title: 'OpenAI, Google, Anthropic hit with lawsuit seeking halt to frontier AI development', url: 'https://www.investing.com/news/stock-market-news/openai-google-anthropic-hit-with-lawsuit-seeking-halt-to-frontier-ai-development-5022948', type: '新聞' },
   ],
 };

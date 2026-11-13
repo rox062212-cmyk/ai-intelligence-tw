@@ -2,6 +2,34 @@
 
 此檔只保存尚未達到正式發布門檻的事件。事件取得至少三個彼此獨立、免費且能直接閱讀的來源前，不得進入首頁或每日 AI 重點。
 
+## 2026-11-13 檢查（08:36 CST）
+
+檢查範圍：2026-11-12 09:03 至 2026-11-13 08:36（台北時間）。交叉搜尋主要 AI 公司、法院與監管原始文件、具編輯制度媒體、獨立技術評測、具名產業分析及受影響方聲明；排除同一通訊社稿的轉載、同一公司多頁充數、內容農場、無署名改寫、付費牆片段與搜尋摘要。本次三件事通過至少三個彼此獨立、免費、可直接閱讀且確實討論同一事件的來源門檻並發布：NVIDIA 執行長交接、Google Gemini 4 Hydrogen，以及四個非營利組織對五家前沿 AI 公司提出的凍結模型開發訴訟。訴訟文章把原告主張、已確認程序與尚無裁定分開；Hydrogen 文章把 Google 官方基準與 Zapier／Plotly 外部測試分開；NVIDIA 文章只把人事、公司文件與市場結果寫成已確認事實。
+
+### OpenAI／Aleph 的 ChatGPT Ads 44 市場合作
+
+- 狀態：Aleph 11 月 12 日宣布成為 ChatGPT Ads 在 44 個市場的獨家轉售夥伴；Bloomberg Línea 另訪問 Aleph 創辦人並核對商業安排。OpenAI 既有廣告說明可提供產品背景，但沒有直接確認這一筆新合作的完整市場清單、期限或商業條款。
+- 不發布原因：目前只有 Aleph 第一手聲明與一條真正獨立的實質報導；其他頁面多沿用新聞稿，不能拆成第三條證據鏈。事件已以「已確認合作、成效待驗證」加入 AI 日曆，等待 OpenAI 文件、合約細節或另一家具名媒體核對獨家範圍、資料使用、廣告主需求與定價。
+- 第一手來源：https://www.streetinsider.com/PRNewswire/C%2BO%2BR%2BR%2BE%2BC%2BT%2BI%2BO%2BN%2B-%2BAleph%2BGroup%2C%2BInc/27336290.html
+- 獨立報導：https://www.bloomberglinea.com/latinoamerica/argentina/openai-eligio-a-la-argentina-aleph-para-vender-publicidad-en-chatgpt-negocio-millonario-y-wall-street/
+
+### AWS Emulator 與 United Airlines 代理限制
+
+- AWS Emulator 的原始發布與 GeekWire 報導時間均為 11 月 11 日，換算後早於本次固定窗口；11 月 12 日後續頁面多重述 AWS「全部程式由自主代理撰寫、人類未逐行審查」的公司說法，不以較晚整理日期重包成今日事件。後續若有獨立安全稽核、相容性缺陷或可重現維護資料，再視為新進展。
+- United Airlines 限制未授權 AI 代理訂票的決定於 11 月 11 日已由公司說法與 Reuters 報導形成，也早於本次窗口；11 月 12 日的 Washington Post 與後續文章屬延伸報導，不重新發布。等待其他航空公司跟進、監管解釋或實際取消爭議再重新評估。
+
+### 其他排除線索
+
+- OpenAI 第三季營收 100 億美元的原始投資人資訊與 The Information 報導形成於 11 月 10 日，窗口內媒體整理沒有新的申報或公司公開數字，不以後續刊登日重新包裝。
+- Google 校園 AI 暫停呼籲、NVIDIA 私生活與情報疑慮的更多評論，以及多篇市場／專欄文章，或形成於本次截稿後的頁面，或沒有新的三方可核對事件；不混入今日三篇正式情報。
+- Gemini 4 Hydrogen 的 Google 發布文與模型卡屬同一公司證據鏈；之所以成文，是另有 Ars Technica 的獨立產品核對、Zapier 的 657 項任務測試與 Plotly 的資料分析測試，而不是把兩個 Google 頁面當成兩個獨立來源。
+
+### AI 日曆核對
+
+- 重新核對執行日前後各 180 天並保留歷史；新增 NVIDIA 交接、Gemini 4 Hydrogen、前沿 AI 凍結訴訟、OpenAI／Aleph 合作，以及 OpenAI 官方已列出的 2027 年 2 月 10 日 GPT Image 2 API 退場。日曆「已確認」只表示事件或日期有直接來源，不代表未成文事件已通過三方門檻。
+- Anthropic 更新後的 Usage Policy 已於 11 月 12 日生效；Microsoft Ignite 仍為 11 月 17–20 日；AWS re:Invent 仍為 11 月 30 日至 12 月 4 日；NeurIPS 仍列 Sydney 12 月 6–12 日、Atlanta／Paris 12 月 9–13 日；AAAI-27 仍為 2027 年 2 月 16–23 日；MWC Barcelona 仍為 2027 年 3 月 1–4 日。OpenAI 既有 11 月 30 日、12 月 1 日、12 月 11 日、2027 年 1 月與 4 月退場日期仍保留，未發現取消或延期。
+- 日曆來源：https://www.anthropic.com/news/2026-usage-policy-update 、https://ignite.microsoft.com/en-US/home 、https://reinvent.awsevents.com/index.html 、https://neurips.cc/ 、https://aaai.org/conference/aaai/aaai-27/ 、https://www.mwcbarcelona.com/ 、https://developers.openai.com/api/docs/deprecations
+
 ## 2026-11-12 檢查（09:52 CST）
 
 檢查範圍：2026-11-11 09:00 至 2026-11-12 09:52（台北時間）。交叉搜尋主要 AI 公司與研究機構公告、具編輯制度媒體、科學／技術來源、具名產業分析及受影響方觀點；排除同一通訊社轉載、同一公司多頁、內容農場、無署名改寫、付費牆片段、搜尋摘要與無法核對原文的彙整。本次五件事通過至少三個彼此獨立、免費、可直接閱讀且確實討論同一事件的來源門檻並發布：Google DeepMind AlphaGenome 2、Databricks always-on Genie、Alibaba Qwen4-Max Preview、Baidu ERNIE 5.5 Flash Preview，以及台積電董事會核准對 Anthropic／OpenAI 各最多投資 5 億美元。文章都把官方規格或主張、外部脈絡、限制與尚待驗證處分開。
