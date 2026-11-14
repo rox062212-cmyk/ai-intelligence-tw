@@ -29,6 +29,269 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    id: 'eu-ai-summit-dublin-2026-11-13',
+    image: '/news/eu-ai-summit-dublin.png',
+    imageAlt: '歐洲領袖在圓桌兩側平衡 AI 基礎建設與安全治理的彩色概念圖',
+    category: 'AI 政策與主權',
+    title: '歐盟領袖首度專場討論 AI：主權、投資與風險同桌，未形成新法律或資金承諾',
+    summary:
+      '歐盟 27 國領袖在都柏林非正式峰會首度以專場形式討論 AI，邀請 Mistral 執行長 Arthur Mensch 與 Geoffrey Hinton 分別帶入產業競爭與風險視角。會後方向包括強化歐洲價值鏈、算力與能源、公共與民間投資、AI Act 執行及全球治理；但這是策略討論，不是新法案、預算協議或 5,000 億歐元資金已到位。AI 將在 2027 年 2 月 5 日再回到領袖議程。',
+    publishedAt: '2026-11-14 02:08',
+    updatedAt: '2026-11-14 16:12',
+    tags: ['歐盟', 'AI 峰會', 'AI Act', '數位主權', 'Mistral', 'Geoffrey Hinton'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      '歐洲理事會會議頁與 Costa 會後說明確認專場、議題與後續時程；Reuters、Euronews 與 Agence Europe 獨立核對會前競爭壓力、產業與風險立場。峰會屬非正式討論，沒有共同法律文本或已承諾資金；投資缺口與 5,000 億歐元需求是政治估算，不是完成募資。',
+    body: [
+      {
+        heading: '共同確認的事實：AI 首度成為歐盟領袖專門策略討論',
+        text: '11 月 13 日，歐盟 27 國領袖在都柏林非正式會議首度進行專門的 AI 討論。Mistral 執行長 Arthur Mensch 參與競爭力與主權議程，Geoffrey Hinton 參與社會、就業與安全風險討論。會前與會後資料都把這場會議定位為建立共同理解，而非通過具約束力決議。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '政策方向：價值鏈、算力、能源與治理必須一起處理',
+        text: 'Costa 會後說明列出公共與民間投資、完整 AI 價值鏈、降低外部依賴、乾淨且可負擔的能源，以及在既有 AI Act 基礎上參與全球標準。Reuters 與 Agence Europe 則指出，歐洲仍面臨與美中差距、AI gigafactory 融資與下一期預算分配等實務難題。[1][2][4]',
+        citations: [1, 2, 4],
+      },
+      {
+        heading: '不同立場與限制：加速產業與控制傷害沒有簡單二選一',
+        text: 'Euronews 記錄多個不同重點：Mistral 主張歐洲應加速，Hinton 與歐盟外交官員強調就業、權利、安全與軍事應用風險；部分領袖則要求避免重演能源與關鍵原料的過度依賴。峰會也被烏克蘭安全議題分走注意力，最後沒有新法、正式預算或單一產業方案。[2][3][4]',
+        citations: [2, 3, 4],
+      },
+      {
+        heading: '綜合判讀',
+        text: '這場會議的重要性在於歐盟把 AI 從部長與監管層提升到領袖級的產業、安全和社會議程；不足之處則是方向多、可執行承諾少。後續要看 2027 年 2 月 5 日領袖會議、歐盟預算與 gigafactory 融資、主權採購規則、AI Act 執行，以及 2027 社會峰會如何處理工作影響。只有資金、能源、人才與治理工具落地，才能把「主權」從政治口號變成產能。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+    ],
+    sources: [
+      { id: 1, name: '歐洲理事會', type: '官方公告', title: 'Informal meeting of heads of state or government, 13 November 2026', url: 'https://www.consilium.europa.eu/en/meetings/european-council/2026/11/13/', date: '2026-11-13', reliability: '第一手官方來源', reliabilityNote: '確認討論主題、嘉賓、會後方向與後續議程；屬主席對政治共識的官方表述。' },
+      { id: 2, name: 'Reuters（Euronext 轉載）', type: '新聞', title: 'EU leaders seek to tackle challenges at first ever AI summit', url: 'https://live.euronext.com/en/financial-news/eu-leaders-seek-tackle-challenges-first-ever-ai-summit', date: '2026-11-13', reliability: '可信媒體', reliabilityNote: '獨立核對首場 AI 專題峰會、投資與 gigafactory 難題、與美中競爭及政治背景。' },
+      { id: 3, name: 'Euronews', type: '新聞', title: "EU leaders discuss how to boost Europe's AI industry while tackling risks at Dublin summit", url: 'https://www.euronews.com/2026/11/13/eu-leaders-discuss-how-to-boost-europes-ai-industry-while-tackling-risks-at-dublin-summit', date: '2026-11-13', reliability: '可信媒體', reliabilityNote: '提供產業、監管、就業與安全的不同與會者觀點，並說明峰會非正式性質。' },
+      { id: 4, name: 'Agence Europe', type: '新聞', title: 'EU27 weigh up how to strengthen artificial intelligence capabilities while managing risks', url: 'https://agenceurope.eu/en/bulletin/article/13981/3/eu27-weigh-up-how-to-strengthen-artificial-intelligence-capabilities-while-managing-risks', date: '2026-11-13', reliability: '可信媒體', reliabilityNote: '歐盟政策專業媒體，補充價值鏈、依賴、能源、投資與風險治理的政策脈絡。' },
+    ],
+  },
+  {
+    id: 'meta-muse-business-calls-2026-11-12',
+    image: '/news/meta-muse-business-calls.png',
+    imageAlt: 'AI 助理透過發光電話波形聯繫小型商家櫃台的彩色概念圖',
+    category: '消費型 AI 代理',
+    title: 'Meta Muse 向美國付費用戶開放代打商業電話：可排約候位，透明與完成率仍不明',
+    summary:
+      'Meta AI 負責人 Alexandr Wang 宣布，Muse 代打美國商家電話功能從 9 月小規模測試擴大到所有美國付費訂閱者，最低方案每月 20 美元。媒體列出的用途包含餐廳訂位、保險、電信與 DMV 詢問；但 Meta 尚未公開每方案通話限制、AI 身分揭露、錄音與同意政策或完成率，部分商家會在辨識為代理後掛斷，早期測試也曾被揭露由人工客服支援部分通話。',
+    publishedAt: '2026-11-13 14:22',
+    updatedAt: '2026-11-14 16:12',
+    tags: ['Meta', 'Muse', 'AI 代理', '電話代理', '消費者 AI', '透明度'],
+    verified: true,
+    evidenceLevel: '可信報導',
+    evidenceNote:
+      'TechCrunch、Android Authority 與 Engadget 分別依 Meta AI 負責人 Alexandr Wang 的具名公開貼文核對擴大開放，並提供不同競品與實例脈絡；沒有完整 Meta 產品文件可核對通話配額、身分揭露、錄音、同意與人工介入規則。文章因此只確認開放範圍，不把「全自動」或成功率寫成事實。',
+    body: [
+      {
+        heading: '共同確認的事實：從邀請測試擴大到美國付費訂閱者',
+        text: 'Alexandr Wang 11 月 12 日公開宣布，Muse 已可替美國付費用戶撥打商家電話。TechCrunch、Android Authority 與 Engadget 均核對，先前功能只給 9 月測試期中少量申請者，現在兩個付費層級都可使用；月費最低 20 美元，免費用戶不包含此功能。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '用途與競爭：重點不是會撥號，而是能否完成流程',
+        text: '公開示例包括餐廳訂位、預約、保險、電信、DMV 詢問與等待客服。Android Authority 與 TechCrunch 把它放在 Google、Instinct 等代理電話能力的競爭中；Engadget 引述早期使用者案例，Muse 能等待 15 分鐘後取得車廠資訊，但單一成功案例不能推論整體完成率。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '透明與接受度缺口：商家會掛斷，人工介入邊界未公開',
+        text: 'TechCrunch 指出一些商家一辨識來電是 AI 就掛斷；Engadget 的案例中，Muse 表示代替使用者來電並正在轉錄，卻沒有直接表明自己是 AI。更早的 404 Media 調查曾發現測試期部分電話由人工客服中心完成。這不能證明目前仍如此，也表示不能在 Meta 公開清楚流程前，把功能寫成全自動語音代理。[1][3][4]',
+        citations: [1, 3, 4],
+      },
+      {
+        heading: '綜合判讀',
+        text: 'Muse 把代理從網頁操作帶入真實世界的同步對話，對等待客服與簡單排約有實用潛力；真正瓶頸卻是商家是否接受、AI 是否清楚揭露、錄音與轉錄是否合法、人工是否介入，以及錯誤承諾如何撤回。後續應追 Meta 正式文件、各州雙方同意規則、通話配額、完成與失敗率、申訴機制及免費層是否擴大，而不是只看「能撥電話」的展示。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'TechCrunch', type: '新聞', title: 'Muse can now place calls to US businesses — if you pay', url: 'https://techcrunch.com/2026/11/12/muse-can-now-place-calls-to-u-s-businesses-if-you-pay/', date: '2026-11-12', reliability: '可信媒體', reliabilityNote: '核對 Wang 具名貼文、付費範圍、訂閱價格與商家掛斷情況；細節仍主要來自公司宣布。' },
+      { id: 2, name: 'Android Authority', type: '新聞', title: 'Meta brings Pixel-like Call for Me features to Muse for $20/month', url: 'https://www.androidauthority.com/meta-muse-phone-calls-us-paid-subscribers-3734830/', date: '2026-11-13', reliability: '可信媒體', reliabilityNote: '獨立核對美國付費用戶與價格，並比較 Google、Grok、Claude 連接器與 Instinct 的產品邊界。' },
+      { id: 3, name: 'Engadget（Yahoo Tech 轉載）', type: '新聞', title: "Meta's Muse Can Now Make Calls On Your Behalf", url: 'https://tech.yahoo.com/ai/meta-ai/articles/metas-muse-now-calls-behalf-233200832.html', date: '2026-11-12', reliability: '可信媒體', reliabilityNote: '獨立核對推出範圍，並引用具名使用實例及 AI 身分未直接揭露的限制。' },
+      { id: 4, name: '404 Media', type: '新聞', title: 'Meta Tests Muse AI Agent Calls That Are Actually Made By Humans in a Call Center', url: 'https://www.404media.co/meta-tests-muse-ai-agent-calls-that-are-actually-made-by-humans-in-a-call-center/', date: '2026-09-22', reliability: '可信媒體', reliabilityNote: '早期測試的獨立調查背景，證明曾有人工介入；不能用來斷言目前廣泛版本仍採同一方式。' },
+    ],
+  },
+  {
+    id: 'openai-daybreak-security-products-2026-11-12',
+    image: '/news/openai-daybreak-security.png',
+    imageAlt: '多個 AI 資安代理檢查受護網站並把修補送交人類審核的彩色概念圖',
+    category: 'AI 資安',
+    title: 'OpenAI 推 Daybreak Red Team 與 Defense Factory：代理找漏洞也提修補，人類仍須合併',
+    summary:
+      'OpenAI 在 Cyber at the Frontier 活動推出 Daybreak Red Team 早期存取與 Defense Factory 預覽。前者用協調式代理測試授權的 Web 應用、驗證掃描器與漏洞回報並重測修補；後者把發現追到程式碼、提出修補與測試，工程師審查後才合併。產品把找洞與修洞連成持續流程，但外部媒體尚未提供同條件實測，OpenAI 的「超人級」與規模效益仍是供應商主張。',
+    publishedAt: '2026-11-13 10:00',
+    updatedAt: '2026-11-14 16:12',
+    tags: ['OpenAI', 'Daybreak', 'AI 資安', '滲透測試', '漏洞修補', 'Codex'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'OpenAI 產品頁確認功能、早期存取、隔離環境、Guardian 範圍與工程師審查；SecurityWeek、Help Net Security 與 The Register 獨立核對發布及工作流，也保留供應商利益與攻防雙用風險。現有外部來源多為發布日技術整理，沒有公開同條件準確率、誤報、漏報、成本或真實事故資料。',
+    body: [
+      {
+        heading: '共同確認的事實：Red Team 找洞，Defense Factory 接續提出修補',
+        text: 'Daybreak Red Team 以多個代理讀取原始碼與應用脈絡、測試攻擊路徑、驗證掃描器與漏洞獎勵回報，並檢查修補是否擋住利用；目前是早期存取。Defense Factory 則接收這些發現或既有工具輸入，追查漏洞、產生修補與測試，工程師再審查、調整與合併。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '控制設計：限定授權範圍，不會自動把修補送進正式環境',
+        text: 'OpenAI 表示 Red Team 以隔離環境與 Guardian review 控制可觸及的應用和端點；Daybreak Access 只允許測試自己擁有、營運或獲明確授權的系統。Defense Factory 可連 GitHub、排程掃描預設分支或檢查 PR，但提案要由工程師測試並合併，官方文件沒有聲稱會自動部署到正式環境。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '產業觀點與風險：同一能力同時提高防守與濫用門檻',
+        text: 'The Register 指出 OpenAI 一面警告企業必須以最前沿模型防守，一面販售解法，利益關係需要保留；SecurityWeek 與 Help Net Security 則著重持續驗證與修補可減輕 backlog。這些描述支持工作流已推出，卻沒有獨立證明「超人級滲透測試」、誤報率、零日發現率或大規模成本。[2][3][4]',
+        citations: [2, 3, 4],
+      },
+      {
+        heading: '綜合判讀',
+        text: 'Daybreak 的實質進展是把代理從一次性掃描帶入「發現—驗證—修補—重測」閉環，並保留人類合併與授權範圍。企業採用前仍要做隔離測試，量測漏報、誤報、危險 PoC、資料外流、成本、回滾與責任紀錄；也應把模型可接觸的程式庫、秘密、網路端點與外部使用者分開。後續最需要的是獨立紅隊與真實部署數據，而不是發布日展示。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'OpenAI', type: '官方公告', title: 'Daybreak Red Team and Daybreak Defense Factory', url: 'https://openai.com/daybreak/red-team/', date: '2026-11-12', reliability: '第一手官方來源', reliabilityNote: '直接說明 Red Team 早期存取、協調式代理、驗證、重測、隔離環境與 Guardian review；效能屬供應商主張。' },
+      { id: 2, name: 'SecurityWeek', type: '新聞', title: 'OpenAI Unveils Daybreak Red Team, Defense Factory Security Tools', url: 'https://www.securityweek.com/openai-unveils-daybreak-red-team-defense-factory-security-tools/', date: '2026-11-13', reliability: '可信媒體', reliabilityNote: '資安專業媒體獨立核對兩項產品、發布活動與攻防定位；尚無產品長期實測。' },
+      { id: 3, name: 'Help Net Security', type: '新聞', title: "OpenAI's Daybreak brings AI agents to security testing and vulnerability fixes", url: 'https://www.helpnetsecurity.com/2026/11/13/openai-daybreak-vulnerability-remediation-red-team-defense-factory-agents/', date: '2026-11-13', reliability: '可信媒體', reliabilityNote: '具名資安編輯整理 repository、排程、PR、人工審查與掃描範圍，技術細節可直接核對。' },
+      { id: 4, name: 'The Register', type: '新聞', title: "OpenAI launches security products, tells orgs they're doomed if they don't use them", url: 'https://www.theregister.com/security/2026/11/12/openai-launches-security-products-tells-orgs-theyre-doomed-if-they-dont-use-them/5309500', date: '2026-11-12', reliability: '可信媒體', reliabilityNote: '獨立報導 keynote 與功能，並批判供應商同時定義威脅與販售解法的利益關係。' },
+    ],
+  },
+  {
+    id: 'chatgpt-wallet-2026-11-13',
+    image: '/news/chatgpt-wallet-agentic-payments.png',
+    imageAlt: 'AI 購物代理透過支付代碼與生物辨識完成購物的彩色概念圖',
+    category: 'AI 代理與支付',
+    title: 'ChatGPT Wallet 讓代理可代結帳：每筆仍需本人核准，責任與商家接受度待驗證',
+    summary:
+      'OpenAI 在美國向少量 18 歲以上 ChatGPT Pro 用戶推出 Wallet，支援美國發行的 American Express、Mastercard 與 Visa。使用者可讓 dot 尋找商品並走到結帳，但每筆都必須核對商家、品項、總額與卡片，再用生物辨識批准；代理與商家看不到原卡號。這降低卡號暴露，卻不等於 OpenAI 承擔交易、履約或退款責任，且部分商家仍會阻擋代理。',
+    publishedAt: '2026-11-14 08:00',
+    updatedAt: '2026-11-14 16:12',
+    tags: ['OpenAI', 'ChatGPT Wallet', 'AI 代理', '支付', '電子商務', '消費者保護'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'OpenAI 公告與條款確認適用對象、核准流程、支付代碼與責任邊界；Reuters、TechCrunch 與 The Decoder 分別核對推出時間、商家接受度、先前 Instant Checkout 路線及競爭脈絡。加密代碼與逐筆核准是產品設計，不代表安全性、履約或爭議處理已經獨立實測。',
+    body: [
+      {
+        heading: '共同確認的事實：代理能走到結帳，但現在不能自行花錢',
+        text: 'ChatGPT Wallet 首波只向美國少量、18 歲以上 ChatGPT Pro 用戶開放，卡片須由美國發行，支援 American Express、Mastercard 與 Visa。dot 可以搜尋、比較並準備購買；正式付款前，使用者仍要檢查商家、品項、總額與卡片，並以 Face ID、指紋等安全檢查逐筆批准。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '支付架構與責任：卡號被代碼化，商家仍負責履約',
+        text: 'OpenAI 表示 Wallet 以卡組織的 agentic payment token 取代原始卡號，因此 dot 與商家不會取得實際卡號；商家仍會收到配送與聯絡所需資料，並負責出貨、退貨與客服。符合卡片條件時，使用者仍可取得回饋與爭議權利。OpenAI 的 Wallet 條款則明確把商品、服務與多數交易爭議責任留給商家、支付方與持卡人。[1][2][4]',
+        citations: [1, 2, 4],
+      },
+      {
+        heading: '限制與不同觀點：逐筆核准較保守，代理商務仍受網站政策約束',
+        text: 'TechCrunch 指出部分零售商已阻擋購物代理，Amazon 是最明顯例子；The Decoder 則把 Wallet 視為 OpenAI 終止 Instant Checkout 後的第二次路線調整，也是追趕其他代理購物產品。OpenAI 計畫未來加入金額、品類或期間上限，讓使用者預先授權，但首波並未開放這種委任。[2][3][4]',
+        citations: [2, 3, 4],
+      },
+      {
+        heading: '綜合判讀',
+        text: 'Wallet 的關鍵不是「AI 有一張信用卡」，而是把代理帶到交易最後一步，同時保留人類逐筆核准與既有卡片網路。支付代碼可縮小卡號曝露面，卻不能處理錯買、誤判商家、退貨摩擦、價格變動或網站拒絕代理。後續應追實際成功率、退款與爭議流程、商家攔截、反詐誤判，以及未來預授權是否伴隨可撤銷、限額與稽核紀錄。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'OpenAI', type: '官方公告', title: 'Introducing ChatGPT Wallet', url: 'https://openai.com/index/introducing-chatgpt-wallet/', date: '2026-11-13', reliability: '第一手官方來源', reliabilityNote: '直接確認首波資格、支援卡組織、逐筆核准、支付代碼、商家資料與未來限額方向；安全與便利性屬供應商說法。' },
+      { id: 2, name: 'Reuters（Investing.com 轉載）', type: '新聞', title: 'OpenAI launches ChatGPT Wallet, letting AI agents pay for purchases', url: 'https://www.investing.com/news/stock-market-news/openai-launches-chatgpt-wallet-letting-ai-agents-pay-for-purchases-5026114', date: '2026-11-13', reliability: '可信媒體', reliabilityNote: '獨立核對產品推出、每筆安全核准、卡號不交給代理與支付網路合作。' },
+      { id: 3, name: 'TechCrunch', type: '新聞', title: "ChatGPT's new Wallet lets AI agents shop and check out for you", url: 'https://techcrunch.com/2026/11/13/chatgpts-new-wallet-lets-ai-agents-shop-and-check-out-for-you/', date: '2026-11-13', reliability: '可信媒體', reliabilityNote: '核對首波用戶與流程，並補充商家封鎖代理及未來預授權限制；尚非長期實測。' },
+      { id: 4, name: 'The Decoder', type: '新聞', title: 'OpenAI rebuilt AI shopping from scratch with ChatGPT Wallet', url: 'https://the-decoder.com/openai-rebuilt-ai-shopping-from-scratch-with-chatgpt-wallet/?cmpscreencustom=1', date: '2026-11-13', reliability: '可信媒體', reliabilityNote: '獨立整理 Instant Checkout 退場後的產品重構、競爭位置與責任邊界。' },
+    ],
+  },
+  {
+    id: 'nvidia-congress-oversight-2026-11-13',
+    image: '/news/nvidia-congressional-scrutiny.png',
+    imageAlt: '國會聽證聚光燈、文件要求與 AI 晶片出口路徑交會的彩色概念圖',
+    category: 'AI 晶片與國家安全',
+    title: 'NVIDIA 風波轉入國會監督：眾院再發函、Lutnick 同意出席，黃仁勳尚待確認',
+    summary:
+      '三個美國眾院委員會主席 11 月 13 日向前 NVIDIA 執行長黃仁勳、公司總法律顧問 Tim Teter 與商務部次長 Jeffrey Kessler 再發出席要求；參院銀行委員會另邀黃仁勳 12 月 3 日、商務部長 Howard Lutnick 12 月 10 日作證。Lutnick 已確認自願出席，黃仁勳與其餘受邀者尚未確認；邀請與指控不是聽證已發生，也不是不當行為已被認定。',
+    publishedAt: '2026-11-14 05:38',
+    updatedAt: '2026-11-14 16:12',
+    tags: ['NVIDIA', '美國國會', 'AI 晶片', '出口管制', 'Howard Lutnick', '公司治理'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      '眾院三委員會聯合公告與原始信函確認第二次要求、受邀者與議題；ABC、CBS 與 AP 獨立核對參院邀請、Lutnick 接受及跨部會爭論。信函中的情報與干預疑慮仍是國會調查主張，黃仁勳是否出席、聽證是否按期舉行仍未確定。',
+    body: [
+      {
+        heading: '共同確認的事實：兩院要求說明晶片出口與政府監督',
+        text: '眾院情報、外交與中國問題三個委員會主席向黃仁勳、NVIDIA 總法律顧問 Tim Teter 與商務部工業暨安全次長 Jeffrey Kessler 發出第二次要求，議題包括中國情報疑慮、AI 晶片走私、出口政策及企業是否干預調查。原始信函要求 Teter 與 Kessler 於 12 月 2 日出席不同形式的國會說明。[1][2][4]',
+        citations: [1, 2, 4],
+      },
+      {
+        heading: '參院時程：Lutnick 已答應，黃仁勳仍未確認',
+        text: '參院銀行委員會邀請黃仁勳 12 月 3 日、商務部長 Howard Lutnick 12 月 10 日作證。CBS 與 ABC 均引述官員確認 Lutnick 已自願同意出席；黃仁勳是否接受、是否需要傳票，以及各場是否如期舉行，截稿時沒有同等確認。[2][3]',
+        citations: [2, 3],
+      },
+      {
+        heading: '爭點與限制：國安監督升級，不等於指控已成立',
+        text: 'AP 報導財政部長 Scott Bessent 公開把未限制特定 NVIDIA 晶片出口的責任指向商務部，顯示行政部門內也有政策分歧；相關公司曾表示沒有證據支持部分走私說法。這些公開衝突提高聽證重要性，但國會信函、媒體線索與部會互批都不是司法或行政調查的最終認定。[1][3][4]',
+        citations: [1, 3, 4],
+      },
+      {
+        heading: '綜合判讀',
+        text: '本次新進展是 NVIDIA 人事危機正式連到 AI 晶片出口制度、行政部門決策與國會證據保存，而不是又一輪私生活報導。市場與客戶要追的不只永久執行長，還包括黃仁勳是否作證、NVIDIA 是否提交文件、Lutnick 12 月 10 日證詞、BIS 的 Megaspeed 調查紀錄及任何出口許可變更。在文件與證詞出現前，應把邀請、指控、否認與已證實事實分開。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+    ],
+    sources: [
+      { id: 1, name: '美國眾議院情報委員會', type: '官方公告', title: 'Chairmen Crawford, Mast, and Moolenaar Send Second Request to Jensen Huang and NVIDIA to Brief Congress', url: 'https://intelligence.house.gov/2026/11/13/chairmen-crawford-mast-and-moolenaar-send-second-request-to-jensen-huang-and-nvidia-to-brief-congress-on-the-chinese-intelligence-asset/', date: '2026-11-13', reliability: '第一手官方來源', reliabilityNote: '直接確認第二次要求、三名受邀者與委員會關切；信函中的情報與干預敘述是調查方主張。' },
+      { id: 2, name: 'ABC News', type: '新聞', title: 'House and Senate Republicans call on Howard Lutnick, Jensen Huang to testify about Nvidia', url: 'https://abcnews.com/amp/Politics/house-senate-republicans-call-howard-lutnick-jensen-huang/story?id=138111390', date: '2026-11-13', reliability: '可信媒體', reliabilityNote: '獨立核對眾參兩院要求，並取得商務部確認 Lutnick 自願出席。' },
+      { id: 3, name: 'CBS News', type: '新聞', title: 'Lutnick agrees to testify as Bessent blames him for not banning Nvidia chip exports', url: 'https://www.cbsnews.com/news/howard-lutnick-scott-bessent-nvidia-megaspeed-testimony/?intcid=CNR-01-0623', date: '2026-11-13', reliability: '可信媒體', reliabilityNote: '獨立確認 Lutnick 12 月 10 日時程與行政部門公開分歧；黃仁勳出席仍未確認。' },
+      { id: 4, name: 'Associated Press', type: '新聞', title: 'Bessent blames Lutnick’s Commerce Department for not restricting Nvidia chip exports', url: 'https://apnews.com/article/17582a5098a5fb4c8fe866a084a6e52b', date: '2026-11-13', reliability: '可信媒體', reliabilityNote: '核對出口管制爭議、部會立場與眾院要求，並保留受影響公司否認與未定論處。' },
+    ],
+  },
+  {
+    id: 'langchain-series-c-2026-11-13',
+    image: '/news/langchain-series-c.png',
+    imageAlt: '模型中立的 AI 代理平台、工作流節點與成長曲線相連的彩色概念圖',
+    category: 'AI 代理與企業軟體',
+    title: 'LangChain 完成 3 億美元 C 輪、估值 30 億：代理工具鏈吸金，營收與使用結構未公開',
+    summary:
+      'LangChain 宣布完成 3 億美元 C 輪，交易後估值 30 億美元，由 CapitalG 領投，累計募資達 4.6 億美元。公司把重心從早期開源框架轉向 LangSmith 的代理建置、執行、觀測與治理，並稱已有 7,000 家組織客戶；但營收、付費席次、留存、雲端成本與交易條款未公開，估值不能等同獲利或企業採用已被全面驗證。',
+    publishedAt: '2026-11-14 03:37',
+    updatedAt: '2026-11-14 16:12',
+    tags: ['LangChain', 'LangSmith', 'AI 代理', '企業軟體', '募資', 'CapitalG'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'LangChain 公告確認金額、估值、投資人、累計募資與公司主張；TechCrunch 和 Axios 獨立核對交易，TechCrunch 補充前輪估值、產品轉向與競爭脈絡。客戶數、產品成效與「模型中立」優勢仍主要來自公司說法，沒有公開營收或可比較留存資料。',
+    body: [
+      {
+        heading: '共同確認的事實：3 億美元新資金、交易後估值 30 億美元',
+        text: 'LangChain 11 月 13 日宣布 C 輪募資 3 億美元，交易後估值 30 億美元，由 Alphabet 旗下成長基金 CapitalG 領投，GIC、DFJ Growth、IVP、Sapphire Ventures 等參與。公司表示累計募資達 4.6 億美元；TechCrunch 與 Axios 均獨立報導同一交易。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '產品脈絡：從開源程式庫轉向代理生命週期平台',
+        text: 'TechCrunch 指出，LangChain 早期以讓模型搜尋、呼叫 API 與資料庫的開源框架走紅；隨模型原生工具能力改善，公司把商業重心轉向 LangSmith，訴求跨模型建置、執行、評估、觀測與治理代理。LangChain 稱已有 7,000 家組織客戶，並預告 11 月 20 日公布新能力。[1][2]',
+        citations: [1, 2],
+      },
+      {
+        heading: '市場解讀與缺口：模型中立有需求，數字仍不足以驗證商業品質',
+        text: '新估值高於約一年前 12.5 億美元的前輪標記，顯示投資人仍願意為代理工程與治理層付出溢價。另一方面，7,000 家客戶是公司口徑，公開資料沒有拆分免費與付費、年度經常性收入、淨留存、推理成本或大型客戶集中度；競爭者也包括雲端商、模型公司與其他代理平台。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '綜合判讀',
+        text: '這輪資金支持一個重要假設：企業即使自行選模型，仍需要獨立的代理評估、可觀測與治理層。估值上升證明資本市場認可這個方向，卻不等於 LangSmith 已成為不可替代標準。後續應追 11 月 20 日產品、營收與續約、部署方式、資料治理、模型切換成本，以及平台是否能在代理失敗時提供可稽核而不只是漂亮追蹤圖。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'LangChain', type: '官方公告', title: 'LangChain Raises $300M Series C at $3B Valuation', url: 'https://www.langchain.com/blog/series-c', date: '2026-11-13', reliability: '第一手官方來源', reliabilityNote: '直接確認交易、投資人、累計募資與公司產品敘事；客戶與成效數字未經獨立審計。' },
+      { id: 2, name: 'TechCrunch', type: '新聞', title: 'AI agent startup LangChain hits $3B valuation', url: 'https://techcrunch.com/2026/11/13/ai-agent-startup-langchain-hits-3b-valuation/', date: '2026-11-13', reliability: '可信媒體', reliabilityNote: '獨立核對交易，補充前輪估值、框架歷史、LangSmith 轉向、客戶口徑與競爭環境。' },
+      { id: 3, name: 'Axios', type: '新聞', title: 'Axios Pro Rata: Anthropic ahead', url: 'https://www.axios.com/newsletters/axios-pro-rata-f5104d1c-9fa6-48ac-9cf3-5e09e0c1e79f', date: '2026-11-13', reliability: '可信媒體', reliabilityNote: '獨立募資新聞來源，核對金額與交易後估值；篇幅簡短，不提供產品成效驗證。' },
+    ],
+  },
+  {
     id: 'nvidia-ceo-transition-2026-11-12',
     image: '/news/nvidia-ceo-transition.png',
     imageAlt: 'AI 晶片資料中心內的空執行長座椅、接任者剪影與持續流動的運算光束',
@@ -8694,6 +8957,106 @@ export const articles: Article[] = [
 
 export const calendarEvents = [
   {
+    id: 203,
+    date: '2027-02-05',
+    title: '歐盟領袖預定再次討論 AI',
+    type: '政策會議',
+    company: '歐洲理事會',
+    status: '預計',
+    format: 'Alden Biesen 領袖議程／延續都柏林 AI 競爭力、主權與風險討論',
+    source: 'https://www.consilium.europa.eu/en/meetings/european-council/2026/11/13/',
+  },
+  {
+    id: 202,
+    date: '2026-12-10',
+    title: 'Howard Lutnick 預定出席參院 NVIDIA 晶片出口聽證',
+    type: '國會監督',
+    company: '美國參議院銀行委員會／商務部',
+    status: '預計',
+    format: 'Lutnick 已同意自願出席；日期仍可能變動',
+    source: 'https://www.cbsnews.com/news/howard-lutnick-scott-bessent-nvidia-megaspeed-testimony/',
+  },
+  {
+    id: 201,
+    date: '2026-12-03',
+    title: '參院邀請黃仁勳就 NVIDIA 晶片出口作證',
+    type: '國會監督',
+    company: '美國參議院銀行委員會／NVIDIA',
+    status: '預計',
+    format: '邀請日期／黃仁勳尚未確認出席，委員會表示可能動用傳票',
+    source: 'https://abcnews.com/amp/Politics/house-senate-republicans-call-howard-lutnick-jensen-huang/story?id=138111390',
+  },
+  {
+    id: 200,
+    date: '2026-11-20',
+    title: 'LangChain 預告公布新一波代理平台能力',
+    type: '產品活動',
+    company: 'LangChain',
+    status: '預計',
+    format: 'Series C 公告預告／實際產品、可用性與定價待公布',
+    source: 'https://www.langchain.com/blog/series-c',
+  },
+  {
+    id: 199,
+    date: '2026-11-13',
+    title: 'OpenAI 推出 ChatGPT Wallet',
+    type: '產品',
+    company: 'OpenAI',
+    status: '已確認',
+    format: '美國少量 18+ Pro 用戶／每筆需安全核准／支援美國發行 AmEx、Mastercard、Visa',
+    source: 'https://openai.com/index/introducing-chatgpt-wallet/',
+  },
+  {
+    id: 198,
+    date: '2026-11-13',
+    title: 'LangChain 完成 3 億美元 C 輪',
+    type: '募資',
+    company: 'LangChain',
+    status: '已確認',
+    format: '交易後估值 30 億美元／CapitalG 領投；商業指標未公開',
+    source: 'https://www.langchain.com/blog/series-c',
+  },
+  {
+    id: 197,
+    date: '2026-11-13',
+    title: '歐盟領袖在都柏林首度專場討論 AI',
+    type: '政策會議',
+    company: '歐洲理事會',
+    status: '已確認',
+    format: '非正式策略峰會／未形成新法、正式預算或資金承諾',
+    source: 'https://www.consilium.europa.eu/en/meetings/european-council/2026/11/13/',
+  },
+  {
+    id: 196,
+    date: '2026-11-13',
+    title: '美國國會升級 NVIDIA 晶片出口監督',
+    type: '國會監督',
+    company: '美國國會／NVIDIA／商務部',
+    status: '已確認',
+    format: '眾院第二次要求與參院邀請已發出；多數受邀者尚未確認出席',
+    source: 'https://intelligence.house.gov/2026/11/13/chairmen-crawford-mast-and-moolenaar-send-second-request-to-jensen-huang-and-nvidia-to-brief-congress-on-the-chinese-intelligence-asset/',
+  },
+  {
+    id: 195,
+    date: '2026-11-12',
+    title: 'OpenAI 發布 Daybreak Red Team 與 Defense Factory',
+    type: '資安產品',
+    company: 'OpenAI',
+    status: '已確認',
+    format: 'Red Team 早期存取／Defense Factory 預覽；修補需工程師審查合併',
+    source: 'https://openai.com/daybreak/red-team/',
+  },
+  {
+    id: 204,
+    date: '2026-11-12',
+    title: 'Meta Muse 向美國付費用戶開放商業電話代理',
+    type: '產品',
+    company: 'Meta',
+    status: '已確認',
+    format: '美國付費訂閱者／通話配額、AI 揭露與人工介入規則待官方文件',
+    source: 'https://techcrunch.com/2026/11/12/muse-can-now-place-calls-to-u-s-businesses-if-you-pay/',
+  },
+  {
     id: 194,
     date: '2027-02-10',
     title: 'OpenAI GPT Image 2 API 停止服務',
@@ -14894,7 +15257,7 @@ export const dailyBriefing20261112 = {
   ],
 };
 
-export const dailyBriefing = {
+export const dailyBriefing20261113 = {
   date: '2026 年 11 月 13 日',
   updatedAt: '08:36',
   readingMinutes: 6,
@@ -15003,5 +15366,132 @@ export const dailyBriefing = {
     { id: 11, name: 'Public Citizen', title: 'Coalition of Nonprofits Files Landmark Lawsuit to Stop Development of Advanced AI Systems', url: 'https://www.citizen.org/news/coalition-of-nonprofits-files-landmark-lawsuit-to-stop-development-of-advanced-ai-systems-at-anthropic-google-meta-openai-and-spacexsi-that-proliferate-bioweapons-and-cyberattacks/', type: '原告聲明' },
     { id: 12, name: 'Associated Press', title: 'Advocacy groups sue AI giants to freeze new models', url: 'https://apnews.com/article/artificial-intelligence-ai-lawsuit-cyberattacks-anthropic-openai-03ece37b96979fe834f60976648504ba', type: '新聞' },
     { id: 13, name: 'Reuters（Investing.com 轉載）', title: 'OpenAI, Google, Anthropic hit with lawsuit seeking halt to frontier AI development', url: 'https://www.investing.com/news/stock-market-news/openai-google-anthropic-hit-with-lawsuit-seeking-halt-to-frontier-ai-development-5022948', type: '新聞' },
+  ],
+};
+
+export const dailyBriefing = {
+  date: '2026 年 11 月 14 日',
+  updatedAt: '16:12',
+  readingMinutes: 6,
+  title: 'AI 代理跨出螢幕：付款、通話與資安落地，治理與責任同步升高',
+  summary:
+    '最近 24 小時有六件事通過至少三個獨立、免費且可直接閱讀來源門檻：ChatGPT Wallet、OpenAI Daybreak 資安產品、Meta Muse 商業電話、LangChain 3 億美元 C 輪、歐盟領袖首場 AI 專場，以及 NVIDIA 晶片出口監督升級。共同主線是 AI 代理開始直接碰觸金流、電話、程式碼與企業決策，價值從回答問題移向完成工作，責任、授權、透明與治理也因此成為產品的一部分。',
+  lead:
+    '今天不是單一模型競賽，而是「AI 真的替人做事」的一天。ChatGPT Wallet 把代理帶到付款最後一步，Muse 讓代理打電話給商家，Daybreak 讓代理測試漏洞並準備修補；資本市場則用 LangChain 30 億美元估值押注代理工程與治理層。與此同時，歐盟領袖討論如何兼顧主權、投資與安全，美國國會把 NVIDIA 人事風波轉成晶片出口與行政監督問題。六案共同提醒：代理越接近真實行動，產品就越不能只談能力，還必須回答誰批准、誰看見、誰負責、誰能停止。[1][2][3][4][5][6][7][8][9][10][11][12][13][14][15][16][17][18][19]',
+  sections: [
+    {
+      heading: '今日全貌：六案通過門檻，供應商說法與外部證據分層',
+      paragraphs: [
+        {
+          text: 'Wallet 有 OpenAI、Reuters、TechCrunch 與 The Decoder；Daybreak 有 OpenAI、SecurityWeek、Help Net Security 與 The Register；Muse 有 TechCrunch、Android Authority、Engadget 與早期 404 Media 調查。LangChain 由公司公告、TechCrunch 與 Axios核對；歐盟峰會有理事會、Reuters 與 Euronews；NVIDIA 監督有眾院文件、ABC、CBS 與 AP。文章沒有把同一公司多頁或同一通訊社轉載重複計數。[1][2][3][4][5][6][7][8][9][10][11][12][13][14][15][16][17][18][19]',
+          citations: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19],
+        },
+        {
+          text: 'OpenAI 機器人團隊調整、Anthropic 上市準備與多項單一媒體線索仍欠缺三條獨立證據；Claude Meetings、ElevenAI 會議工具與 AMA 政策原始事件早於固定窗口。它們只留在待查清單，不用舊聞或未證實傳聞填充今天內容。',
+          citations: [],
+        },
+      ],
+    },
+    {
+      heading: '代理付款與電話：人類批准還在，但真實世界摩擦已經出現',
+      paragraphs: [
+        {
+          text: 'ChatGPT Wallet 首波向美國少量 18 歲以上 Pro 用戶開放，支援美國發行的 American Express、Mastercard 與 Visa。dot 可搜尋、比較並準備結帳，但使用者必須檢查商家、品項、總額與卡片，再以 Face ID 或指紋逐筆批准。支付代碼讓代理與商家看不到原卡號，商家仍負責履約、退貨與客服，現有卡片回饋與爭議權利則在符合條件時保留。[1][2][3][4]',
+          citations: [1, 2, 3, 4],
+        },
+        {
+          text: 'Muse 則把 9 月小規模測試擴大到所有美國付費訂閱者，最低月費 20 美元，可處理訂位、預約、保險、電信與 DMV 等商業電話。問題不在「能不能撥號」，而是商家是否接受、AI 是否揭露身分、錄音與轉錄如何取得同意，以及人工何時介入。部分商家會直接掛斷，早期測試也曾被發現由人工客服支援部分通話；目前沒有完整官方文件說明廣泛版本的邊界。[8][9][10][11]',
+          citations: [8, 9, 10, 11],
+        },
+      ],
+    },
+    {
+      heading: '代理資安：從掃描走向找洞、修補、重測的閉環',
+      paragraphs: [
+        {
+          text: 'Daybreak Red Team 以協調式代理讀取原始碼與應用脈絡，測試授權的 Web 應用、驗證掃描器或漏洞獎勵回報，再重測修補。Defense Factory 接續調查發現、追到程式碼並產生修補與測試，工程師仍要審查、調整與合併；官方沒有說它會自動部署正式環境。[5][6][7]',
+          citations: [5, 6, 7],
+        },
+        {
+          text: 'OpenAI 以隔離環境、Guardian review 與 Daybreak 授權限制控制範圍，這些是必要設計，不是效能證明。The Register 指出 OpenAI 同時定義威脅與販售解法，供應商利益不可忽略；目前也沒有公開同條件誤報、漏報、零日發現率或完整成本。企業應先用隔離程式庫測試，限制秘密與網路端點，並保留回滾、證據與人類批准。[5][6][7]',
+          citations: [5, 6, 7],
+        },
+      ],
+    },
+    {
+      heading: '資本與平台：LangChain 募資證明需求，不證明商業品質',
+      paragraphs: [
+        {
+          text: 'LangChain 完成 3 億美元 C 輪、交易後估值 30 億美元，由 CapitalG 領投，累計募資 4.6 億美元。公司從早期開源框架轉向 LangSmith 的代理建置、執行、評估、觀測與治理，並稱已有 7,000 家組織客戶，預告 11 月 20 日公布新能力。[12][13][14]',
+          citations: [12, 13, 14],
+        },
+        {
+          text: '這輪資金支持企業需要跨模型代理工程層的假設，卻沒有公開營收、付費比例、淨留存、推理成本或大客戶集中度。30 億美元是本輪交易標記，不是獲利或不可替代性證明。後續要看實際續約、資料治理、模型切換成本，以及失敗代理能否被真正稽核與回放。[12][13][14]',
+          citations: [12, 13, 14],
+        },
+      ],
+    },
+    {
+      heading: '政策與治理：歐盟談產能，美國國會追晶片出口責任',
+      paragraphs: [
+        {
+          text: '歐盟 27 國領袖在都柏林首次專場討論 AI，邀請 Mistral 的 Arthur Mensch 與 Geoffrey Hinton 帶入產業與風險視角。會後方向涵蓋歐洲價值鏈、算力、能源、公共與民間投資、AI Act 執行與全球標準；但非正式峰會沒有新法、正式預算或 5,000 億歐元資金承諾。AI 預定於 2027 年 2 月 5 日再回到領袖議程。[15][16][17]',
+          citations: [15, 16, 17],
+        },
+        {
+          text: '美國方面，三個眾院委員會主席向黃仁勳、NVIDIA 總法律顧問 Tim Teter 與商務部次長 Jeffrey Kessler 再發要求；參院另邀黃仁勳 12 月 3 日、商務部長 Howard Lutnick 12 月 10 日作證。Lutnick 已同意自願出席，黃仁勳與其餘受邀者尚未確認。這是監督升級，不是聽證已發生，也不是信函中的情報與干預疑慮已被認定。[18][19]',
+          citations: [18, 19],
+        },
+      ],
+    },
+    {
+      heading: '消息關聯與產業影響：真正的代理平台必須同時承接能力與責任',
+      paragraphs: [
+        {
+          text: '付款、通話與修補三種行動看似不同，控制問題其實相同：代理能看到什麼、能做什麼、何時需要批准、失敗如何停止、事後誰能重建過程。Wallet 以逐筆生物辨識保留最後批准；Daybreak 以授權範圍與工程師合併限制行動；Muse 的身分揭露與人工介入則顯示控制文件若不完整，功能越貼近真實世界，信任缺口越大。[1][5][8][11]',
+          citations: [1, 5, 8, 11],
+        },
+        {
+          text: '對企業而言，採購清單應從模型分數擴大到端到端責任：付款限額、電話同意、程式庫隔離、可撤銷權限、操作日誌、人工接管、供應商事件通報與監管證據。LangChain 的資金、歐盟的主權討論與 NVIDIA 的國會壓力，都說明治理層已經從合規附錄變成競爭與估值的一部分。[12][15][18]',
+          citations: [12, 15, 18],
+        },
+      ],
+    },
+    {
+      heading: '未確定處、日曆與後續觀察',
+      paragraphs: [
+        {
+          text: 'Wallet 要追成功率、退款、商家攔截與未來預授權；Muse 要追通話配額、AI 揭露、錄音同意、人工介入與失敗率；Daybreak 要追獨立紅隊、誤報、漏報、成本與資料外流；LangChain 要追 11 月 20 日產品與商業指標；歐盟要追 2027 年 2 月 5 日、預算與 gigafactory 融資；NVIDIA 要追 12 月聽證、文件提交、BIS 調查與任何出口許可變更。[1][5][8][12][15][18][19]',
+          citations: [1, 5, 8, 12, 15, 18, 19],
+        },
+        {
+          text: 'AI 日曆已保留全部歷史並加入今天六件事件、LangChain 11 月 20 日預告、NVIDIA 12 月 3 日與 10 日邀請，以及歐盟 2027 年 2 月 5 日後續會議。Microsoft Ignite、AWS re:Invent、NeurIPS、AAAI‑27、MWC Barcelona 與 OpenAI 既有退場日期均重新核對；截至本次檢查未發現取消或延期。',
+          citations: [],
+        },
+      ],
+    },
+  ],
+  conclusion:
+    '今天的綜合判讀是，AI 代理的競爭已從「會不會回答」轉成「能不能安全完成」。Wallet、Muse 與 Daybreak 都把模型帶進可產生真實後果的環境，LangChain 則試圖成為這些代理的工程與治理層；歐盟與美國國會同時提醒，產業產能與國家安全也會決定代理能走多遠。最值得關注的不是功能展示，而是批准、撤銷、身分揭露、隔離、稽核、申訴與責任能否在規模化後仍成立。能力可以用一次 demo 展示，可靠治理必須靠長期資料、外部驗證與可執行制度證明。',
+  sources: [
+    { id: 1, name: 'OpenAI', title: 'Introducing ChatGPT Wallet', url: 'https://openai.com/index/introducing-chatgpt-wallet/', type: '官方公告' },
+    { id: 2, name: 'Reuters（Investing.com 轉載）', title: 'OpenAI launches ChatGPT Wallet, letting AI agents pay for purchases', url: 'https://www.investing.com/news/stock-market-news/openai-launches-chatgpt-wallet-letting-ai-agents-pay-for-purchases-5026114', type: '新聞' },
+    { id: 3, name: 'TechCrunch', title: "ChatGPT's new Wallet lets AI agents shop and check out for you", url: 'https://techcrunch.com/2026/11/13/chatgpts-new-wallet-lets-ai-agents-shop-and-check-out-for-you/', type: '新聞與產業分析' },
+    { id: 4, name: 'The Decoder', title: 'OpenAI rebuilt AI shopping from scratch with ChatGPT Wallet', url: 'https://the-decoder.com/openai-rebuilt-ai-shopping-from-scratch-with-chatgpt-wallet/?cmpscreencustom=1', type: '新聞與產品分析' },
+    { id: 5, name: 'OpenAI', title: 'Daybreak Red Team and Daybreak Defense Factory', url: 'https://openai.com/daybreak/red-team/', type: '官方產品文件' },
+    { id: 6, name: 'Help Net Security', title: "OpenAI's Daybreak brings AI agents to security testing and vulnerability fixes", url: 'https://www.helpnetsecurity.com/2026/11/13/openai-daybreak-vulnerability-remediation-red-team-defense-factory-agents/', type: '資安新聞' },
+    { id: 7, name: 'The Register', title: "OpenAI launches security products, tells orgs they're doomed if they don't use them", url: 'https://www.theregister.com/security/2026/11/12/openai-launches-security-products-tells-orgs-theyre-doomed-if-they-dont-use-them/5309500', type: '新聞與批判分析' },
+    { id: 8, name: 'TechCrunch', title: 'Muse can now place calls to US businesses — if you pay', url: 'https://techcrunch.com/2026/11/12/muse-can-now-place-calls-to-u-s-businesses-if-you-pay/', type: '新聞' },
+    { id: 9, name: 'Android Authority', title: 'Meta brings Pixel-like Call for Me features to Muse for $20/month', url: 'https://www.androidauthority.com/meta-muse-phone-calls-us-paid-subscribers-3734830/', type: '新聞與產品比較' },
+    { id: 10, name: 'Engadget（Yahoo Tech 轉載）', title: "Meta's Muse Can Now Make Calls On Your Behalf", url: 'https://tech.yahoo.com/ai/meta-ai/articles/metas-muse-now-calls-behalf-233200832.html', type: '新聞與具名案例' },
+    { id: 11, name: '404 Media', title: 'Meta Tests Muse AI Agent Calls That Are Actually Made By Humans in a Call Center', url: 'https://www.404media.co/meta-tests-muse-ai-agent-calls-that-are-actually-made-by-humans-in-a-call-center/', type: '早期獨立調查' },
+    { id: 12, name: 'LangChain', title: 'LangChain Raises $300M Series C at $3B Valuation', url: 'https://www.langchain.com/blog/series-c', type: '官方公告' },
+    { id: 13, name: 'TechCrunch', title: 'AI agent startup LangChain hits $3B valuation', url: 'https://techcrunch.com/2026/11/13/ai-agent-startup-langchain-hits-3b-valuation/', type: '新聞與產業分析' },
+    { id: 14, name: 'Axios', title: 'Axios Pro Rata: Anthropic ahead', url: 'https://www.axios.com/newsletters/axios-pro-rata-f5104d1c-9fa6-48ac-9cf3-5e09e0c1e79f', type: '募資新聞' },
+    { id: 15, name: '歐洲理事會', title: 'Informal meeting of heads of state or government, 13 November 2026', url: 'https://www.consilium.europa.eu/en/meetings/european-council/2026/11/13/', type: '官方會議文件' },
+    { id: 16, name: 'Reuters（Euronext 轉載）', title: 'EU leaders seek to tackle challenges at first ever AI summit', url: 'https://live.euronext.com/en/financial-news/eu-leaders-seek-tackle-challenges-first-ever-ai-summit', type: '新聞' },
+    { id: 17, name: 'Euronews', title: "EU leaders discuss how to boost Europe's AI industry while tackling risks at Dublin summit", url: 'https://www.euronews.com/2026/11/13/eu-leaders-discuss-how-to-boost-europes-ai-industry-while-tackling-risks-at-dublin-summit', type: '新聞與立場整理' },
+    { id: 18, name: '美國眾議院情報委員會', title: 'Chairmen Send Second Request to Jensen Huang and NVIDIA to Brief Congress', url: 'https://intelligence.house.gov/2026/11/13/chairmen-crawford-mast-and-moolenaar-send-second-request-to-jensen-huang-and-nvidia-to-brief-congress-on-the-chinese-intelligence-asset/', type: '官方公告與原始信函' },
+    { id: 19, name: 'CBS News', title: 'Lutnick agrees to testify as Bessent blames him for not banning Nvidia chip exports', url: 'https://www.cbsnews.com/news/howard-lutnick-scott-bessent-nvidia-megaspeed-testimony/', type: '新聞' },
   ],
 };
