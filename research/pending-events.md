@@ -10,6 +10,8 @@
 
 - 多個 Copilot、Azure、代理與資料平台更新目前主要依賴 Microsoft 新聞稿、活動簡報或同一條媒體整理，尚未各自形成三條獨立查證鏈；不把大型活動的多項公告拆成大量低證據文章。
 - 市場對 AI 股、OpenAI／Anthropic 競爭與美國政策的評論若沒有新申報、正式決定、產品文件或獨立採訪，只作背景，不以熱度替代新事件。
+- Reflection AI 的受控資安模型存取計畫目前只有公司第一手說明與 Axios 一條獨立報導，缺少第三條能核對存取審查、撤銷機制與實際防禦成效的免費來源；維持未發布。參考：https://www.axios.com/2026/11/17/reflection-cybersecurity-gated-access-tools
+- Anthropic IPO 的投資需求與可能價格仍屬報導階段，尚未完成最終定價、監管文件更新或交易；等待公司／交易所文件與首日交易結果，不把估值區間或匿名消息寫成已完成上市。參考：https://apnews.com/article/anthropic-ipo-artificial-intelligence-81233fa35ec35e98455862541a9c1723
 
 ### 本次正式文章仍待驗證的部分
 
@@ -21,28 +23,6 @@
 
 - 保留全部歷史並加入本次三件正式發布、NVIDIA 12 月 1–2 日預計接受眾院逐字訪談，以及 GitHub Copilot 12 月 18 日停用 MAI‑Code‑1.1‑Flash。日曆的「已確認」只代表事件或日期有直接來源。
 - Microsoft Ignite 仍列 2026 年 11 月 17–20 日；AWS re:Invent 仍列 11 月 30 日至 12 月 4 日；NeurIPS 仍列 Sydney 12 月 6–12 日、Atlanta／Paris 12 月 9–13 日；AAAI‑27 仍為 2027 年 2 月 16–23 日；MWC Barcelona 仍為 2027 年 3 月 1–4 日。未發現取消或延期。
-
-## 2026-11-18 檢查（09:04 CST）
-
-檢查範圍：2026-11-17 09:02 至 2026-11-18 09:04（台北時間）。交叉搜尋 AI 公司與政府第一手文件、具編輯制度媒體、技術平台、獨立評測及產業分析；排除同一通訊社轉載、同一公司多頁充數、付費牆、內容農場、無署名改寫與無法核對原文的摘要。本次三件事通過至少三個彼此獨立、免費且可直接閱讀來源門檻並發布：OpenAI GPT‑6.2 Astra／Sol、Microsoft Ignite 七款 MAI 模型，以及 NVIDIA 2027 財年第三季財報與新管理層首份成績。文章把供應商基準與外部評測、模型數量口徑、財報事實與未來推論分開呈現。
-
-### Reflection AI 受控資安模型存取計畫
-
-- 狀態：目前只有公司第一手說明與 Axios 一條獨立報導；不發布。
-- 缺口：尚缺第三條能直接核對同一計畫的免費獨立來源，也沒有外部資料可驗證存取審查、撤銷機制、模型濫用率與實際防禦成效。等待技術文件、客戶或獨立資安研究者實測。
-- 參考：https://www.axios.com/2026/11/17/reflection-cybersecurity-gated-access-tools
-
-### Anthropic IPO 需求與價格線索
-
-- 狀態：上市需求與可能價格仍屬報導階段；不發布。
-- 缺口：尚未完成最終定價、監管文件更新或交易，現階段不能把投資人需求、估值區間或匿名消息寫成已完成 IPO。等待公司／交易所文件、最終定價與首日交易結果。
-- 參考：https://apnews.com/article/anthropic-ipo-artificial-intelligence-81233fa35ec35e98455862541a9c1723
-
-### AI 日曆核對
-
-- 保留全部歷史並加入 GPT‑6.2、七款 MAI、NVIDIA 財報、MAI-Code-1.1-Flash 12 月 18 日退場，以及黃仁勳與 Tim Teter 12 月 1、2 日眾院訪談。日曆「已確認」與「預計」仍分開標示。
-- Microsoft Ignite 仍為 2026 年 11 月 17–20 日；AWS re:Invent 仍為 11 月 30 日至 12 月 4 日；NeurIPS 仍列 Sydney 12 月 6–12 日、Atlanta／Paris 12 月 9–13 日；AAAI‑27 仍為 2027 年 2 月 16–23 日；MWC Barcelona 仍為 2027 年 3 月 1–4 日。OpenAI 11 月 30 日、12 月 1 日、12 月 11 日及 2027 年既有退場日期未發現取消或延期。
-- 核對來源：https://ignite.microsoft.com/en-US/home 、https://reinvent.awsevents.com/ 、https://neurips.cc/ 、https://aaai.org/conference/aaai/aaai-27/ 、https://www.mwcbarcelona.com/ 、https://developers.openai.com/api/docs/deprecations
 
 ## 2026-11-17 檢查（10:18 CST）
 
