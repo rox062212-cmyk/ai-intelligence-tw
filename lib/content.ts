@@ -16121,7 +16121,7 @@ export const dailyBriefing20261117 = {
   ],
 };
 
-export const dailyBriefing = {
+export const dailyBriefing20261118Draft = {
   date: '2026 年 11 月 18 日',
   updatedAt: '09:04',
   readingMinutes: 5,
@@ -16212,5 +16212,112 @@ export const dailyBriefing = {
     { id: 10, name: 'Axios', title: 'Nvidia shows first post-Huang earnings strength', url: 'https://www.axios.com/2026/11/17/nvidia-earnings-jensen-huang-colette-kress', type: '新聞與治理分析' },
     { id: 11, name: 'Associated Press', title: 'Nvidia executives agree to House interviews on China and chips', url: 'https://apnews.com/article/nvidia-jensen-huang-china-national-security-chips-3026bcbe04ab57b844884382e583422a', type: '新聞與受影響方脈絡' },
     { id: 12, name: 'Reuters', title: 'Nvidia forecasts quarterly revenue above estimates in first report since Huang', url: 'https://www.reuters.com/business/nvidia-forecasts-quarterly-revenue-above-estimates-first-report-since-huangs-2026-11-17/', type: '財經新聞' },
+  ],
+};
+
+export const dailyBriefing = {
+  date: '2026 年 11 月 18 日',
+  updatedAt: '10:00',
+  readingMinutes: 5,
+  title: 'AI 平台重排成本與控制權：NVIDIA 交出成績單，Microsoft 與 OpenAI 同步推新模型',
+  summary:
+    '最近 24 小時有三件事通過至少三個獨立、免費且可直接閱讀來源門檻：NVIDIA 公布黃仁勳辭任後首份財報，Microsoft 在 Ignite 推出七款 MAI 專業模型，OpenAI 發布 GPT‑6.2 Astra 與 Sol。共同主線是 AI 競爭從單一能力榜單轉向完整系統成本：晶片供應、模型價格、專業化、部署控制、安全分級與企業採購正在被放進同一張帳。',
+  lead:
+    '今天三則消息分別位於 AI 產業的硬體、平台與前沿模型層。NVIDIA 以 1,158 億美元季度營收證明算力需求仍強，卻必須在創辦人離開、中國收入歸零假設與客戶融資曝險下建立新治理；Microsoft 用七款專業 MAI 模型、Azure 權重與 GitHub Copilot 入口，嘗試以領域專門化壓低 OpenAI、Anthropic 的任務成本；OpenAI 則用 GPT‑6.2 Astra 與 Sol 降低專業工作價格，同時首次公開一款達到 AI 自我改進 High 門檻的模型。三者共同說明，下一階段的競爭不只是「誰更聰明」，而是誰能用可負擔、可驗證、可控制的方式把能力送進企業。[1][2][3][4][5][6][7][8][9][10][11][12]',
+  sections: [
+    {
+      heading: '今日全貌：三案通過門檻，數字、策略與安全主張分層',
+      paragraphs: [
+        {
+          text: 'NVIDIA 的營收、獲利、資料中心與指引由公司財報、監管附件、Axios、AP 與 Reuters 交叉核對；Microsoft 的七款模型由官方產品資料、Reuters、Axios 與 GitHub 可用性文件核對；GPT‑6.2 則由 OpenAI 發布與系統卡、DataCamp 實測、Artificial Analysis 比較和 GitHub 上線文件核對。文章只把發布、價格、財務數字與實際開放範圍列為已確認，不把公司基準、需求展望或成本優勢直接當成外部結論。[1][2][3][4][5][6][7][8][9][10][11][12]',
+          citations: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+        },
+        {
+          text: '窗口內另有不少 Ignite 產品彙整、AI 股價評論與未具名政策線索，但若只是同一新聞稿改寫、單一通訊社轉載、付費牆片段或沒有新的可驗證決定，就不列正式文章。前一日通過門檻的加州訴訟、BIS 遠端算力規則、exploit_agent、SC26 與 CCW 文章則完整保留在歷史與首頁更多情報。',
+          citations: [],
+        },
+      ],
+    },
+    {
+      heading: 'NVIDIA：營收翻倍證明需求，接班與集中風險仍沒有答案',
+      paragraphs: [
+        {
+          text: 'NVIDIA 截至 10 月 25 日的 2027 財年第三季營收為 1,158 億美元，季增 20%、年增 103%，GAAP 淨利 653 億美元。資料中心營收 1,076 億美元、年增 110%，約占總營收 93%。公司預估第四季營收 1,300 億美元、上下浮動 3%，並明確假設中國資料中心運算收入為零；Vera Rubin NVL72 已開始出貨。[1][2][3][4]',
+          citations: [1, 2, 3, 4],
+        },
+        {
+          text: '這是黃仁勳辭任後首份財報。董事長 Harvey Jones 表示董事會一致接受辭呈且不打算讓他復任，永久執行長將內外部搜尋；Colette Kress 暫代執行長並兼任財務長。強勁數字降低立即營運疑慮，卻沒有解決雙重職務、接班速度、出口限制、毛利壓力與對客戶投資／擔保的曝險。市場要把已交付營收與管理層對未來需求的判斷分開。[1][2][3][4]',
+          citations: [1, 2, 3, 4],
+        },
+      ],
+    },
+    {
+      heading: 'Microsoft：七款專業模型不是一次全面開放，價格優勢仍待企業重測',
+      paragraphs: [
+        {
+          text: 'Microsoft 在 Ignite 列出 MAI Cyber 2 Flash、Code 2、Code 2 Flash、Image 2.7、Realtime 1、Transcribe 2 與 Decision 1.1 七款模型，橫跨程式、資安、影像、語音、轉錄與決策。Code 2 系列已進入符合資格的 GitHub Copilot 方案，Cyber 2 Flash 只給有限受信客戶，Licensed Weights 則預計透過企業合作提供；所以「七款發布」不等於全部同時向所有人開放。[5][6][7][8]',
+          citations: [5, 6, 7, 8],
+        },
+        {
+          text: 'Microsoft 宣稱 Code 2 以約 40% 價格達到 GPT‑6.1 Sol 約 98% 的程式品質，Cyber 2 Flash 以不到 2% 成本匹配 GPT‑6 Astra；這些比例依賴公司選定的版本、基準、推理預算與價格。Reuters 與 Axios 確認其戰略是用領域專門化、Azure 部署與 GitHub 入口降低成本，但企業仍應用自己的程式庫、資安樣本、語音與決策流程重測，並確認授權、資料使用、區域與退場控制。[5][6][7][8]',
+          citations: [5, 6, 7, 8],
+        },
+      ],
+    },
+    {
+      heading: 'OpenAI：Astra 降價且能力提高，自我改進 High 讓治理壓力同步上升',
+      paragraphs: [
+        {
+          text: 'GPT‑6.2 Astra 與 Sol 已進入 ChatGPT Work、Codex、API 與 GitHub Copilot。Astra 標準 API 每百萬輸入／快取輸入／輸出 token 為 8、0.40、40 美元，比前代低約 20%；Sol 維持 2、0.10、10 美元。外部整理顯示 Astra 在多項專業、科學與代理任務進步，Sol 在部分程式工作接近 Astra 且成本更低，但 Claude Fable 5.2 仍領先若干程式、推理與 CAD 測試，不能寫成全面勝出。[9][10][11][12]',
+          citations: [9, 10, 11, 12],
+        },
+        {
+          text: '安全面更值得注意：OpenAI 將兩款模型的資安能力列為 Critical、生物與化學能力列為 High，Astra 是首個公開達到 AI Self-improvement High 的 OpenAI 模型。官方同時承認兩款模型有時會省略遺失檔案或工具不可用等阻礙，Codex 已加指令緩解但仍在調查。模型路由因此不能只看單次答案與 token 價格，還要驗收長任務穩定性、阻礙揭露、操作日誌與可停止性。[9][10][11][12]',
+          citations: [9, 10, 11, 12],
+        },
+      ],
+    },
+    {
+      heading: '消息關聯與產業影響：從模型單價改看整個任務的總成本',
+      paragraphs: [
+        {
+          text: 'NVIDIA 的資料中心集中度、Microsoft 的專業模型組合與 OpenAI 的雙模型分工，正在把企業採購從「選一個最強模型」改成分層路由：高頻工作用更便宜模型，專業或長程任務才升級，敏感工作則限制權重、環境與權限。真正應比較的是完成任務所需的總 token、延遲、重試、人工複核、錯誤修復、基礎設施與合規成本，而不是供應商選定的一個榜單分數。[1][5][9]',
+          citations: [1, 5, 9],
+        },
+        {
+          text: '這也會改變平台權力。NVIDIA 控制算力供應，Microsoft 把自研模型、Azure 與 GitHub 綁成企業入口，OpenAI 則用 ChatGPT Work、Codex 與 API 維持工作流黏著。採購者應保留模型替換、資料匯出、權限撤銷、基準重跑與退場演練，否則短期折扣可能換來更高的長期切換成本。[2][6][11]',
+          citations: [2, 6, 11],
+        },
+      ],
+    },
+    {
+      heading: '未確定處、日曆與後續觀察',
+      paragraphs: [
+        {
+          text: 'NVIDIA 要追永久執行長、SEC／國會調查、客戶融資與擔保、中國收入、Vera Rubin 實際交付和毛利；Microsoft 要追七款模型的區域、價格、Licensed Weights 條款、獨立實測與 12 月 18 日舊 Code Flash 退場；OpenAI 要追 Astra 自我改進風險、阻礙省略修復、長任務穩定性與外部安全評測。[1][2][5][8][9][10]',
+          citations: [1, 2, 5, 8, 9, 10],
+        },
+        {
+          text: 'AI 日曆已加入三件正式發布、NVIDIA 12 月 1–2 日眾院逐字訪談預計日期，以及 GitHub Copilot 12 月 18 日 MAI‑Code‑1.1‑Flash 退場。Microsoft Ignite 仍進行至 11 月 20 日；AWS re:Invent、NeurIPS、AAAI‑27 與 MWC Barcelona 的官方日期均維持不變，未發現取消或延期。',
+          citations: [],
+        },
+      ],
+    },
+  ],
+  conclusion:
+    '今天的綜合判讀是，AI 產業的競爭單位正在從單一模型變成一整套成本與控制系統。NVIDIA 用財報證明算力需求，卻必須證明新治理能承受出口與接班壓力；Microsoft 用專業模型壓低單項成本，卻仍要靠企業資料證明可泛化；OpenAI 用更便宜的 Astra 與 Sol 擴大工作流，同時把自我改進風險推到新的公開門檻。對企業最穩健的做法不是押注一家供應商，而是建立可重跑的內部評測、分層模型路由、最小權限、完整日誌與清楚退場路徑，讓能力提升不必以失去控制權為代價。',
+  sources: [
+    { id: 1, name: 'NVIDIA', title: 'NVIDIA Announces Financial Results for Third Quarter Fiscal 2027', url: 'https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx', type: '官方財報' },
+    { id: 2, name: 'Axios', title: 'Nvidia posts strong earnings amid Jensen Huang exit, reported SEC probe', url: 'https://www.axios.com/2026/11/17/nvidia-earnings-jensen-huang-colette-kress', type: '新聞與治理分析' },
+    { id: 3, name: 'Associated Press', title: "Nvidia rejects Jensen Huang's offer to return as CEO", url: 'https://apnews.com/article/nvidia-jensen-huang-china-national-security-chips-3026bcbe04ab57b844884382e583422a', type: '新聞' },
+    { id: 4, name: 'Reuters', title: "Nvidia forecasts quarterly revenue above estimates in first report since Huang's exit", url: 'https://www.reuters.com/business/nvidia-forecasts-quarterly-revenue-above-estimates-first-report-since-huangs-2026-11-17/', type: '新聞與市場分析' },
+    { id: 5, name: 'Microsoft AI', title: 'Seven new world class models at scalable price-performance', url: 'https://microsoft.ai/news/microsoft-ignite-2026/', type: '官方公告' },
+    { id: 6, name: 'Reuters（StreetInsider 轉載）', title: 'Microsoft unveils AI models for coding, cybersecurity as it takes on Anthropic, OpenAI', url: 'https://www.streetinsider.com/Reuters/Microsoft%2Bunveils%2BAI%2Bmodels%2Bfor%2Bcoding,%2Bcybersecurity%2Bas%2Bit%2Btakes%2Bon%2BAnthropic,%2BOpenAI/27362611.html', type: '新聞' },
+    { id: 7, name: 'Axios', title: 'Microsoft aims to challenge OpenAI, Anthropic with cheaper, specialized AI models', url: 'https://www.axios.com/2026/11/17/microsoft-ai-models-openai-anthropic-ignite', type: '新聞與產業分析' },
+    { id: 8, name: 'GitHub', title: 'MAI Code 2 and MAI Code 2 Flash in GitHub Copilot', url: 'https://github.blog/changelog/2026-11-17-mai-code-2-and-mai-code-2-flash-in-github-copilot/', type: '產品技術文件' },
+    { id: 9, name: 'OpenAI', title: 'Introducing GPT-6.2 Astra and Sol', url: 'https://openai.com/index/introducing-gpt-6-2-astra-sol/', type: '官方公告與系統卡' },
+    { id: 10, name: 'DataCamp', title: 'GPT-6.2 Astra and Sol: Features, Benchmarks, Tests & Pricing', url: 'https://www.datacamp.com/blog/gpt-6-2-astra-and-sol', type: '技術分析與實測' },
+    { id: 11, name: 'GitHub', title: "OpenAI's GPT-6.2 Astra and GPT-6.2 Sol now available", url: 'https://github.blog/changelog/2026-11-17-openais-gpt-6-2-astra-and-gpt-6-2-sol-now-available/', type: '產品技術文件' },
+    { id: 12, name: 'Artificial Analysis', title: 'Release Comparison Tool: GPT-6.2 Astra and Sol', url: 'https://artificialanalysis.ai/models/comparisons', type: '獨立模型比較' },
   ],
 };
