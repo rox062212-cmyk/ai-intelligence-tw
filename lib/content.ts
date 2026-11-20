@@ -29,6 +29,225 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    id: 'anthropic-market-debut-2026-11-19',
+    image: '/news/anthropic-market-debut.png',
+    imageAlt: '發光 AI 核心進入公開市場交易大廳的彩色概念圖',
+    category: 'AI 產業與資本市場',
+    title: 'Anthropic 上市首日收 97.17 美元：漲 17%，估值口徑仍須拆開看',
+    summary:
+      'Anthropic 以 ANT 在 Nasdaq 開始交易，開盤 111.50 美元、收盤 97.17 美元，較 83 美元發行價上漲約 17%。上市首日證明公開市場需求強，但盤中高低落差、流通股與完全稀釋股數差異，讓「市值突破兩兆美元」不能直接當成公司可動用資金或穩定估值。',
+    publishedAt: '2026-11-20 08:20',
+    updatedAt: '2026-11-20 08:20',
+    tags: ['Anthropic', 'ANT', 'Nasdaq', 'IPO', '資本市場', 'Claude'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'Nasdaq 確認開始交易與開盤價；AP 與 The Desk 獨立核對收盤、漲幅及盤中區間，Reuters 提供定價、完全稀釋估值與資本支出背景。首日行情已確認，長期估值、交割後股數與未來獲利仍未確認。',
+    body: [
+      {
+        heading: '共同確認的事實：開 111.50 美元、收 97.17 美元',
+        text: 'Nasdaq 公告 ANT 已開始交易，首筆成交價為 111.50 美元；AP 與 The Desk 均記錄收盤 97.17 美元，較 83 美元發行價高約 17%。The Desk 另記錄盤中高點 115.10、低點 92.72 美元，顯示需求強勁，同時也有明顯價格探索與波動。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '估值差異：發行總額、流通市值與完全稀釋估值不是同一件事',
+        text: 'Reuters 報導發行 9.8 億股、總額約 813 億美元，定價時完全稀釋估值約 1.5 兆美元；AP 指出盤中按完全稀釋口徑一度超過 2 兆美元。這些數字都不是公司淨募資，也不等於當天可自由交易股份的市值，計算時必須說明股數口徑。[2][4]',
+        citations: [2, 4],
+      },
+      {
+        heading: '不同觀點與限制：市場熱度沒有消除成本與治理風險',
+        text: '公開上市提供訓練、推論與資料中心所需資本，也帶來季報、股東與價格壓力。AP 與 Reuters 都提醒 Anthropic 仍承擔龐大運算支出與虧損；盤中高點也未維持到收盤。首日漲幅能證明需求，不能證明獲利模式、治理安排或估值可長期維持。[2][4]',
+        citations: [2, 4],
+      },
+      {
+        heading: '綜合判讀',
+        text: 'Anthropic 的上市把前沿模型競賽正式拉進公開市場：能力、算力承諾與現金消耗都會被持續定價。企業客戶應追蹤上市後是否改變模型價格、雲端合作和產品節奏；投資判讀則應固定使用同一股數口徑，並等待交割、季報與現金流，而不是把盤中最高估值當成完成的事實。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Nasdaq', type: '官方公告', title: 'Anthropic Marks IPO at Nasdaq', url: 'https://www.nasdaq.com/newsroom/anthropic-marks-ipo-at-nasdaq', date: '2026-11-19', reliability: '第一手官方來源', reliabilityNote: '交易所第一手確認 ANT 開始交易與 111.50 美元開盤價；不提供完整風險與估值分析。' },
+      { id: 2, name: 'Associated Press', type: '新聞', title: 'Anthropic shares surge in their Nasdaq debut after record IPO', url: 'https://apnews.com/article/anthropic-ipo-nasdaq-ai-b6a74b8949021207dc162fcc876c4649', date: '2026-11-19', reliability: '可信媒體', reliabilityNote: '獨立核對收盤、漲幅、發行規模與完全稀釋估值，並討論公開市場與安全治理壓力。' },
+      { id: 3, name: 'The Desk', type: '新聞', title: 'Anthropic ends its first trading day at $97.17', url: 'https://www.thedeskresearch.com/publications/anthropic-ends-its-first-trading-day-at-97-6ca31e62', date: '2026-11-19', reliability: '可信媒體', reliabilityNote: '獨立記錄開高低收與不同估值口徑；網站揭露文章使用 AI 輔助，數字已與 Nasdaq、AP 交叉核對。' },
+      { id: 4, name: 'Reuters（Investing.com 轉載）', type: '新聞', title: 'Anthropic prices blockbuster IPO at $83 a share', url: 'https://www.investing.com/news/stock-market-news/anthropic-prices-blockuster-ipo-at-83-a-share-source-says-5037110', date: '2026-11-18', reliability: '可信媒體', reliabilityNote: '提供定價、完全稀釋估值、私募與運算支出背景；屬首日行情的定價脈絡。' },
+    ],
+  },
+  {
+    id: 'eu-commission-ai-cyberattack-2026-11-19',
+    image: '/news/eu-ai-cyberattack.png',
+    imageAlt: '歐洲公共機構網路遭 AI 輔助攻擊並由資安團隊防守的彩色概念圖',
+    category: 'AI 安全與資安',
+    title: '歐盟執委會確認遭 AI 輔助網攻：已復原多數服務，歸因與外洩仍未定',
+    summary:
+      '歐盟執委會確認 10 月偵測到一場使用 AI 工具或 AI 生成內容的網路攻擊，曾暫時關閉多個應用程式，多數已恢復。官方尚未歸因，也沒有證據顯示員工整體受到資料外洩影響；媒體所稱特定系統停擺十日與個資遭竊，目前不能升格為官方事實。',
+    publishedAt: '2026-11-20 08:18',
+    updatedAt: '2026-11-20 08:18',
+    tags: ['歐盟執委會', 'AI 資安', '網路攻擊', '生成式 AI', '公共部門'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      '歐盟執委會記者會確認偵測、復原、AI 使用與目前未見整體員工資料受影響；AP 與 Reuters 獨立核對時間線並明確區分媒體未獲官方確認的細節。攻擊者、AI 工具、規模、入口與最終外洩範圍仍待調查。',
+    body: [
+      {
+        heading: '共同確認的事實：10 月偵測，部分應用暫停後多數恢復',
+        text: '歐盟執委會發言人在 11 月 19 日說明，事件於 10 月 22 日偵測、10 月 26 日確認，團隊為控制風險暫時關閉數個應用程式，多數服務其後恢復。官方把事件描述為使用 AI 工具或 AI 生成內容的攻擊，但未公開攻擊者、工具名稱或技術入口。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '外洩與勒索：目前能確認的是「尚無證據」，不是「絕對沒有」',
+        text: '執委會表示，現階段沒有證據顯示員工整體受到資料外洩影響，也沒有已知勒索要求；調查仍在進行。AP 與 Reuters 都把部分媒體所稱人資、翻譯系統停擺十日或個資遭竊列為未獲官方確認的報導，不能混入已確認事實。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '產業含義：AI 可能加速攻擊流程，卻不等於全自動或全新手法',
+        text: '公開資訊只能證明攻擊使用 AI，無法判斷 AI 是用於釣魚內容、偵察、惡意程式、翻譯或其他環節，也不能推論攻擊完全自主。CERT-EU 曾在 11 月警告 ARTEX 活動，但 AP 強調執委會尚未把這場事件正式歸因給特定群體。[2]',
+        citations: [2],
+      },
+      {
+        heading: '綜合判讀',
+        text: '本案的重要性在於大型公共機構公開確認 AI 已被納入實際攻擊流程，而不是證明 AI 單獨攻破歐盟。防守方應保留提示、郵件、腳本與端點行為等可重建證據，並把停機復原和資料影響分開通報。後續關鍵是事件報告、受影響系統、外洩範圍與可驗證歸因；在此之前應避免替攻擊者或工具下結論。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'European Commission Audiovisual Service', type: '官方公告', title: 'Daily News 19 / 11 / 2026 — Press briefing on the cyberattack', url: 'https://audiovisual.ec.europa.eu/en/media/video/I-298222', date: '2026-11-19', reliability: '第一手官方來源', reliabilityNote: '執委會記者會第一手說明偵測、確認、復原、AI 使用與目前資料影響；調查未完成。' },
+      { id: 2, name: 'Associated Press', type: '新聞', title: 'European Commission says it was targeted in AI-assisted cyberattack', url: 'https://apnews.com/article/cyberattack-european-union-artificial-intelligence-ai-79705095e8141cd650196dbff1cf3c70', date: '2026-11-19', reliability: '可信媒體', reliabilityNote: '獨立核對官方說法、CERT-EU 背景與媒體未確認細節，避免把可能歸因寫成事實。' },
+      { id: 3, name: 'Reuters（Euronext 轉載）', type: '新聞', title: 'EU Commission confirms it was targeted in cyberattack through use of AI tools', url: 'https://live.euronext.com/en/financial-news/eu-commission-confirms-it-was-targeted-cyberattack-through-use-ai-tools', date: '2026-11-19', reliability: '可信媒體', reliabilityNote: '獨立核對時間線、服務復原、AI 使用與未確認的個資主張。' },
+    ],
+  },
+  {
+    id: 'alibaba-ai-cloud-q3-2026-11-19',
+    image: '/news/alibaba-ai-cloud-q3.png',
+    imageAlt: 'AI 雲端資料中心高速成長並承受資本支出壓力的彩色概念圖',
+    category: 'AI 產業與財報',
+    title: '阿里巴巴 AI 雲端季度收入增 53%：成長加速，算力投入仍壓低現金流',
+    summary:
+      '阿里巴巴公布截至 9 月底季度，AI Cloud and Compute 收入人民幣 609.73 億元、年增 53%，外部客戶收入增 64%；AI Labs and Apps 收入增 51%，但調整後 EBITA 虧損擴至 105.03 億元。整體淨利受投資收益推高，不能單靠淨利增幅判斷核心 AI 業務獲利。',
+    publishedAt: '2026-11-20 08:16',
+    updatedAt: '2026-11-20 08:16',
+    tags: ['Alibaba', '阿里雲', 'Qwen', 'AI 雲端', '財報', '算力'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      '阿里巴巴財報與 SEC 文件確認分部收入、EBITA、現金流與資本支出；Reuters 與 AP 獨立核對成長、出口管制和算力供給限制。未來 30% 至 50% 以上成長屬管理層預測，不是已完成結果。',
+    body: [
+      {
+        heading: '共同確認的事實：AI 雲端成長 53%，外部客戶增 64%',
+        text: '阿里巴巴財報顯示，AI Cloud and Compute 單季收入為人民幣 609.73 億元，年增 53%；其中外部客戶收入增 64%、經常性收入增 67%。分部調整後 EBITA 為 88.38 億元，年增 121%。AP 與 Reuters 均核對 AI 雲端成長幅度。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '成長的另一面：AI 應用虧損與自由現金流壓力擴大',
+        text: 'AI Labs and Apps 收入為 44.35 億元、年增 51%，但調整後 EBITA 虧損擴大至 105.03 億元，公司歸因於投資與 Qwen 推論成本。整體自由現金流為淨流出 344.72 億元，資本支出亦大幅增加；這顯示需求成長尚未自動轉成現金回收。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '不同觀點與限制：出口管制與供給稀缺可能同時限制成長',
+        text: 'Reuters 報導管理層預期明年雲端成長 30% 至 45%、2028 年可能超過 50%，並警告美國出口限制將影響明年、2027 至 2028 年算力供給仍可能緊張。這些是前瞻預估；AP 引述分析者認為中國國內仍有未被滿足的需求，但需求存在不代表晶片、電力與資料中心能同步到位。[3][4]',
+        citations: [3, 4],
+      },
+      {
+        heading: '綜合判讀',
+        text: '阿里巴巴已證明 AI 雲端收入快速放大，也同時證明算力擴張會吞噬現金並讓應用分部承受推論補貼。企業應關注外部客戶與經常性收入，而不是只看總收入；投資判讀則要拆開投資收益、核心營運、資本支出與自由現金流。真正的轉折將是高成長能否在出口限制下維持，並逐步改善現金回報。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Alibaba Group', type: '官方公告', title: 'Alibaba Group Announces September Quarter 2026 Results', url: 'https://data.alibabagroup.com/ecms-files/1532295521/e676aff4-e76d-489b-960a-47b9cf36485d/Alibaba%20Group%20Announces%20September%20Quarter%202026%20Results%20and%20Interim%20Results%20for%20the%20Six%20Months%20Ended%20September%2030%2C%202026.pdf', date: '2026-11-19', reliability: '第一手官方來源', reliabilityNote: '公司原始財報，確認收入、分部獲利、資本支出與現金流；前景預估屬管理層判斷。' },
+      { id: 2, name: 'U.S. SEC', type: '官方公告', title: 'Alibaba Group — September Quarter 2026 Results (Exhibit 99.1)', url: 'https://www.sec.gov/Archives/edgar/data/1577552/000110465926130115/tm2630263d1_ex99-1.htm', date: '2026-11-19', reliability: '第一手官方來源', reliabilityNote: '監管申報版本，提供可核對的分部數字、會計口徑與風險揭露；與公司財報同一原始資料，未作為獨立第三方來源計數。' },
+      { id: 3, name: 'Reuters（MarketScreener 轉載）', type: '新聞', title: "China's Alibaba beats quarterly revenue estimates", url: 'https://www.marketscreener.com/news/china-s-alibaba-beats-quarterly-revenue-estimates-ce785ed2d98af226', date: '2026-11-19', reliability: '可信媒體', reliabilityNote: '獨立核對市場預期、資本支出、出口限制、算力供給與管理層成長預測。' },
+      { id: 4, name: 'Associated Press', type: '新聞', title: "Alibaba's AI cloud business surges as US chip controls loom", url: 'https://apnews.com/article/alibaba-ai-chip-china-us-nvidia-huang-922a7ccb3ee1b1336af112ace0e3b288', date: '2026-11-19', reliability: '可信媒體', reliabilityNote: '獨立核對 AI 雲端增幅、整體收入與出口管制影響，並納入外部分析者觀點。' },
+    ],
+  },
+  {
+    id: 'google-blue-origin-suncatcher-2026-11-19',
+    image: '/news/google-blue-origin-suncatcher.png',
+    imageAlt: '搭載 AI 運算模組的太陽能衛星與重型火箭飛越地球的彩色概念圖',
+    category: 'AI 基礎設施',
+    title: 'Google 選 Blue Origin 發射 Project Suncatcher：首個專用任務瞄準 2029 年',
+    summary:
+      'Google 與 Blue Origin 簽署 Project Suncatcher 發射服務協議，首個專用 New Glenn 重型任務目標為 2029 年第一季。計畫想把接近資料中心機架等級的 AI 運算送入太陽同步軌道；發射成本、輻射、散熱、衛星量產與雷射編隊仍是未解工程風險，合約金額未公開。',
+    publishedAt: '2026-11-20 08:14',
+    updatedAt: '2026-11-20 08:14',
+    tags: ['Google', 'Blue Origin', 'Project Suncatcher', 'AI 資料中心', '太空運算', 'New Glenn'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'Blue Origin 公告確認簽約、New Glenn 與 2029 年第一季目標；Reuters、TNW 獨立核對事件並補充成本、停飛與工程限制，Google 研究頁提供原型與 2027 年雙星測試背景。合約金額、確切衛星數、任務成功與商業可行性均未確認。',
+    body: [
+      {
+        heading: '共同確認的事實：已簽發射服務協議，目標不是已排定保證日期',
+        text: 'Blue Origin 宣布 Google 選用 New Glenn 執行 Project Suncatcher，首個專用重型發射任務目標為 2029 年第一季。官方說每顆衛星將承載約相當於一個資料中心機架的運算，部署在太陽同步軌道；合約金額與完整衛星數未公開。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '技術路線：先以原型和雙星驗證，再談軌道資料中心',
+        text: 'Google 研究頁顯示，原型已在 2026 年 10 月完成資料中心級 TPU 的首次太空 AI 回應，並計畫於 2027 年進行雙星測試。這些里程碑可驗證晶片、雷射連結與編隊控制，但距離大規模軌道運算仍有衛星生產、網路協調與任務可靠度差距。[4]',
+        citations: [4],
+      },
+      {
+        heading: '不同觀點與限制：能源優勢要先通過發射、輻射與散熱成本',
+        text: 'Reuters 與 TNW 都指出高發射成本、輻射、真空散熱與雷射編隊是核心障礙；New Glenn 也曾因測試爆炸與延誤受影響。軌道太陽能可提高可用時間，卻不等於總成本較低，任務時程也可能受火箭復飛、量產與監管改變。[2][3]',
+        citations: [2, 3],
+      },
+      {
+        heading: '綜合判讀',
+        text: '這份協議把軌道 AI 從概念推向具供應商與目標季度的工程計畫，但仍不是資料中心已上太空。其產業價值在於逼迫團隊量化地面電力、發射、可靠度、散熱與維修的全生命週期成本。接下來應看 2027 年雙星結果、New Glenn 發射紀錄、衛星數量與合約揭露，再判斷 2029 年目標是否可信。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Blue Origin', type: '官方公告', title: 'Google Selects New Glenn for Project Suncatcher', url: 'https://www.blueorigin.com/news/google-selects-new-glenn-for-project-suncatcher', date: '2026-11-19', reliability: '第一手官方來源', reliabilityNote: '第一手確認發射協議、火箭、目標季度、軌道與運算規模；商業與時程描述具供應商前瞻性。' },
+      { id: 2, name: 'Reuters（Investing.com 轉載）', type: '新聞', title: "Google picks Bezos' Blue Origin to launch AI computing satellites in 2029", url: 'https://www.investing.com/news/stock-market-news/google-picks-bezos-blue-origin-to-launch-ai-computing-satellites-in-2029-5039183', date: '2026-11-19', reliability: '可信媒體', reliabilityNote: '獨立核對協議與時間，補充發射成本、輻射、散熱、量產及 New Glenn 延誤背景。' },
+      { id: 3, name: 'TNW', type: '新聞', title: "Google taps Blue Origin's New Glenn for Project Suncatcher", url: 'https://thenextweb.com/news/google-blue-origin-new-glenn-project-suncatcher-2029', date: '2026-11-19', reliability: '可信媒體', reliabilityNote: '歐洲科技媒體獨立核對交易、未公開金額、火箭停飛與工程限制。' },
+      { id: 4, name: 'Google Research', type: '研究', title: 'Project Suncatcher satellite response', url: 'https://blog.google/innovation-and-ai/models-and-research/google-research/project-suncatcher-satellite-response/', date: '2026-10-30', reliability: '第一手官方來源', reliabilityNote: '提供原型成果、晶片測試與 2027 年雙星計畫；屬研究方自報，商業可行性仍待外部驗證。' },
+    ],
+  },
+  {
+    id: 'palo-alto-applied-compute-2026-11-18',
+    image: '/news/palo-alto-applied-compute.png',
+    imageAlt: '企業 AI 管線與資安防護盾合併連接資料中心的彩色概念圖',
+    category: 'AI 產業與企業',
+    title: 'Palo Alto Networks 以 45 億美元股票收購 Applied Compute：交易尚待核准',
+    summary:
+      'Palo Alto Networks 簽署全股票收購 Applied Compute 的最終協議，交易價值約 45 億美元，預計在 2027 會計年度第三季完成，但仍須監管核准與一般成交條件。公司想把開放權重模型的後訓練、推論和資安控制結合；營收協同與十億美元級 ARR 仍是管理層前瞻目標。',
+    publishedAt: '2026-11-20 08:12',
+    updatedAt: '2026-11-20 08:12',
+    tags: ['Palo Alto Networks', 'Applied Compute', '併購', '開放權重模型', 'AI 資安', '企業 AI'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'Palo Alto Networks 公告與 SEC 文件確認最終協議、全股票對價、成交條件與預計季度；Reuters 與 CRN 獨立核對策略、營收和分析者觀點。交易尚未完成，未來 ARR、整合效益與產品安全主張均屬待驗證預測。',
+    body: [
+      {
+        heading: '共同確認的事實：45 億美元全股票交易，預計 2027 會計年度第三季完成',
+        text: 'Palo Alto Networks 已與 Applied Compute 簽署最終協議，交易價值約 45 億美元、以股票支付，仍須監管核准及一般成交條件。SEC 申報與公司公告都把預計完成時間放在 Palo Alto Networks 2027 會計年度第三季，因此目前應稱「將收購」，不能稱已併入。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '產品方向：把開放權重模型的客製化與資安控制放在同一平台',
+        text: 'Applied Compute 專注開放權重模型的後訓練與推論，公司計畫把能力接入 Prisma AIRS 和企業資料環境，並讓 Applied Compute 執行長在成交後出任共同 AI 長。這是產品藍圖，不代表整合已完成或既有客戶已獲得所有功能。[1][3][4]',
+        citations: [1, 3, 4],
+      },
+      {
+        heading: '不同觀點與限制：成長主張要通過整合、資安與收入驗證',
+        text: 'CRN 引述公司財務長稱 Applied Compute 年化收入約 1 億美元，並提出未來超過 10 億美元 ARR 的目標；Reuters 引述分析者指出企業部署開放模型仍面臨竄改、資料外洩與濫用風險。45 億美元對價建立在快速成長與交叉銷售預期上，尚非已實現回報。[3][4]',
+        citations: [3, 4],
+      },
+      {
+        heading: '綜合判讀',
+        text: '此案反映資安市場從「保護 AI 應用」進一步走向「供應並控制企業模型堆疊」。若整合成功，客戶可減少模型客製化與安全工具之間的斷點；若權限、資料隔離或模型更新治理失敗，垂直整合也會放大單一供應商風險。後續應追蹤監管核准、成交日期、客戶留存、實際 ARR 與獨立安全測試。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Palo Alto Networks', type: '官方公告', title: 'Palo Alto Networks to Acquire Applied Compute', url: 'https://www2.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-applied-compute--bringing-secure-open-weight-ai-to-the-enterprise', date: '2026-11-18', reliability: '第一手官方來源', reliabilityNote: '確認最終協議、對價、預計完成季度與產品方向；協同與市場主張具前瞻性。' },
+      { id: 2, name: 'U.S. SEC', type: '官方公告', title: 'Palo Alto Networks Form 10-Q for quarter ended October 31, 2026', url: 'https://www.sec.gov/Archives/edgar/data/1327567/000132756726000033/panw-20261031.htm', date: '2026-11-19', reliability: '第一手官方來源', reliabilityNote: '監管申報確認交易對價、全股票結構、成交條件與預計時程；未驗證產品效果。' },
+      { id: 3, name: 'Reuters（Investing.com 轉載）', type: '新聞', title: 'Palo Alto raises annual forecast, signs $4.5 billion deal for Applied Compute', url: 'https://www.investing.com/news/stock-market-news/palo-alto-raises-annual-forecast-signs-45-billion-deal-for-applied-compute-5037460', date: '2026-11-18', reliability: '可信媒體', reliabilityNote: '獨立核對交易與財測，納入分析者對開放模型竄改、外洩與濫用的風險觀點。' },
+      { id: 4, name: 'CRN', type: '新聞', title: "5 Takeaways On Palo Alto Networks' $4.5B Applied Compute Acquisition", url: 'https://www.crn.com/news/security/2026/5-takeaways-on-palo-alto-networks-4-5b-acquisition-deal-ai-growth', date: '2026-11-18', reliability: '可信媒體', reliabilityNote: '資安通路媒體核對策略、約 1 億美元年化收入與管理層 ARR 目標；未來成長仍是預測。' },
+    ],
+  },
+  {
     id: 'gemini-4-neon-2026-11-18',
     image: '/news/gemini-4-neon.png',
     imageAlt: '霓虹色 AI 核心在推理能力、速度與成本之間取得平衡的彩色概念圖',
@@ -433,14 +652,14 @@ export const articles: Article[] = [
     category: 'AI 晶片與出口管制',
     title: '美國把 AI 晶片管制延伸到遠端算力：全球資料中心須查最終用戶，五國新增許可',
     summary:
-      '美國商務部 BIS 發布臨時最終規則，限制資料中心以遠端服務向中國、澳門與 D:5 國家企業提供大規模美國先進算力，並要求出口商、晶圓代工與資料中心查核直接或間接控制關係。印尼、馬來西亞、新加坡、泰國與巴西新增晶片許可要求，商業推薦系統有例外；正式公報預定 11 月 19 日刊登，既有服務另有 90 天合規窗口。',
+      '美國商務部 BIS 的臨時最終規則已於 11 月 19 日正式刊登並生效，限制資料中心以遠端服務向中國、澳門與 D:5 國家企業提供大規模美國先進算力，並要求出口商、晶圓代工與資料中心查核直接或間接控制關係。印尼、馬來西亞、新加坡、泰國與巴西新增晶片許可要求，既有服務另有 90 天合規窗口。',
     publishedAt: '2026-11-17 01:30',
-    updatedAt: '2026-11-17 10:18',
+    updatedAt: '2026-11-20 08:34',
     tags: ['BIS', 'AI 晶片', '出口管制', '資料中心', '中國', 'NVIDIA'],
     verified: true,
     evidenceLevel: '多方證實',
     evidenceNote:
-      'BIS 公告與 Federal Register 公開檢閱稿確認規則文字、國家範圍、盡職調查與例外；Reuters、AP、TechCrunch、Ars Technica 分別核對產業影響與政策背景。公報稿預定 11 月 19 日刊登，既有資料中心有 90 天申請期；不把新聞稿發布日混同為所有條款已完成生效。',
+      'BIS 公告與 Federal Register 正式公報確認規則文字、國家範圍、盡職調查、例外與 11 月 19 日生效；Reuters、AP、TechCrunch、Ars Technica 分別核對產業影響與政策背景。既有資料中心另有 90 天申請窗口，實際執法與合規效果仍待觀察。',
     body: [
       {
         heading: '共同確認的事實：管制對象從晶片流向擴大到遠端使用權',
@@ -454,7 +673,7 @@ export const articles: Article[] = [
       },
       {
         heading: '生效與執行仍有變數：正式刊登、90 天窗口與 Commerce 落實',
-        text: 'Federal Register 公開檢閱稿標示預定 11 月 19 日刊登。Reuters 與 TechCrunch 報導，既有資料中心若已提供受管制服務，須在 90 天內取得許可；Ars Technica 另指出實際執法仍由商務部負責，盡職調查與跨境母公司辨識如何落地尚待觀察。規則同時正式撤銷先前 AI Diffusion Rule 的國家分級架構，改採較聚焦的資料中心與最終用戶控制。[2][3][5][6]',
+        text: '規則已於 11 月 19 日以 91 FR 74970 正式刊登並生效，意見徵詢截至 2027 年 1 月 19 日。Reuters 與 TechCrunch 報導，既有資料中心若已提供受管制服務，須在 90 天內取得許可；Ars Technica 另指出實際執法仍由商務部負責，盡職調查與跨境母公司辨識如何落地尚待觀察。規則同時撤銷先前 AI Diffusion Rule 的國家分級架構，改採較聚焦的資料中心與最終用戶控制。[2][3][5][6]',
         citations: [2, 3, 5, 6],
       },
       {
@@ -465,7 +684,7 @@ export const articles: Article[] = [
     ],
     sources: [
       { id: 1, name: '美國商務部 BIS', type: '官方公告', title: 'BIS Issues Rule Addressing Remote Access to American Super Intelligence Technology', url: 'https://www.bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology', date: '2026-11-16', reliability: '第一手官方來源', reliabilityNote: '規則發布機關的摘要，確認政策目的與遠端資料中心範圍。' },
-      { id: 2, name: 'Federal Register 公開檢閱稿', type: '官方公告', title: 'Addressing Remote Access to Advanced Semiconductors', url: 'https://public-inspection.federalregister.gov/2026-23529.pdf', date: '2026-11-16', reliability: '第一手官方來源', reliabilityNote: '完整臨時最終規則與預定刊登日期，為法律細節主要依據。' },
+      { id: 2, name: 'Federal Register／GovInfo', type: '官方公告', title: 'Addressing Remote Access to Advanced Semiconductors (91 FR 74970)', url: 'https://www.govinfo.gov/content/pkg/FR-2026-11-19/pdf/2026-23529.pdf', date: '2026-11-19', reliability: '第一手官方來源', reliabilityNote: '正式公報全文，確認臨時最終規則於 11 月 19 日刊登生效及意見期限。' },
       { id: 3, name: 'Reuters（Investing.com 轉載）', type: '新聞', title: 'US to curb China’s access to AI chips as Trump heads to Asia', url: 'https://www.investing.com/news/economy-news/us-issues-rule-to-protect-advanced-ai-chips-from-being-accessed-remotely-5029988', date: '2026-11-16', reliability: '可信媒體', reliabilityNote: '核對五國許可、90 天窗口、政策背景與受影響方說法。' },
       { id: 4, name: 'Associated Press', type: '新聞', title: 'Trump administration moves to restrict China from indirect access to AI technology', url: 'https://apnews.com/article/nvidia-export-controls-chips-china-remote-access-60f868d3bb430b85a8657b27d421096e', date: '2026-11-16', reliability: '可信媒體', reliabilityNote: '獨立核對遠端算力漏洞、五國資料中心與國會脈絡。' },
       { id: 5, name: 'TechCrunch', type: '新聞', title: 'US tightens AI chip export controls to deter Chinese companies from accessing compute remotely', url: 'https://techcrunch.com/2026/11/16/us-tightens-ai-chip-export-controls-to-deter-chinese-companies-from-accessing-compute-remotely/', date: '2026-11-16', reliability: '可信媒體', reliabilityNote: '拆解 1,200 萬 TPP 門檻、間接存取、例外與合規期限。' },
@@ -9570,12 +9789,52 @@ export const calendarEvents = [
   {
     id: 225,
     date: '2026-11-19',
-    title: 'Anthropic 預計以 ANT 在 Nasdaq 開始交易',
+    title: 'Anthropic 以 ANT 在 Nasdaq 完成首日交易',
     type: '資本市場',
     company: 'Anthropic／Nasdaq',
-    status: '預計',
-    format: 'IPO 已定價每股 83 美元；開盤與實際成交仍待市場確認',
-    source: 'https://www.anthropic.com/news/anthropic-prices-initial-public-offering',
+    status: '已確認',
+    format: '開盤 111.50 美元／收盤 97.17 美元／較 83 美元發行價上漲約 17%',
+    source: 'https://www.nasdaq.com/newsroom/anthropic-marks-ipo-at-nasdaq',
+  },
+  {
+    id: 229,
+    date: '2026-11-19',
+    title: '歐盟執委會確認遭 AI 輔助網路攻擊',
+    type: '資安事件',
+    company: 'European Commission',
+    status: '已確認',
+    format: '多數應用已復原／歸因、入口與最終資料影響仍待調查',
+    source: 'https://audiovisual.ec.europa.eu/en/media/video/I-298222',
+  },
+  {
+    id: 228,
+    date: '2026-11-19',
+    title: '阿里巴巴公布 2026 年 9 月季度財報',
+    type: '企業財報',
+    company: 'Alibaba Group',
+    status: '已確認',
+    format: 'AI Cloud and Compute 收入年增 53%／自由現金流仍為淨流出',
+    source: 'https://www.sec.gov/Archives/edgar/data/1577552/000110465926130115/tm2630263d1_ex99-1.htm',
+  },
+  {
+    id: 227,
+    date: '2026-11-19',
+    title: 'Google 選 Blue Origin 執行 Project Suncatcher 發射任務',
+    type: 'AI 基礎設施',
+    company: 'Google／Blue Origin',
+    status: '已確認',
+    format: 'New Glenn 專用任務目標 2029 年第一季／合約金額與完整衛星數未公開',
+    source: 'https://www.blueorigin.com/news/google-selects-new-glenn-for-project-suncatcher',
+  },
+  {
+    id: 226,
+    date: '2026-11-18',
+    title: 'Palo Alto Networks 簽署收購 Applied Compute 最終協議',
+    type: '企業交易',
+    company: 'Palo Alto Networks／Applied Compute',
+    status: '已確認',
+    format: '約 45 億美元全股票交易／預計 2027 會計年度第三季完成，仍待監管核准',
+    source: 'https://www.sec.gov/Archives/edgar/data/1327567/000132756726000033/panw-20261031.htm',
   },
   {
     id: 224,
@@ -9670,12 +9929,12 @@ export const calendarEvents = [
   {
     id: 210,
     date: '2026-11-19',
-    title: '美國遠端 AI 算力出口管制預定刊登 Federal Register',
+    title: '美國遠端 AI 算力出口管制刊登並生效',
     type: '出口管制',
     company: '美國商務部 BIS',
-    status: '預計',
-    format: '公開檢閱稿預定刊登日；既有受管制服務另有 90 天申請窗口',
-    source: 'https://public-inspection.federalregister.gov/2026-23529.pdf',
+    status: '已確認',
+    format: '91 FR 74970／11 月 19 日生效／意見徵詢截至 2027 年 1 月 19 日',
+    source: 'https://www.govinfo.gov/content/pkg/FR-2026-11-19/pdf/2026-23529.pdf',
   },
   {
     id: 209,
@@ -16603,7 +16862,7 @@ export const dailyBriefing20261118 = {
   ],
 };
 
-export const dailyBriefing = {
+export const dailyBriefing20261119 = {
   date: '2026 年 11 月 19 日',
   updatedAt: '09:03',
   readingMinutes: 6,
@@ -16716,5 +16975,120 @@ export const dailyBriefing = {
     { id: 19, name: 'Global News', title: 'Loblaw joins Meta Muse for AI-powered grocery shopping', url: 'https://globalnews.ca/news/12156176/loblaw-muse-ai/', type: '新聞與安全脈絡' },
     { id: 20, name: 'Canadian Grocer', title: 'Loblaw customers can now buy their groceries using Muse', url: 'https://canadiangrocer.com/loblaw-customers-can-now-buy-their-groceries-using-muse', type: '零售專業新聞' },
     { id: 21, name: 'iPhone in Canada', title: 'Meta’s Muse can now shop at Loblaw for Canadians', url: 'https://www.iphoneincanada.ca/2026/11/18/metas-muse-can-now-shop-at-loblaw-for-canadians/', type: '加拿大科技新聞' },
+  ],
+};
+
+export const dailyBriefing = {
+  date: '2026 年 11 月 20 日',
+  updatedAt: '08:34',
+  readingMinutes: 6,
+  title: 'AI 的資本、算力與風險同時外溢：Anthropic 首日、雲端成長與軌道運算',
+  summary:
+    '最近 24 小時有五件事通過至少三個彼此獨立、免費且可直接閱讀來源門檻：Anthropic 完成 Nasdaq 首日交易；歐盟執委會確認遭 AI 輔助網攻；阿里巴巴公布 AI 雲端高速成長與現金流壓力；Google 選定 Blue Origin 執行 Project Suncatcher 發射；Palo Alto Networks 簽署收購 Applied Compute 協議。共同主線是 AI 已從模型發布延伸到資本市場、公共資安、企業雲端、太空基礎設施與垂直整合，能力越靠近真實系統，成本與責任越必須分開量化。',
+  lead:
+    '今天的消息不是五條互不相干的公司新聞。Anthropic 首日上漲把前沿模型的資本需求交給公開市場定價；阿里巴巴的雲端收入加速，卻也顯示推論與資料中心投資會吞噬現金；Palo Alto Networks 想把開放權重模型與資安控制整合成同一平台；Google 甚至把下一階段算力帶到軌道。與此同時，歐盟執委會確認 AI 已被納入實際網路攻擊流程。供應、資本與風險正在同時擴張，不能只看成交價、收入增幅或宏大工程目標。[1][2][3][4][5][6][7][8][9][10][11][12][13][14][15][16][17][18][19][20]',
+  sections: [
+    {
+      heading: '今日全貌：五案通過門檻，已發生與前瞻目標分層處理',
+      paragraphs: [
+        {
+          text: 'Anthropic 的開盤與收盤由 Nasdaq、AP 與交易資料報導交叉核對；歐盟事件有執委會原始記者會與兩家通訊社；阿里巴巴、Palo Alto Networks 皆有公司文件、SEC 申報及獨立媒體；Project Suncatcher 則由發射商公告、Google 研究資料與兩家科技或財經媒體補足工程限制。文章只把交易、收入、協議與官方確認列為事實，將估值維持、未來 ARR、雲端成長預測和 2029 發射列為待驗證目標。[1][2][3][5][6][7][9][10][11][13][14][15][17][18][19][20]',
+          citations: [1, 2, 3, 5, 6, 7, 9, 10, 11, 13, 14, 15, 17, 18, 19, 20],
+        },
+        {
+          text: '窗口內另有「美國 AI Deployer Council」成立與 NVIDIA 停止對中出貨等線索；前者尚缺三個真正獨立的同事件來源，後者核心揭露早於本次 24 小時窗口，因此留在待查，不用二次評論或同源轉載填充今天的正式新聞。',
+          citations: [],
+        },
+      ],
+    },
+    {
+      heading: 'Anthropic 首日：17% 漲幅確認市場需求，估值仍要固定股數口徑',
+      paragraphs: [
+        {
+          text: 'ANT 以 111.50 美元開盤、97.17 美元收盤，較 83 美元發行價高約 17%；盤中高低落差也顯示價格仍在探索。部分報導以完全稀釋股數計算盤中逾 2 兆美元估值，那不是自由流通市值，也不是公司可用現金。813 億美元發行總額、完全稀釋估值與首日流通市值必須分開。[1][2][3][4]',
+          citations: [1, 2, 3, 4],
+        },
+        {
+          text: '首日表現讓 Anthropic 更有能力承擔訓練、推論與資料中心承諾，也把虧損、治理與產品節奏放進季報壓力。企業客戶應追模型價格、雲端合作和長期支援是否改變；投資判讀應等交割、股本與現金流揭露，不能把最高盤中估值當成完成的營運成果。[2][4]',
+          citations: [2, 4],
+        },
+      ],
+    },
+    {
+      heading: '歐盟網攻：AI 使用已確認，攻擊者、入口與資料影響仍未確認',
+      paragraphs: [
+        {
+          text: '歐盟執委會表示事件於 10 月 22 日偵測、26 日確認，為控制風險曾暫時關閉數個應用程式，多數已恢復。官方確認攻擊使用 AI 工具或 AI 生成內容，但未公開工具、入口或攻擊者；目前沒有證據顯示員工整體受到資料外洩影響，也沒有已知勒索要求。[5][6][7]',
+          citations: [5, 6, 7],
+        },
+        {
+          text: '部分報導提到人資或翻譯系統停擺十日及個資遭竊，但執委會未確認。這個界線很重要：AI 可能加速偵察、釣魚、翻譯或程式撰寫，公開資料卻不足以證明攻擊全自動、採用特定模型或由特定群體發動。後續應看正式事件報告、系統範圍、外洩證據與可驗證歸因。[5][6][7]',
+          citations: [5, 6, 7],
+        },
+      ],
+    },
+    {
+      heading: '阿里雲與 Applied Compute：收入成長不等於現金回報，整合也不等於安全已完成',
+      paragraphs: [
+        {
+          text: '阿里巴巴 AI Cloud and Compute 單季收入人民幣 609.73 億元、年增 53%，外部客戶增 64%，但 AI Labs and Apps 調整後 EBITA 虧損擴至 105.03 億元，自由現金流為淨流出 344.72 億元。整體淨利又受到投資收益推高，因此判讀核心 AI 業務要拆分經常性收入、分部獲利、資本支出與現金流。[8][9][10][11]',
+          citations: [8, 9, 10, 11],
+        },
+        {
+          text: 'Palo Alto Networks 以約 45 億美元全股票交易收購 Applied Compute，目標是把開放權重模型的後訓練、推論和 Prisma AIRS 安全控制結合；交易仍待監管核准，預計 2027 會計年度第三季完成。約 1 億美元年化收入與未來超過 10 億美元 ARR 是公司說法和目標，尚未成為已實現結果；垂直整合也必須用資料隔離、模型更新和獨立安全測試驗證。[12][13][14][15]',
+          citations: [12, 13, 14, 15],
+        },
+      ],
+    },
+    {
+      heading: 'Project Suncatcher：有了火箭與目標季度，仍不是資料中心已上太空',
+      paragraphs: [
+        {
+          text: 'Google 選定 Blue Origin 的 New Glenn 執行首個專用 Project Suncatcher 重型任務，目標為 2029 年第一季；每顆衛星預計搭載約一個資料中心機架的運算。Google 已在 10 月原型上完成資料中心級 TPU 的首次太空 AI 回應，並計畫 2027 年進行雙星測試，這些都是分階段工程里程碑。[16][19]',
+          citations: [16, 19],
+        },
+        {
+          text: '合約金額與完整衛星數未公開，發射成本、輻射、真空散熱、雷射編隊、衛星量產和 New Glenn 的任務可靠度都尚未解決。軌道太陽能可能提高能源可用性，不代表全生命週期成本必然低於地面資料中心。最重要的後續資料是 2027 雙星結果、火箭復飛紀錄、量產數量與 2029 實際任務排程。[17][18][19][20]',
+          citations: [17, 18, 19, 20],
+        },
+      ],
+    },
+    {
+      heading: '消息關聯、日曆與後續觀察',
+      paragraphs: [
+        {
+          text: '五則消息串成一條擴張鏈：資本市場為前沿模型提供資金；雲端與併購把能力推進企業系統；軌道方案尋找下一批能源與運算空間；攻擊者也用 AI 擴大資安壓力。真正的競爭優勢會是可驗證的單位成本、權限邊界、復原能力、現金回報與完整風險證據，而不是單日股價、管理層預測或概念圖。[1][5][8][12][16]',
+          citations: [1, 5, 8, 12, 16],
+        },
+        {
+          text: 'AI 日曆已把 Anthropic 交易改為已確認，加入歐盟事件、阿里財報、Suncatcher 協議與 Applied Compute 交易；BIS 遠端 AI 算力規則亦已由「預計刊登」更新為 11 月 19 日正式刊登並生效。聯合國 CCW 第七次審議會議仍在 11 月 20 日最後一日，最終文件尚待會後核對；AWS re:Invent、NeurIPS、AAAI‑27 與 MWC27 官方日期未見延期或取消。',
+          citations: [],
+        },
+      ],
+    },
+  ],
+  conclusion:
+    '今天的綜合判讀是，AI 產業的瓶頸已從「能不能做」轉成「誰付錢、在哪裡運算、誰承擔事故，以及證據能否被外部核對」。Anthropic 證明市場願意提供巨額資本，阿里巴巴證明高收入仍可伴隨現金流壓力，Palo Alto Networks 押注安全與模型堆疊垂直整合，Google 把能源與運算想像推到軌道，歐盟事件則提醒攻擊面同步成長。企業最穩健的做法是拆開供應商主張與已實現數據，持續量測每次成功任務的總成本、資料與權限邊界、事件復原時間和退出方案；投資與政策判讀也應固定口徑、保留不確定性，等真正的成交、交付和事件報告。',
+  sources: [
+    { id: 1, name: 'Nasdaq', title: 'Anthropic Marks IPO at Nasdaq', url: 'https://www.nasdaq.com/newsroom/anthropic-marks-ipo-at-nasdaq', type: '交易所公告' },
+    { id: 2, name: 'Associated Press', title: 'Anthropic shares surge in their Nasdaq debut after record IPO', url: 'https://apnews.com/article/anthropic-ipo-nasdaq-ai-b6a74b8949021207dc162fcc876c4649', type: '財經新聞' },
+    { id: 3, name: 'The Desk', title: 'Anthropic ends its first trading day at $97.17', url: 'https://www.thedeskresearch.com/publications/anthropic-ends-its-first-trading-day-at-97-6ca31e62', type: '市場資料與新聞' },
+    { id: 4, name: 'Reuters（Investing.com 轉載）', title: 'Anthropic prices blockbuster IPO at $83 a share', url: 'https://www.investing.com/news/stock-market-news/anthropic-prices-blockuster-ipo-at-83-a-share-source-says-5037110', type: '財經新聞與定價背景' },
+    { id: 5, name: 'European Commission Audiovisual Service', title: 'Daily News 19 / 11 / 2026 — Press briefing on the cyberattack', url: 'https://audiovisual.ec.europa.eu/en/media/video/I-298222', type: '官方記者會' },
+    { id: 6, name: 'Associated Press', title: 'European Commission says it was targeted in AI-assisted cyberattack', url: 'https://apnews.com/article/cyberattack-european-union-artificial-intelligence-ai-79705095e8141cd650196dbff1cf3c70', type: '資安新聞' },
+    { id: 7, name: 'Reuters（Euronext 轉載）', title: 'EU Commission confirms it was targeted in cyberattack through use of AI tools', url: 'https://live.euronext.com/en/financial-news/eu-commission-confirms-it-was-targeted-cyberattack-through-use-ai-tools', type: '資安新聞' },
+    { id: 8, name: 'Alibaba Group', title: 'Alibaba Group Announces September Quarter 2026 Results', url: 'https://data.alibabagroup.com/ecms-files/1532295521/e676aff4-e76d-489b-960a-47b9cf36485d/Alibaba%20Group%20Announces%20September%20Quarter%202026%20Results%20and%20Interim%20Results%20for%20the%20Six%20Months%20Ended%20September%2030%2C%202026.pdf', type: '官方財報' },
+    { id: 9, name: 'U.S. SEC', title: 'Alibaba Group — September Quarter 2026 Results', url: 'https://www.sec.gov/Archives/edgar/data/1577552/000110465926130115/tm2630263d1_ex99-1.htm', type: '監管申報' },
+    { id: 10, name: 'Reuters（MarketScreener 轉載）', title: "China's Alibaba beats quarterly revenue estimates", url: 'https://www.marketscreener.com/news/china-s-alibaba-beats-quarterly-revenue-estimates-ce785ed2d98af226', type: '財經新聞與市場分析' },
+    { id: 11, name: 'Associated Press', title: "Alibaba's AI cloud business surges as US chip controls loom", url: 'https://apnews.com/article/alibaba-ai-chip-china-us-nvidia-huang-922a7ccb3ee1b1336af112ace0e3b288', type: '財經新聞與政策脈絡' },
+    { id: 12, name: 'Palo Alto Networks', title: 'Palo Alto Networks to Acquire Applied Compute', url: 'https://www2.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-applied-compute--bringing-secure-open-weight-ai-to-the-enterprise', type: '公司公告' },
+    { id: 13, name: 'U.S. SEC', title: 'Palo Alto Networks Form 10-Q for quarter ended October 31, 2026', url: 'https://www.sec.gov/Archives/edgar/data/1327567/000132756726000033/panw-20261031.htm', type: '監管申報' },
+    { id: 14, name: 'Reuters（Investing.com 轉載）', title: 'Palo Alto raises annual forecast, signs $4.5 billion deal for Applied Compute', url: 'https://www.investing.com/news/stock-market-news/palo-alto-raises-annual-forecast-signs-45-billion-deal-for-applied-compute-5037460', type: '財經與資安新聞' },
+    { id: 15, name: 'CRN', title: "5 Takeaways On Palo Alto Networks' $4.5B Applied Compute Acquisition", url: 'https://www.crn.com/news/security/2026/5-takeaways-on-palo-alto-networks-4-5b-acquisition-deal-ai-growth', type: '資安產業分析' },
+    { id: 16, name: 'Blue Origin', title: 'Google Selects New Glenn for Project Suncatcher', url: 'https://www.blueorigin.com/news/google-selects-new-glenn-for-project-suncatcher', type: '發射商公告' },
+    { id: 17, name: 'Reuters（Investing.com 轉載）', title: "Google picks Bezos' Blue Origin to launch AI computing satellites in 2029", url: 'https://www.investing.com/news/stock-market-news/google-picks-bezos-blue-origin-to-launch-ai-computing-satellites-in-2029-5039183', type: '太空與科技新聞' },
+    { id: 18, name: 'TNW', title: "Google taps Blue Origin's New Glenn for Project Suncatcher", url: 'https://thenextweb.com/news/google-blue-origin-new-glenn-project-suncatcher-2029', type: '科技新聞與工程分析' },
+    { id: 19, name: 'Google Research', title: 'Project Suncatcher satellite response', url: 'https://blog.google/innovation-and-ai/models-and-research/google-research/project-suncatcher-satellite-response/', type: '研究進度' },
+    { id: 20, name: 'Blue Origin', title: 'New Glenn program updates', url: 'https://www.blueorigin.com/new-glenn', type: '火箭技術背景' },
   ],
 };
