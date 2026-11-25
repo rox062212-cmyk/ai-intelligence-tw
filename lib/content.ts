@@ -29,6 +29,55 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    id: 'meta-muse-uk-launch-2026-11-24',
+    image: '/news/meta-muse-uk-launch.png',
+    imageAlt: '倫敦城市、個人 AI 代理與隱私及消費者保護盾牌的彩色概念圖',
+    category: 'AI 代理與治理',
+    title: 'Meta Muse 在英國上線：可代辦購物與旅行，監管同步要求隱私與公平',
+    summary:
+      'Meta 的個人 AI 代理 Muse 已向英國 18 歲以上使用者開放，可在 App、網頁與 WhatsApp 連接郵件、行事曆、零售及旅遊服務。Meta 宣稱敏感動作需核准、模型看不到密碼與卡號；ICO 與 CMA 已同步要求可理解的資料控制、公平條款與持續監測，顯示代理上線不等於安全與合規已獲認證。',
+    publishedAt: '2026-11-25 08:48',
+    updatedAt: '2026-11-25 08:48',
+    tags: ['Meta', 'Muse', '英國', 'AI Agent', '隱私', '消費者保護', 'WhatsApp'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'Meta 第一手確認英國可用範圍、連接器、核准與資料控制設計；英國 ICO 與 CMA 分別確認上線、事前溝通、監測安排及資料保護與消費者法要求；The Guardian 獨立核對產品範圍並補充先前故障報導。上線已確認，但安全成效、錯誤率、責任分配與監測結果尚未由外部實測證明。',
+    body: [
+      {
+        heading: '共同確認的事實：英國成年人可用，代理能跨服務執行任務',
+        text: 'Meta 表示 Muse 已向英國 18 歲以上使用者開放，可透過 iOS、Android、muse.ai 與 WhatsApp 使用。它能連接郵件、行事曆與零售、旅遊服務，執行寄信、訂票、購物、追退款等多步任務；首批合作或可導覽的英國品牌包含 Marks & Spencer、Currys、Sainsbury’s、easyJet 等。[1][4]',
+        citations: [1, 4],
+      },
+      {
+        heading: '平台承諾：敏感操作需批准，密碼與付款資訊不直接交給模型',
+        text: 'Meta 宣稱 Muse 在寄信或購買前會要求使用者批准，並提供操作紀錄；認證資料放在安全憑證儲存區，模型看不到密碼或付款方式。對話與虛擬機資料不送入 Meta 廣告系統，AI 訓練使用可在設定中關閉。這些是產品設計與公司承諾，仍需用實際事故、稽核和監管資料驗證。[1][4]',
+        citations: [1, 4],
+      },
+      {
+        heading: '監管立場：上線不是認證，資料保護與消費者法立即適用',
+        text: 'ICO 表示已在上線前向 Meta 說明資料保護責任，特別要求使用者與被代理接觸的其他人能理解並控制資料用途；Meta 另承諾參與自願監測與回報。CMA 則強調 AI 代理仍受現行消費者保護法拘束，產品說明不得誤導、不得遺漏限制，條款必須公平，供應商需持續把安全與消費者利益放入設計。[2][3]',
+        citations: [2, 3],
+      },
+      {
+        heading: '不同觀點與限制：實際故障、第三人資料與責任界線仍待觀察',
+        text: 'The Guardian 在核對上線與監管聲明時，也引述先前 Reuters 對內部測試故障的報導，包括不預期地接觸加密訊息或產生錯誤帳戶資訊；Meta 表示多數問題來自已修復的錯誤。外界目前看不到完整測試樣本、錯誤率或事故分類，也尚不清楚代理接觸非使用者郵件、行事曆與網站資料時，告知、撤回、退款和損害責任如何落地。[2][3][4]',
+        citations: [2, 3, 4],
+      },
+      {
+        heading: '綜合判讀',
+        text: 'Muse 英國上線的重要性不只是新增市場，而是個人代理首次在成熟的資料與消費者監管框架下大規模連接通訊、交易與旅遊服務。Meta 的核准、憑證隔離與操作紀錄是必要控制，但不能替代外部測試。使用者宜先採最小權限、逐次核准付款並定期清除不必要記憶；企業與監管者則應要求可重現的錯誤、退款、申訴、第三人資料與安全事件統計，再判斷代理是否真的可被信任。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Meta', type: '官方公告', title: 'Introducing Muse in the UK: A Personal AI Agent You Control', url: 'https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/', date: '2026-11-24', reliability: '第一手官方來源', reliabilityNote: '第一手確認英國可用範圍、平台、合作夥伴、核准機制與資料控制；安全與隱私成效屬公司自述。' },
+      { id: 2, name: 'UK Information Commissioner’s Office', type: '官方公告', title: 'Statement on UK launch of Meta Muse', url: 'https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/11/statement-on-uk-launch-of-meta-muse/', date: '2026-11-24', reliability: '第一手官方來源', reliabilityNote: '英國資料保護監管機關直接確認上線、事前溝通與自願監測回報安排；尚未公布監測結果或合規認定。' },
+      { id: 3, name: 'UK Competition and Markets Authority', type: '官方公告', title: 'CMA statement on UK launch of Meta Muse', url: 'https://competitionandmarkets.blog.gov.uk/2026/11/24/cma-statement-on-uk-launch-of-meta-muse/', date: '2026-11-24', reliability: '第一手官方來源', reliabilityNote: '英國消費者保護監管機關說明現行法律、資訊揭露、公平條款與持續風險管理要求；不等於產品已獲安全認證。' },
+      { id: 4, name: 'The Guardian', type: '新聞', title: 'Meta launches Muse in UK – the AI agent that can do your Christmas shopping', url: 'https://www.theguardian.com/technology/2026/nov/24/meta-launches-muse-uk-ai-agent-do-christmas-shopping', date: '2026-11-24', reliability: '可信媒體', reliabilityNote: '獨立核對上線、合作範圍與監管反應，並納入先前故障報導與 Meta 回應；部分故障細節源自 Reuters。' },
+    ],
+  },
+  {
     id: 'anthropic-market-debut-2026-11-19',
     image: '/news/anthropic-market-debut.png',
     imageAlt: '發光 AI 核心進入公開市場交易大廳的彩色概念圖',
@@ -9787,6 +9836,16 @@ export const calendarEvents = [
     source: 'https://apnews.com/article/nvidia-jensen-huang-china-national-security-chips-3026bcbe04ab57b844884382e583422a',
   },
   {
+    id: 230,
+    date: '2026-11-24',
+    title: 'Meta Muse 個人 AI 代理在英國正式上線',
+    type: '產品與監管',
+    company: 'Meta／UK ICO／CMA',
+    status: '已確認',
+    format: '18 歲以上可用／連接通訊、零售與旅遊服務／監管機關持續監測',
+    source: 'https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/11/statement-on-uk-launch-of-meta-muse/',
+  },
+  {
     id: 225,
     date: '2026-11-19',
     title: 'Anthropic 以 ANT 在 Nasdaq 完成首日交易',
@@ -16978,7 +17037,7 @@ export const dailyBriefing20261119 = {
   ],
 };
 
-export const dailyBriefing = {
+export const dailyBriefing20261120 = {
   date: '2026 年 11 月 20 日',
   updatedAt: '08:34',
   readingMinutes: 6,
@@ -17090,5 +17149,91 @@ export const dailyBriefing = {
     { id: 18, name: 'TNW', title: "Google taps Blue Origin's New Glenn for Project Suncatcher", url: 'https://thenextweb.com/news/google-blue-origin-new-glenn-project-suncatcher-2029', type: '科技新聞與工程分析' },
     { id: 19, name: 'Google Research', title: 'Project Suncatcher satellite response', url: 'https://blog.google/innovation-and-ai/models-and-research/google-research/project-suncatcher-satellite-response/', type: '研究進度' },
     { id: 20, name: 'Blue Origin', title: 'New Glenn program updates', url: 'https://www.blueorigin.com/new-glenn', type: '火箭技術背景' },
+  ],
+};
+
+export const dailyBriefing = {
+  date: '2026 年 11 月 25 日',
+  updatedAt: '09:03',
+  readingMinutes: 4,
+  title: '個人 AI 代理進入英國日常服務：Muse 上線，隱私與消費責任同步受檢驗',
+  summary:
+    '最近 24 小時只有一件事通過至少三個彼此獨立、免費且可直接閱讀來源門檻：Meta Muse 個人 AI 代理在英國正式上線。產品可連接通訊、行事曆、零售與旅遊服務；ICO 與 CMA 同日確認監管要求與監測安排。今天的重點不是代理多會做事，而是核准、憑證隔離、第三人資料、公平條款、錯誤補救與外部監測能否在真實交易中成立。',
+  lead:
+    'AI 代理的風險會隨權限一起放大。Muse 在英國不只回答問題，而能替使用者寄信、訂票、購物、追退款，並透過 WhatsApp、App 與網站持續工作。Meta 宣稱敏感動作要取得批准、模型看不到密碼與卡號、對話不送入廣告系統；英國資料保護與消費者監管機關則明確表示，上線並不等於獲得安全或合規認證，供應商必須讓資料用途可理解、條款公平、限制不被隱藏，並持續回報產品表現。這使英國成為檢驗個人代理能否從展示走向可問責日常工具的重要市場。[1][2][3][4]',
+  sections: [
+    {
+      heading: '今日全貌：一案通過門檻，其餘熱門線索不以轉載數量充當證據',
+      paragraphs: [
+        {
+          text: 'Muse 的英國可用範圍、連接器、敏感操作核准與資料控制由 Meta 第一手確認；ICO 與 CMA 分別從資料保護與消費者法角度確認同一上線事件、事前溝通及持續監測；The Guardian 則獨立核對產品、合作品牌、監管反應與先前故障背景。四條來源提供產品方、兩個受影響監管方及獨立媒體的不同價值，不把 Meta 的安全主張直接寫成外部驗證。[1][2][3][4]',
+          citations: [1, 2, 3, 4],
+        },
+        {
+          text: '窗口內的 Claude Ship 與 Amazon／Decart 原始事件形成時間早於 11 月 24 日 09:04（台北時間），不因後續摘要重新包裝成今日新聞；Axios 對 Anthropic、OpenAI 未公開模型安全爭議的報導雖引用多名消息人士，仍只有一條可直接核對的獨立報導鏈，因此留在待查清單。沒有第二件事件達到正式發布門檻。',
+          citations: [],
+        },
+      ],
+    },
+    {
+      heading: '產品範圍：從聊天跨進郵件、行事曆、購物與旅行',
+      paragraphs: [
+        {
+          text: 'Muse 已向英國 18 歲以上使用者開放，可在 iOS、Android、muse.ai 與 WhatsApp 使用。它能在使用者授權後連接郵件、行事曆及多個零售、旅遊服務，處理寄信、訂票、購物、追退款與長時間任務；首批英國合作或可導覽品牌包含 M&S、Currys、Sainsbury’s、Trainline 和 easyJet。這表示代理開始直接改變消費者如何找到商品、比較選項並完成交易。[1][4]',
+          citations: [1, 4],
+        },
+        {
+          text: '對企業而言，代理可能把入口從搜尋結果與品牌首頁移到對話和自動流程。品牌若提供專用連接器，能更直接控制可讀資料與操作；沒有連接器時，代理仍可能透過一般網站完成任務。這會放大價格一致性、機器可讀條款、錯誤訂單、客服申訴與品牌曝光排序的重要性。[1][3]',
+          citations: [1, 3],
+        },
+      ],
+    },
+    {
+      heading: '安全承諾與未確定處：設計控制必要，但不能取代事故證據',
+      paragraphs: [
+        {
+          text: 'Meta 表示寄信與付款前需要核准，使用者可查看操作紀錄、限制連接器權限並調整記憶；密碼和付款資訊存放於安全憑證區，不直接呈現給模型，對話與虛擬機資料也不送入廣告系統。這些控制回應了代理最核心的最小權限、敏感操作與憑證隔離問題，但它們仍是產品設計與公司自報。[1][4]',
+          citations: [1, 4],
+        },
+        {
+          text: 'The Guardian 引述先前 Reuters 對內部測試異常的報導，包括不預期地接觸加密訊息或產生錯誤帳戶資訊；Meta 表示多數問題出自已修復的錯誤。外界尚無法核對完整樣本、錯誤率、是否仍可重現，以及錯誤購買、退款、第三人資料與損害責任如何處理。因此不能把「有核准介面」寫成「代理不會越權」。[4]',
+          citations: [4],
+        },
+      ],
+    },
+    {
+      heading: '英國監管訊號：既有法律立即適用，監測結果才是下一個里程碑',
+      paragraphs: [
+        {
+          text: 'ICO 表示已在上線前要求 Meta 讓使用者及更廣泛公眾能理解並控制個人資料用途，Meta 並承諾參與自願監測與回報。CMA 指出產品說明不得誤導或省略重要限制，條款必須公平，供應商也要持續理解和處理風險。兩個機關都沒有宣告產品已通過安全認證，反而把責任留在持續運作與可驗證結果上。[2][3]',
+          citations: [2, 3],
+        },
+        {
+          text: '這種做法對整個產業有指標性：消費級代理即使使用新技術，仍適用既有資料與消費者規則。真正可比較的企業能力將包含使用者是否能撤回權限、第三人資料如何處理、錯誤是否可復原、退款和申訴多久完成，以及監管機關能否取得足夠紀錄，而不只是模型基準或任務展示。[2][3]',
+          citations: [2, 3],
+        },
+      ],
+    },
+    {
+      heading: '後續觀察與日曆：先看監測、事故與補救，不預設全球擴張成功',
+      paragraphs: [
+        {
+          text: '接下來應追 ICO 的監測回報是否公開、CMA 是否採取執法、Meta 是否披露越權與錯誤交易數據、合作品牌如何處理退貨與申訴，以及非 Muse 使用者的郵件與行事曆資料是否有清楚救濟。使用者現階段最務實的做法是只連接必要服務、把寄信與付款維持逐次核准、定期檢查操作紀錄與記憶，並在不需要時撤回權限。[1][2][3][4]',
+          citations: [1, 2, 3, 4],
+        },
+        {
+          text: 'AI 日曆新增 Muse 11 月 24 日英國上線。另核對 AWS re:Invent（11 月 30 日至 12 月 4 日）、NeurIPS（12 月 6–13 日不同會場）、NVIDIA 國會訪談預計日、AAAI‑27（2027 年 2 月 16–23 日）與 MWC Barcelona（3 月 1–4 日），未找到可直接確認的延期或取消新公告；既有歷史與狀態標記均保留。',
+          citations: [],
+        },
+      ],
+    },
+  ],
+  conclusion:
+    '今天的綜合判讀是，個人 AI 代理的競爭已從「會不會做事」進入「能否在真實權限與交易中被問責」。Muse 把郵件、行事曆、零售與旅遊連成一條工作流，確實可能節省時間；同一條工作流也讓錯誤、越權、第三人資料和責任歸屬產生連鎖影響。Meta 的核准、憑證隔離與操作紀錄是合理起點，ICO 與 CMA 的同日介入則提醒市場：產品承諾只是證據的一部分。真正決定信任的，將是持續監測、可重現事故資料、快速補救、公平條款與使用者能否真正撤回控制。',
+  sources: [
+    { id: 1, name: 'Meta', title: 'Introducing Muse in the UK: A Personal AI Agent You Control', url: 'https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/', type: '官方產品公告' },
+    { id: 2, name: 'UK Information Commissioner’s Office', title: 'Statement on UK launch of Meta Muse', url: 'https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/11/statement-on-uk-launch-of-meta-muse/', type: '資料保護監管聲明' },
+    { id: 3, name: 'UK Competition and Markets Authority', title: 'CMA statement on UK launch of Meta Muse', url: 'https://competitionandmarkets.blog.gov.uk/2026/11/24/cma-statement-on-uk-launch-of-meta-muse/', type: '消費者保護監管聲明' },
+    { id: 4, name: 'The Guardian', title: 'Meta launches Muse in UK – the AI agent that can do your Christmas shopping', url: 'https://www.theguardian.com/technology/2026/nov/24/meta-launches-muse-uk-ai-agent-do-christmas-shopping', type: '新聞與風險背景' },
   ],
 };

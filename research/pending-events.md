@@ -2,6 +2,28 @@
 
 此檔只保存尚未達到正式發布門檻的事件。事件取得至少三個彼此獨立、免費且能直接閱讀的來源前，不得進入首頁或每日 AI 重點。
 
+## 2026-11-25 檢查（09:04 CST）
+
+檢查範圍：2026-11-24 09:04 至 2026-11-25 09:04（台北時間）。交叉搜尋主要 AI 公司、監管機關、具編輯制度媒體、研究與技術來源及具名產業線索；排除同一通訊社轉載、同一公司多頁充數、付費牆片段、內容農場、無署名摘要及無法核對原文的彙整。本次只有 Meta Muse 在英國正式上線通過至少三個彼此獨立、免費且直接討論同一事件的來源門檻：Meta 產品公告、英國 ICO、CMA 與 The Guardian 分別提供產品、資料保護、消費者保護及獨立風險背景。文章未把公司安全設計寫成監管認證，也未把先前故障報導擴大成仍持續發生的既定事實。
+
+### Anthropic／OpenAI 未公開模型安全爭議
+
+- 狀態：Axios 於 11 月 24 日引述二十多名熟悉內部討論的人士，報導 Anthropic 與 OpenAI 的未公開模型能力提升後，部分研究人員認為缺少足以公開部署的控制方法；報導並提到內部對限制發布或停止訓練的爭論。
+- 不發布原因：這是一條具名媒體的多消息人士獨家報導，但目前只有 Axios 一條可直接閱讀、確實核對相同內部模型與討論的證據鏈。公司既有安全框架、公開領導者發言與其他一般性風險評論只能作背景，不能替代另外兩個獨立來源確認未公開模型能力、測試結果或實際發布決策。
+- 待追事項：OpenAI／Anthropic 正式說明、可公開的系統卡或評測、具名員工文件、另一家媒體獨立查證，以及任何已發生的模型延後或取消決定。
+- 來源：https://www.axios.com/2026/11/24/anthropic-openai-unreleased-ai-safety-risks
+
+### Claude Ship 與 Amazon／Decart
+
+- Anthropic Claude Ship 的官方發布與 Reuters、TechCrunch 報導均形成於 11 月 23 日美國時間，換算後早於本次固定窗口起點；後續摘要沒有形成新的產品開放、事故、定價或政策變動，因此不以較晚收錄時間重新包裝為今日事件。
+- Amazon 購買 Decart Optimization Stack 技術與團隊的官方公告、Reuters、Calcalist 與 TechCrunch 報導也形成於固定窗口前。交易存在可由多方確認，但 75 億美元價格主要來自媒體消息來源，Amazon 未在公告中公開價格；後續若有監管文件、完成交割、價格揭露或 Trainium 整合再視為新事件。
+
+### AI 日曆核對
+
+- 新增 Meta Muse 2026 年 11 月 24 日英國上線，標記「已確認」；來源為 Meta、ICO 與 CMA 同日文件。日曆保留全部歷史與既有狀態。
+- 核對 AWS re:Invent（2026-11-30 至 12-04）、NeurIPS Sydney（12-06 至 12-12）、Atlanta／Paris（12-09 至 12-13）、NVIDIA 眾院訪談預計日、AAAI-27（2027-02-16 至 02-23）及 MWC Barcelona（2027-03-01 至 03-04），未找到可直接確認的延期或取消新公告。傳聞事件仍維持原狀，沒有以單一來源新增傳聞。
+- 日曆來源：https://reinvent.awsevents.com/ 、https://neurips.cc/ 、https://aaai.org/conference/aaai/aaai-27/ 、https://www.mwcbarcelona.com/ 、https://apnews.com/article/nvidia-jensen-huang-china-national-security-chips-3026bcbe04ab57b844884382e583422a
+
 ## 2026-11-20 檢查（08:34 CST）
 
 檢查範圍：2026-11-19 08:34 至 2026-11-20 08:34（台北時間）。本次五件事通過至少三個彼此獨立、免費且可直接閱讀來源門檻並發布：Anthropic Nasdaq 首日交易、歐盟執委會確認 AI 輔助網攻、阿里巴巴 9 月季度 AI 雲端財報、Google／Blue Origin Project Suncatcher 發射協議，以及 Palo Alto Networks／Applied Compute 收購協議。官方事實、媒體核對、外部限制、管理層預測與尚待完成的交易或工程目標均分開標示；同一公司多頁與同一通訊社轉載不重複計數。
