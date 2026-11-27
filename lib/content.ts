@@ -29,6 +29,183 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    id: 'spacex-starmind-fcc-2026-11-25',
+    image: '/news/spacex-starmind-fcc.png',
+    imageAlt: '地球軌道上的 AI 運算衛星、天文台與監管核准符號彩色概念圖',
+    category: 'AI 基礎設施與監管',
+    title: 'FCC 有條件核准 SpaceX Starmind：上限一百萬枚，不等於已證明可行',
+    summary:
+      '美國 FCC 有條件核准 SpaceX 部署最多 100 萬枚 Starmind 軌道資料中心衛星，首枚須於 2033 年前投入運作、2035 年前達 10 萬枚。核准處理的是部署與備援通訊權限，不代表全部衛星會發射，也沒有證明軌道 AI 運算的成本、散熱、碰撞與天文影響已解決。',
+    publishedAt: '2026-11-26 08:58',
+    updatedAt: '2026-11-26 08:58',
+    tags: ['SpaceX', 'Starmind', 'FCC', '軌道資料中心', 'AI 算力', '天文觀測'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'FCC 命令與新聞稿確認有條件核准範圍、頻段、軌道與部署里程碑；AP 與 Ars Technica 獨立核對技術、財務及環境疑慮；美國天文學會提供直接反方立場。核准已確認，但一百萬枚是許可上限，技術與經濟可行性、實際部署數量及環境後果尚未證明。',
+    body: [
+      {
+        heading: '共同確認的事實：FCC 核准的是最多一百萬枚與備援通訊',
+        text: 'FCC 太空局在 DA 26-1273 命令中，對 SpaceX 的 Starmind 申請作出「部分核准、部分延後」並附加條件，允許在 500 至 1,002 公里低地球軌道部署最多 100 萬枚非地球同步衛星。主要資料傳輸預定使用光學鏈路；Ka 頻段只可在不受保護、不造成干擾的條件下作備援與緊急遙測、追蹤及指令用途。[1][2]',
+        citations: [1, 2],
+      },
+      {
+        heading: '時程很長：2033 年先有一枚，2035 年才要求達到十萬枚',
+        text: '命令給 SpaceX 七年時間讓至少一枚核准衛星投入運作，並要求 2035 年前達許可上限的 10%、2038 年前達 50%，其餘在 2040 年前完成。這些是保留許可的里程碑，不是已簽署的採購量、融資完成或成功發射保證；FCC 也沒有因此證明整個系統的商業模式可成立。[1][3][4]',
+        citations: [1, 3, 4],
+      },
+      {
+        heading: '反方與限制：散熱、碎片、再入污染與夜空影響仍有重大爭議',
+        text: 'AP 與 Ars Technica 指出，真空環境散熱、巨量發射成本、碰撞與再入污染仍是工程及環境難題。美國天文學會則表示，較大、較亮且數量空前的衛星可能傷害光學、紅外線與電波天文，並批評許可缺乏正式協調要求。FCC 將部分環境與光學天文議題視為超出職權，這不等於疑慮已被科學證據否定。[1][3][4][5]',
+        citations: [1, 3, 4, 5],
+      },
+      {
+        heading: '綜合判讀',
+        text: '這項決定真正改變的是監管可能性：軌道資料中心從提案進入可依法部署的長期測試跑道。它沒有把一百萬枚衛星變成既成工程，也沒有替散熱、成本、碎片與天文干擾背書。產業後續應看首枚實驗衛星的每瓦運算、熱管理、鏈路可靠度、發射與退役成本，以及 FCC 是否為天文與環境影響補上可執行的監測與協調條件。[1][2][3][4][5]',
+        citations: [1, 2, 3, 4, 5],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Federal Communications Commission', type: '官方公告', title: 'Memorandum Opinion and Order — SpaceX Orbital Data Center System (DA 26-1273)', url: 'https://docs.fcc.gov/public/attachments/DA-26-1273A1.pdf', date: '2026-11-25', reliability: '第一手官方來源', reliabilityNote: 'FCC 正式命令，可核對部分核准、附帶條件、軌道、頻段與部署里程碑；監管機關對公共利益的判斷不等於工程可行性證明。' },
+      { id: 2, name: 'Federal Communications Commission', type: '官方公告', title: 'FCC Authorizes 1 Million Satellites for Data Centers in Space', url: 'https://docs.fcc.gov/public/attachments/DOC-415901A1.pdf', date: '2026-11-25', reliability: '第一手官方來源', reliabilityNote: 'FCC 新聞稿用白話說明許可目的與備援通訊；與正式命令同一機關，不作為獨立第三方來源計數。' },
+      { id: 3, name: 'Associated Press', type: '新聞', title: "Trump administration approves SpaceX's ambitious satellite data center plan", url: 'https://apnews.com/article/spacex-data-center-elon-musk-b9897fe06f851ffaf92fd304ae69075c', date: '2026-11-25', reliability: '可信媒體', reliabilityNote: '獨立核對核准與時程，訪問天體物理學者並納入散熱、碰撞、污染及天文界反應。' },
+      { id: 4, name: 'Ars Technica', type: '新聞', title: 'The FCC has authorized SpaceX to deploy 1 million satellites', url: 'https://arstechnica.com/space/2026/11/the-fcc-has-authorized-spacex-to-deploy-1-million-satellites/', date: '2026-11-25', reliability: '可信媒體', reliabilityNote: '具名太空記者分析許可里程碑、未獲准的替代退役豁免與環境審查缺口，明確區分監管核准與技術經濟可行性。' },
+      { id: 5, name: 'American Astronomical Society', type: '官方公告', title: "AAS Leadership Available to Comment on FCC Approval of SpaceX's Orbital Data Center System", url: 'https://aas.org/press/spacex-data-center-fcc-approval', date: '2026-11-25', reliability: '第一手官方來源', reliabilityNote: '受影響專業團體的直接反方聲明，說明光學、紅外線、電波天文及碰撞疑慮；屬倡議方立場，需與命令與技術分析並讀。' },
+    ],
+  },
+  {
+    id: 'tidal-ai-music-ban-2026-11-25',
+    image: '/news/tidal-ai-music-ban.png',
+    imageAlt: '音樂串流平台以透明閘門區分真人創作與純 AI 生成音軌的彩色概念圖',
+    category: '生成式 AI 與創作者經濟',
+    title: 'Tidal 12 月 9 日起禁純 AI 音樂：二千七百萬首待移除，誤判申訴成關鍵',
+    summary:
+      'Tidal 宣布 12 月 9 日起拒收並移除完全由 AI 生成的音軌，目前標記約 2,700 萬首，占曲庫 6.3%；AI 輔助但含人類創作的作品仍可保留。政策回應大量低互動上傳與冒名問題，但偵測誤判、申訴速度及「純 AI」界線仍需外部檢驗。',
+    publishedAt: '2026-11-26 08:56',
+    updatedAt: '2026-11-26 08:56',
+    tags: ['Tidal', 'AI 音樂', '創作者權益', '內容治理', '音訊偵測', 'Suno'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'Tidal 第一手確認生效日、適用範圍與官方統計；TechCrunch、Ars Technica 與 Pitchfork 獨立核對政策並補充其他平台比較、偵測與申訴風險。2,700 萬首為 Tidal 當日官方現況，早期媒體所稱約 2,900 萬為年底移除估算，本文不混用。',
+    body: [
+      {
+        heading: '共同確認的事實：只禁完全由 AI 生成，AI 輔助作品仍可上架',
+        text: 'Tidal 表示，12 月 9 日起會拒收並移除被判定為 100% AI 生成的音軌，也禁止發行商再遞交此類內容；若作品使用 AI 工具輔助、但不是工具的完整輸出，仍可留在平台。這比六月的標記與取消分潤政策更進一步。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '規模：目前約二千七百萬首，九成六近三個月零播放',
+        text: 'Tidal 官方統計，過去 90 天有 43% 的遞交音軌被判定為完全 AI 生成，11 月 6 日單日比例超過 60%；目前約 2,700 萬首被標記，占整體曲庫 6.3%，其中 96% 過去三個月沒有播放。公司另稱已下架逾 6.5 萬首涉嫌冒用藝名的作品。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '不同觀點與限制：偵測器不是裁判終局，申訴程序必須跟得上',
+        text: 'Pitchfork 報導 Tidal 使用 Ircam Amplify 偵測，供應商宣稱準確率 99%，並指出即使按該數字仍可能產生大量誤判；Tidal 表示藝術家可申訴。Ars Technica 進一步提醒，浮水印與已知模型較容易辨識，但本機開源模型或新服務可能繞過偵測。平台尚未公布完整測試集、不同語種與曲風錯誤率、申訴期限或補償機制。[3][4]',
+        citations: [3, 4],
+      },
+      {
+        heading: '綜合判讀',
+        text: 'Tidal 把生成內容治理從「標示」推進到「拒收與刪除」，會迫使發行商更早建立來源證明，也可能讓誤判成本直接落到真人創作者。政策成敗不能只看刪除數量，而要看申訴成功率、處理時間、不同生成工具的漏判率、冒名與分潤是否下降，以及平台能否清楚說明何時從 AI 輔助跨到完全 AI 生成。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Tidal', type: '官方公告', title: 'AI Music Is Banned', url: 'https://tidal.com/magazine/article/ai-music-is-banned/1-99745', date: '2026-11-25', reliability: '第一手官方來源', reliabilityNote: '第一手確認生效日、適用範圍、2,700 萬首與上傳比例；偵測成效與統計均為平台自報。' },
+      { id: 2, name: 'TechCrunch', type: '新聞', title: 'Tidal to ban and remove millions of AI-generated tracks as AI slop inundates music streaming', url: 'https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/', date: '2026-11-24', reliability: '可信媒體', reliabilityNote: '獨立核對政策與統計，並比較 Deezer、Spotify、YouTube Music 等不同治理路線；部分數字來自較早公司說法。' },
+      { id: 3, name: 'Ars Technica', type: '新聞', title: 'Tidal announces ban on AI-generated music; 27 million tracks will be deleted', url: 'https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/', date: '2026-11-24', reliability: '可信媒體', reliabilityNote: '分析浮水印、開源模型與偵測規避限制，補充禁令執行層面的不確定性。' },
+      { id: 4, name: 'Pitchfork', type: '新聞', title: 'Tidal Bans AI Songs', url: 'https://pitchfork.com/story/tidal-bans-ai-songs/', date: '2026-11-24', reliability: '可信媒體', reliabilityNote: '音樂產業媒體直接詢問 Tidal，補充偵測供應商、宣稱準確率、誤判風險與申訴機制。' },
+    ],
+  },
+  {
+    id: 'anthropic-human-control-debate-2026-11-25',
+    image: '/news/anthropic-human-control-debate.png',
+    imageAlt: '人類在公共論壇掌握治理方向盤並為 AI 自動任務設置護欄的彩色概念圖',
+    category: 'AI 治理與安全',
+    title: 'Amodei 否認主張把治理交給 AI：任務自動化與人類控制仍須分開',
+    summary:
+      'Anthropic 執行長 Dario Amodei 公開否認支持人類把自由意志或治理權交給 AI，並區分民主治理與汽車駕駛、藥物設計、軟體開發等特定任務自動化。這是對 Axios 內部文化報導的直接回應；未公開模型是否安全、公司何時應停訓或不發布，仍缺可獨立核對資料。',
+    publishedAt: '2026-11-26 08:54',
+    updatedAt: '2026-11-26 08:54',
+    tags: ['Anthropic', 'Dario Amodei', '人類控制', 'AI 治理', '前沿模型', 'AI 安全'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'Amodei 的原始公開貼文確認其否認與治理立場；Axios 提供引發爭議的採訪脈絡並刊出回應；TechCrunch 與 Al Jazeera 獨立核對聲明與產業背景。能確認的是公開立場與爭議存在，Axios 對內部共識、未公開模型能力及安全疑慮的匿名來源主張仍無法由外部資料完整驗證。',
+    body: [
+      {
+        heading: '共同確認的事實：Amodei 明確反對把民主治理交給 AI',
+        text: 'Amodei 在公開貼文中表示，不應以效率或安全為由犧牲合法性與自決，並稱把治理交給 AI 是糟糕主意。他用這段聲明回應 Axios 對 Anthropic 內部思想與「把部分決策權交給超級智慧」的報導；Axios、TechCrunch 與 Al Jazeera 均核對其否認。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '他保留的灰區：治理不能外包，特定任務可以更自動',
+        text: 'Amodei 同時區分宏觀治理與具體任務。他認為 AI 駕駛、設計癌症藥物或端到端寫軟體，可能具重大經濟與生命效益，但也有不值得承擔的領域與副作用；他並表示，在工作衝擊或 AI 自主研發更強模型等情況下，放慢或停止部分部署可能合理。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '仍未解的矛盾：公開原則不等於公司已公布操作門檻',
+        text: 'Axios 引述多名匿名消息人士稱，Anthropic 與 OpenAI 內部對未公開模型是否可安全發布、甚至是否應繼續訓練存在爭論；Anthropic 回應稱保留內部並不自動安全，可能在有必要時延後訓練或發布。外界目前看不到相關模型、測試結果、停止門檻、決策紀錄或董事會監督，因此不能把匿名報導升格成已證實的公司共識，也不能只靠執行長聲明認定治理問題已解決。[2][5]',
+        citations: [2, 5],
+      },
+      {
+        heading: '綜合判讀',
+        text: '這場爭議最有價值的地方，是迫使產業把「人類仍掌權」拆成可驗證問題：哪些任務能自動化、誰能否決、什麼能力觸發停訓或不發布、決策是否受民主與獨立監督。Amodei 的公開否認釐清了個人立場，卻沒有替 Anthropic 或整個產業提供可稽核的操作答案；後續應看模型能力評估、公開門檻與實際延後紀錄，而不是只看口號。[1][2][3][4][5]',
+        citations: [1, 2, 3, 4, 5],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Dario Amodei', type: '官方公告', title: 'Public response on human agency and AI governance', url: 'https://x.com/DarioAmodei/status/2125656399392690605', date: '2026-11-25', reliability: '第一手官方來源', reliabilityNote: 'Anthropic 執行長具名第一手聲明，可確認其個人與公司公開立場；不能獨立驗證匿名內部討論或模型能力。' },
+      { id: 2, name: 'Axios', type: '新聞', title: 'Anthropic CEO pushes back on Axios reporting on AI and free will', url: 'https://www.axios.com/2026/11/25/anthropic-dario-amodei-ai-free-will-contro-axios', date: '2026-11-25', reliability: '可信媒體', reliabilityNote: '爭議原始採訪方刊出完整回應與內部報導脈絡；匿名來源主張無法由讀者直接核對，需保持指稱語氣。' },
+      { id: 3, name: 'TechCrunch', type: '新聞', title: "Anthropic's Dario Amodei calls accusations of surrendering human control to AI absurd", url: 'https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/', date: '2026-11-25', reliability: '可信媒體', reliabilityNote: '獨立核對原始貼文，補充其他 AI 公司主管的人類控制立場與產業脈絡。' },
+      { id: 4, name: 'Al Jazeera', type: '新聞', title: "Anthropic CEO Amodei denies wanting humanity to surrender free will to AI", url: 'https://www.aljazeera.com/economy/2026/11/26/anthropic-ceo-amodei-denies-wanting-humanity-to-surrender-free-will-to-ai', date: '2026-11-26', reliability: '可信媒體', reliabilityNote: '獨立國際媒體核對聲明並區分民主治理、特定任務自動化與超級智慧風險。' },
+      { id: 5, name: 'Axios', type: '新聞', title: 'AI employees sound alarm: models too powerful to ever release', url: 'https://www.axios.com/2026/11/24/anthropic-openai-unreleased-ai-safety-risks', date: '2026-11-24', reliability: '可信媒體', reliabilityNote: '提供引發後續爭議的匿名採訪與 Anthropic 回應；同一媒體的背景稿不作為額外獨立來源計數。' },
+    ],
+  },
+  {
+    id: 'xpeng-iron-physical-ai-2026-11-25',
+    image: '/news/xpeng-iron-physical-ai.png',
+    imageAlt: '人形服務機器人與電動車及 Robotaxi 共用感知控制架構的彩色概念圖',
+    category: '機器人與 Physical AI',
+    title: 'XPENG 公布 Physical AI 架構與 IRON 量產時程，現場互動仍見粗糙處',
+    summary:
+      'XPENG 在 AI Day 公布 Turing Physical AI Architecture（VLA 3.0），並展示量產版 IRON 人形機器人；公司目標 2027 年 1 月開始硬體量產、第一季進自家門市試用、第二季對外發布。現場媒體確認行走與近距離互動穩定，但對話曾切換語言並反問記者，規格與時程仍需真實部署驗證。',
+    publishedAt: '2026-11-26 08:52',
+    updatedAt: '2026-11-26 08:52',
+    tags: ['XPENG', 'IRON', 'Physical AI', '人形機器人', 'VLA', 'Robotaxi'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'XPENG 官方公告確認架構、規格與時程；CnEVPost 核對活動內容、商業模式與管理層短期保守態度；Humanoids Daily 現場觀察量產版機器人及對話粗糙處。公開展示與計畫已確認，但量產速度、續航、安全、任務成功率、價格與投資報酬尚未由獨立長期測試證明。',
+    body: [
+      {
+        heading: '共同確認的事實：同一架構連接汽車、Robotaxi 與人形機器人',
+        text: 'XPENG 的 Turing Physical AI Architecture 把系統分為硬體控制、即時環境回應與高階任務規畫三層，並讓智慧車、Robotaxi、飛行載具與 IRON 共用運算、資料與安全技術。這是公司完整技術路線的發布；外界尚未取得跨產品的可重現效能比較。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: 'IRON 時程：一月量產、第一季門市試用、第二季對外發布',
+        text: '量產版 IRON 採中性外形，具 76 個自由度、超過 1,500 個觸覺感測點與三顆自研 Turing 晶片。公司計畫 2027 年 1 月啟動硬體量產，第一季在自家門市擔任導覽與銷售助理，第二季對企業客戶發布；硬體、軟體訂閱與技能套件價格尚未公布。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '現場觀察與限制：行走穩定，但自由對話仍會偏離預期',
+        text: 'Humanoids Daily 在廣州現場看到 IRON 自主走上舞台、持麥克風、回答未預先安排的問題並回到充電位置，近距離行走與人群互動沒有發生事故；但它在記者會中意外由英文切到中文，且反覆向記者提問。這些觀察比剪輯影片更有價值，也只代表短時間展示，不能證明長班次安全、續航或零售任務成功率。[3]',
+        citations: [3],
+      },
+      {
+        heading: '綜合判讀',
+        text: 'XPENG 的優勢是把車用量產、測試與供應鏈能力帶進機器人，而不是只發表新模型；風險則是把公司基準與舞台展示過早等同於商業可用。真正里程碑會是門市試用的人工接管率、每班續航、跌倒與夾傷事件、任務完成時間、維護成本與顧客接受度。2027 年第二季若沒有這些資料，「量產」仍可能只是製造能力，不等於可持續服務。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'XPENG', type: '官方公告', title: 'XPENG Unveils Turing Physical AI Architecture and IRON Robot', url: 'https://www.xpeng.com/pressroom/news/01a212b0d830a1e838d68a02a2110174', date: '2026-11-25', reliability: '第一手官方來源', reliabilityNote: '第一手確認架構、規格、產品路線與時程；訓練加速、事故下降、續航與安全成效多為公司自報。' },
+      { id: 2, name: 'CnEVPost', type: '新聞', title: 'Xpeng ramps up physical AI push with Q2 2027 Iron robot launch and global smart driving subscriptions', url: 'https://cnevpost.com/2026/11/25/xpeng-ramps-up-physical-ai-push-2026-ai-day/', date: '2026-11-25', reliability: '可信媒體', reliabilityNote: '中國智慧車專業媒體核對活動、示範、商業模式與管理層對短期市場的保守說法；部分規格仍源自公司。' },
+      { id: 3, name: 'Humanoids Daily', type: '新聞', title: 'XPENG Details Mass-Production IRON Humanoid at AI Day 2026, Confirms Unisex Form Factor and VLA 3.0', url: 'https://www.humanoidsdaily.com/news/xpeng-details-mass-production-iron-humanoid-at-ai-day-2026-confirms-unisex-form-factor-and-vla-3-0', date: '2026-11-25', reliability: '可信媒體', reliabilityNote: '具名機器人專業記者在廣州現場與會，提供近距離觀察、媒體問答與對話粗糙處；尚非長期獨立實測。' },
+    ],
+  },
+  {
     id: 'meta-muse-uk-launch-2026-11-24',
     image: '/news/meta-muse-uk-launch.png',
     imageAlt: '倫敦城市、個人 AI 代理與隱私及消費者保護盾牌的彩色概念圖',
@@ -9806,6 +9983,26 @@ export const articles: Article[] = [
 
 export const calendarEvents = [
   {
+    id: 236,
+    date: '2027-04-01',
+    title: 'XPENG 預計於 2027 年第二季對外發布 IRON',
+    type: '產品發布',
+    company: 'XPENG',
+    status: '預計',
+    format: '季度起點標記／實際日期、價格與交付範圍尚未公布',
+    source: 'https://www.xpeng.com/pressroom/news/01a212b0d830a1e838d68a02a2110174',
+  },
+  {
+    id: 235,
+    date: '2027-01-01',
+    title: 'XPENG 預計啟動 IRON 硬體量產與第一季門市試用',
+    type: '機器人量產',
+    company: 'XPENG',
+    status: '預計',
+    format: '季度起點標記／一月量產、第一季自家門市試用；仍待實際部署確認',
+    source: 'https://www.humanoidsdaily.com/news/xpeng-details-mass-production-iron-humanoid-at-ai-day-2026-confirms-unisex-form-factor-and-vla-3-0',
+  },
+  {
     id: 212,
     date: '2026-12-18',
     title: 'GitHub Copilot 停用 MAI-Code-1.1-Flash',
@@ -9814,6 +10011,16 @@ export const calendarEvents = [
     status: '已確認',
     format: '模型退場／改用最新 MAI Code Flash；企業管理員需確認模型政策',
     source: 'https://github.blog/changelog/2026-11-17-upcoming-deprecation-of-mai-code-1-1-flash-in-december/',
+  },
+  {
+    id: 231,
+    date: '2026-12-09',
+    title: 'Tidal 開始拒收並移除完全由 AI 生成的音軌',
+    type: '平台政策',
+    company: 'Tidal',
+    status: '已確認',
+    format: '純 AI 生成音軌下架／AI 輔助但含人類創作作品仍可保留／提供誤判申訴',
+    source: 'https://tidal.com/magazine/article/ai-music-is-banned/1-99745',
   },
   {
     id: 219,
@@ -9844,6 +10051,36 @@ export const calendarEvents = [
     status: '已確認',
     format: '18 歲以上可用／連接通訊、零售與旅遊服務／監管機關持續監測',
     source: 'https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/11/statement-on-uk-launch-of-meta-muse/',
+  },
+  {
+    id: 232,
+    date: '2026-11-25',
+    title: 'FCC 有條件核准 SpaceX Starmind 軌道資料中心系統',
+    type: 'AI 基礎設施監管',
+    company: 'FCC／SpaceX',
+    status: '已確認',
+    format: '最多 100 萬枚／2033 年前至少一枚投入運作／附頻譜與退役條件',
+    source: 'https://docs.fcc.gov/public/attachments/DA-26-1273A1.pdf',
+  },
+  {
+    id: 233,
+    date: '2026-11-25',
+    title: 'Dario Amodei 公開回應人類控制與 AI 治理爭議',
+    type: 'AI 治理',
+    company: 'Anthropic',
+    status: '已確認',
+    format: '反對把治理交給 AI／區分特定任務自動化／內部安全門檻仍未公開',
+    source: 'https://x.com/DarioAmodei/status/2125656399392690605',
+  },
+  {
+    id: 234,
+    date: '2026-11-25',
+    title: 'XPENG 公布 Turing Physical AI Architecture 與量產版 IRON',
+    type: '機器人與模型架構',
+    company: 'XPENG',
+    status: '已確認',
+    format: 'VLA 3.0／量產版人形機器人現場展示／2027 年分階段試用與發布',
+    source: 'https://www.xpeng.com/pressroom/news/01a212b0d830a1e838d68a02a2110174',
   },
   {
     id: 225,
@@ -17152,7 +17389,7 @@ export const dailyBriefing20261120 = {
   ],
 };
 
-export const dailyBriefing = {
+export const dailyBriefing20261125 = {
   date: '2026 年 11 月 25 日',
   updatedAt: '09:03',
   readingMinutes: 4,
@@ -17235,5 +17472,107 @@ export const dailyBriefing = {
     { id: 2, name: 'UK Information Commissioner’s Office', title: 'Statement on UK launch of Meta Muse', url: 'https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/11/statement-on-uk-launch-of-meta-muse/', type: '資料保護監管聲明' },
     { id: 3, name: 'UK Competition and Markets Authority', title: 'CMA statement on UK launch of Meta Muse', url: 'https://competitionandmarkets.blog.gov.uk/2026/11/24/cma-statement-on-uk-launch-of-meta-muse/', type: '消費者保護監管聲明' },
     { id: 4, name: 'The Guardian', title: 'Meta launches Muse in UK – the AI agent that can do your Christmas shopping', url: 'https://www.theguardian.com/technology/2026/nov/24/meta-launches-muse-uk-ai-agent-do-christmas-shopping', type: '新聞與風險背景' },
+  ],
+};
+
+export const dailyBriefing = {
+  date: '2026 年 11 月 26 日',
+  updatedAt: '09:03',
+  readingMinutes: 6,
+  title: 'AI 走入軌道、音樂與實體世界：許可、治理與量產承諾都要接受驗證',
+  summary:
+    '最近 24 小時有四件事通過至少三個彼此獨立、免費且可直接閱讀來源門檻：FCC 有條件核准 SpaceX Starmind 軌道資料中心；Tidal 宣布移除完全由 AI 生成的音樂；Anthropic 執行長公開回應人類控制權爭議；XPENG 發布 Physical AI 架構與量產版 IRON。共同主線是 AI 正從螢幕走進基礎設施、內容市場、公共決策與實體工作，但每一項公告都只開啟下一段驗證，不能把許可上限、平台統計、主管聲明或舞台展示當成完成結果。',
+  lead:
+    '今天的四件事看似分散，其實都在回答同一個問題：當 AI 取得更大的物理、經濟或決策影響力，誰負責設定邊界，又用什麼證據判斷它真的可行。FCC 給 SpaceX 一條長達 14 年的監管跑道；Tidal 從標記與取消分潤升級到直接下架；Amodei 明確拒絕把民主治理交給 AI，卻仍保留特定任務自動化的灰區；XPENG 則把車用 AI、Robotaxi 與人形機器人收進同一架構。四案都已發生，但技術、商業與社會效果仍未完成驗證。[1][2][3][4][5][6][7][8][9][10][11][12][13][14][15][16]',
+  sections: [
+    {
+      heading: '今日全貌：四案通過門檻，證據價值來自彼此不同的角色',
+      paragraphs: [
+        {
+          text: 'Starmind 由 FCC 正式命令確認許可範圍與條件，AP、Ars Technica 補足工程與環境限制，美國天文學會提出受影響方反對意見；Tidal 由平台公告確認生效日與官方統計，三家媒體分別補充串流產業比較、偵測漏洞與申訴風險。這兩案都不只把同一公告重寫三次，而是讓監管者、平台、專業團體與獨立記者提供不同證據。[1][2][3][4][5][6][7][8]',
+          citations: [1, 2, 3, 4, 5, 6, 7, 8],
+        },
+        {
+          text: 'Amodei 爭議以其具名原始聲明為核心，再與 Axios 的採訪脈絡、TechCrunch 與 Al Jazeera 的獨立核對並讀；XPENG 則有公司公告、智慧車專業媒體及人形機器人記者的現場觀察。OpenAI Private Inference 與 Claude Artifacts 桌面 App 等線索仍缺足夠獨立驗證或不同證據價值，因此只列待查，不用摘要網站數量湊成正式文章。[9][10][11][12][13][14][15][16]',
+          citations: [9, 10, 11, 12, 13, 14, 15, 16],
+        },
+      ],
+    },
+    {
+      heading: '基礎設施：FCC 打開軌道算力監管跑道，沒有替工程可行性背書',
+      paragraphs: [
+        {
+          text: 'FCC 對 Starmind 作出部分核准、部分延後並附條件，允許 SpaceX 在 500 至 1,002 公里軌道部署最多 100 萬枚運算衛星；光學鏈路負責主要傳輸，Ka 頻段只供不受保護、不造成干擾的備援與緊急控制。公司必須在 2033 年前讓至少一枚投入運作，2035 年達 10 萬枚、2038 年達一半，才有機會在 2040 年走向許可上限。[1][2][3]',
+          citations: [1, 2, 3],
+        },
+        {
+          text: '這些里程碑給了 SpaceX 很長的試驗時間，也說明「一百萬枚」不是短期發射計畫。真空散熱、巨量發射與退役成本、軌道碰撞、再入污染仍未解；美國天文學會警告，較大、較亮且數量空前的衛星可能傷害光學、紅外線與電波天文。FCC 把部分環境與光學問題視為超出職權，不能被解讀成風險不存在。[2][3][4]',
+          citations: [2, 3, 4],
+        },
+      ],
+    },
+    {
+      heading: '內容市場：Tidal 用下架回應 AI 海量供給，也把誤判成本推到前台',
+      paragraphs: [
+        {
+          text: 'Tidal 將在 12 月 9 日起拒收並移除完全由 AI 生成的音軌，AI 輔助但含人類創作的作品仍可保留。平台稱目前約 2,700 萬首、占曲庫 6.3% 被標記為純 AI，96% 過去三個月沒有播放；過去 90 天新遞交內容中，43% 被判定為完全 AI 生成。這些數字解釋政策壓力，也仍是平台自己的偵測與統計。[5][6][7]',
+          citations: [5, 6, 7],
+        },
+        {
+          text: '真正的治理難題不是按下刪除鍵，而是如何證明「完全由 AI 生成」。Pitchfork 報導 Tidal 採用第三方偵測並允許申訴；Ars 指出水印與已知模型較容易辨識，但本機開源模型和新工具可能逃過偵測。平台若沒有公開錯誤率、不同曲風測試與申訴時間，真人創作者可能承擔誤刪、斷收與延遲上架的成本。[7][8]',
+          citations: [7, 8],
+        },
+      ],
+    },
+    {
+      heading: '人類控制：公開否認釐清立場，仍需可稽核的停訓與發布門檻',
+      paragraphs: [
+        {
+          text: 'Amodei 明確表示，不應為效率或安全犧牲合法性與自決，把治理交給 AI 是糟糕主意；但他也區分民主治理與特定任務自動化，認為 AI 駕駛、設計藥物或端到端寫軟體可能有重大效益，也可能在部分領域不值得。這個區分比「AI 會不會接管」的二分口號更接近企業實際決策。[9][10][11][12]',
+          citations: [9, 10, 11, 12],
+        },
+        {
+          text: 'Axios 同時報導，Anthropic 與 OpenAI 內部對未公開模型是否能安全發布、是否應繼續訓練存在分歧；Anthropic 回應稱保留內部不會自動變安全，也可能延後訓練或發布。外界看不到相關模型、測試結果與決策紀錄，因此正確結論只能是「爭議存在且執行長已回應」，不能把匿名說法寫成公司共識，也不能把公開聲明當成治理已被驗證。[10][13]',
+          citations: [10, 13],
+        },
+      ],
+    },
+    {
+      heading: 'Physical AI 與後續觀察：量產能力不等於服務可靠度',
+      paragraphs: [
+        {
+          text: 'XPENG 公布三層 Turing Physical AI Architecture，讓車輛、Robotaxi、飛行載具與 IRON 共用部分運算、資料及控制技術；量產版 IRON 計畫 2027 年 1 月啟動硬體量產、第一季進自家門市試用、第二季對外發布。這是可核對的產品與時程承諾，價格、交付量、續航與任務成功率仍未公布。[14][15][16]',
+          citations: [14, 15, 16],
+        },
+        {
+          text: 'Humanoids Daily 在廣州現場看到 IRON 穩定行走、持麥克風、面對人群並回到充電位置，也記錄它意外切換語言、反過來問記者問題。舞台上的粗糙處很重要，因為服務機器人的真正門檻是長班次中的人工接管、跌倒與夾傷、維修成本、顧客接受度和投資回收，而不是單次展示完成。[16]',
+          citations: [16],
+        },
+        {
+          text: 'AI 日曆新增 Tidal 12 月 9 日政策生效、XPENG 2027 年第一季門市試用與第二季發布，並記錄 11 月 25 日三件正式事件。另重新核對 AWS re:Invent、NeurIPS、AAAI‑27 與 MWC Barcelona 官方頁，日期仍維持原安排，未找到取消或延期；歷史事件與既有狀態均保留。',
+          citations: [],
+        },
+      ],
+    },
+  ],
+  conclusion:
+    '今天的綜合判讀是：AI 的下一階段不只由模型能力決定，而由許可如何落地、內容如何被辨識、人類如何保留否決權，以及機器如何在真實環境長時間工作共同決定。FCC 的核准、Tidal 的刪除政策、Amodei 的公開立場與 XPENG 的量產路線都是真實的新進展；它們同時也只是驗證起點。後續最值得追的不是更大的數字或更漂亮的展示，而是首枚衛星的每瓦運算與退役方案、音樂誤判與申訴數據、前沿模型停訓與不發布的實際紀錄，以及 IRON 門市試用中的人工接管與安全事件。',
+  sources: [
+    { id: 1, name: 'Federal Communications Commission', title: 'Memorandum Opinion and Order — SpaceX Orbital Data Center System (DA 26-1273)', url: 'https://docs.fcc.gov/public/attachments/DA-26-1273A1.pdf', type: '監管命令' },
+    { id: 2, name: 'Associated Press', title: "Trump administration approves SpaceX's ambitious satellite data center plan", url: 'https://apnews.com/article/spacex-data-center-elon-musk-b9897fe06f851ffaf92fd304ae69075c', type: '新聞與專家意見' },
+    { id: 3, name: 'Ars Technica', title: 'The FCC has authorized SpaceX to deploy 1 million satellites', url: 'https://arstechnica.com/space/2026/11/the-fcc-has-authorized-spacex-to-deploy-1-million-satellites/', type: '太空科技與政策分析' },
+    { id: 4, name: 'American Astronomical Society', title: "AAS Leadership Available to Comment on FCC Approval of SpaceX's Orbital Data Center System", url: 'https://aas.org/press/spacex-data-center-fcc-approval', type: '受影響專業團體聲明' },
+    { id: 5, name: 'Tidal', title: 'AI Music Is Banned', url: 'https://tidal.com/magazine/article/ai-music-is-banned/1-99745', type: '平台政策公告' },
+    { id: 6, name: 'TechCrunch', title: 'Tidal to ban and remove millions of AI-generated tracks as AI slop inundates music streaming', url: 'https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/', type: '科技與平台新聞' },
+    { id: 7, name: 'Ars Technica', title: 'Tidal announces ban on AI-generated music; 27 million tracks will be deleted', url: 'https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/', type: '偵測限制分析' },
+    { id: 8, name: 'Pitchfork', title: 'Tidal Bans AI Songs', url: 'https://pitchfork.com/story/tidal-bans-ai-songs/', type: '音樂產業新聞與申訴風險' },
+    { id: 9, name: 'Dario Amodei', title: 'Public response on human agency and AI governance', url: 'https://x.com/DarioAmodei/status/2125656399392690605', type: '具名第一手聲明' },
+    { id: 10, name: 'Axios', title: 'Anthropic CEO pushes back on Axios reporting on AI and free will', url: 'https://www.axios.com/2026/11/25/anthropic-dario-amodei-ai-free-will-contro-axios', type: '原始採訪與回應' },
+    { id: 11, name: 'TechCrunch', title: "Anthropic's Dario Amodei calls accusations of surrendering human control to AI absurd", url: 'https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/', type: '科技新聞與產業脈絡' },
+    { id: 12, name: 'Al Jazeera', title: 'Anthropic CEO Amodei denies wanting humanity to surrender free will to AI', url: 'https://www.aljazeera.com/economy/2026/11/26/anthropic-ceo-amodei-denies-wanting-humanity-to-surrender-free-will-to-ai', type: '國際新聞與治理脈絡' },
+    { id: 13, name: 'Axios', title: 'AI employees sound alarm: models too powerful to ever release', url: 'https://www.axios.com/2026/11/24/anthropic-openai-unreleased-ai-safety-risks', type: '匿名採訪背景' },
+    { id: 14, name: 'XPENG', title: 'XPENG Unveils Turing Physical AI Architecture and IRON Robot', url: 'https://www.xpeng.com/pressroom/news/01a212b0d830a1e838d68a02a2110174', type: '官方產品公告' },
+    { id: 15, name: 'CnEVPost', title: 'Xpeng ramps up physical AI push with Q2 2027 Iron robot launch and global smart driving subscriptions', url: 'https://cnevpost.com/2026/11/25/xpeng-ramps-up-physical-ai-push-2026-ai-day/', type: '智慧車產業新聞' },
+    { id: 16, name: 'Humanoids Daily', title: 'XPENG Details Mass-Production IRON Humanoid at AI Day 2026, Confirms Unisex Form Factor and VLA 3.0', url: 'https://www.humanoidsdaily.com/news/xpeng-details-mass-production-iron-humanoid-at-ai-day-2026-confirms-unisex-form-factor-and-vla-3-0', type: '現場機器人專業報導' },
   ],
 };
