@@ -29,6 +29,182 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    id: 'anthropic-frontier-training-delay-2026-11-30',
+    image: '/news/anthropic-model-training-delay.png',
+    imageAlt: 'AI 模型訓練被暫停並由研究團隊檢查安全與模型權重防護的彩色概念圖',
+    category: '前沿模型安全與治理',
+    title: 'Anthropic 延後下一代模型預訓練：六週安全窗口與 14 天自我改進等待期上路',
+    summary:
+      'Dario Amodei 11 月 30 日宣布，Anthropic 已把下一代前沿模型預訓練由 11 月延至至少 2027 年 1 月，並試行新模型訓練後 14 天內不得用於提升後續模型能力。公司稱決定並非事故所致，而是為加強權重安全與 alignment；延期、內部調度與政策提案已確認，但安全改善效果與後續是否再延長仍待外部驗證。',
+    publishedAt: '2026-12-01 10:26',
+    updatedAt: '2026-12-01 10:26',
+    tags: ['Anthropic', 'Claude', '模型訓練', 'AI 安全', '模型權重', '遞迴自我改進', 'AI 監管'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'Anthropic 執行長原文確認六週以上預訓練延期、14 天能力研發等待期、人力調度與安全工作；AP、TechCrunch、Ars Technica 分別核對決定、政策主張、競爭成本與批評者立場，METR 高存取評估提供研發加速背景。可確認的是公司已宣布並開始執行這些措施，不能據此證明內部風險已消除、模型必然於一月訓練，或 14 天足以控制自我改進風險。',
+    body: [
+      {
+        heading: '共同確認的事實：預訓練延至一月，14 天等待期開始試行',
+        text: 'Anthropic 執行長 Dario Amodei 表示，公司把下一代前沿模型的預訓練由 11 月延後至少六週至 2027 年 1 月，若安全與資安進度未達標還會再延長。公司也將試行一項 14 天等待期：每次訓練出推進能力前沿的新模型後，前 14 天不得把它用於提升下一代模型能力，但可用於安全、alignment 與資安工作。AP、TechCrunch 與 Ars Technica 對這兩項決定的時間與範圍報導一致。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '公司理由與實際動作：權重安全、內部系統與人力重新配置',
+        text: 'Amodei 稱延期不是由具體事故或可信事故疑慮觸發，而是主動提高標準。公司表示，近月已把數十名能力團隊成員轉往 alignment、監控與安全，並正再調動一百多人；另建立更受限制的運算叢集、修補逾 1.8 萬個內部安全問題、減少第三方依賴並清理強化學習環境與訓練資料。這些數字目前主要來自公司自述，外界尚無法核對問題嚴重度、修補覆蓋率或受限叢集的實際防護效果。[1][3][4]',
+        citations: [1, 3, 4],
+      },
+      {
+        heading: '政策主張與反方：60–90 天制度提案，企業先做 14 天',
+        text: 'Amodei 提議前沿 AI 法制納入風險評估、政府或授權第三方測試、嵌入式評估者、遞迴自我改進速度限制與安全門檻；其中等待期可先設為 60–90 天。Anthropic 自願措施只有 14 天，TechCrunch 引述 CivAI 研究主管 Andrew Yoon 認為仍太快，無法阻止產業大幅加速。Ars 也指出，更強的模型權重保護同時符合公共安全與企業競爭利益，因此安全理由與商業誘因不能混為單一動機。[1][3][4]',
+        citations: [1, 3, 4],
+      },
+      {
+        heading: '綜合判讀',
+        text: '這是少見把「延後訓練」寫成具體日期與內部資源配置的前沿實驗，但仍屬公司自行宣布、尚未成為跨公司規則。METR 先前估計 Anthropic 在可明確定義任務上的能力進展速度約為過去的兩倍，並明示估計高度不確定、部分關鍵證據遭刪節；這讓外部稽核比口頭承諾更重要。後續要看一月是否真的恢復訓練、14 天邊界如何稽核、公司是否公開風險評估與延長依據，以及立法是否能把共同門檻套用到其他前沿實驗室。[1][2][3][4][5]',
+        citations: [1, 2, 3, 4, 5],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Dario Amodei／Anthropic', type: '官方公告', title: 'We Must Pace the Frontier, Part 2', url: 'https://darioamodei.com/post/we-must-pace-the-frontier-part-2', date: '2026-11-30', reliability: '第一手官方來源', reliabilityNote: 'Anthropic 執行長原文列出預訓練延期、14 天等待期、人力調度與立法主張；措施效果與內部安全數字仍需獨立驗證。' },
+      { id: 2, name: 'Associated Press', type: '新聞', title: 'Anthropic delays the training of its latest AI model over safety concerns', url: 'https://apnews.com/article/anthropic-amodei-ai-slowdown-ef0593546fb705014b86591e35887f81', date: '2026-11-30', reliability: '可信媒體', reliabilityNote: '具名記者核對延期、公司理由、市場反應與 METR 背景，並區分公司說法與外部研究。' },
+      { id: 3, name: 'TechCrunch', type: '新聞', title: 'Anthropic delays its next AI model as Amodei calls for laws to slow the frontier', url: 'https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/', date: '2026-11-30', reliability: '可信媒體', reliabilityNote: '具名記者拆解延期、人力調度、政策設計與 CivAI 反方批評，補足 14 天承諾和 60–90 天提案的差距。' },
+      { id: 4, name: 'Ars Technica', type: '新聞', title: 'Anthropic delays AI model training to address safety, self-improvement concerns', url: 'https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/', date: '2026-11-30', reliability: '可信媒體', reliabilityNote: '具名技術記者核對時程與措施，並指出權重安全也具有企業競爭利益，提供不同分析角度。' },
+      { id: 5, name: 'METR', type: '研究', title: 'Independent Assessment of AI R&D Acceleration at Anthropic in October 2026', url: 'https://metr.org/anthropic-ai-rd-acceleration-assessment-oct-2026.pdf', date: '2026-11-05', reliability: '研究或技術來源', reliabilityNote: '11 週高存取評估提供 AI 研發加速背景，明確揭露估計區間、方法限制、內部分歧與 Anthropic 刪節證據。' },
+    ],
+  },
+  {
+    id: 'aws-quick-ai-native-office-2026-11-30',
+    image: '/news/aws-quick-ai-office.png',
+    imageAlt: '人類在雲端工作空間中管理 AI 協作文件、試算表與簡報的彩色概念圖',
+    category: '企業 AI 與生產力工具',
+    title: 'AWS Quick 進軍辦公套件：Docs、Sheets、Slides 讓代理直接在檔案中協作',
+    summary:
+      'AWS 於 re:Invent 2026 發布 Quick Docs、Quick Sheets 與 Quick Slides，主打 AI 代理在同一檔案內提出有來源的修改、連接即時企業資料並保留人工核准。Docs 預計 12 月預覽，Sheets 與 Slides 預計 2027 年 1 月預覽；功能與時程已由多方確認，但價格、權限治理、格式相容性與外部客戶成效仍待實測。',
+    publishedAt: '2026-12-01 10:25',
+    updatedAt: '2026-12-01 10:25',
+    tags: ['AWS', 'AWS Quick', 'AI 代理', '文件', '試算表', '簡報', '企業軟體'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'Amazon 官方公告、Reuters、GeekWire 與 TechCrunch 均確認三款產品、AI 代理協作方式與分階段預覽時程；GeekWire 現場採訪補足 Amazon 仍使用 Microsoft 365、內部採用與產品定位。可確認的是產品與預覽計畫，不代表已一般可用、已取代 Microsoft／Google，或即時資料連接能自動保證內容正確。',
+    body: [
+      {
+        heading: '共同確認的事實：三款 AI 原生辦公工具分階段預覽',
+        text: 'AWS 11 月 30 日宣布在 AWS Quick 內加入 Quick Docs、Quick Sheets 與 Quick Slides。Docs 預計 12 月向客戶開放預覽，Sheets 與 Slides 預計 2027 年 1 月預覽。四個來源對產品名稱、雲端協作定位與時程一致；現階段仍是預覽計畫，不應寫成所有 AWS 客戶已可正式使用。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '產品差異：代理有自己的工作位置，修改連回資料來源',
+        text: 'AWS 稱代理能在同一檔案裡更新資料、留言、回應意見與提出 tracked changes；每次更新以建議形式連回來源，讓人員批准。Quick Sheets 採記憶體內欄式引擎，支援逾 500 個常用函數與樞紐分析，文件、試算表與簡報也能連接 S3、Aurora、CRM、郵件與其他 Quick 資料源，隨上游數據變動提出更新。這些能力目前主要由 AWS 示範，尚缺大型外部客戶的準確率、延遲與權限測試。[1][3][4]',
+        citations: [1, 3, 4],
+      },
+      {
+        heading: '競爭與限制：不是立刻取代 Office，而是把 AWS 資料層拉進日常工作',
+        text: 'Reuters 與 TechCrunch 都把新工具視為對 Microsoft 365 與 Google Workspace 的直接競爭；GeekWire 則指出 Amazon 自身仍是 Microsoft 365 大客戶，AWS 主管也沒有承諾全面移轉。這顯示短期更可能是混合環境：企業在既有 Office 格式與協作流程上，評估是否把 AWS 資料、知識圖譜與代理工作流搬進 Quick，而不是一次替換整套辦公軟體。[2][3][4]',
+        citations: [2, 3, 4],
+      },
+      {
+        heading: '綜合判讀',
+        text: 'AWS 真正押注的不是多做三個編輯器，而是讓代理成為檔案中的可見協作者，並把資料來源、修改紀錄與人工核准接成閉環。企業採用前仍要驗證欄位級權限、敏感資料外洩、錯誤更新回滾、來源失效、模型路由、檔案匯入匯出與每次成功任務成本。若這些治理能力不夠成熟，代理愈主動只會把單次幻覺放大成跨文件錯誤；若可稽核性成立，AWS 才有機會從雲端基礎設施走進日常知識工作。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Amazon／AWS', type: '官方公告', title: 'AWS Quick: One AI workspace for work, starting on your PC', url: 'https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work', date: '2026-11-30', reliability: '第一手官方來源', reliabilityNote: '產品原始公告，確認功能、內部採用數字與預覽時程；所有效能與使用價值仍屬供應商主張。' },
+      { id: 2, name: 'Reuters（Investing.com 轉載）', type: '新聞', title: 'Amazon’s AWS adds tools to Quick productivity software to rival Google, Microsoft', url: 'https://www.investing.com/news/stock-market-news/amazons-aws-adds-tools-to-quick-productivity-software-to-rival-google-microsoft-5055098', date: '2026-11-30', reliability: '可信媒體', reliabilityNote: '具名記者採訪並核對三款產品、產業競爭與 AWS 垂直代理布局；部分功能描述仍源自公司。' },
+      { id: 3, name: 'GeekWire', type: '新聞', title: 'Amazon takes on Microsoft 365 and Google Docs with its own AI-native docs, slides and spreadsheets', url: 'https://www.geekwire.com/2026/amazon-takes-on-microsoft-365-and-google-docs-with-its-own-ai-native-docs-spreadsheets-and-slides/', date: '2026-11-30', reliability: '可信媒體', reliabilityNote: 're:Invent 現場具名採訪，補足 Amazon 內部採用、仍使用 Microsoft 365、HP 裝置合作與產品定位。' },
+      { id: 4, name: 'TechCrunch', type: '新聞', title: 'Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google', url: 'https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/', date: '2026-11-30', reliability: '可信媒體', reliabilityNote: '具名記者整理可見代理游標、tracked changes、分階段預覽與 AWS Quick 定價脈絡，並比較市場既有產品。' },
+    ],
+  },
+  {
+    id: 'nvidia-israel-ai-factories-2026-11-30',
+    image: '/news/nvidia-israel-ai-factories.png',
+    imageAlt: '以色列地中海沿岸多座分階段建設的 AI 資料中心與高密度 GPU 叢集彩色概念圖',
+    category: 'AI 基礎設施與算力',
+    title: 'NVIDIA 與四家夥伴公布以色列 20 萬顆以上 GPU 建設計畫：分階段至 2030 年',
+    summary:
+      'NVIDIA 宣布 Crusoe、Highrise AI、Nebius 與 SDS AI 將在以色列分階段部署逾 20 萬顆 Blackwell、Rubin GPU 與網路軟體，部分容量已在建、整體規畫延伸至 2030 年。多方資料確認夥伴與個別容量，但總成本、電力、水資源、客戶合約、融資結構與實際交付仍未完整公開，不能把規畫數字等同已安裝算力。',
+    publishedAt: '2026-12-01 10:24',
+    updatedAt: '2026-12-01 10:24',
+    tags: ['NVIDIA', 'Israel', 'GPU', 'Blackwell', 'Rubin', '資料中心', 'AI 工廠'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'NVIDIA 官方、AP、Reuters 與以色列科技媒體 CTech 均確認四家夥伴、逾 20 萬顆 GPU 與 2030 年前分階段上線；Reuters 與 CTech 補足個別營運商容量、估算與本地供需。已確認的是建設計畫與部分在建容量，不是 20 萬顆已交付或已產生收入；成本、能源、冷卻、融資與客戶需求仍高度不確定。',
+    body: [
+      {
+        heading: '共同確認的事實：四家業者、20 萬顆以上、分階段至 2030 年',
+        text: 'NVIDIA 11 月 30 日宣布，Crusoe、Highrise AI、Nebius 與 SDS AI 將在以色列部署超過 20 萬顆 Blackwell 與 Rubin GPU，另包含 Grace、Vera CPU、Spectrum-X、Quantum-X800 網路與軟體。NVIDIA 稱建設已開始並將分階段在 2030 年前上線；AP、Reuters 與 CTech 對夥伴、總量與時程報導一致。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '各家規模不同：總量不是單一訂單，也不是立即交付',
+        text: '公開拆分顯示，Crusoe 與 Nebius 各規畫數萬顆 GPU，Nebius 在以色列有超過 200MW 已簽約容量；SDS AI 計畫 2027 年加入 30,240 顆 Rubin，並在 2029 年前分階段擴至 10 萬顆；Highrise AI 則與 Kardan 合作進場。這些是公司與合作方的預定容量，不等同供應商已完成出貨、資料中心已通電或客戶已簽下相同規模合約。[1][3][4]',
+        citations: [1, 3, 4],
+      },
+      {
+        heading: '產業影響與風險：本地算力缺口、資本關係與基礎設施約束',
+        text: 'CTech 指出，以色列部分 AI 新創因本地大型算力不足而把工作移往海外，因此本地 GPU 雲可降低資料與團隊跨境成本。但 NVIDIA 同時投資 Nebius、參與 Crusoe 融資，硬體供應、股權投資與客戶融資的交織也會增加需求品質與關係人風險。Reuters 報導業界估計計畫可能涉及數十億美元，但 NVIDIA 未公布正式成本；更大的 200 億美元推估也不是公司承諾。[1][3][4]',
+        citations: [1, 3, 4],
+      },
+      {
+        heading: '綜合判讀',
+        text: '這項計畫顯示主權與區域算力正從政策口號變成多營運商、分階段的資本工程，但 headline 的 GPU 總數不能取代交付與營運證據。後續應逐季核對 GPU 型號與交付量、MW 實際通電、能源來源、水冷需求、機房許可、融資擔保、租戶承諾與利用率；也要把 NVIDIA 的前瞻性安全港聲明與各夥伴的實際財務責任分開。只有當容量按期上線並被付費使用，20 萬顆才會從供應計畫轉成可持續的算力市場。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'NVIDIA', type: '官方公告', title: 'NVIDIA and Partners Power Israel’s AI Infrastructure Buildout', url: 'https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-Partners-Power-Israels-AI-Infrastructure-Buildout/default.aspx', date: '2026-11-30', reliability: '第一手官方來源', reliabilityNote: '確認合作夥伴、技術組合、總規畫量與分階段時程；文件明列多項內容為前瞻性陳述。' },
+      { id: 2, name: 'Associated Press', type: '新聞', title: 'Nvidia and others unveil plans for AI factory build-out in Israel', url: 'https://apnews.com/article/nvidia-israel-blackwell-ai-eb8da43ddb57206f53777f53a6b877fe', date: '2026-11-30', reliability: '可信媒體', reliabilityNote: '獨立具名報導核對公司公告與區域產業背景；未聲稱 20 萬顆已交付。' },
+      { id: 3, name: 'Reuters（StreetInsider 轉載）', type: '新聞', title: 'Nvidia says more than 200,000 GPUs to be deployed at AI sites in Israel by 2030', url: 'https://www.streetinsider.com/Reuters/Nvidia+says+more+than+200,000+GPUs+to+be+deployed+at+AI+sites+in+Israel+by+2030/27413308.html', date: '2026-11-30', reliability: '可信媒體', reliabilityNote: '具名記者核對四家夥伴與個別容量，並明示成本未公開、業界僅作數十億美元估算。' },
+      { id: 4, name: 'CTech／Calcalist', type: '新聞', title: 'Nvidia brings 200,000 GPUs to Israel in $20 billion AI infrastructure push', url: 'https://www.calcalistech.com/ctechnews/article/dxjgchqry', date: '2026-11-30', reliability: '可信媒體', reliabilityNote: '以色列在地科技媒體補足營運商、MW 容量、本地算力缺口與資本關係；200 億美元為其估算，不是官方定價。' },
+    ],
+  },
+  {
+    id: 'google-search-ai-training-control-2026-11-30',
+    image: '/news/google-search-ai-training-control.png',
+    imageAlt: '使用者保留搜尋紀錄、同時關閉生成式 AI 訓練用途的彩色隱私控制概念圖',
+    category: 'AI 資料與隱私',
+    title: 'Google 將搜尋紀錄與 AI 訓練拆開：可保留歷史、退出未來活動訓練',
+    summary:
+      'Google 宣布新增 Search Services History 控制，讓使用者在保留搜尋紀錄的同時，拒絕把未來的 Search、Maps、Shopping 活動用於生成式 AI 模型訓練。功能將在未來數月全球推出；目前控制名稱、預設狀態、完整服務範圍與既有資料處理方式仍未說明，不能把它理解成所有 Google 資料或過去資料都已退出訓練。',
+    publishedAt: '2026-12-01 10:23',
+    updatedAt: '2026-12-01 10:23',
+    tags: ['Google', 'Search', 'AI 訓練', '隱私', '搜尋紀錄', 'Maps', 'Shopping'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'Google 官方公告、Engadget 與 PPC Land 均確認新控制能把保留歷史和退出未來生成式 AI 訓練拆開，且採全球分批推出。PPC Land 逐項核對官方說明與現有支援文件，指出控制名稱、預設狀態與說明頁尚未更新。已確認的是新選項與 rollout，不代表追溯刪除既有訓練資料，也不涵蓋 Chrome、Gemini Apps、Assistant 或 YouTube 的其他設定。',
+    body: [
+      {
+        heading: '共同確認的事實：不必關掉整段歷史也能退出未來訓練',
+        text: 'Google 11 月 30 日宣布，Search Services History 將新增獨立控制；使用者可繼續保存歷史，同時不讓未來在 Google Search、Maps 與 Shopping 的活動用於訓練生成式 AI 模型。功能會在未來數月全球分批推出，Engadget 與 PPC Land 均核對了相同範圍與 rollout 說法。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '這次解開的綁定：歷史功能與模型訓練不再只能一起開關',
+        text: '在新控制到達前，Google 支援文件顯示，若要阻止未來搜尋服務活動用於生成式 AI 訓練，使用者必須關閉整個 Search Services History，連帶放棄已儲存搜尋、Lens 媒體紀錄、部分個人化與延續 AI Mode 對話。新設計把這兩個選擇拆開，降低「要功能就必須供訓練」的綁定成本。[2][3]',
+        citations: [2, 3],
+      },
+      {
+        heading: '限制與未確定處：只談未來活動，預設值與完整範圍未公布',
+        text: 'Google 的兩段公告沒有公布控制名稱、畫面位置、預設開關或帳號何時收到；PPC Land 檢查時，兩份主要支援頁仍描述舊機制。公告明確寫的是「未來活動」，沒有承諾追溯移除已用於訓練的資料；Search Services History 也不等於 Chrome、Gemini Apps、Google Assistant、YouTube 或廣告個人化設定。使用者仍需分別核對不同產品的資料控制。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '綜合判讀',
+        text: '這是資料用途控制朝真正細分的一步：保存紀錄、個人化、廣告與模型訓練應由不同開關管理，而不是用一個總開關迫使用戶交換功能。然而，只有在介面清楚、預設狀態可見、歷史與未來資料邊界可解釋、各服務範圍一致且刪除流程可驗證時，選擇才具有實質意義。後續應看 Google 是否更新支援文件、主管機關如何評估預設值，以及第三方能否驗證退出後的資料流與保留期限。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Google', type: '官方公告', title: 'We’re rolling out a new model training control for Search Services History', url: 'https://blog.google/products-and-platforms/products/search/search-services-history-controls/', date: '2026-11-30', reliability: '第一手官方來源', reliabilityNote: '直接確認功能目標、三項列舉服務與全球分批推出；未說明預設值、既有資料或完整服務範圍。' },
+      { id: 2, name: 'Engadget', type: '新聞', title: 'Google is adding a new way to opt out of its AI training programs', url: 'https://www.engadget.com/2331512/google-is-adding-a-new-way-to-opt-out-of-its-ai-training-programs/', date: '2026-11-30', reliability: '可信媒體', reliabilityNote: '具名記者核對新控制與先前搜尋媒體訓練爭議，明確指出 rollout 與未來資料範圍。' },
+      { id: 3, name: 'PPC Land', type: '新聞', title: 'Google lets people keep search history but opt out of AI training', url: 'https://ppc.land/google-lets-people-keep-search-history-but-opt-out-of-ai-training/', date: '2026-11-30', reliability: '可信媒體', reliabilityNote: '專業媒體逐項比對官方公告、支援文件、服務範圍與政策檔案，並揭露仍未公布的控制名稱、預設值與文件落差。' },
+    ],
+  },
+  {
     id: 'google-belgium-data-center-halt-2026-11-28',
     image: '/news/google-belgium-data-center-halt.png',
     imageAlt: '比利時河岸旁暫停施工的資料中心、停工標誌與水資源許可文件彩色概念圖',
@@ -10131,6 +10307,76 @@ export const articles: Article[] = [
 
 export const calendarEvents = [
   {
+    id: 247,
+    date: '2027-01-01',
+    title: 'Anthropic 預計最早於 2027 年 1 月恢復下一代模型預訓練',
+    type: '模型訓練與安全',
+    company: 'Anthropic',
+    status: '預計',
+    format: '月份起點標記／已延後至少六週；若安全與資安進度未達標將再延長',
+    source: 'https://darioamodei.com/post/we-must-pace-the-frontier-part-2',
+  },
+  {
+    id: 246,
+    date: '2027-01-01',
+    title: 'AWS Quick Sheets 與 Quick Slides 預計進入客戶預覽',
+    type: '企業 AI 產品',
+    company: 'Amazon Web Services',
+    status: '預計',
+    format: '月份起點標記／實際開放日期、地區與資格尚未公布',
+    source: 'https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work',
+  },
+  {
+    id: 245,
+    date: '2026-12-01',
+    title: 'AWS Quick Docs 預計於 12 月進入客戶預覽',
+    type: '企業 AI 產品',
+    company: 'Amazon Web Services',
+    status: '預計',
+    format: '月份起點標記／實際開放日期、地區與資格尚未公布',
+    source: 'https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work',
+  },
+  {
+    id: 244,
+    date: '2026-11-30',
+    title: 'Google 宣布 Search Services History 新增 AI 訓練退出控制',
+    type: 'AI 資料與隱私',
+    company: 'Google',
+    status: '已確認',
+    format: '全球未來數月分批推出／可保留歷史並退出未來 Search、Maps、Shopping 活動訓練',
+    source: 'https://blog.google/products-and-platforms/products/search/search-services-history-controls/',
+  },
+  {
+    id: 243,
+    date: '2026-11-30',
+    title: 'NVIDIA 與四家夥伴公布以色列 20 萬顆以上 GPU 建設計畫',
+    type: 'AI 基礎設施',
+    company: 'NVIDIA／Crusoe／Highrise AI／Nebius／SDS AI',
+    status: '已確認',
+    format: '計畫與部分在建容量已確認／分階段至 2030 年；實際交付、通電與利用率待核對',
+    source: 'https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-Partners-Power-Israels-AI-Infrastructure-Buildout/default.aspx',
+  },
+  {
+    id: 242,
+    date: '2026-11-30',
+    title: 'Anthropic 延後下一代模型預訓練並試行 14 天能力研發等待期',
+    type: '前沿模型治理',
+    company: 'Anthropic',
+    status: '已確認',
+    format: '預訓練由 11 月延至至少 2027 年 1 月／14 天內不得用新模型提升後續模型能力',
+    source: 'https://darioamodei.com/post/we-must-pace-the-frontier-part-2',
+  },
+  {
+    id: 248,
+    date: '2026-11-30',
+    title: 'AWS Quick 發布 AI 原生 Docs、Sheets 與 Slides',
+    type: '企業 AI 產品',
+    company: 'Amazon Web Services',
+    status: '已確認',
+    format: '產品與預覽時程已公布／Docs 12 月、Sheets 與 Slides 2027 年 1 月預覽',
+    source: 'https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work',
+  },
+  {
     id: 236,
     date: '2027-04-01',
     title: 'XPENG 預計於 2027 年第二季對外發布 IRON',
@@ -17957,7 +18203,7 @@ export const dailyBriefing20261129Draft = {
   ],
 };
 
-export const dailyBriefing = {
+export const dailyBriefing20261129 = {
   date: '2026 年 11 月 29 日',
   updatedAt: '08:55',
   readingMinutes: 6,
@@ -18048,5 +18294,115 @@ export const dailyBriefing = {
     { id: 10, name: 'Parlement de Wallonie', title: 'Le recours de Google contre le refus du permis modificatif à Farciennes', url: 'https://www.parlement-wallonie.be/pwpages?iddoc=152121&p=interp-questions-voir&type=28', type: '行政程序與聽證文件' },
     { id: 11, name: 'Greenpeace Belgium', title: 'Google poursuit ses travaux sans permis à Farciennes : Greenpeace lance une procédure d’urgence', url: 'https://www.greenpeace.org/belgium/fr/communique-de-presse/82978/google-poursuit-ses-travaux-sans-permis-a-farciennes-greenpeace-lance-une-procedure-durgence/', type: '倡議方與居民證據' },
     { id: 12, name: 'Data Center Dynamics', title: 'Construction paused at Google data center in Farciennes, Belgium', url: 'https://www.datacenterdynamics.com/en/news/construction-paused-at-google-data-center-in-farciennes-belgium/', type: '資料中心產業分析' },
+  ],
+};
+
+export const dailyBriefing = {
+  date: '2026 年 12 月 1 日',
+  updatedAt: '10:28',
+  readingMinutes: 6,
+  title: 'AI 競爭開始重寫速度、工作介面、算力版圖與資料選擇權',
+  summary:
+    '最近 24 小時有四件事通過至少三個彼此獨立、免費且可直接閱讀來源門檻：Anthropic 延後下一代模型預訓練並試行 14 天能力研發等待期；AWS Quick 推出 AI 原生 Docs、Sheets、Slides；NVIDIA 與四家夥伴公布以色列 20 萬顆以上 GPU 建設計畫；Google 新增可保留搜尋歷史、同時退出未來生成式 AI 訓練的控制。四案共同顯示，AI 擴張不再只比模型能力，也在重畫速度限制、企業工作入口、區域算力與個人資料權。',
+  lead:
+    '今天的四則消息位於同一條 AI 供應鏈的不同層：Anthropic 嘗試在前沿模型迭代中加入時間緩衝與外部治理；AWS 把代理放進文件、試算表和簡報，爭奪企業日常工作入口；NVIDIA 以多營運商、分階段計畫擴張區域算力；Google 則把保存搜尋歷史和供模型訓練拆成兩個選擇。[1][2][3][4][6][7][8][9][10][11][13][14][15] 共同方向是把「誰能控制速度、資料、算力與修改權」變成產品與政策核心，但所有前瞻數字、預覽能力與安全成效都還需要後續證據。',
+  sections: [
+    {
+      heading: '今日全貌：四案都不是單一產品新聞，而是控制權重新分配',
+      paragraphs: [
+        {
+          text: 'Anthropic 把控制權放在模型訓練節奏與政府／第三方測試；AWS 把控制權設計成檔案內的建議、來源與人工核准；NVIDIA 的計畫把控制權放到 GPU、電力、機房與區域供應；Google 則讓個人對未來搜尋活動是否用於生成式 AI 訓練有較細的選擇。四者分別處理模型、應用、基礎設施與資料層，彼此會反向影響：更多算力加快迭代，更多代理擴大資料需求，而治理與個人選擇又會限制可用資料和部署方式。[1][6][10][13]',
+          citations: [1, 6, 10, 13],
+        },
+        {
+          text: '本次只把已宣布的延期、試行規則、產品名稱、預覽時程、建設規畫與資料控制寫成事實。Anthropic 的安全改善、AWS 的生產力、NVIDIA 的 20 萬顆上線效益及 Google 的實際退出效果，都還不能由公告直接證明；來源中的公司數字、媒體估算與批評意見也分開標示。[1][3][4][6][8][10][12][13][15]',
+          citations: [1, 3, 4, 6, 8, 10, 12, 13, 15],
+        },
+      ],
+    },
+    {
+      heading: '前沿模型治理：六週延期具體，但 14 天只是可稽核實驗的起點',
+      paragraphs: [
+        {
+          text: 'Anthropic 已把下一代前沿模型預訓練由 11 月延至至少 2027 年 1 月，稱若安全與資安進度未達標還會延長。公司並試行：新模型訓練完成後前 14 天，不得用於提升後續模型能力，但可用於安全與 alignment。Amodei 同時提出 60–90 天產業等待期、強制風險評估、政府或授權第三方測試及嵌入式評估者。[1][2][3][4]',
+          citations: [1, 2, 3, 4],
+        },
+        {
+          text: '這是一個有日期、範圍與人力調度的自願措施，仍不是共同規則。TechCrunch 引述安全研究者認為 14 天仍太短；Ars 指出權重防竊也具有競爭利益；METR 先前估計 Anthropic 在可明確定義任務上的進展速度約為過去兩倍，但高度不確定且關鍵材料遭刪節。真正的檢驗是公司能否讓外部評估者確認等待期邊界、風險門檻、延期決策與一月的實際狀態。[3][4][5]',
+          citations: [3, 4, 5],
+        },
+      ],
+    },
+    {
+      heading: '企業工作入口：AWS 不只是加聊天框，而是讓代理進入檔案修改流程',
+      paragraphs: [
+        {
+          text: 'AWS Quick Docs、Sheets 與 Slides 讓代理在同一檔案中更新資料、留言、回應意見與提出 tracked changes；更新可連回來源並由人員核准。Quick Sheets 支援超過 500 個常用函數與樞紐分析，檔案可連接 S3、Aurora、CRM、郵件與其他企業資料。Docs 預計 12 月預覽，Sheets 與 Slides 預計 2027 年 1 月預覽。[6][7][8][9]',
+          citations: [6, 7, 8, 9],
+        },
+        {
+          text: '市場上真正的問題不是它看起來像不像 Office，而是企業能否在同一套權限與稽核流程裡讓代理安全改動正式文件。Amazon 自身仍使用 Microsoft 365，顯示短期會是混合環境。企業應測試欄位級權限、來源失效、錯誤更新回滾、敏感資料外洩、匯入匯出與每次成功任務成本；否則即時資料連接也可能把上游錯誤快速同步到多份文件。[6][8][9]',
+          citations: [6, 8, 9],
+        },
+      ],
+    },
+    {
+      heading: '算力版圖：20 萬顆是長期供應計畫，不是今天已通電的機房',
+      paragraphs: [
+        {
+          text: 'NVIDIA 稱 Crusoe、Highrise AI、Nebius 與 SDS AI 將在以色列分階段部署逾 20 萬顆 Blackwell、Rubin GPU 和相關網路軟體，整體延伸至 2030 年。公開拆分包括 Nebius 超過 200MW 已簽約容量、Crusoe 與 Nebius 各數萬顆，以及 SDS AI 2027 年 30,240 顆、2029 年前擴至 10 萬顆的計畫。[10][11][12]',
+          citations: [10, 11, 12],
+        },
+        {
+          text: '這些數字能證明供應與建設規畫，不能證明 GPU 已交付、機房已通電或客戶已付費使用。NVIDIA 沒有公布正式總成本；Reuters 只引述業界數十億美元估計，CTech 的 200 億美元為媒體推估。還要追電力、水冷、許可、融資擔保、租戶承諾與利用率，也要注意 NVIDIA 同時投資部分客戶，使硬體需求、股權與融資關係更加緊密。[10][11][12]',
+          citations: [10, 11, 12],
+        },
+      ],
+    },
+    {
+      heading: '資料選擇權：Google 解開歷史與訓練綁定，但邊界仍不完整',
+      paragraphs: [
+        {
+          text: 'Google 新控制允許使用者保留 Search Services History，同時拒絕把未來的 Search、Maps 與 Shopping 活動用於訓練生成式 AI 模型，並將在未來數月全球分批推出。過去若想退出這類訓練用途，必須關掉整個歷史設定，連帶放棄已儲存搜尋、Lens 媒體紀錄、部分個人化與延續 AI Mode 對話。[13][14][15]',
+          citations: [13, 14, 15],
+        },
+        {
+          text: '新公告沒有說明控制名稱、預設值、完整涵蓋服務或既有資料處理；PPC Land 檢查時，主要支援頁仍是舊說法。它也不代表 Chrome、Gemini Apps、Assistant、YouTube 或廣告個人化一併退出。後續應看支援文件是否同步、退出後資料流能否獨立驗證，以及刪除與保留期限是否讓一般使用者真正理解。[13][14][15]',
+          citations: [13, 14, 15],
+        },
+      ],
+    },
+    {
+      heading: '市場、企業與日曆後續：把承諾換成可驗收節點',
+      paragraphs: [
+        {
+          text: '企業現在需要四套驗收表：模型端看訓練門檻、外部測試與版本紀錄；應用端看來源、權限、修改與回滾；基礎設施端看交付、通電、利用率與資源成本；資料端看預設值、用途、保留與刪除。這些控制若能跨層連起來，AI 擴張才可能同時提高能力與責任；若各層只留下前瞻宣傳，風險就會在代理與算力規模中被放大。[1][6][10][13]',
+          citations: [1, 6, 10, 13],
+        },
+        {
+          text: 'AI 日曆已新增 11 月 30 日四件已確認事件，以及 Anthropic 一月訓練節點、Quick Docs 十二月和 Quick Sheets／Slides 一月的預計預覽。另重新核對 AWS re:Invent、NeurIPS 2026、AAAI‑27、MWC27、Gemini 4 Argon 12 月 1 日調價、OpenAI 11 月 30 日 Agent Builder／prompts 退場與 12 月 1 日舊版影像模型退場；官方資料未顯示取消或延期。黃仁勳與 Tim Teter 的 12 月 1、2 日眾院訪談仍列為預計，等待正式逐字紀錄確認。',
+          citations: [],
+        },
+      ],
+    },
+  ],
+  conclusion:
+    '今天的綜合判讀是：AI 產業的競爭單位正在從「誰有更強模型」擴大為「誰能控制改進速度、把代理安全放進工作、把算力按期交付，並讓使用者理解資料用途」。Anthropic 的延期如果缺少外部稽核，仍只是自律；AWS 的代理如果缺少權限與回滾，仍只是更主動的風險；NVIDIA 的 GPU 總數如果沒有通電與租用，仍只是供應計畫；Google 的新開關如果沒有清楚預設與資料邊界，仍只是介面承諾。接下來最值得追的是每項承諾能否轉成第三方可驗證、時間可追蹤、失敗可回復的營運紀錄。',
+  sources: [
+    { id: 1, name: 'Dario Amodei／Anthropic', title: 'We Must Pace the Frontier, Part 2', url: 'https://darioamodei.com/post/we-must-pace-the-frontier-part-2', type: '前沿模型延期與政策原文' },
+    { id: 2, name: 'Associated Press', title: 'Anthropic delays the training of its latest AI model over safety concerns', url: 'https://apnews.com/article/anthropic-amodei-ai-slowdown-ef0593546fb705014b86591e35887f81', type: '決定核對與外部背景' },
+    { id: 3, name: 'TechCrunch', title: 'Anthropic delays its next AI model as Amodei calls for laws to slow the frontier', url: 'https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/', type: '政策分析與反方批評' },
+    { id: 4, name: 'Ars Technica', title: 'Anthropic delays AI model training to address safety, self-improvement concerns', url: 'https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/', type: '技術與競爭分析' },
+    { id: 5, name: 'METR', title: 'Independent Assessment of AI R&D Acceleration at Anthropic in October 2026', url: 'https://metr.org/anthropic-ai-rd-acceleration-assessment-oct-2026.pdf', type: '獨立高存取評估' },
+    { id: 6, name: 'Amazon／AWS', title: 'AWS Quick: One AI workspace for work, starting on your PC', url: 'https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work', type: '產品與預覽時程原始公告' },
+    { id: 7, name: 'Reuters（Investing.com 轉載）', title: 'Amazon’s AWS adds tools to Quick productivity software to rival Google, Microsoft', url: 'https://www.investing.com/news/stock-market-news/amazons-aws-adds-tools-to-quick-productivity-software-to-rival-google-microsoft-5055098', type: '企業軟體競爭脈絡' },
+    { id: 8, name: 'GeekWire', title: 'Amazon takes on Microsoft 365 and Google Docs with its own AI-native docs, slides and spreadsheets', url: 'https://www.geekwire.com/2026/amazon-takes-on-microsoft-365-and-google-docs-with-its-own-ai-native-docs-spreadsheets-and-slides/', type: '現場採訪與企業採用限制' },
+    { id: 9, name: 'TechCrunch', title: 'Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google', url: 'https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/', type: '產品功能與市場比較' },
+    { id: 10, name: 'NVIDIA', title: 'NVIDIA and Partners Power Israel’s AI Infrastructure Buildout', url: 'https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-Partners-Power-Israels-AI-Infrastructure-Buildout/default.aspx', type: 'AI 基礎設施原始公告' },
+    { id: 11, name: 'Reuters（StreetInsider 轉載）', title: 'Nvidia says more than 200,000 GPUs to be deployed at AI sites in Israel by 2030', url: 'https://www.streetinsider.com/Reuters/Nvidia+says+more+than+200,000+GPUs+to+be+deployed+at+AI+sites+in+Israel+by+2030/27413308.html', type: '個別容量與成本限制' },
+    { id: 12, name: 'CTech／Calcalist', title: 'Nvidia brings 200,000 GPUs to Israel in $20 billion AI infrastructure push', url: 'https://www.calcalistech.com/ctechnews/article/dxjgchqry', type: '以色列算力與資本脈絡' },
+    { id: 13, name: 'Google', title: 'We’re rolling out a new model training control for Search Services History', url: 'https://blog.google/products-and-platforms/products/search/search-services-history-controls/', type: '資料控制原始公告' },
+    { id: 14, name: 'Engadget', title: 'Google is adding a new way to opt out of its AI training programs', url: 'https://www.engadget.com/2331512/google-is-adding-a-new-way-to-opt-out-of-its-ai-training-programs/', type: '消費者影響與歷史背景' },
+    { id: 15, name: 'PPC Land', title: 'Google lets people keep search history but opt out of AI training', url: 'https://ppc.land/google-lets-people-keep-search-history-but-opt-out-of-ai-training/', type: '支援文件與未確定邊界核對' },
   ],
 };
