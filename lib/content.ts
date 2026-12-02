@@ -29,6 +29,233 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    id: 'amazon-ergo-trainium3sr-2026-12-01',
+    image: '/news/amazon-ergo-trainium3sr.png',
+    imageAlt: '開放權重 AI 模型核心與客製推論晶片共同驅動多個軟體代理工作站的彩色概念圖',
+    category: '開放模型與 AI 晶片',
+    title: 'Amazon 發布 Ergo 開放權重模型與 Trainium3SR：把代理速度、價格與自有晶片綁成一套',
+    summary:
+      'AWS 在 re:Invent 發布首款自研開放權重模型 Ergo 與推論晶片 Trainium3SR。Ergo 為 1.1 兆參數、每個 token 啟用 550 億參數的混合專家模型，主打程式與長任務；標準 Bedrock 服務定價每百萬輸入／輸出 token 1／3 美元。Amazon 宣稱在新晶片 Turbo 模式可達每秒 2,200 輸出 token，但多數基準與成本仍由公司測試，獨立實測尚不足。',
+    publishedAt: '2026-12-02 09:18',
+    updatedAt: '2026-12-02 09:18',
+    tags: ['Amazon', 'AWS', 'Ergo', 'Trainium3SR', '開放權重', 'AI 代理', '推論晶片'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'Amazon 原始公告、Reuters、Axios、TechCrunch 與 WIRED 均確認 Ergo、Trainium3SR、模型架構、Bedrock 定價與分階段可用性；媒體採訪補足美國開放權重競爭、企業資料控制與自有晶片策略。可確認的是權重與服務已發布、Turbo 為有限預覽；Amazon 自有 held-out 測試、速度與成本比較不能視為全面獨立驗證。',
+    body: [
+      {
+        heading: '共同確認的事實：1.1T MoE、開放權重與 Bedrock 同日上線',
+        text: 'Amazon 12 月 1 日發布 Ergo，定位為程式工程與長時間代理工作的開放權重推理模型。官方資料列出 1.1 兆總參數、每個 token 啟用 550 億參數、100 萬 token context 與 12.8 萬最大輸出；權重可下載、修改與自行部署，也可在 Bedrock 使用。Reuters、Axios、TechCrunch 與 WIRED 對發布、架構與用途報導一致。[1][2][3][4][5]',
+        citations: [1, 2, 3, 4, 5],
+      },
+      {
+        heading: '速度與成本：標準模式已定價，2,200 token／秒仍是有限預覽',
+        text: 'Amazon 將 Bedrock 標準模式定價設為每百萬輸入 token 1 美元、輸出 3 美元，稱在 Trainium3 上超過每秒 400 個輸出 token；Trainium3SR 以額外 SRAM 晶片分擔生成階段，在 Turbo 模式宣稱可達 2,200 token／秒。Turbo 尚在有限預覽且價格未公布，因此不能用峰值速度直接推算一般客戶的實際延遲、吞吐或每項任務成本。[1][2][3][4][6]',
+        citations: [1, 2, 3, 4, 6],
+      },
+      {
+        heading: '能力證據與限制：開放模型領先主張多數仍由 Amazon 評測',
+        text: 'Amazon 公開的比較顯示 Ergo 在部分程式基準居開放權重模型前段，但 Kimi K3.1 Pro 在 DeepSWE、AutomationBench-AA 與 Terminal-Bench Science 等項目仍有領先；現行閉源模型在多個困難任務也高於 Ergo。部分數字來自公開排行榜，多數 FMR-Bench、效能與成本比較則由 Amazon 自行執行，資料集未公開。這足以支持 Ergo 是新的可下載選項，不足以證明它在所有代理工作上取代閉源模型。[1][4][5]',
+        citations: [1, 4, 5],
+      },
+      {
+        heading: '綜合判讀',
+        text: 'Ergo 的產業意義在於 Amazon 同時控制模型、Bedrock 服務與推論晶片，能把速度、價格和資料留在客戶環境的訴求綁成完整供應鏈；這也提高企業對單一雲端硬體最佳化與移植成本的依賴。採用前應以自家長任務測試成功率、重試次數、總 wall-clock 時間、每項完成任務成本、不同硬體可移植性、授權限制與安全防護，而不是只看 token 速度。後續關鍵是第三方重跑基準、Turbo 正式價格、更多推論後端及企業長期穩定度。[1][2][3][4][5][6]',
+        citations: [1, 2, 3, 4, 5, 6],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Amazon Frontier Model Research', type: '官方公告', title: 'Introducing Amazon Ergo', url: 'https://www.aboutamazon.com/amazon-ergo', date: '2026-12-01', reliability: '第一手官方來源', reliabilityNote: '確認權重、架構、context、定價、基準與可用性；多數效能比較為 Amazon 自測。' },
+      { id: 2, name: 'Reuters（Investing.com 轉載）', type: '新聞', title: 'Amazon unveils new open-weight AI model, faster chip at annual conference', url: 'https://www.investing.com/news/stock-market-news/amazon-unveils-new-openweight-ai-model-faster-chip-at-annual-conference-5059340', date: '2026-12-01', reliability: '可信媒體', reliabilityNote: '具名記者採訪並核對模型、晶片、開放權重市場與 AWS 自有矽策略。' },
+      { id: 3, name: 'Axios', type: '新聞', title: 'Amazon takes aim at giants in bet on cheaper AI', url: 'https://www.axios.com/2026/12/01/amazon-ai-price-wars-ergo-open-weight-model', date: '2026-12-01', reliability: '可信媒體', reliabilityNote: '採訪 AWS 技術主管，補足企業控制權、美中開放模型競爭與價格定位。' },
+      { id: 4, name: 'TechCrunch', type: '新聞', title: 'Amazon releases its first open-weight model, Ergo, to protect enterprise exhaust', url: 'https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/', date: '2026-12-01', reliability: '可信媒體', reliabilityNote: '具名記者核對部署、速度與自有晶片最佳化，並指出自架難度與實測限制。' },
+      { id: 5, name: 'WIRED', type: '新聞', title: 'Amazon Says Its Open-Weight Ergo AI Model Is the Most Capable to Date', url: 'https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/', date: '2026-12-01', reliability: '可信媒體', reliabilityNote: '採訪 Amazon 並比較公開基準、閉源差距、開放模型競爭與安全爭議。' },
+      { id: 6, name: 'Amazon Web Services', type: '技術文件', title: 'Amazon’s Trainium3SR, Trainium4, Graviton5, and Nitro v7 Explained', url: 'https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip', date: '2026-12-01', reliability: '第一手官方來源', reliabilityNote: '晶片原始規格與可用性說明；效能與節能數據仍屬供應商宣稱。' },
+    ],
+  },
+  {
+    id: 'nvidia-nemotron4-model-risk-bench-2026-12-01',
+    image: '/news/nvidia-nemotron4-risk-bench.png',
+    imageAlt: '三種不同規模 AI 模型在企業工作站與透明風險防護框架下接受安全評估的彩色概念圖',
+    category: '開放模型與企業治理',
+    title: 'NVIDIA 預告 Nemotron 4 並推出 Model Risk Bench：開放模型擴張與風險評估同步',
+    summary:
+      'NVIDIA 在 GTC Washington 公布 Nemotron 4 開放模型家族，首款 Super 預計 2027 年初推出；同時預告 12 月中發布 8B 級 Nemotron 3.5 Decision，並釋出與 Microsoft 等夥伴共同建立的 Model Risk Bench。產品路線與評估分類已確認，但 Nemotron 4 尚無權重、參數或完整基準，5 倍吞吐是供應商前瞻主張。',
+    publishedAt: '2026-12-02 09:17',
+    updatedAt: '2026-12-02 09:17',
+    tags: ['NVIDIA', 'Nemotron 4', 'Model Risk Bench', 'Microsoft', '開放模型', 'AI 安全', '企業 AI'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'NVIDIA 官方、The Decoder、CNBC／Yahoo Finance 與 Infosecurity Magazine 均確認 Nemotron 4 路線、Nemotron 3.5 Decision 時程及 Model Risk Bench；外部報導明確指出 Nemotron 4 尚未發布權重，參數與完整基準也未公開。已確認的是產品與評估框架公告，不是 2027 模型已交付或 5 倍吞吐已獨立重現。',
+    body: [
+      {
+        heading: '共同確認的事實：Nemotron 4 Super 預計 2027 年初，Decision 先在十二月中推出',
+        text: 'NVIDIA 12 月 1 日宣布 Nemotron 4 將由 Super 率先於 2027 年初推出，之後再有 Ultra 與 Lightning，定位為長時間程式與知識工作代理。另有約 8B 級 Nemotron 3.5 Decision 預計十二月中發布，用於分類、選工具、路由到更大模型或人工。官方與三家外部媒體對家族、用途與時程一致，但 Nemotron 4 目前仍是預告。[1][3][4]',
+        citations: [1, 3, 4],
+      },
+      {
+        heading: 'Model Risk Bench：把風險分類、測試與後訓練修正放進同一流程',
+        text: 'Model Risk Bench 涵蓋資安、資料保護、內容、人機互動與偏差，建立在 NVIDIA 與 Microsoft 的企業模型風險分類，並納入 Cisco、Hugging Face、MITRE、Scale AI、Gray Swan 與 Open Secure AI Alliance 等貢獻。它提供評估與緩解流程，但發布時沒有一張能直接比較所有模型的完整公開成績表，因此「有框架」不能等同「已證明模型安全」。[1][2][3][5]',
+        citations: [1, 2, 3, 5],
+      },
+      {
+        heading: '供應商主張與缺口：5 倍吞吐尚缺基準名稱、參數與權重',
+        text: 'NVIDIA 稱 Nemotron 4 Super 在程式、數學與多語基準可達最高 5 倍吞吐，卻沒有同時公布具名基準、比較基線、參數量、授權或權重。The Decoder 也指出這些空白。這代表企業現在可評估的是路線與生態合作，而不是模型實際能力；真正可下載的近期產品是 Nemotron 3.5 Decision、CodonFM 5B 與部分產業模型。[1][3]',
+        citations: [1, 3],
+      },
+      {
+        heading: '綜合判讀',
+        text: 'NVIDIA 把開放模型、推論工具與安全評估綁在一起，反映基礎設施供應商不只賣 GPU，也想定義企業模型選型與治理流程。這能降低各公司自行拼湊評估的成本，但也帶來由產業聯盟定義風險分類、資料集與門檻的利益衝突。後續應追 Nemotron 4 權重與授權、第三方能力／安全重測、Model Risk Bench 測試資料透明度、對非 NVIDIA 模型的公平性及緩解後能力損失。[1][2][3][4][5]',
+        citations: [1, 2, 3, 4, 5],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'NVIDIA', type: '官方公告', title: 'NVIDIA Open Models Advance Frontier for Enterprises and Industries', url: 'https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries', date: '2026-12-01', reliability: '第一手官方來源', reliabilityNote: '確認產品家族、合作方、時程與供應商效能主張；多項內容明列為前瞻性陳述。' },
+      { id: 2, name: 'NVIDIA Developer Blog', type: '技術文件', title: 'NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks', url: 'https://blogs.nvidia.com/blog/open-model-risk-management-framework/', date: '2026-12-01', reliability: '第一手官方來源', reliabilityNote: '說明風險分類、參與組織、評估與後訓練緩解流程；沒有提供所有模型的完整結果。' },
+      { id: 3, name: 'The Decoder', type: '新聞', title: 'Nvidia teams up with AI labs and cybersecurity firms to build its next generation of open AI models', url: 'https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/', date: '2026-12-01', reliability: '可信媒體', reliabilityNote: '技術媒體核對時程、模型用途與風險工具，並指出參數、基準與比較基線尚未公開。' },
+      { id: 4, name: 'CNBC（Yahoo Finance 轉載）', type: '新聞', title: 'Nvidia debuts Nemotron 4 family of open AI models at first GTC since CEO saga', url: 'https://sg.finance.yahoo.com/news/nvidia-debuts-nemotron-4-family-of-open-ai-models-at-first-gtc-since-ceo-saga-115427724.html', date: '2026-12-01', reliability: '可信媒體', reliabilityNote: '獨立記者核對 GTC 發布、2027 時程與市場定位，提供公司治理事件下的產業背景。' },
+      { id: 5, name: 'Infosecurity Magazine', type: '新聞', title: 'NVIDIA and Microsoft Develop New AI Risk Controls for Open Models', url: 'https://www.infosecurity-magazine.com/news/nvidia-microsoft-risk-controls-ai/', date: '2026-12-01', reliability: '可信媒體', reliabilityNote: '資安專業媒體聚焦風險分類、合作夥伴與企業使用方式，補足模型發布以外的治理價值。' },
+    ],
+  },
+  {
+    id: 'nvidia-huang-house-interview-2026-12-01',
+    image: '/news/nvidia-huang-congress-interview.png',
+    imageAlt: '美國國會閉門訪談以先進 AI 晶片與跨境出口路徑為核心證據的彩色概念圖',
+    category: 'AI 晶片出口與企業治理',
+    title: '黃仁勳完成 12 小時眾院閉門訪談：否認知情違規，議員稱關鍵答覆仍不足',
+    summary:
+      'NVIDIA 執行長黃仁勳 12 月 1 日接受眾院外交委員會與美中競爭特別委員會約 12 小時逐字訪談。他在書面陳述稱公司遵守出口法、未明知向會轉運中國的客戶出售受限晶片，也否認向 Alice Huang 提供敏感資訊；多名跨黨派議員會後表示答覆不充分。訪談完成與雙方說法可確認，但轉運、情報關係與法律責任尚無公開裁定。',
+    publishedAt: '2026-12-02 09:16',
+    updatedAt: '2026-12-02 09:16',
+    tags: ['NVIDIA', '黃仁勳', '美國國會', '出口管制', 'Megaspeed', 'AI 晶片', '企業治理'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      '眾院委員會公告與黃仁勳書面陳述確認程序及 NVIDIA 立場；AP、Reuters 與 TIME 分別核對訪談、國會質疑、出口政策與先前調查背景。已確認的是訪談完成、書面否認與議員評價，不代表 Megaspeed 是否轉運、Alice Huang 是否為情報人員、NVIDIA 或黃仁勳是否違法已獲裁判。',
+    body: [
+      {
+        heading: '共同確認的事實：兩個委員會完成約 12 小時逐字訪談',
+        text: '眾院外交委員會與美中競爭特別委員會 12 月 1 日在閉門程序中訪談黃仁勳，AP 現場報導約持續 12 小時。委員會先前正式公告日期、地點與逐字紀錄形式；NVIDIA 總法律顧問 Tim Teter 預定隔日另行訪談。完整逐字稿尚未公開，因此外界目前只能核對書面陳述與與會議員說法。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '黃仁勳立場：否認知情轉運、洩密與收到反情報警告',
+        text: '黃仁勳在書面陳述中稱 NVIDIA 遵守適用的出口與國安法律，沒有向公司認為會把受限晶片轉運中國的客戶銷售；他稱據其所知 Megaspeed 沒有轉運，未向 Alice Huang 提供敏感資訊，交往期間也不認為她是中國情報資產，且未收到美國政府 defensive intelligence briefing。這些是當事人立場，不是獨立調查結論。[2][3][5]',
+        citations: [2, 3, 5],
+      },
+      {
+        heading: '議員與背景：答覆被評為不充分，晶片流向仍是核心',
+        text: 'AP 引述共和黨委員會主席 Brian Mast 與 John Moolenaar，批評黃仁勳多次以不知道或不記得回應，稱透明度與國安可信度不足；民主黨議員則關注 Blackwell 是否進入中國資料中心、公司與董事會何時知情。Reuters 與 TIME 補足 Megaspeed、先前出口許可、公司內部調查與政府部門分歧，但目前公開資訊仍沒有法院、司法部或商務部的最終違法認定。[3][4][5]',
+        citations: [3, 4, 5],
+      },
+      {
+        heading: '綜合判讀',
+        text: '這場訪談把個人關係、董事會治理、出口控制與美中 AI 競爭綁在一起，但最重要的證據仍是序號、出貨、最終用戶、位置驗證、許可與內部通報紀錄，而不是任何一方的動機描述。後續應看 Teter 訪談、12 月 3 日參院公開聽證、完整逐字紀錄、NVIDIA 獨立委員會報告、商務部調查與新位置驗證措施是否可稽核。未有正式結論前，不應把「議員不滿」寫成「已證實違法」，也不應把公司否認當成調查終點。[1][2][3][4][5]',
+        citations: [1, 2, 3, 4, 5],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'U.S. House Foreign Affairs Committee', type: '官方公告', title: 'Media Advisory: Jensen Huang To Appear Before House Foreign Affairs and Select Committee on CCP', url: 'https://foreignaffairs.house.gov/news', date: '2026-11-30', reliability: '第一手官方來源', reliabilityNote: '確認委員會、日期、地點與逐字訪談程序；不提供訪談內容或調查結論。' },
+      { id: 2, name: 'Jensen Huang／NVIDIA', type: '官方公告', title: 'Statement of Jensen Huang', url: 'https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026.12.01-Statement-of-Jensen-Huang.pdf', date: '2026-12-01', reliability: '第一手官方來源', reliabilityNote: '當事人書面陳述，確認其否認與政策立場；所有事實主張仍待獨立調查。' },
+      { id: 3, name: 'Associated Press', type: '新聞', title: 'Nvidia’s Jensen Huang wraps marathon 12-hour interview, but leaves lawmakers frustrated', url: 'https://apnews.com/article/nvidia-jensen-huang-alice-huang-trump-congress-2bce623a6511e031b82aa4da7e511f7e', date: '2026-12-01', reliability: '可信媒體', reliabilityNote: '現場具名報導核對時長、書面陳述、議員會後說法與下一步程序。' },
+      { id: 4, name: 'Reuters（Investing.com 轉載）', type: '新聞', title: 'Nvidia’s Huang to face Congress after spy scandal triggered leadership crisis', url: 'https://www.investing.com/news/stock-market-news/nvidias-huang-to-face-congress-after-spy-scandal-triggered-leadership-crisis-5057980', date: '2026-12-01', reliability: '可信媒體', reliabilityNote: '具名記者整理出口控制、國會與政府分歧及訪談可能影響；訪談前背景不代表最終調查結果。' },
+      { id: 5, name: 'TIME', type: '新聞', title: 'Jensen Huang Defends His Behavior in Hearing That Stretches Past 3 Hours', url: 'https://time.com/article/2026/12/01/jensen-huang-spy-chinese-testimony-congress/', date: '2026-12-01', reliability: '可信媒體', reliabilityNote: '核對書面立場、先前企業與政府調查脈絡，明確保留知情程度與轉運事實的未確定性。' },
+    ],
+  },
+  {
+    id: 'canada-ai-enabled-cyberattack-2026-12-01',
+    image: '/news/canada-ai-cyberattack.png',
+    imageAlt: '政府網路防禦團隊隔離遭 AI 輔助攻擊的出口許可文件庫並修補服務的彩色概念圖',
+    category: 'AI 資安與公共部門',
+    title: '加拿大確認 AI 輔助網攻已影響政府資料：12.5 萬份出口許可文件、4,600 個對象受波及',
+    summary:
+      '加拿大政府 12 月 1 日確認，先前疑似使用 AI 工具的政府網路攻擊已造成資料遭存取或竊取；外交部 NEXCOL 出口許可系統約 12.5 萬份文件、4,600 名個人與組織受影響，另有多個網站暫時下線修補。受影響規模已由多方核對，但攻擊者、入侵路徑、具體外洩欄位與 AI 工具所扮演的技術角色仍未公開。',
+    publishedAt: '2026-12-02 09:15',
+    updatedAt: '2026-12-02 09:15',
+    tags: ['Canada', 'NEXCOL', 'AI 資安', '資料外洩', '出口管制', '公共部門', '網路攻擊'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      '加拿大外交部第一手公告確認 NEXCOL 入侵、AI 輔助的初步判斷與服務恢復；AP、Reuters、Global News 分別核對 12 月 1 日新增的資料受影響、文件與通知數量、多部門服務及官員說法。可確認入侵與資料影響；攻擊者歸因、AI 工具名稱、被竊欄位與所有受影響系統仍未知。',
+    body: [
+      {
+        heading: '共同確認的事實：NEXCOL 遭入侵，12 月 1 日確認資料受影響',
+        text: '加拿大外交部表示，11 月 25 日發現 NEXCOL 出口許可系統遭入侵，服務暫時下線並於 11 月 28 日恢復；12 月 1 日，總理 Mark Carney 與部會官員確認部分政府資料遭存取或竊取。AP 與 Global News 報導約 12.5 萬份文件及 4,600 名個人與組織受影響，外交部稱已通知已識別對象。[1][2][4]',
+        citations: [1, 2, 4],
+      },
+      {
+        heading: '影響範圍：出口許可系統已確認，多個其他網站下線不等同資料都外洩',
+        text: 'NEXCOL 用於出口許可、武器進口許可與相關證明，文件可能涉及受管制貨品、商業關係與申請人資料；公開資料尚未列出被讀取、複製或修改的欄位。國防招募等多個網站也曾暫停以安裝修補，但官員沒有說明招募資料遭竊。這些預防性停機不能自動視為每個服務都被攻破。[2][3][4]',
+        citations: [2, 3, 4],
+      },
+      {
+        heading: 'AI 角色與歸因：政府稱「看來」使用 AI 工具，技術證據尚未公開',
+        text: '官方說法是未授權活動「看來」來自使用 AI-enabled tools 的惡意行動者；加拿大資安中心另外警告，AI 可把已知攻擊步驟串接、重複並加速，使防守方反應時間縮短。但政府未公布模型、工具、入侵指標、漏洞或攻擊者身分，也未把本案與英國、歐盟事件連結。現階段能確認的是 AI 輔助的調查判斷，不能推論全自動代理或特定國家行動。[1][2][3][5]',
+        citations: [1, 2, 3, 5],
+      },
+      {
+        heading: '綜合判讀',
+        text: '本案的分水嶺不是「AI 會不會駭客攻擊」的口號，而是公共部門已確認資料影響並開始大規模通知。受影響組織應透過官方管道驗證通知、檢查帳號與申請變更、提防以出口許可或合規文件為題的精準釣魚；政府則需在不妨害調查的前提下公布初始入口、欄位級影響、AI 判斷依據與修補範圍。只有這些資料公開後，外界才能區分 AI 真正提升了哪些攻擊能力，哪些仍是傳統漏洞被更快利用。[1][2][3][4][5]',
+        citations: [1, 2, 3, 4, 5],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Global Affairs Canada', type: '官方公告', title: 'Statement by Minister of Foreign Affairs on cyber security breach', url: 'https://www.canada.ca/en/global-affairs/news/2026/11/statement-by-minister-of-foreign-affairs-on-cyber-security-breach.html', date: '2026-11-30', reliability: '第一手官方來源', reliabilityNote: '確認 NEXCOL 入侵、發現與恢復日期及 AI 輔助的初步判斷；未公布技術細節或受影響欄位。' },
+      { id: 2, name: 'Associated Press', type: '新聞', title: 'Canada confirms government data stolen in cyberattack as Carney warns of AI threat', url: 'https://apnews.com/article/canada-cyberattack-carney-artificial-intelligence-ai-data-compromised-4cc18333bebf1a7a27f72a5de243c35c', date: '2026-12-01', reliability: '可信媒體', reliabilityNote: '具名記者核對官員、12.5 萬份文件、4,600 個通知對象、其他服務與歸因限制。' },
+      { id: 3, name: 'Reuters（MarketScreener 轉載）', type: '新聞', title: 'Carney says hackers breached some Canadian government data', url: 'https://ca.marketscreener.com/news/carney-says-hackers-breached-some-canadian-government-data-ce7851dfd181f122', date: '2026-12-01', reliability: '可信媒體', reliabilityNote: '具名記者核對總理與國防部長說法、多部門影響與修補行動。' },
+      { id: 4, name: 'Global News', type: '新聞', title: 'Carney says some Canadian data has been compromised in AI cyberattacks', url: 'https://globalnews.ca/news/12173409/ai-cyber-attacks-canada/', date: '2026-12-01', reliability: '可信媒體', reliabilityNote: '加拿大在地具名記者核對晚間更新、文件與通知數字，並納入外部法律專家觀點。' },
+      { id: 5, name: 'Canadian Centre for Cyber Security', type: '技術文件', title: 'Cyber threat actors increasingly use automated and AI-enabled tools in cyber attacks', url: 'https://www.cyber.gc.ca/en/news-events/cyber-threat-actors-increasingly-use-automated-ai-enabled-tools-cyber-attacks', date: '2026-11-30', reliability: '第一手官方來源', reliabilityNote: '說明 AI 如何加速並串接已知攻擊技術；並非本案完整鑑識報告。' },
+    ],
+  },
+  {
+    id: 'anthropic-lattice-cryptography-assessment-2026-12-01',
+    image: '/news/anthropic-lattice-cryptography.png',
+    imageAlt: 'AI 研究核心穿越多維格點並由密碼學家在防護罩後驗證後量子安全的彩色概念圖',
+    category: 'AI 科學與密碼安全',
+    title: 'Claude 協助找到後量子格密碼理論攻擊：NCSC、IBM 與學界稱現行標準不受實際威脅',
+    summary:
+      'Anthropic 公開四篇由未發布 Claude 模型協助發現的格密碼研究，其中一篇提出對支撐 ML-KEM、ML-DSA 的結構化格問題更快之理論量子演算法。英國 NCSC、IBM 與獨立密碼學者一致認為這是重要理論進展，但套用到現行參數所需資源遠超實際可行範圍，組織不應停止後量子遷移。',
+    publishedAt: '2026-12-02 09:14',
+    updatedAt: '2026-12-02 09:14',
+    tags: ['Anthropic', 'Claude', '後量子密碼', 'ML-KEM', 'ML-DSA', '格密碼', 'AI 科學'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'Anthropic 公開論文與形式化程式碼是第一手研究；NCSC、IBM Research、Trail of Bits、NPR 採訪與 AP 均確認理論性質、現行參數下不可行及遷移建議不變。可確認的是新漸近演算法與外部初步審查，不代表 RSA、TLS 或現行 ML-KEM／ML-DSA 已被實際破解，也不能預測常數因子未來會否改善。',
+    body: [
+      {
+        heading: '共同確認的事實：四篇論文中一篇提出新的理論量子攻擊',
+        text: 'Anthropic 11 月 30 日公開四篇格密碼論文與部分 Lean 形式化，稱成果由未發布 Claude 模型協助發現。其中主要結果在特定尺度下，對 Ring／Module-LWE 類結構化格問題給出比已知方法更佳的漸近量子演算法；這些數學問題與 NIST 標準 ML-KEM、ML-DSA 有關。AP、NPR、IBM 與 NCSC 均確認研究內容與來源。[1][2][3][4][5]',
+        citations: [1, 2, 3, 4, 5],
+      },
+      {
+        heading: '不是「網路加密已破」：現行參數下比既有攻擊更昂貴',
+        text: 'NCSC 表示，把方法用於標準化且已部署的 ML-KEM、ML-DSA，需要的資源巨大到超出任何可預見量子電腦；IBM 與 Trail of Bits 也認為目前不構成實際威脅。NPR 採訪三名獨立審閱者，結論同樣是理論可行但實務完全不可行。這項結果改變的是大尺度漸近理解，而不是今天能解密銀行、訊息或網站流量的工具。[2][3][4][6]',
+        citations: [2, 3, 4, 6],
+      },
+      {
+        heading: '正反價值同時存在：結構化格需追蹤，其他結果也強化部分理論基礎',
+        text: '外部密碼學者認為新演算法值得重視，因為它顯示 AI 已能協助產生非平凡密碼分析；同一批論文也包含對非結構化格安全基礎的正面結果。研究沒有發現改善現行標準的 classical attack，也沒有證明所有格密碼都受同樣影響。這使「密碼被破解」與「完全不用在意」都過度簡化。[2][3][4][5][6]',
+        citations: [2, 3, 4, 5, 6],
+      },
+      {
+        heading: '綜合判讀',
+        text: '短期正確行動不是恐慌更換演算法，而是依既有路線持續盤點密碼資產、採混合部署、保留 crypto agility，並建立 AI 發現的協調揭露與獨立審查流程。長期風險在於新演算法的常數能否被快速壓低，或 AI 是否找到另一條實際攻擊路徑。後續應追同儕審查、形式化證明覆蓋、NIST 與各國資安機關更新，以及更多團隊對現行參數的重算；在此之前，現有遷移建議維持不變。[1][2][3][4][5][6]',
+        citations: [1, 2, 3, 4, 5, 6],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Anthropic', type: '研究', title: 'Lattice cryptography papers and formalizations', url: 'https://github.com/anthropics/formal-math/tree/main/lattices', date: '2026-11-30', reliability: '研究或技術來源', reliabilityNote: '原始論文、程式碼與形式化材料；研究結論仍需獨立同儕審查與重現。' },
+      { id: 2, name: 'UK National Cyber Security Centre', type: '官方公告', title: 'NCSC statement on recent post-quantum cryptography research', url: 'https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research', date: '2026-12-01', reliability: '第一手官方來源', reliabilityNote: '英國國家技術主管機關評估現行 ML-KEM、ML-DSA 不受實際威脅，遷移建議不變。' },
+      { id: 3, name: 'IBM Research', type: '研究', title: 'What Anthropic’s new research means for the security of post-quantum cryptography', url: 'https://research.ibm.com/blog/anthropic-pqc-security', date: '2026-12-01', reliability: '研究或技術來源', reliabilityNote: '標準共同開發者的具名技術分析，說明理論重要性、實務不可行與結構化／非結構化格差異。' },
+      { id: 4, name: 'NPR（WOSU 轉載）', type: '新聞', title: 'Anthropic has found a theoretical way to crack advanced encryption', url: 'https://www.wosu.org/npr-news/2026-11-30/anthropic-has-found-a-theoretical-way-to-crack-advanced-encryption', date: '2026-12-01', reliability: '可信媒體', reliabilityNote: '採訪三名獨立審閱者核對可行性，補足研究者評價與公開說法限制。' },
+      { id: 5, name: 'Associated Press', type: '新聞', title: 'Anthropic says it found a theoretical way to crack encryption that protects the internet', url: 'https://apnews.com/article/88c9148acb39fb23fc344f0f53cd1596', date: '2026-12-01', reliability: '可信媒體', reliabilityNote: '具名記者核對論文數量、Claude 角色、外部研究者與協調審查背景。' },
+      { id: 6, name: 'Trail of Bits', type: '技術文件', title: 'Answering your questions about Anthropic’s lattice cryptography results', url: 'https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/', date: '2026-12-01', reliability: '研究或技術來源', reliabilityNote: '獨立資安研究團隊從參數與攻擊成本解釋為何現行標準未被破解，並保留長期研究問題。' },
+    ],
+  },
+  {
     id: 'anthropic-frontier-training-delay-2026-11-30',
     image: '/news/anthropic-model-training-delay.png',
     imageAlt: 'AI 模型訓練被暫停並由研究團隊檢查安全與模型權重防護的彩色概念圖',
@@ -10307,6 +10534,66 @@ export const articles: Article[] = [
 
 export const calendarEvents = [
   {
+    id: 254,
+    date: '2027-01-01',
+    title: 'NVIDIA Nemotron 4 Super 預計於 2027 年初推出',
+    type: '開放模型',
+    company: 'NVIDIA',
+    status: '預計',
+    format: '年初月份標記／Super 預計先推出，Ultra 與 Lightning 稍後；權重、參數與完整基準尚未公布',
+    source: 'https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries',
+  },
+  {
+    id: 253,
+    date: '2026-12-15',
+    title: 'NVIDIA Nemotron 3.5 Decision 預計於 12 月中發布',
+    type: '開放模型',
+    company: 'NVIDIA',
+    status: '預計',
+    format: '月中標記／約 8B 級路由與決策模型；精確日期及最終規格待官方公布',
+    source: 'https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries',
+  },
+  {
+    id: 249,
+    date: '2026-12-01',
+    title: 'Amazon 發布 Ergo 開放權重模型與 Trainium3SR 推論晶片',
+    type: '開放模型與 AI 晶片',
+    company: 'Amazon／AWS',
+    status: '已確認',
+    format: 'Ergo 權重與 Bedrock 服務已發布／Trainium3SR Turbo 為有限預覽，價格與獨立效能待核對',
+    source: 'https://www.aboutamazon.com/amazon-ergo',
+  },
+  {
+    id: 250,
+    date: '2026-12-01',
+    title: 'NVIDIA 公布 Nemotron 4 路線與 Model Risk Bench',
+    type: '開放模型與治理',
+    company: 'NVIDIA／Microsoft／產業夥伴',
+    status: '已確認',
+    format: '產品路線與風險分類已公布／Nemotron 4 尚未交付，評估框架也不等同模型已證明安全',
+    source: 'https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries',
+  },
+  {
+    id: 251,
+    date: '2026-12-01',
+    title: '加拿大確認 AI 輔助政府網攻造成資料外洩',
+    type: 'AI 資安事件',
+    company: '加拿大政府／Global Affairs Canada',
+    status: '已確認',
+    format: 'NEXCOL 入侵與資料影響已確認／攻擊者、入口、外洩欄位及 AI 工具尚未公開',
+    source: 'https://www.canada.ca/en/global-affairs/news/2026/11/statement-by-minister-of-foreign-affairs-on-cyber-security-breach.html',
+  },
+  {
+    id: 252,
+    date: '2026-12-01',
+    title: 'NCSC 與獨立研究者完成 Anthropic 格密碼成果初步評估',
+    type: 'AI 科學與密碼安全',
+    company: 'Anthropic／NCSC／密碼研究社群',
+    status: '已確認',
+    format: '理論演算法獲確認／現行 ML-KEM、ML-DSA 不受實際威脅，後量子遷移建議不變',
+    source: 'https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research',
+  },
+  {
     id: 247,
     date: '2027-01-01',
     title: 'Anthropic 預計最早於 2027 年 1 月恢復下一代模型預訓練',
@@ -10439,12 +10726,12 @@ export const calendarEvents = [
   {
     id: 218,
     date: '2026-12-01',
-    title: '黃仁勳預定接受美國眾院逐字訪談',
+    title: '黃仁勳完成美國眾院 12 小時閉門逐字訪談',
     type: '國會監督',
     company: '美國眾議院／NVIDIA',
-    status: '預計',
-    format: '已自願同意／不同於 12 月 3 日參院邀請',
-    source: 'https://apnews.com/article/nvidia-jensen-huang-china-national-security-chips-3026bcbe04ab57b844884382e583422a',
+    status: '已確認',
+    format: '訪談已完成／黃仁勳否認明知轉售與情報關係，議員稱答覆仍不足；相關指控尚無正式裁定',
+    source: 'https://apnews.com/article/nvidia-jensen-huang-alice-huang-trump-congress-2bce623a6511e031b82aa4da7e511f7e',
   },
   {
     id: 241,
@@ -18297,7 +18584,7 @@ export const dailyBriefing20261129 = {
   ],
 };
 
-export const dailyBriefing = {
+export const dailyBriefing20261201 = {
   date: '2026 年 12 月 1 日',
   updatedAt: '10:28',
   readingMinutes: 6,
@@ -18404,5 +18691,124 @@ export const dailyBriefing = {
     { id: 13, name: 'Google', title: 'We’re rolling out a new model training control for Search Services History', url: 'https://blog.google/products-and-platforms/products/search/search-services-history-controls/', type: '資料控制原始公告' },
     { id: 14, name: 'Engadget', title: 'Google is adding a new way to opt out of its AI training programs', url: 'https://www.engadget.com/2331512/google-is-adding-a-new-way-to-opt-out-of-its-ai-training-programs/', type: '消費者影響與歷史背景' },
     { id: 15, name: 'PPC Land', title: 'Google lets people keep search history but opt out of AI training', url: 'https://ppc.land/google-lets-people-keep-search-history-but-opt-out-of-ai-training/', type: '支援文件與未確定邊界核對' },
+  ],
+};
+
+export const dailyBriefing = {
+  date: '2026 年 12 月 2 日',
+  updatedAt: '09:32',
+  readingMinutes: 6,
+  title: 'AI 競爭深入模型、晶片、治理與安全：速度變快，驗證責任也更重',
+  summary:
+    '最近 24 小時共有五件事通過至少三個彼此獨立、免費且可直接閱讀來源門檻：Amazon 同步發布 Ergo 開放權重模型與 Trainium3SR；NVIDIA 預告 Nemotron 4 並推出 Model Risk Bench；黃仁勳完成 12 小時國會閉門訪談；加拿大確認 AI 輔助政府網攻造成資料外洩；Anthropic 公開格密碼理論成果，而 NCSC、IBM 與獨立研究者確認現行後量子標準沒有立即實務風險。共同訊號是能力、成本與風險控制已不能分開採購或評估。',
+  lead:
+    '今天的五則消息橫跨同一條 AI 供應鏈：Amazon 把開放模型、雲端服務與自有推論晶片綁在一起，NVIDIA 則一面擴張開放模型路線、一面建立企業風險評估；國會追問先進晶片是否流向中國，加拿大事件展示 AI 已進入真實網攻流程，格密碼研究則展示 AI 也能協助發現新的理論攻擊。[1][2][6][7][11][12][15][16][19][20] 這些發展都是真實進展，但速度宣稱、模型安全、國會指控、攻擊歸因與密碼風險的證據強度並不相同，必須分層閱讀。',
+  sections: [
+    {
+      heading: '今日全貌：從單點能力競賽，轉向整套供應鏈與可驗證治理',
+      paragraphs: [
+        {
+          text: 'Amazon 的 Ergo 與 Trainium3SR 代表模型、雲端和晶片垂直整合；NVIDIA 的 Nemotron 4 與 Model Risk Bench 則把模型供應和風險分類並列。兩家公司都把企業代理視為下一個主戰場，但真正影響採用的已不只是排行榜，而是任務成功率、延遲、總成本、資料控制、可移植性與稽核能力。[1][2][3][4][6][7][8][9]',
+          citations: [1, 2, 3, 4, 6, 7, 8, 9],
+        },
+        {
+          text: '另外三案提醒市場，能力越強，驗證責任越不能只留給供應商。國會訪談仍是調查而非裁定；加拿大已確認資料受影響，但尚未公開 AI 工具與入侵細節；格密碼研究有新的數學成果，卻沒有實際破解今天部署的 ML-KEM 或 ML-DSA。[11][12][13][15][16][17][19][20][21][22]',
+          citations: [11, 12, 13, 15, 16, 17, 19, 20, 21, 22],
+        },
+      ],
+    },
+    {
+      heading: 'Amazon：Ergo 與 Trainium3SR 把開放權重、價格和推論速度綁成一套',
+      paragraphs: [
+        {
+          text: 'Amazon 12 月 1 日發布 Ergo：1.1 兆總參數、每個 token 啟用 550 億參數的混合專家模型，具 100 萬 token context 與 12.8 萬最大輸出，權重可下載，也可在 Bedrock 使用。標準 Bedrock 定價為每百萬輸入／輸出 token 1／3 美元，官方稱 Trainium3 上可超過每秒 400 個輸出 token。[1][2][3][4][5]',
+          citations: [1, 2, 3, 4, 5],
+        },
+        {
+          text: 'Trainium3SR 以額外 SRAM 改善生成階段，Turbo 模式宣稱達每秒 2,200 token，但目前只在有限預覽，價格未公布。多數效能、成本與部分基準仍由 Amazon 自測；公開比較也顯示 Kimi 與閉源模型在若干困難任務領先。企業應用自家長任務測試成功率、重試次數、總 wall-clock 時間與每項完成任務成本，而不是把峰值 token 速度直接當成生產效益。[1][2][4][5]',
+          citations: [1, 2, 4, 5],
+        },
+      ],
+    },
+    {
+      heading: 'NVIDIA：Nemotron 4 尚是路線圖，Model Risk Bench 才是今天可檢查的交付',
+      paragraphs: [
+        {
+          text: 'NVIDIA 宣布 Nemotron 4 將由 Super 於 2027 年初率先推出，Ultra 與 Lightning 稍後；約 8B 級 Nemotron 3.5 Decision 預計十二月中先行，用來分類、選工具與路由請求。外部報導一致確認路線，但 Nemotron 4 尚未釋出權重、參數與完整基準，官方所稱五倍吞吐也沒有可供第三方重現的完整條件。[6][8][9]',
+          citations: [6, 8, 9],
+        },
+        {
+          text: 'Model Risk Bench 與 Microsoft 等夥伴把資安、資料保護、內容、人機互動與偏差納入同一評估流程，價值在於讓企業建立一致的分類、測試與緩解紀錄；限制是發布時沒有一張能證明所有模型安全的完整成績表。採購端應把原始測試案例、失敗模式、版本差異、緩解後退化與人工覆核納入驗收，而不是把有框架視為已通過風險審查。[6][7][8][10]',
+          citations: [6, 7, 8, 10],
+        },
+      ],
+    },
+    {
+      heading: '治理與資安：國會追責仍待證據，加拿大事件已進入資料通知階段',
+      paragraphs: [
+        {
+          text: '黃仁勳完成約 12 小時閉門逐字訪談，書面聲明稱 NVIDIA 遵守出口管制、不知情向轉售者供貨、不認為 Megaspeed 有轉售，也否認向中國官員分享敏感資訊或相信 Alice Huang 是間諜。議員則稱答覆仍不足、存在「刻意視而不見」。雙方立場已公開，但逐字稿、政府鑑識與正式法律結論尚未公布，不能把指控或否認寫成已裁定事實。[11][12][13][14]',
+          citations: [11, 12, 13, 14],
+        },
+        {
+          text: '加拿大政府確認 NEXCOL 系統在 11 月 25 日遭入侵、28 日恢復，官員稱攻擊看來使用 AI 輔助；12 月 1 日更新指出約 12.5 萬份文件及 4,600 個人或組織受影響並啟動通知。攻擊者、入口、外洩欄位與 AI 工具仍未知，其他暫時離線的政府服務也不能一概視為被攻破。受影響者應只透過官方通知核對並提高精準釣魚警覺，政府則需公開欄位級影響與判斷 AI 介入的技術依據。[15][16][17][18]',
+          citations: [15, 16, 17, 18],
+        },
+      ],
+    },
+    {
+      heading: 'AI 科學與密碼安全：理論攻擊值得重視，但不是網路加密已被破解',
+      paragraphs: [
+        {
+          text: 'Anthropic 公開四篇由未發布 Claude 模型協助發現的格密碼研究與部分 Lean 形式化，其中一篇對特定 Ring／Module-LWE 結構提出更佳漸近量子演算法。這些問題支撐 NIST 的 ML-KEM、ML-DSA，因此研究值得持續審查，也顯示 AI 能協助產生非平凡數學與密碼分析成果。[19][21][22][23]',
+          citations: [19, 21, 22, 23],
+        },
+        {
+          text: 'NCSC、IBM、Trail of Bits 與 NPR 採訪的獨立審閱者一致認為，套用到現行參數所需量子資源遠超可預見能力，沒有實務威脅，後量子遷移建議不變。正確行動是繼續盤點密碼資產、建立 crypto agility、追蹤同儕審查與參數重算；不應停止遷移，也不應宣稱銀行、TLS 或訊息加密已被破解。[20][21][22][24]',
+          citations: [20, 21, 22, 24],
+        },
+      ],
+    },
+    {
+      heading: '市場、企業與後續觀察：把每個前瞻承諾換成可驗收節點',
+      paragraphs: [
+        {
+          text: '短期市場會同時看到開放模型降價、客製晶片加速與治理工具增加，但三者不會自然等於更低風險。企業需要一張跨層驗收表：模型看成功率與失敗模式，晶片看實際吞吐和完整成本，治理看測試資料與修正紀錄，資安看入口、權限、資料流與事件回復；涉及高風險決策時還要保留人工覆核與可追溯日誌。[1][6][7][15][20]',
+          citations: [1, 6, 7, 15, 20],
+        },
+        {
+          text: 'AI 日曆新增 12 月 1 日四項已確認事件、Nemotron 3.5 Decision 十二月中節點與 Nemotron 4 於 2027 年初的預計節點；黃仁勳訪談改為已確認。重新核對 AWS re:Invent、NeurIPS 2026、AAAI‑27、MWC27 與 Tim Teter 12 月 2 日眾院訪談，主辦方資料仍維持原安排，未找到取消或延期。下一輪應追 Ergo 與 Nemotron 的第三方基準、Turbo 價格、Model Risk Bench 實際成績、國會逐字稿、加拿大鑑識報告與格密碼同儕審查。',
+          citations: [],
+        },
+      ],
+    },
+  ],
+  conclusion:
+    '今天的綜合判讀是：AI 產業已把「更強、更快、更便宜」和「誰能證明它可靠」推到同一張採購表上。Amazon 與 NVIDIA 的路線會加速開放模型和客製晶片競爭，但供應商基準仍需第三方重現；黃仁勳訪談顯示晶片治理會繼續牽動國安與公司責任，加拿大事件則把 AI 網攻從一般警告推進到真實資料通知；Anthropic 的研究證明 AI 能拓展理論邊界，也同時證明專業審查可以阻止「已破解網路加密」的錯誤推論。接下來最有價值的不是更多前瞻宣稱，而是權重、測試條件、逐字稿、鑑識報告、參數成本與版本差異能否被外部核對。',
+  sources: [
+    { id: 1, name: 'Amazon Frontier Model Research', title: 'Introducing Amazon Ergo', url: 'https://www.aboutamazon.com/amazon-ergo', type: '模型、定價、基準與可用性原始公告' },
+    { id: 2, name: 'Reuters（Investing.com 轉載）', title: 'Amazon unveils new open-weight AI model, faster chip at annual conference', url: 'https://www.investing.com/news/stock-market-news/amazon-unveils-new-openweight-ai-model-faster-chip-at-annual-conference-5059340', type: '發布核對與產業脈絡' },
+    { id: 3, name: 'Axios', title: 'Amazon takes aim at giants in bet on cheaper AI', url: 'https://www.axios.com/2026/12/01/amazon-ai-price-wars-ergo-open-weight-model', type: '企業控制權與價格競爭' },
+    { id: 4, name: 'TechCrunch', title: 'Amazon releases its first open-weight model, Ergo, to protect enterprise exhaust', url: 'https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/', type: '部署與效能限制' },
+    { id: 5, name: 'WIRED', title: 'Amazon Says Its Open-Weight Ergo AI Model Is the Most Capable to Date', url: 'https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/', type: '基準比較與安全爭議' },
+    { id: 6, name: 'NVIDIA', title: 'NVIDIA Open Models Advance AI Frontier for Enterprises and Industries', url: 'https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries', type: 'Nemotron 路線與合作夥伴原始公告' },
+    { id: 7, name: 'NVIDIA', title: 'An Open Model Risk Management Framework for Enterprise AI', url: 'https://blogs.nvidia.com/blog/open-model-risk-management-framework/', type: '風險分類與評估流程原始說明' },
+    { id: 8, name: 'The Decoder', title: 'Nvidia teams up with AI labs and cybersecurity firms to build its next generation of open AI models', url: 'https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/', type: '參數與基準缺口分析' },
+    { id: 9, name: 'CNBC（Yahoo Finance 轉載）', title: 'Nvidia debuts Nemotron 4 family of open AI models', url: 'https://sg.finance.yahoo.com/news/nvidia-debuts-nemotron-4-family-of-open-ai-models-at-first-gtc-since-ceo-saga-115427724.html', type: '產品時程與公司治理背景' },
+    { id: 10, name: 'Infosecurity Magazine', title: 'NVIDIA, Microsoft Unveil Risk Controls for Open AI Models', url: 'https://www.infosecurity-magazine.com/news/nvidia-microsoft-risk-controls-ai/', type: '資安與治理專業分析' },
+    { id: 11, name: 'U.S. House Committee on Foreign Affairs', title: 'Statement of Jensen Huang', url: 'https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026.12.01-Statement-of-Jensen-Huang.pdf', type: '黃仁勳書面證詞原文' },
+    { id: 12, name: 'Associated Press', title: 'Nvidia CEO faces 12-hour congressional grilling over China ties and chip smuggling', url: 'https://apnews.com/article/nvidia-jensen-huang-alice-huang-trump-congress-2bce623a6511e031b82aa4da7e511f7e', type: '訪談結果與議員反方立場' },
+    { id: 13, name: 'Reuters（Investing.com 轉載）', title: 'Nvidia’s Huang to face Congress after spy scandal triggered leadership crisis', url: 'https://www.investing.com/news/stock-market-news/nvidias-huang-to-face-congress-after-spy-scandal-triggered-leadership-crisis-5057980', type: '調查背景與公司回應' },
+    { id: 14, name: 'TIME', title: 'Jensen Huang Faces Congress Over China and Spy Allegations', url: 'https://time.com/article/2026/12/01/jensen-huang-spy-chinese-testimony-congress/', type: '國安與公司治理背景' },
+    { id: 15, name: 'Global Affairs Canada', title: 'Statement by Minister of Foreign Affairs on cyber security breach', url: 'https://www.canada.ca/en/global-affairs/news/2026/11/statement-by-minister-of-foreign-affairs-on-cyber-security-breach.html', type: '入侵、恢復與 AI 輔助初步判斷' },
+    { id: 16, name: 'Associated Press', title: 'Canada confirms government data stolen in cyberattack as Carney warns of AI threat', url: 'https://apnews.com/article/canada-cyberattack-carney-artificial-intelligence-ai-data-compromised-4cc18333bebf1a7a27f72a5de243c35c', type: '資料影響與通知規模核對' },
+    { id: 17, name: 'Reuters（MarketScreener 轉載）', title: 'Carney says hackers breached some Canadian government data', url: 'https://ca.marketscreener.com/news/carney-says-hackers-breached-some-canadian-government-data-ce7851dfd181f122', type: '政府回應與跨部門背景' },
+    { id: 18, name: 'Global News', title: 'Carney says some Canadian data has been compromised in AI cyberattacks', url: 'https://globalnews.ca/news/12173409/ai-cyber-attacks-canada/', type: '加拿大在地核對與法律專家觀點' },
+    { id: 19, name: 'Anthropic', title: 'Lattice cryptography papers and formalizations', url: 'https://github.com/anthropics/formal-math/tree/main/lattices', type: '論文、程式碼與形式化材料' },
+    { id: 20, name: 'UK National Cyber Security Centre', title: 'NCSC statement on recent post-quantum cryptography research', url: 'https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research', type: '國家技術主管機關風險評估' },
+    { id: 21, name: 'IBM Research', title: 'What Anthropic’s new research means for the security of post-quantum cryptography', url: 'https://research.ibm.com/blog/anthropic-pqc-security', type: '後量子標準共同開發者技術分析' },
+    { id: 22, name: 'NPR（WOSU 轉載）', title: 'Anthropic has found a theoretical way to crack advanced encryption', url: 'https://www.wosu.org/npr-news/2026-11-30/anthropic-has-found-a-theoretical-way-to-crack-advanced-encryption', type: '三名獨立審閱者觀點' },
+    { id: 23, name: 'Associated Press', title: 'Anthropic says it found a theoretical way to crack encryption that protects the internet', url: 'https://apnews.com/article/88c9148acb39fb23fc344f0f53cd1596', type: '研究來源與外部核對' },
+    { id: 24, name: 'Trail of Bits', title: 'Answering your questions about Anthropic’s lattice cryptography results', url: 'https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/', type: '實務攻擊成本與限制分析' },
   ],
 };
