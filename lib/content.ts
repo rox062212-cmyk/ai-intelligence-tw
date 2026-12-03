@@ -29,6 +29,142 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    id: 'openai-dots-plus-rollout-2026-12-02',
+    image: '/news/openai-dots-plus-rollout.png',
+    imageAlt: '主動式個人 AI 代理在雲端協調行事曆、郵件、價格提醒與持續任務的彩色概念圖',
+    category: '個人 AI 代理與消費產品',
+    title: 'OpenAI 將 Dots 擴大到 ChatGPT Plus：常駐代理進入大眾方案，權限與稽核成為重點',
+    summary:
+      'OpenAI 12 月 2 日開始把 Dots 常駐代理推向 18 歲以上 ChatGPT Plus 用戶，並把 Pro 的可用地區擴至歐洲經濟區、英國與瑞士。Dots 可在對話外持續執行任務、使用雲端電腦與已連接工具，也新增活動檢視與經核准的密碼管理器登入；產品範圍與推出已多方確認，但真實錯誤率、權限越界率與長期成本仍沒有公開獨立數據。',
+    publishedAt: '2026-12-03 09:58',
+    updatedAt: '2026-12-03 09:58',
+    tags: ['OpenAI', 'ChatGPT', 'Dots', 'AI 代理', 'Plus', '雲端電腦', '權限治理'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'OpenAI 系統卡與官方更新確認 Plus、年齡、地區、主要模型、活動檢視與登入方式；TechCrunch、Axios 與 Investing.com 分別核對推出與市場背景。已確認的是功能與資格開始分批開放，不代表所有合格帳號已同時收到，也不能由供應商的針對性安全評估推論長期真實環境的可靠度、資安或成本已獨立證明。',
+    body: [
+      {
+        heading: '共同確認的事實：Plus 開始分批取得 Dots，歐洲 Pro 也納入',
+        text: 'OpenAI 12 月 2 日宣布，Dots 開始推向支援地區、18 歲以上的 ChatGPT Plus 用戶；原已使用 Dots 的 Pro 用戶範圍也擴至歐洲經濟區、英國與瑞士。TechCrunch、Axios 與 Investing.com 均核對同一項擴大開放。官方用語是逐步推出，因此「符合資格」不等於每個帳號已在同一時間看到入口。[1][2][3][4][5]',
+        citations: [1, 2, 3, 4, 5],
+      },
+      {
+        heading: '產品能力：在對話外持續工作，活動與網站登入有新的可見控制',
+        text: 'Dots 是可在對話之間持續工作的主動式代理，能使用自己的雲端電腦、瀏覽器與已連接工具，處理價格、行程、追蹤表等長期任務。官方更新也加入 Activity view，讓使用者查看正在做、已完成與持續監測的事項；需要登入支援網站時，使用者可核准使用 ChatGPT Password Manager、1Password 或行動裝置本機密碼管理器，官方稱密碼不會顯示給模型。[1][2][5]',
+        citations: [1, 2, 5],
+      },
+      {
+        heading: '安全證據與限制：有針對性測試，不等於大規模常駐代理已被充分驗證',
+        text: 'OpenAI 表示 Plus 版 Dots 主要由 GPT-6.2 Sol 驅動，新增的系統卡聚焦日常委派工作，測試代理是否留在使用者授權範圍並避免違規結果。這是重要的發布前證據，但公開材料沒有提供可直接外推到數百萬個常駐代理的長期錯誤率、提示注入成功率、誤動作造成的損失、人工接管頻率或每項完成任務成本。[1][3][4]',
+        citations: [1, 3, 4],
+      },
+      {
+        heading: '綜合判讀',
+        text: 'Dots 從高階方案走向 Plus，代表消費型 AI 的競爭單位正由「單次回答」改成「持續負責一件事」。便利性也把風險從內容錯誤擴大到權限、帳號、交易與通知：採用者應先給最小權限、把高影響操作設為每次核准、保留活動紀錄並定期撤銷不用的連線。後續應追實際推出覆蓋、價格與用量限制、跨通路通知失誤、密碼管理器的支援範圍，以及第三方對提示注入和授權越界的重測。[1][2][3][4][5]',
+        citations: [1, 2, 3, 4, 5],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'OpenAI Deployment Safety Hub', type: '技術文件', title: 'Expanding Dots to ChatGPT Plus System Card', url: 'https://deploymentsafety.openai.com/expanding-dots-to-chatgpt-plus', date: '2026-12-02', reliability: '第一手官方來源', reliabilityNote: '確認主要模型、委派工作範圍與發布前安全評估重點；測試由供應商設計，不能取代長期外部觀察。' },
+      { id: 2, name: 'OpenAI Help Center', type: '官方公告', title: 'ChatGPT release notes — December 2, 2026', url: 'https://help.openai.com/en/articles/6825453-chatgpt-release-notes', date: '2026-12-02', reliability: '第一手官方來源', reliabilityNote: '確認資格、地區、Activity view、密碼管理器與逐步推出方式；不提供真實使用錯誤率。' },
+      { id: 3, name: 'TechCrunch', type: '新聞', title: 'OpenAI rolls out Dots agent to ChatGPT Plus', url: 'https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/', date: '2026-12-02', reliability: '可信媒體', reliabilityNote: '具名記者獨立核對 Plus 與歐洲付費用戶擴大開放，並補足個人代理市場背景。' },
+      { id: 4, name: 'Axios AI+', type: '新聞', title: 'Our millionaire futures — Training data', url: 'https://www.axios.com/newsletters/axios-ai-plus-0d04cc24-c6e3-412d-9e44-c2d04fd96d9e', date: '2026-12-02', reliability: '可信媒體', reliabilityNote: '獨立編輯新聞簡報確認 Dots 對 Plus 與歐洲付費方案的擴張。' },
+      { id: 5, name: 'Investing.com', type: '新聞', title: 'OpenAI widens Dots AI agent rollout to challenge Meta in digital assistants', url: 'https://www.investing.com/news/stock-market-news/openai-widens-dots-ai-agent-rollout-to-challenge-meta-in-digital-assistants-5062016', date: '2026-12-02', reliability: '可信媒體', reliabilityNote: '具名編輯文章核對方案、地區與產品用途，補足市場競爭與付費用戶脈絡。' },
+    ],
+  },
+  {
+    id: 'us-house-ai-cyber-hearing-2026-12-02',
+    image: '/news/house-ai-cyber-hearing.png',
+    imageAlt: '空的國會聽證席前以盾牌、身分金鑰、稽核紀錄、人工核准與緊急停止象徵 AI 網攻治理的彩色概念圖',
+    category: 'AI 資安與監管',
+    title: '美國眾院完成 AI 網攻事件聽證：四方同意威脅加速，卻對新法規強度分歧',
+    summary:
+      '美國眾院兩個小組委員會 12 月 2 日就 AI 輔助網攻、失控代理與事件揭露舉行聯合聽證。Unit 42 主張攻擊速度與代理使用快速上升；Abundance Institute 認為應先嚴格套用 FTC 與侵權法；Americans for Responsible Innovation 要求強制測試、通報和獨立評估；Institute for Security and Technology 則把焦點放在軟體責任、舊系統與聯邦資安能力。聽證已確認，但沒有法案在會中通過，也沒有對個別公司作出違法認定。',
+    publishedAt: '2026-12-03 09:57',
+    updatedAt: '2026-12-03 09:57',
+    tags: ['美國國會', 'AI 網攻', 'AI 代理', 'FTC', 'Unit 42', 'CISA', '事件通報'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      '眾院官方聽證頁、完整影片與開場紀錄確認會議確實舉行；Abundance Institute、Palo Alto Networks Unit 42、Americans for Responsible Innovation、Institute for Security and Technology 四份獨立書面證詞提供不同技術與政策主張。可確認的是聽證程序與各方立場，不代表證詞中的供應商統計已由國會驗證，亦不代表任何法案、責任標準或執法結論已成立。',
+    body: [
+      {
+        heading: '共同確認的事實：四名證人就攻擊速度、法律責任與防禦能力作證',
+        text: '眾院監督與政府改革委員會轄下的資安、資訊科技與政府創新，以及經濟成長、能源政策與監管兩個小組委員會，12 月 2 日下午舉行「Defend, Detect, Disclose」聯合聽證。證人分別來自 Abundance Institute、Palo Alto Networks Unit 42、Americans for Responsible Innovation 與 Institute for Security and Technology；官方頁面、影片與四份證詞一致確認會議內容與出席者。[1][2][3][4][5]',
+        citations: [1, 2, 3, 4, 5],
+      },
+      {
+        heading: '技術現況：速度與規模在變，但供應商數字仍需分辨來源',
+        text: 'Unit 42 證詞稱，其事件回應資料顯示從初始入侵到資料外傳的中位時間為 72 分鐘，較前一年快四倍；2026 年 7 至 9 月追蹤到十多個使用自主代理的全球攻擊活動，並觀察代理接手後命令間隔明顯縮短。這些數字來自單一資安供應商的客戶與觀測範圍，足以說明其看到的趨勢，不等於全球所有攻擊的完整統計。[3][5]',
+        citations: [3, 5],
+      },
+      {
+        heading: '政策分歧：先用既有法律，或建立強制測試與通報義務',
+        text: 'Neil Chilson 主張先以 FTC Act、侵權法和技術調查處理具體損害，只有在重大風險誘因明顯不足時才建立狹窄新義務；Morgan Plummer 則要求前沿模型在發布前接受危險資安能力測試、重大事件通報與獨立評估，並強化 CISA、NIST 與聯邦人才。這不是「管或不管」的二分，而是對舉證門檻、事前義務、執法機關與合規彈性的不同取捨。[2][4]',
+        citations: [2, 4],
+      },
+      {
+        heading: '共同底線與綜合判讀',
+        text: '四方仍有明顯交集：讓防禦者優先取得先進能力、縮短偵測與回應時間、替代理配置可撤銷的獨立身分與最小權限、對高影響動作保留人工核准、改善稽核與緊急停止，並處理老舊系統與軟體責任。真正難題是如何把這些要求寫成可驗證成果，而非新增紙面清單。後續應追 FTC 調查事實、SAFE AI／RSI Safety 等提案文本、CIRCIA 通報規則、聯邦採購與軟體責任改革，以及 CISA 人力和預算是否恢復。[1][2][3][4][5]',
+        citations: [1, 2, 3, 4, 5],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'U.S. House Committee on Oversight and Government Reform', type: '官方公告', title: 'Defend, Detect, Disclose: Responding to AI-Enabled Cyber Incidents', url: 'https://oversight.house.gov/hearing/defend-detect-disclose-responding-to-ai-enabled-cyber-incidents/', date: '2026-12-02', reliability: '第一手官方來源', reliabilityNote: '確認聽證日期、時間、委員會、證人、影片與書面證詞；不代表委員會採納任一證人主張。' },
+      { id: 2, name: 'Abundance Institute／Neil Chilson', type: '研究', title: 'Applying Existing Law to AI-Enabled Cyber Incidents', url: 'https://docs.house.gov/meetings/GO/GO05/20261202/119619/HHRG-119-GO05-Wstate-ChilsonN-20261202.pdf', date: '2026-12-02', reliability: '研究或技術來源', reliabilityNote: '具名法律與技術證詞，主張以既有 FTC 與侵權法為主；屬倡議機構立場而非法院結論。' },
+      { id: 3, name: 'Palo Alto Networks Unit 42／Sam Rubin', type: '研究', title: 'Written Testimony on Responding to AI-Enabled Cyber Incidents', url: 'https://docs.house.gov/meetings/GO/GO05/20261202/119619/HHRG-119-GO05-Wstate-RubinS-20261202.pdf', date: '2026-12-02', reliability: '研究或技術來源', reliabilityNote: '具名事件回應與威脅情報證詞，提供實務觀測與防禦建議；統計來自供應商可見範圍。' },
+      { id: 4, name: 'Americans for Responsible Innovation／Morgan Plummer', type: '研究', title: 'Testimony: Defend, Detect, Disclose', url: 'https://docs.house.gov/meetings/GO/GO05/20261202/119619/HHRG-119-GO05-Wstate-PlummerM-20261202.pdf', date: '2026-12-02', reliability: '研究或技術來源', reliabilityNote: '具名政策倡議證詞，主張強制測試、事件通報、獨立保證與聯邦能力；需與反方主張並讀。' },
+      { id: 5, name: 'Institute for Security and Technology／Nick Leiserson', type: '研究', title: 'Upheaval, Action, Leadership: Meeting the New Era of AI-Enabled Cyber Risk', url: 'https://securityandtechnology.org/virtual-library/testimony/upheaval-action-leadership/', date: '2026-12-02', reliability: '研究或技術來源', reliabilityNote: '具名非營利資安政策證詞，連結近期事件、軟體品質、聯邦治理與舊系統改革。' },
+    ],
+  },
+  {
+    id: 'nvidia-tim-teter-house-interview-2026-12-02',
+    image: '/news/nvidia-teter-congress.png',
+    imageAlt: '兩個空的國會訪談席面向先進處理器、全球供應鏈與相互矛盾合規說法的彩色概念圖',
+    category: 'AI 晶片出口與公司治理',
+    title: 'NVIDIA 總法律顧問完成眾院訪談：議員稱答覆較完整，但與黃仁勳多處矛盾',
+    summary:
+      'NVIDIA 總法律顧問 Tim Teter 12 月 2 日完成眾院外交委員會與中國問題特別委員會一整天閉門逐字訪談。AP、Reuters 與 Axios 均引述與會議員稱其答覆比黃仁勳前一天更具體，且在出口合規責任等處出現矛盾；NVIDIA 表示 Teter 已回答合規與盡職調查問題並說明新增國安措施。訪談完成與雙方說法可確認，但完整逐字稿未公開，晶片轉運、情報風險及任何法律責任仍無正式裁定。',
+    publishedAt: '2026-12-03 09:56',
+    updatedAt: '2026-12-03 09:56',
+    tags: ['NVIDIA', 'Tim Teter', '黃仁勳', '美國國會', '出口管制', 'AI 晶片', '公司治理'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      '眾院官方公告確認閉門逐字訪談安排，AP、Reuters、Axios 與 ABC 分別核對到場、訪談完成、議員評價、NVIDIA 回應與後續程序；眾院情報委員會原始信函確認 12 月 9 日機密聽證邀請。可確認的是程序、公開說法與矛盾指控，不代表 Megaspeed 轉運、情報關係、公司或個人違法已被法院或執法機關認定。',
+    body: [
+      {
+        heading: '共同確認的事實：Teter 完成整日閉門訪談，四名委員會領袖參與',
+        text: 'Tim Teter 12 月 2 日依原定安排接受眾院外交委員會與中國問題特別委員會閉門逐字訪談。官方預告、AP、Reuters 與 ABC 均確認程序與到場；Reuters 會後報導稱四名委員會領袖參與。完整逐字紀錄截至截稿未公開，外界能核對的是議員會後說法與 NVIDIA 書面回應。[1][2][3][5]',
+        citations: [1, 2, 3, 5],
+      },
+      {
+        heading: '矛盾焦點：誰負責出口合規，以及公司知道多少',
+        text: 'AP 引述議員稱，黃仁勳前一天把出口合規責任指向 Teter，但 Teter 告訴議員責任不在他；Reuters 也報導部分答覆在多處與黃仁勳說法矛盾。與會議員同時表示，Teter 能具體說明客戶及其與中國政府的關係，卻未完全消除對出口盡職調查與反間諜意識的疑問。這些仍是議員對閉門證詞的描述，不是已公開逐字稿的逐句比對。[2][3][4]',
+        citations: [2, 3, 4],
+      },
+      {
+        heading: '公司與國會立場：答覆較完整，不等於調查結束',
+        text: 'NVIDIA 透過 Reuters 表示，Teter 已回答公司合規計畫與盡職調查的具體問題，也說明進一步強化國安防護的措施。議員則稱答覆雖較完整，內容仍未達令人滿意的國安標準；Axios 隔日引述 Brian Mast 主張調查範圍超越個人關係，涉及更廣的中國運算計畫與行政部門監督。公司回應、議員指控與事實認定必須分開。[2][3][4]',
+        citations: [2, 3, 4],
+      },
+      {
+        heading: '綜合判讀',
+        text: '兩天閉門訪談最重要的新訊號不是誰的表現較好，而是 NVIDIA 內部對出口合規責任、客戶風險與高階主管資安習慣缺少一致、可公開驗證的答案。眾院情報委員會已正式邀請黃仁勳 12 月 9 日出席機密聽證，參院公開聽證與商務部長訪談也將延續。後續應以逐字稿、董事會獨立調查、客戶盡職調查紀錄、序號與位置驗證、出口許可及執法文件為準，不把政治評語或公司否認當成最終結論。[2][3][4][6]',
+        citations: [2, 3, 4, 6],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'U.S. House Foreign Affairs Committee', type: '官方公告', title: 'Media Advisory: NVIDIA General Counsel Tim Teter To Appear Before House Foreign Affairs and Select Committee on CCP', url: 'https://foreignaffairs.house.gov/news/press-releases/media-advisory-nvidia-general-counsel-tim-teter-to-appear-before-house-foreign-affairs-and-select-committee-on-ccp', date: '2026-11-30', reliability: '第一手官方來源', reliabilityNote: '確認委員會、閉門逐字程序、時間與地點；不提供訪談內容或結論。' },
+      { id: 2, name: 'Associated Press', type: '新聞', title: 'Nvidia’s top lawyer contradicts CEO Jensen Huang testimony in widening inquiry', url: 'https://apnews.com/article/jensen-huang-nvidia-trump-lutnick-chinese-spy-8772e75cc4e79ade3701c82ce4a9f697', date: '2026-12-02', reliability: '可信媒體', reliabilityNote: '具名現場報導核對訪談結果、議員會後說法、合規責任矛盾與後續程序。' },
+      { id: 3, name: 'Reuters（StreetInsider 轉載）', type: '新聞', title: 'US lawmakers say Nvidia lawyer answered questions CEO Huang did not', url: 'https://www.streetinsider.com/Reuters/Lawmakers%2Bset%2Bto%2Bgrill%2BNvidia%2Bgeneral%2Bcounsel%2Bon%2Bchip%2Bsmuggling%2Bto%2BChina/27424110.html', date: '2026-12-02', reliability: '可信媒體', reliabilityNote: '兩名具名記者核對會後訪問、NVIDIA 回應、客戶盡職調查與議員保留意見。' },
+      { id: 4, name: 'Axios', type: '新聞', title: 'Top Republican alleges larger Nvidia China scandal', url: 'https://www.axios.com/2026/12/03/brian-mast-huang-nvidia-scandal-larger', date: '2026-12-03', reliability: '可信媒體', reliabilityNote: '對委員會主席的具名後續採訪，補足調查範圍與政策立場；多項內容仍屬議員指控。' },
+      { id: 5, name: 'ABC News', type: '新聞', title: 'Nvidia general counsel faces questions from lawmakers about export controls and Chinese smuggling', url: 'https://abcnews.com/US/nvidia-general-counsel-faces-questions-lawmakers-export-controls/story?id=138592889', date: '2026-12-02', reliability: '可信媒體', reliabilityNote: '現場核對 Teter 到場、委員會議題、黃仁勳後續會面及 NVIDIA 背景立場。' },
+      { id: 6, name: 'U.S. House Permanent Select Committee on Intelligence', type: '官方公告', title: 'Request for Jensen Huang to Appear at Classified Hearing on December 9', url: 'https://intelligence.house.gov/wp-content/uploads/2026/12/Jensen-Huang-Letter-Request-Classified-Hearing-120226.pdf', date: '2026-12-02', reliability: '第一手官方來源', reliabilityNote: '確認 12 月 9 日機密聽證邀請及其反情報與技術保護範圍；不代表黃仁勳已接受或委員會已有結論。' },
+    ],
+  },
+  {
     id: 'amazon-ergo-trainium3sr-2026-12-01',
     image: '/news/amazon-ergo-trainium3sr.png',
     imageAlt: '開放權重 AI 模型核心與客製推論晶片共同驅動多個軟體代理工作站的彩色概念圖',
@@ -10534,6 +10670,36 @@ export const articles: Article[] = [
 
 export const calendarEvents = [
   {
+    id: 257,
+    date: '2026-12-09',
+    title: '眾院情報委員會邀請黃仁勳出席 NVIDIA 國安機密聽證',
+    type: '國會監督',
+    company: '美國眾院情報委員會／NVIDIA',
+    status: '預計',
+    format: '正式邀請／閉門機密聽證；出席與內容仍待後續確認',
+    source: 'https://intelligence.house.gov/wp-content/uploads/2026/12/Jensen-Huang-Letter-Request-Classified-Hearing-120226.pdf',
+  },
+  {
+    id: 256,
+    date: '2026-12-02',
+    title: '美國眾院舉行 AI 輔助網攻事件聯合聽證',
+    type: 'AI 資安與監管',
+    company: '美國眾院監督與政府改革委員會',
+    status: '已確認',
+    format: '聽證、影片與四份書面證詞已公開／沒有法案在會中通過或對個別公司作出違法認定',
+    source: 'https://oversight.house.gov/hearing/defend-detect-disclose-responding-to-ai-enabled-cyber-incidents/',
+  },
+  {
+    id: 255,
+    date: '2026-12-02',
+    title: 'OpenAI 將 Dots 常駐代理擴大到 ChatGPT Plus',
+    type: '個人 AI 代理',
+    company: 'OpenAI',
+    status: '已確認',
+    format: '18 歲以上支援地區 Plus 分批推出／Pro 擴至歐洲經濟區、英國與瑞士；實際覆蓋與長期可靠度待核對',
+    source: 'https://help.openai.com/en/articles/6825453-chatgpt-release-notes',
+  },
+  {
     id: 254,
     date: '2027-01-01',
     title: 'NVIDIA Nemotron 4 Super 預計於 2027 年初推出',
@@ -10716,12 +10882,12 @@ export const calendarEvents = [
   {
     id: 219,
     date: '2026-12-02',
-    title: 'NVIDIA 總法律顧問 Tim Teter 預定接受眾院逐字訪談',
+    title: 'NVIDIA 總法律顧問 Tim Teter 完成眾院閉門逐字訪談',
     type: '國會監督',
     company: '美國眾議院／NVIDIA',
-    status: '預計',
-    format: '已自願同意／日期仍可能因國會安排變動',
-    source: 'https://apnews.com/article/nvidia-jensen-huang-china-national-security-chips-3026bcbe04ab57b844884382e583422a',
+    status: '已確認',
+    format: '整日訪談已完成／議員稱部分答覆與黃仁勳矛盾；完整逐字稿未公開，相關指控尚無正式裁定',
+    source: 'https://apnews.com/article/jensen-huang-nvidia-trump-lutnick-chinese-spy-8772e75cc4e79ade3701c82ce4a9f697',
   },
   {
     id: 218,
@@ -11026,23 +11192,23 @@ export const calendarEvents = [
   },
   {
     id: 202,
-    date: '2026-12-10',
-    title: 'Howard Lutnick 預定出席參院 NVIDIA 晶片出口聽證',
+    date: '2026-12-17',
+    title: 'Howard Lutnick 預定接受參院 NVIDIA 晶片出口逐字訪談',
     type: '國會監督',
     company: '美國參議院銀行委員會／商務部',
     status: '預計',
-    format: 'Lutnick 已同意自願出席；日期仍可能變動',
-    source: 'https://www.cbsnews.com/news/howard-lutnick-scott-bessent-nvidia-megaspeed-testimony/',
+    format: '由 12 月 10 日公開聽證改為 12 月 17 日宣誓閉門逐字訪談；日期仍可能變動',
+    source: 'https://www.axios.com/2026/12/02/lutnick-senate-testimony-nvidia',
   },
   {
     id: 201,
     date: '2026-12-03',
-    title: '參院邀請黃仁勳就 NVIDIA 晶片出口作證',
+    title: '黃仁勳預定出席參院 NVIDIA 晶片出口公開聽證',
     type: '國會監督',
     company: '美國參議院銀行委員會／NVIDIA',
     status: '預計',
-    format: '邀請日期／黃仁勳尚未確認出席，委員會表示可能動用傳票',
-    source: 'https://abcnews.com/amp/Politics/house-senate-republicans-call-howard-lutnick-jensen-huang/story?id=138111390',
+    format: '官方書面證詞已公開／本次執行時尚未到聽證時間，完成狀態待會後確認',
+    source: 'https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf',
   },
   {
     id: 200,
@@ -18694,7 +18860,7 @@ export const dailyBriefing20261201 = {
   ],
 };
 
-export const dailyBriefing = {
+export const dailyBriefing20261202 = {
   date: '2026 年 12 月 2 日',
   updatedAt: '09:32',
   readingMinutes: 6,
@@ -18810,5 +18976,116 @@ export const dailyBriefing = {
     { id: 22, name: 'NPR（WOSU 轉載）', title: 'Anthropic has found a theoretical way to crack advanced encryption', url: 'https://www.wosu.org/npr-news/2026-11-30/anthropic-has-found-a-theoretical-way-to-crack-advanced-encryption', type: '三名獨立審閱者觀點' },
     { id: 23, name: 'Associated Press', title: 'Anthropic says it found a theoretical way to crack encryption that protects the internet', url: 'https://apnews.com/article/88c9148acb39fb23fc344f0f53cd1596', type: '研究來源與外部核對' },
     { id: 24, name: 'Trail of Bits', title: 'Answering your questions about Anthropic’s lattice cryptography results', url: 'https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/', type: '實務攻擊成本與限制分析' },
+  ],
+};
+
+export const dailyBriefing = {
+  date: '2026 年 12 月 3 日',
+  updatedAt: '10:42',
+  readingMinutes: 5,
+  title: '常駐代理走向大眾，國會把焦點拉回權限、責任與可驗證治理',
+  summary:
+    '最近 24 小時共有三件事通過至少三個彼此獨立、免費且可直接閱讀來源門檻：OpenAI 將 Dots 常駐代理擴大到 ChatGPT Plus；美國眾院完成 AI 輔助網攻事件聯合聽證；NVIDIA 總法律顧問 Tim Teter 完成整日閉門逐字訪談。三案共同指向同一問題：當 AI 開始持續使用帳號、工具與算力，企業與政府必須把授權邊界、責任歸屬和事後證據做成可檢查的營運系統。',
+  lead:
+    'Dots 把代理從一次對話推向長期任務，眾院聽證討論攻擊者與防禦者如何同時使用代理，NVIDIA 調查則顯示高階主管對出口合規責任若沒有一致紀錄，閉門證詞很快會出現矛盾。[1][2][3][6][7][8][11][12][13] 三件事的證據強度不同：Dots 的功能與資格由官方確認，真實環境可靠度仍待外部測試；AI 網攻聽證有完整書面證詞，但供應商統計不能自動外推全球；NVIDIA 訪談程序與會後說法已多方核對，完整逐字稿與任何正式法律結論則尚未公開。',
+  sections: [
+    {
+      heading: '今日全貌：代理能力擴張後，治理必須從政策文字進入操作紀錄',
+      paragraphs: [
+        {
+          text: '三案位於同一條責任鏈：產品端要知道代理獲得哪些帳號與工具；資安端要知道代理在何時、以什麼身分執行哪些命令；公司治理端則要知道誰核准客戶、出口與例外。只要其中一層沒有可追溯紀錄，錯誤、入侵或違規發生後，就很難區分模型問題、授權問題、操作問題與管理責任。[1][6][8][11][12]',
+          citations: [1, 6, 8, 11, 12],
+        },
+        {
+          text: '本次只把開始推出、聽證完成、訪談完成與各方已公開立場寫成事實。沒有把 OpenAI 的針對性安全測試寫成長期安全保證，也沒有把 Unit 42 的客戶資料寫成全球統計，更沒有把議員對 NVIDIA 的矛盾指控寫成已證明違法。[1][2][7][8][12][13][14]',
+          citations: [1, 2, 7, 8, 12, 13, 14],
+        },
+      ],
+    },
+    {
+      heading: 'Dots 擴大開放：個人 AI 的競爭單位從回答變成持續負責一件事',
+      paragraphs: [
+        {
+          text: 'OpenAI 12 月 2 日開始向支援地區、18 歲以上的 ChatGPT Plus 用戶分批推出 Dots，並把 Pro 可用範圍擴至歐洲經濟區、英國與瑞士。Dots 能在對話之外持續使用自己的雲端電腦、瀏覽器與已連接工具，追蹤價格、行程、表格或其他長期任務；Activity view 讓使用者查看正在做、已完成與持續監測的事項。[1][2][3][4][5]',
+          citations: [1, 2, 3, 4, 5],
+        },
+        {
+          text: '官方也加入經核准的密碼管理器登入，稱密碼不會顯示給模型，並用 GPT-6.2 Sol 進行授權邊界與違規結果測試。這些設計降低部分風險，卻沒有回答長期錯誤率、提示注入、誤交易、通知遺漏、人工接管率或每項成功任務成本。企業與個人應先採最小權限、高影響動作逐次核准、活動紀錄和定期撤銷連線，再逐步擴大委派範圍。[1][2][3]',
+          citations: [1, 2, 3],
+        },
+      ],
+    },
+    {
+      heading: 'AI 網攻聽證：威脅加速有共識，法律工具與事前義務仍有分歧',
+      paragraphs: [
+        {
+          text: '美國眾院兩個小組委員會 12 月 2 日舉行「Defend, Detect, Disclose」聯合聽證。Unit 42 證詞稱，其事件回應資料中，初始入侵到資料外傳的中位時間已縮短至 72 分鐘，並在第三季追蹤到十多個使用自主代理的活動；這能描述該供應商看到的趨勢，不代表全球所有攻擊。[6][8]',
+          citations: [6, 8],
+        },
+        {
+          text: '政策分歧集中在門檻與工具：Abundance Institute 主張先用 FTC Act、侵權法和技術調查處理具體損害；Americans for Responsible Innovation 要求前沿模型發布前強制測試、重大事件通報與獨立評估；Institute for Security and Technology 強調 CISA、軟體責任、採購與老舊系統。共同底線則是讓防禦者取得能力、替代理設置獨立且短效的身分、最小權限、高風險人工核准、稽核與緊急停止。[7][8][9][10]',
+          citations: [7, 8, 9, 10],
+        },
+      ],
+    },
+    {
+      heading: 'NVIDIA 訪談：答覆更完整仍未消除治理缺口，程序將延續',
+      paragraphs: [
+        {
+          text: 'Tim Teter 依原定安排完成眾院外交委員會與中國問題特別委員會整日閉門逐字訪談。AP、Reuters、Axios 與 ABC 報導均引述議員稱，他對客戶和中國關係的答覆比黃仁勳更具體，但在誰負責出口合規等處出現矛盾；NVIDIA 則表示 Teter 已回答合規與盡職調查問題，並說明新增國安防護。[11][12][13][14][15]',
+          citations: [11, 12, 13, 14, 15],
+        },
+        {
+          text: '目前公開的是程序、會後評語與公司回應，不是完整逐字稿，也沒有法院或執法機關認定 Megaspeed 轉運、情報關係或 NVIDIA 違法。眾院情報委員會已正式邀請黃仁勳 12 月 9 日出席機密聽證；後續判讀應以逐字稿、董事會獨立調查、客戶盡職調查紀錄、序號與位置驗證、出口許可及執法文件為準。[12][13][14][16]',
+          citations: [12, 13, 14, 16],
+        },
+      ],
+    },
+    {
+      heading: '市場、產業與企業影響：可稽核性會成為代理產品與 AI 供應鏈的採購條件',
+      paragraphs: [
+        {
+          text: '對消費與企業軟體而言，Dots 擴張會迫使競爭者比較的不再只是模型品質，而是持續任務成功率、權限管理、跨通路通知、登入安全與失敗後補救。對資安市場而言，代理身分、執行期監控、事件回放和人類核准會從附加功能變成基礎控制；供應商若只提供速度數字而沒有樣本、範圍與可重現方法，採購端很難判斷風險。[1][2][8][10]',
+          citations: [1, 2, 8, 10],
+        },
+        {
+          text: '對晶片與雲端供應鏈而言，NVIDIA 事件顯示出口合規不能只依賴高階主管口頭保證。董事會、法務、銷售與物流需要一致的責任矩陣、客戶實質受益人資料、轉售監控和例外核准紀錄；否則不同主管在國會或監管程序中的說法不一致，本身就會成為公司治理與信用風險。[11][12][13][16]',
+          citations: [11, 12, 13, 16],
+        },
+      ],
+    },
+    {
+      heading: '未確定處與後續觀察：不要把分批推出、證詞與指控當成終局證據',
+      paragraphs: [
+        {
+          text: 'Dots 要追實際帳號覆蓋、用量與價格限制、第三方提示注入重測、登入支援範圍和誤動作補償。AI 網攻治理要追 FTC 調查事實、CIRCIA 通報規則、聯邦採購、CISA 人力與任何正式法案文本。NVIDIA 案則要追 12 月 3 日參院公開聽證、12 月 9 日機密聽證、12 月 17 日商務部長逐字訪談，以及逐字稿與執法文件是否公開。[1][6][7][9][12][13][16]',
+          citations: [1, 6, 7, 9, 12, 13, 16],
+        },
+        {
+          text: 'AI 日曆已新增 Dots 擴大開放、眾院 AI 網攻聽證與 12 月 9 日黃仁勳機密聽證邀請，Tim Teter 訪談改為已確認，Howard Lutnick 節點由 12 月 10 日公開聽證改為 12 月 17 日宣誓閉門逐字訪談。另核對 AWS re:Invent、NeurIPS 2026、AAAI‑27 與 MWC Barcelona，主辦方日期未見取消或延期。',
+          citations: [],
+        },
+      ],
+    },
+  ],
+  conclusion:
+    '今天的綜合判讀是：AI 能否持續替人工作，最終不只取決於模型有多聰明，而取決於每次授權、身分、工具使用、人工核准與例外決策能否被回放和驗證。Dots 展示常駐代理的產品方向；國會聽證展示攻防雙方都會利用同一類能力；NVIDIA 訪談則展示責任紀錄不足時，治理爭議會如何擴大。下一階段真正有價值的產品與制度，不是再增加一頁原則，而是把最小權限、短效身分、活動日誌、獨立測試、事件通報與管理責任接成同一條可稽核證據鏈。',
+  sources: [
+    { id: 1, name: 'OpenAI Deployment Safety Hub', title: 'Expanding Dots to ChatGPT Plus System Card', url: 'https://deploymentsafety.openai.com/expanding-dots-to-chatgpt-plus', type: '產品範圍與安全評估原始文件' },
+    { id: 2, name: 'OpenAI Help Center', title: 'ChatGPT release notes — December 2, 2026', url: 'https://help.openai.com/en/articles/6825453-chatgpt-release-notes', type: '資格、地區與控制功能原始公告' },
+    { id: 3, name: 'TechCrunch', title: 'OpenAI rolls out Dots agent to ChatGPT Plus', url: 'https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/', type: '推出核對與個人代理市場背景' },
+    { id: 4, name: 'Axios AI+', title: 'Our millionaire futures — Training data', url: 'https://www.axios.com/newsletters/axios-ai-plus-0d04cc24-c6e3-412d-9e44-c2d04fd96d9e', type: 'Plus 與歐洲方案擴張核對' },
+    { id: 5, name: 'Investing.com', title: 'OpenAI widens Dots AI agent rollout to challenge Meta in digital assistants', url: 'https://www.investing.com/news/stock-market-news/openai-widens-dots-ai-agent-rollout-to-challenge-meta-in-digital-assistants-5062016', type: '市場競爭與付費用戶脈絡' },
+    { id: 6, name: 'U.S. House Committee on Oversight and Government Reform', title: 'Defend, Detect, Disclose: Responding to AI-Enabled Cyber Incidents', url: 'https://oversight.house.gov/hearing/defend-detect-disclose-responding-to-ai-enabled-cyber-incidents/', type: '聽證、影片與證詞原始頁面' },
+    { id: 7, name: 'Abundance Institute／Neil Chilson', title: 'Applying Existing Law to AI-Enabled Cyber Incidents', url: 'https://docs.house.gov/meetings/GO/GO05/20261202/119619/HHRG-119-GO05-Wstate-ChilsonN-20261202.pdf', type: '既有法律與窄義務政策立場' },
+    { id: 8, name: 'Palo Alto Networks Unit 42／Sam Rubin', title: 'Written Testimony on Responding to AI-Enabled Cyber Incidents', url: 'https://docs.house.gov/meetings/GO/GO05/20261202/119619/HHRG-119-GO05-Wstate-RubinS-20261202.pdf', type: '事件回應資料與代理防禦建議' },
+    { id: 9, name: 'Americans for Responsible Innovation／Morgan Plummer', title: 'Testimony: Defend, Detect, Disclose', url: 'https://docs.house.gov/meetings/GO/GO05/20261202/119619/HHRG-119-GO05-Wstate-PlummerM-20261202.pdf', type: '強制測試、通報與獨立評估主張' },
+    { id: 10, name: 'Institute for Security and Technology／Nick Leiserson', title: 'Upheaval, Action, Leadership: Meeting the New Era of AI-Enabled Cyber Risk', url: 'https://securityandtechnology.org/virtual-library/testimony/upheaval-action-leadership/', type: '聯邦治理、軟體責任與老舊系統分析' },
+    { id: 11, name: 'U.S. House Foreign Affairs Committee', title: 'NVIDIA General Counsel Tim Teter To Appear Before House Foreign Affairs and Select Committee on CCP', url: 'https://foreignaffairs.house.gov/news/press-releases/media-advisory-nvidia-general-counsel-tim-teter-to-appear-before-house-foreign-affairs-and-select-committee-on-ccp', type: '訪談程序原始公告' },
+    { id: 12, name: 'Associated Press', title: 'Nvidia’s top lawyer contradicts CEO Jensen Huang testimony in widening inquiry', url: 'https://apnews.com/article/jensen-huang-nvidia-trump-lutnick-chinese-spy-8772e75cc4e79ade3701c82ce4a9f697', type: '訪談結果與合規責任矛盾核對' },
+    { id: 13, name: 'Reuters（StreetInsider 轉載）', title: 'US lawmakers say Nvidia lawyer answered questions CEO Huang did not', url: 'https://www.streetinsider.com/Reuters/Lawmakers%2Bset%2Bto%2Bgrill%2BNvidia%2Bgeneral%2Bcounsel%2Bon%2Bchip%2Bsmuggling%2Bto%2BChina/27424110.html', type: '會後採訪與 NVIDIA 回應' },
+    { id: 14, name: 'Axios', title: 'Top Republican alleges larger Nvidia China scandal', url: 'https://www.axios.com/2026/12/03/brian-mast-huang-nvidia-scandal-larger', type: '後續調查範圍與議員立場' },
+    { id: 15, name: 'ABC News', title: 'Nvidia general counsel faces questions from lawmakers about export controls and Chinese smuggling', url: 'https://abcnews.com/US/nvidia-general-counsel-faces-questions-lawmakers-export-controls/story?id=138592889', type: '現場程序與出口管制背景' },
+    { id: 16, name: 'U.S. House Permanent Select Committee on Intelligence', title: 'Request for Jensen Huang to Appear at Classified Hearing on December 9', url: 'https://intelligence.house.gov/wp-content/uploads/2026/12/Jensen-Huang-Letter-Request-Classified-Hearing-120226.pdf', type: '機密聽證邀請原始信函' },
   ],
 };
