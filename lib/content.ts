@@ -29,6 +29,142 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    id: 'nvidia-huang-senate-hearing-2026-12-03',
+    image: '/news/nvidia-huang-senate-hearing.png',
+    imageAlt: '空的美國參院聽證室中，先進 AI 晶片、全球供應鏈、合規文件與鎖頭共同呈現出口管制監督的彩色概念圖',
+    category: 'AI 晶片出口與公司治理',
+    title: '黃仁勳完成參院公開聽證：承認含 NVIDIA 晶片的電腦遭走私，兩黨要求保存紀錄',
+    summary:
+      'NVIDIA 執行長黃仁勳 12 月 3 日在美國參院銀行委員會公開作證近四小時，承認含 NVIDIA 晶片的電腦確實可能被走私到中國，但否認公司明知客戶會轉運仍出售受限晶片。兩黨議員質疑其過往公開說法、董事會揭露與客戶盡職調查；主席 Tim Scott 會後要求保存 2023 年起的出口、政府往來與董事會紀錄。聽證與要求已確認，但議員指控不等於刑事、證券或出口違法已成立。',
+    publishedAt: '2026-12-04 09:54',
+    updatedAt: '2026-12-04 09:54',
+    tags: ['NVIDIA', '黃仁勳', '美國參議院', 'AI 晶片', '出口管制', '中國', '公司治理'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      '參院官方聽證頁、黃仁勳書面證詞與主席紀錄保存函確認程序、公司承諾與後續要求；AP、CBS 與 NPR 分別核對現場問答、兩黨質疑及 NVIDIA 立場。可確認的是公開證詞與紀錄保存要求，不代表 Megaspeed 轉運、情報關係、黃仁勳或 NVIDIA 違法已由法院、SEC、商務部或司法部認定。',
+    body: [
+      {
+        heading: '共同確認的事實：近四小時公開作證，出口合規與公司治理成為主軸',
+        text: '參院銀行委員會 12 月 3 日以「保護美國 AI 優勢：美國出口管制監督」為題公開聽證，唯一證人為 NVIDIA 執行長黃仁勳。參院頁面、書面證詞、AP、CBS 與 NPR 均確認聽證完成；提問橫跨受限晶片流向中國、Megaspeed 客戶盡職調查、與 Alice Huang 的關係、政府往來、董事會知情程度及安全許可。[1][2][4][5][6]',
+        citations: [1, 2, 4, 5, 6],
+      },
+      {
+        heading: '關鍵承認與保留：走私存在，不等於承認 NVIDIA 明知轉運',
+        text: '黃仁勳在聽證中承認，供應鏈下游確有裝載 NVIDIA 晶片的電腦被走私到中國；他同時主張 NVIDIA 沒有把受限晶片賣給公司認為會轉運的客戶，對 Megaspeed 是否涉入仍在調查。書面證詞列出 Fleet Intelligence、新設 Chief Compliance Officer、全球情報副總裁及董事會國安與出口管制監督委員會。這些是公司承諾與黃仁勳的證詞，不是外部機關已驗證的控制成效。[2][4][5][6]',
+        citations: [2, 4, 5, 6],
+      },
+      {
+        heading: '兩黨監督升級：保存紀錄與可能傳票，比政治評語更具程序意義',
+        text: '民主、共和兩黨議員都對過往「沒有晶片轉運證據」的公開說法、客戶追蹤、董事會揭露與政府決策提出尖銳質疑。主席 Tim Scott 會後正式要求 NVIDIA 保存自 2023 年起的出口許可、KYC、終端用途、政府與客戶通訊、內部調查及董事會紀錄，並在 12 月 10 日前確認已下達保存指令；委員會也討論傳喚董事會成員。保存資料是監督程序，不是違法判決。[3][4][5]',
+        citations: [3, 4, 5],
+      },
+      {
+        heading: '綜合判讀',
+        text: '這場聽證把 NVIDIA 的風險從單一主管醜聞推向可稽核的出口治理問題：公司能否證明客戶實質受益人、下游客戶、序號與位置訊號、例外核准、董事會上報及政府接觸彼此一致。對晶片、雲端與代工夥伴而言，口頭「相信客戶」將不足以支撐高風險交易。後續應追保存函回覆、聽證完整逐字紀錄、董事會獨立調查、SEC／司法部／商務部文件、12 月 9 日機密聽證邀請是否成行，以及 12 月 17 日商務部長程序。[1][2][3][4][5][6]',
+        citations: [1, 2, 3, 4, 5, 6],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'U.S. Senate Committee on Banking, Housing, and Urban Affairs', type: '官方公告', title: 'Protecting America’s AI Advantage: Oversight of U.S. Export Controls', url: 'https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls', date: '2026-12-03', reliability: '第一手官方來源', reliabilityNote: '確認公開聽證日期、主題、證人、影片與書面證詞；不代表委員會已作成法律結論。' },
+      { id: 2, name: 'Jensen Huang／U.S. Senate Banking Committee', type: '官方公告', title: 'Statement of Jensen Huang', url: 'https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf', date: '2026-12-03', reliability: '第一手官方來源', reliabilityNote: '黃仁勳在宣誓作證前提交的第一手立場與治理承諾；公司自述尚需外部文件與執法程序核對。' },
+      { id: 3, name: 'U.S. Senator Tim Scott', type: '官方公告', title: 'Sen. Tim Scott issues record preservation letter to NVIDIA', url: 'https://www.scott.senate.gov/media-center/press-releases/sen-tim-scott-issues-record-preservation-letter-to-nvidia/', date: '2026-12-03', reliability: '第一手官方來源', reliabilityNote: '確認紀錄保存範圍與 12 月 10 日回覆期限；保存要求本身不證明違法。' },
+      { id: 4, name: 'Associated Press', type: '新聞', title: 'Nvidia CEO Jensen Huang faces bruising questions over affairs at Senate hearing', url: 'https://apnews.com/article/jensen-huang-nvidia-congress-e590c3898a1126c8bdd5f3ecacbaf9df', date: '2026-12-03', reliability: '可信媒體', reliabilityNote: '兩名具名記者現場核對聽證、走私承認、兩黨質疑與 NVIDIA 抗辯。' },
+      { id: 5, name: 'CBS News', type: '新聞', title: 'Nvidia CEO Jensen Huang faces blistering questions on chip scandal from skeptical senators', url: 'https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/', date: '2026-12-03', reliability: '可信媒體', reliabilityNote: '多名具名記者逐段記錄近四小時問答、傳票討論及商務部長後續程序。' },
+      { id: 6, name: 'NPR／WUSF', type: '新聞', title: 'Nvidia CEO Jensen Huang testifies to Senate committee', url: 'https://www.wusf.org/2026-12-03/nvidia-ceo-jensen-huang-testifies-to-senate-committee', date: '2026-12-03', reliability: '可信媒體', reliabilityNote: '獨立公共媒體核對現場證詞、兩黨立場與出口管制背景。' },
+    ],
+  },
+  {
+    id: 'meta-eu-scam-ads-dsa-2026-12-03',
+    image: '/news/meta-eu-scam-ads-dsa.png',
+    imageAlt: '監管檢視框正在過濾由生成式人臉、破碎金幣與警示符號構成的詐騙廣告卡片，旁側保留通過驗證內容的彩色概念圖',
+    category: '平台監管與 AI 詐騙',
+    title: '歐盟初步認定 Meta 未妥善防堵詐騙廣告：AI 冒名內容成 DSA 執法焦點',
+    summary:
+      '歐盟執委會 12 月 3 日初步認定 Meta 未依《數位服務法》充分評估與降低 Facebook、Instagram 詐騙廣告風險，包含以 AI 生成或操弄內容冒充公眾人物的廣告。執委會稱數百萬則欺騙性廣告已在歐盟形成數十億次曝光；Meta 反駁認定，表示已移除大量詐騙帳號與廣告。這仍是初步程序，Meta 可查閱案卷、提出答辯或承諾，最高 6% 全球年營收罰款尚未成立。',
+    publishedAt: '2026-12-04 09:53',
+    updatedAt: '2026-12-04 09:53',
+    tags: ['Meta', 'Facebook', 'Instagram', '歐盟', 'DSA', '詐騙廣告', '深偽'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      '歐盟執委會公告確認初步認定、調查範圍與可能程序；AP 與 The Guardian 分別取得 Meta 反方說法並核對規模與法律後果；BEUC 與 29 個消費者組織先前申訴提供受影響方的實證背景。可確認的是初步認定與雙方立場，不代表最終違規、罰款金額或每一則廣告的詐騙性已完成裁定。',
+    body: [
+      {
+        heading: '共同確認的事實：執委會聚焦風險評估、偵測與申訴工具',
+        text: '歐盟執委會 12 月 3 日宣布，初步認定 Meta 在 Facebook 與 Instagram 的詐騙廣告風險評估和緩解措施不符 DSA。官方、AP 與 The Guardian 一致指出，爭點包括是否充分理解詐騙規模、是否能識別廣告背後帳號、平台措施是否容易被規避，以及使用者能否直接、有效地回報可疑廣告。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: 'AI 的角色：不是所有詐騙都由 AI 生成，但冒名與深偽擴大執法壓力',
+        text: '執委會特別列出以 AI 生成或其他操弄方式冒充公眾人物的廣告，常用於投資、假商店、賭博或不實醫療宣傳。官方稱調查發現數百萬則欺騙性廣告在歐盟產生數十億次曝光；這能支持問題規模龐大，卻不能把所有平台廣告、每次曝光或所有金融損失都歸因於生成式 AI。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: 'Meta 與消費者立場：移除量很高，仍不能直接回答殘留風險',
+        text: 'Meta 向 AP 與 The Guardian 表示，堅決反對初步認定，並稱近一年移除 1,600 萬個與犯罪詐騙中心相關帳號、1.59 億則詐騙廣告，其中 92% 在使用者回報前處理。消費者組織則指出，先前跨國抽樣仍找到大量疑似詐騙廣告與下架不一致。兩組數字的母體、取樣、分類和時間不同，不能互相抵銷；真正要檢查的是曝光前阻擋、重複違規者、申訴速度與誤判率。[2][3][4]',
+        citations: [2, 3, 4],
+      },
+      {
+        heading: '綜合判讀',
+        text: '此案把 AI 詐騙治理從「內容是否看起來像深偽」推向平台制度：誰能買廣告、實質受益人是否可追、同一詐騙集團能否快速重開帳號、使用者回報是否進入風險模型，以及收入誘因是否削弱執法。Meta 可查閱案卷並提出答辯或承諾；只有最終決定才可能觸發最高全球年營收 6% 的罰款。後續應追公開承諾、廣告透明資料、獨立稽核與受害者補救，而非把初步認定寫成已判罰。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'European Commission', type: '官方公告', title: 'Commission preliminarily finds Meta in breach of the Digital Services Act for failure to protect Instagram and Facebook users from scam advertisements', url: 'https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and', date: '2026-12-03', reliability: '第一手官方來源', reliabilityNote: '確認初步認定、調查範圍與曝光規模；屬執法機關初步結論，仍待 Meta 答辯與最終決定。' },
+      { id: 2, name: 'Associated Press', type: '新聞', title: 'EU regulator: Meta breached the Digital Services Act over scam ads on Facebook and Instagram', url: 'https://apnews.com/article/meta-scam-ads-european-union-fine-c2a5025bc30bd59fc81495f0a5a05774', date: '2026-12-03', reliability: '可信媒體', reliabilityNote: '具名記者核對執委會程序並取得 Meta、BEUC 反應與平台移除數據。' },
+      { id: 3, name: 'The Guardian', type: '新聞', title: 'EU accuses Meta of failing to protect users of its sites from scam ads', url: 'https://www.theguardian.com/technology/2026/dec/03/eu-accuses-meta-failing-to-protect-facebook-instagram-users-scam-ads', date: '2026-12-03', reliability: '可信媒體', reliabilityNote: '布魯塞爾具名記者補足深偽手法、Meta 抗辯、可能罰款與既有調查背景。' },
+      { id: 4, name: 'BEUC／29 個歐洲消費者組織', type: '研究', title: 'Consumer Groups file DSA complaints against Meta, TikTok and Google for failing to curb financial scams', url: 'https://www.beuc.eu/sites/default/files/publications/BEUC-X-2026-046%20Consumer%20Groups%20file%20DSA%20complaints%20against%20Meta%2C%20TikTok%20and%20Google%20for%20failing%20to%20curb%20financial%20scams%20-%20EC.pdf', date: '2026-05-21', reliability: '研究或技術來源', reliabilityNote: '受影響方聯盟的跨國蒐證與正式申訴，提供監管背景；屬倡議與抽樣證據，不等同全平台測量。' },
+    ],
+  },
+  {
+    id: 'post-quantum-transition-ai-warning-2026-12-02',
+    image: '/news/post-quantum-transition.png',
+    imageAlt: '舊式數位鎖穿越發光網路後轉化為多層後量子防護盾，背景帶有 AI 數學光紋的彩色概念圖',
+    category: 'AI 密碼安全與基礎設施',
+    title: '美國政府與八家科技公司加速後量子遷移：AI 發現提高急迫性，但現行密碼未被宣告攻破',
+    summary:
+      '美國國家網路總監辦公室、NSA、CISA 與八家科技公司共同呼籲組織盡快遷移至 NIST 後量子密碼標準。政府稱前沿 AI 的數學能力與業界揭露對密碼系統有實際意涵，但目前評估不是「立即且廣泛」威脅；AP、TIME 與 Axios 指出觸發警告的技術細節仍未公開，且與 Anthropic 本週的格密碼理論研究不是同一件事。方向已確認，具體受影響演算法、可行攻擊與完成期限仍不透明。',
+    publishedAt: '2026-12-04 09:52',
+    updatedAt: '2026-12-04 09:52',
+    tags: ['後量子密碼', 'NSA', 'CISA', 'NIST', 'OpenAI', 'Anthropic', 'Cloudflare', 'AI 資安'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      '美國三個政府機關的聯合聲明與八家科技公司聯合聲明確認政策方向；AP、TIME、Axios 引述獨立密碼學者、Cloudflare 與主管機關補足急迫性和未公開細節；英國 NCSC 釐清 Anthropic 格密碼論文不威脅現行 ML-KEM／ML-DSA。已確認的是遷移呼籲與風險評估，不代表 RSA、橢圓曲線或 NIST 後量子標準已被公開實務攻破。',
+    body: [
+      {
+        heading: '共同確認的事實：政府與八家公司罕見同步支持後量子標準',
+        text: '美國國家網路總監辦公室、NSA、CISA 12 月 2 日表示，前沿 AI 解決複雜數學問題的能力已對數位基礎設施有實際意涵；Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracle 隨後聯合支持組織遷移至 NIST 後量子密碼標準。AP、TIME 與 Axios 均核對這項跨政府與產業行動。[1][2][3][4][5]',
+        citations: [1, 2, 3, 4, 5],
+      },
+      {
+        heading: '風險邊界：不是「網路已被破解」，而是長期遷移不能再拖',
+        text: '政府聲明明確說，近期 AI 進展目前不構成立即且廣泛威脅；AP 訪問的專家也指出，公告不表示現行密碼已普遍失效。急迫性來自兩點：密碼替換需多年，對手可先收集加密資料再等待未來解密；觸發這次警告的業界發現又未公開，外界無法獨立測量攻擊成本、適用演算法與可重現性。[1][3][4][5]',
+        citations: [1, 3, 4, 5],
+      },
+      {
+        heading: '與 Anthropic 研究的關係：同一週、不同證據，不能混為一談',
+        text: '英國 NCSC 表示，Anthropic 本週公開的格密碼研究是重要理論進展，但不威脅已標準化部署的 ML-KEM 與 ML-DSA，現實攻擊所需資源遠超可行範圍。AP 引述英國官員稱，美方警告涉及的未公開發現不同於 Anthropic 論文。把兩者合併成「Claude 已攻破後量子密碼」會同時誇大已知研究、也遮蔽真正未公開風險。[3][6]',
+        citations: [3, 6],
+      },
+      {
+        heading: '綜合判讀',
+        text: '企業現在最務實的工作不是猜測神祕攻擊，而是完成密碼資產盤點、供應商清冊、資料保密年限分類、混合式部署、協定與憑證更新測試，以及可快速更換演算法的 cryptographic agility。高價值資料與關鍵基礎設施應優先，並要求供應商提出可驗收的遷移節點。後續需追 NSA／CISA 是否公開更多技術範圍、Cloudflare 等公司的實際時程、NIST 指引更新及獨立密碼學者的重現，不把保密簡報本身當成攻擊已被證明。[1][2][3][4][5][6]',
+        citations: [1, 2, 3, 4, 5, 6],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Office of the National Cyber Director／NSA／CISA', type: '官方公告', title: 'Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities', url: 'https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf', date: '2026-12-02', reliability: '第一手官方來源', reliabilityNote: '確認政府風險評估與加速遷移方向；沒有公開觸發警告的演算法、樣本或攻擊成本。' },
+      { id: 2, name: 'Amazon／Anthropic／Apple／Cloudflare／Google／Microsoft／OpenAI／Oracle', type: '官方公告', title: 'Joint statement on transition to post-quantum cryptography', url: 'https://openai.com/index/joint-statement-post-quantum-cryptography/', date: '2026-12-02', reliability: '第一手官方來源', reliabilityNote: '確認八家公司共同支持 NIST PQC 遷移；未承諾統一完成期限或公開技術細節。' },
+      { id: 3, name: 'Associated Press', type: '新聞', title: 'OpenAI, Anthropic and Google back US push to tighten digital security standards', url: 'https://apnews.com/article/ai-artificial-intelligence-encryption-security-a3b2a091e71e6ab8c166fe07f1cbe0cf', date: '2026-12-03', reliability: '可信媒體', reliabilityNote: '具名記者核對政府、企業、英國主管機關與獨立研究者立場，並釐清不是現行密碼已全面失效。' },
+      { id: 4, name: 'TIME', type: '新聞', title: 'Why the NSA and Big Tech Are Warning About AI and Encryption', url: 'https://time.com/article/2026/12/03/encryption-ai-cybersecurity-concerns/', date: '2026-12-03', reliability: '可信媒體', reliabilityNote: '具名記者訪問密碼學者並分析未公開發現、系統性遷移成本與網路恐慌之間的差距。' },
+      { id: 5, name: 'Axios', type: '新聞', title: 'Eight tech giants joined the NSA in urgent AI encryption warning', url: 'https://www.axios.com/2026/12/03/tech-giants-join-us-in-urgent-encryption-warning', date: '2026-12-03', reliability: '可信媒體', reliabilityNote: '獨立核對八家公司、政府簡報背景、RSA／橢圓曲線討論與 Cloudflare 立場；部分風險細節仍源自未公開簡報。' },
+      { id: 6, name: 'UK National Cyber Security Centre', type: '技術文件', title: 'NCSC statement on recent post-quantum cryptography research', url: 'https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research', date: '2026-12-01', reliability: '研究或技術來源', reliabilityNote: '國家技術主管機關釐清 Anthropic 論文不威脅現行 ML-KEM／ML-DSA，並維持 2031 高優先系統遷移建議。' },
+    ],
+  },
+  {
     id: 'openai-dots-plus-rollout-2026-12-02',
     image: '/news/openai-dots-plus-rollout.png',
     imageAlt: '主動式個人 AI 代理在雲端協調行事曆、郵件、價格提醒與持續任務的彩色概念圖',
@@ -10670,6 +10806,36 @@ export const articles: Article[] = [
 
 export const calendarEvents = [
   {
+    id: 260,
+    date: '2026-12-10',
+    title: 'NVIDIA 須確認已保存參院指定的出口與董事會紀錄',
+    type: '國會監督',
+    company: '美國參議院銀行委員會／NVIDIA',
+    status: '已確認',
+    format: '紀錄保存確認期限／要求本身不代表公司或個人已被認定違法',
+    source: 'https://www.scott.senate.gov/media-center/press-releases/sen-tim-scott-issues-record-preservation-letter-to-nvidia/',
+  },
+  {
+    id: 259,
+    date: '2026-12-03',
+    title: '歐盟初步認定 Meta 未充分防堵 Facebook、Instagram 詐騙廣告',
+    type: '平台監管與 AI 詐騙',
+    company: 'European Commission／Meta',
+    status: '已確認',
+    format: 'DSA 初步認定／Meta 可答辯或提出承諾；尚非最終裁定或罰款',
+    source: 'https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and',
+  },
+  {
+    id: 258,
+    date: '2026-12-02',
+    title: '美國政府與八家科技公司共同加速後量子密碼遷移',
+    type: 'AI 密碼安全',
+    company: 'ONCD／NSA／CISA／八家科技公司',
+    status: '已確認',
+    format: '共同支持 NIST PQC 標準／政府評估近期 AI 進展不是立即且廣泛威脅',
+    source: 'https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf',
+  },
+  {
     id: 257,
     date: '2026-12-09',
     title: '眾院情報委員會邀請黃仁勳出席 NVIDIA 國安機密聽證',
@@ -11203,12 +11369,12 @@ export const calendarEvents = [
   {
     id: 201,
     date: '2026-12-03',
-    title: '黃仁勳預定出席參院 NVIDIA 晶片出口公開聽證',
+    title: '黃仁勳完成參院 NVIDIA 晶片出口公開聽證',
     type: '國會監督',
     company: '美國參議院銀行委員會／NVIDIA',
-    status: '預計',
-    format: '官方書面證詞已公開／本次執行時尚未到聽證時間，完成狀態待會後確認',
-    source: 'https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf',
+    status: '已確認',
+    format: '近四小時公開聽證已完成／走私承認、公司抗辯與兩黨質疑均須與正式調查結果區分',
+    source: 'https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls',
   },
   {
     id: 200,
@@ -18979,7 +19145,7 @@ export const dailyBriefing20261202 = {
   ],
 };
 
-export const dailyBriefing = {
+export const dailyBriefing20261203 = {
   date: '2026 年 12 月 3 日',
   updatedAt: '10:42',
   readingMinutes: 5,
@@ -19087,5 +19253,116 @@ export const dailyBriefing = {
     { id: 14, name: 'Axios', title: 'Top Republican alleges larger Nvidia China scandal', url: 'https://www.axios.com/2026/12/03/brian-mast-huang-nvidia-scandal-larger', type: '後續調查範圍與議員立場' },
     { id: 15, name: 'ABC News', title: 'Nvidia general counsel faces questions from lawmakers about export controls and Chinese smuggling', url: 'https://abcnews.com/US/nvidia-general-counsel-faces-questions-lawmakers-export-controls/story?id=138592889', type: '現場程序與出口管制背景' },
     { id: 16, name: 'U.S. House Permanent Select Committee on Intelligence', title: 'Request for Jensen Huang to Appear at Classified Hearing on December 9', url: 'https://intelligence.house.gov/wp-content/uploads/2026/12/Jensen-Huang-Letter-Request-Classified-Hearing-120226.pdf', type: '機密聽證邀請原始信函' },
+  ],
+};
+
+export const dailyBriefing = {
+  date: '2026 年 12 月 4 日',
+  updatedAt: '10:12',
+  readingMinutes: 6,
+  title: 'AI 進入制度驗收期：晶片要可追、廣告要可究責、密碼要能遷移',
+  summary:
+    '最近 24 小時共有三件事通過至少三個彼此獨立、免費且可直接閱讀來源門檻：黃仁勳完成美國參院公開聽證，歐盟初步認定 Meta 未充分防堵詐騙廣告，美國政府與八家科技公司共同加速後量子密碼遷移。三案分別把 AI 的硬體供應、平台營收與數位基礎設施推入同一個問題：企業不能只說自己有控制，還要留下能讓監管者、客戶與外部研究者驗證的紀錄。',
+  lead:
+    '今天的三則消息不是新的模型排行榜，而是 AI 產業的制度壓力測試。NVIDIA 必須說明受限晶片如何經客戶與下游流動；Meta 必須證明詐騙廣告能在曝光前被識別、回報與阻斷；網路與雲端業者則要把多年的後量子遷移計畫轉成具體資產盤點與上線節點。[1][2][3][7][8][9][11][12][13] 三案的證據強度也不同：參院證詞和紀錄保存要求已發生，但違法指控未裁定；歐盟只有初步認定，Meta 仍可答辯；密碼警告的政策方向明確，觸發警告的核心技術卻仍未公開。',
+  sections: [
+    {
+      heading: '今日全貌：能力不是唯一資產，證據鏈才決定能否被信任',
+      paragraphs: [
+        {
+          text: '三案分別對應「硬體去了哪裡」「廣告由誰買、如何擴散」「加密資料能保密多久」。它們都需要跨組織紀錄：晶片要串起 KYC、序號、終端用途與例外核准；廣告要串起廣告主身分、素材來源、偵測、申訴與重複違規；密碼要串起演算法、金鑰、憑證、供應商與資料保密年限。只靠公司承諾或單次稽核，都無法覆蓋下游與長期風險。[1][3][7][10][11][12]',
+          citations: [1, 3, 7, 10, 11, 12],
+        },
+        {
+          text: '本次只把聽證、保存函、歐盟初步認定與跨產業遷移呼籲寫成事實。沒有把議員對黃仁勳的指控寫成犯罪成立，沒有把 Meta 的移除數量寫成監管認證，也沒有把保密簡報推論成 RSA、橢圓曲線或 NIST 後量子標準已被公開攻破。[2][3][4][7][8][11][13][14][16]',
+          citations: [2, 3, 4, 7, 8, 11, 13, 14, 16],
+        },
+      ],
+    },
+    {
+      heading: 'NVIDIA 公開聽證：承認供應鏈下游有走私，責任仍待文件釐清',
+      paragraphs: [
+        {
+          text: '黃仁勳在參院銀行委員會公開作證近四小時，承認裝有 NVIDIA 晶片的電腦確有被走私至中國，但主張公司沒有明知客戶會轉運仍出售受限晶片，對 Megaspeed 的調查也尚未完成。NVIDIA 列出 Fleet Intelligence、Chief Compliance Officer、全球情報副總裁與董事會監督委員會等新措施；這能證明公司正在回應，不能證明控制已有效阻止轉運。[1][2][4][5][6]',
+          citations: [1, 2, 4, 5, 6],
+        },
+        {
+          text: '真正具程序意義的後續是主席 Tim Scott 要求保存 2023 年起的出口許可、KYC、終端用途、政府與客戶通訊、內部調查與董事會紀錄，並於 12 月 10 日前確認。若這些紀錄能對上晶片流向、客戶關係與高階主管決策，才可能分辨供應鏈不可控、盡職調查不足、故意忽視或明知違規；在那之前，政治評語與公司否認都不是終局證據。[3][4][5]',
+          citations: [3, 4, 5],
+        },
+      ],
+    },
+    {
+      heading: 'Meta DSA 初步認定：生成式冒名只是表面，廣告主身分與收入誘因才是核心',
+      paragraphs: [
+        {
+          text: '歐盟執委會初步認定 Meta 沒有充分評估和降低 Facebook、Instagram 詐騙廣告風險，包含以 AI 生成或操弄內容冒充公眾人物。執委會稱數百萬則欺騙性廣告產生數十億次曝光，爭點還包括假帳號偵測、措施是否容易規避，以及使用者能否直接回報可疑廣告。[7][8][9]',
+          citations: [7, 8, 9],
+        },
+        {
+          text: 'Meta 表示近一年移除 1,600 萬個與犯罪詐騙中心相關帳號與 1.59 億則詐騙廣告，92% 在回報前處理；BEUC 的跨國蒐證則顯示疑似詐騙廣告仍廣泛存在，且下架結果不一致。兩邊數字的母體和方法不同，不能互相抵銷。執法真正要驗收的是廣告主可追溯性、重開帳號成本、曝光前阻擋、申訴速度、誤判與受害補救。[8][9][10]',
+          citations: [8, 9, 10],
+        },
+      ],
+    },
+    {
+      heading: '後量子遷移：保密發現提高急迫性，但不應用恐慌取代工程',
+      paragraphs: [
+        {
+          text: '美國國家網路總監辦公室、NSA、CISA 與八家科技公司共同支持組織遷移至 NIST 後量子密碼標準。政府說前沿 AI 的數學能力與業界揭露對密碼系統有實際意涵，卻也明確評估近期進展不是立即且廣泛威脅。公告的重點不是叫個人更換一組密碼，而是要求政府、金融、醫療、能源、通訊與雲端業者加速系統級改造。[11][12][13][14][15]',
+          citations: [11, 12, 13, 14, 15],
+        },
+        {
+          text: '英國 NCSC 同時澄清，Anthropic 本週的格密碼論文不威脅現行 ML-KEM、ML-DSA，且美方警告涉及的未公開發現不是同一件事。企業應先完成密碼資產與供應商清冊、資料保密年限分類、混合式部署、回滾與 cryptographic agility；若只因保密簡報宣布「現行加密已失效」，既不準確，也可能讓真正耗時的遷移失去優先順序。[13][14][16]',
+          citations: [13, 14, 16],
+        },
+      ],
+    },
+    {
+      heading: '市場、產業與企業影響：治理成本會進入採購、估值與供應合約',
+      paragraphs: [
+        {
+          text: '晶片供應商將面臨更高的客戶識別、轉售監控與董事會責任成本；社群平台必須把廣告收入與詐騙風險放進同一套可稽核指標；金融、雲端與關鍵基礎設施則需為多年的密碼遷移預留預算、停機窗口和供應商責任。這些費用不再只是資安部門支出，而會影響銷售資格、保險、監管風險、資本成本與產品上市速度。[3][7][11][12]',
+          citations: [3, 7, 11, 12],
+        },
+        {
+          text: '對企業採購端，最實用的共同要求是：高風險供應商要提供可驗收控制、原始紀錄保存期、異常升級門檻、第三方測試範圍與失敗後補救。NVIDIA、Meta 與密碼供應商的案例都顯示，「有政策」和「政策在真實流程中有效」是兩件事；合約應把後者轉成定期證據，而非只接受自我聲明。[2][3][8][10][13][16]',
+          citations: [2, 3, 8, 10, 13, 16],
+        },
+      ],
+    },
+    {
+      heading: '未確定處與後續觀察：只追可驗證節點，不追未公開猜測',
+      paragraphs: [
+        {
+          text: 'NVIDIA 要追 12 月 10 日保存函回覆、董事會獨立調查、SEC／司法部／商務部文件、12 月 9 日機密聽證邀請與 12 月 17 日商務部長程序；Meta 要追案卷答辯、任何承諾、廣告透明資料、最終決定與補救；密碼事件要追 NSA／CISA 技術範圍、Cloudflare 等業者時程、NIST 更新與獨立重現。未公開發現、匿名簡報或議員指控都不能單獨升格成確定事實。[1][3][7][8][11][13][14][16]',
+          citations: [1, 3, 7, 8, 11, 13, 14, 16],
+        },
+        {
+          text: 'AI 日曆已把 12 月 3 日黃仁勳參院聽證由預計改為已確認，新增 Meta DSA 初步認定、政府與八家公司後量子遷移聲明，以及 NVIDIA 12 月 10 日紀錄保存確認期限。另重新核對 AWS re:Invent 最終日、NeurIPS 2026 三地會期、AAAI‑27 與 MWC Barcelona；主辦方資料未顯示延期或取消。',
+          citations: [],
+        },
+      ],
+    },
+  ],
+  conclusion:
+    '今天的綜合判讀是：AI 產業正從「能力展示」進入「制度驗收」。晶片公司要證明產品流向和決策責任，平台要證明營收流程不會反覆獎勵詐騙，基礎設施業者要證明能在威脅成熟前完成密碼替換。三案都沒有終局答案，卻給企業同一個可立即執行的方向：盤點資產與下游、保存原始紀錄、把高風險例外交給明確責任人、讓外部測試有足夠資料，並把遷移與補救寫入可驗收時程。能做到這些的組織，才有資格把「安全與合規」當成競爭優勢，而不只是危機發生後的公關用語。',
+  sources: [
+    { id: 1, name: 'U.S. Senate Banking Committee', title: 'Protecting America’s AI Advantage: Oversight of U.S. Export Controls', url: 'https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls', type: '聽證、影片與證人資料原始頁面' },
+    { id: 2, name: 'Jensen Huang／U.S. Senate Banking Committee', title: 'Statement of Jensen Huang', url: 'https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf', type: '公司立場與治理承諾原始證詞' },
+    { id: 3, name: 'U.S. Senator Tim Scott', title: 'Sen. Tim Scott issues record preservation letter to NVIDIA', url: 'https://www.scott.senate.gov/media-center/press-releases/sen-tim-scott-issues-record-preservation-letter-to-nvidia/', type: '紀錄保存範圍與期限' },
+    { id: 4, name: 'Associated Press', title: 'Nvidia CEO Jensen Huang faces bruising questions over affairs at Senate hearing', url: 'https://apnews.com/article/jensen-huang-nvidia-congress-e590c3898a1126c8bdd5f3ecacbaf9df', type: '現場問答與兩黨質疑核對' },
+    { id: 5, name: 'CBS News', title: 'Nvidia CEO Jensen Huang faces blistering questions on chip scandal from skeptical senators', url: 'https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/', type: '逐段問答與後續程序' },
+    { id: 6, name: 'NPR／WUSF', title: 'Nvidia CEO Jensen Huang testifies to Senate committee', url: 'https://www.wusf.org/2026-12-03/nvidia-ceo-jensen-huang-testifies-to-senate-committee', type: '獨立公共媒體核對與政策背景' },
+    { id: 7, name: 'European Commission', title: 'Commission preliminarily finds Meta in breach of the Digital Services Act', url: 'https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and', type: 'DSA 初步認定原始公告' },
+    { id: 8, name: 'Associated Press', title: 'EU regulator: Meta breached the Digital Services Act over scam ads', url: 'https://apnews.com/article/meta-scam-ads-european-union-fine-c2a5025bc30bd59fc81495f0a5a05774', type: 'Meta 抗辯、程序與平台數字核對' },
+    { id: 9, name: 'The Guardian', title: 'EU accuses Meta of failing to protect users of its sites from scam ads', url: 'https://www.theguardian.com/technology/2026/dec/03/eu-accuses-meta-failing-to-protect-facebook-instagram-users-scam-ads', type: '深偽手法、法律後果與消費者風險' },
+    { id: 10, name: 'BEUC／29 個歐洲消費者組織', title: 'Consumer Groups file DSA complaints against platforms for failing to curb financial scams', url: 'https://www.beuc.eu/sites/default/files/publications/BEUC-X-2026-046%20Consumer%20Groups%20file%20DSA%20complaints%20against%20Meta%2C%20TikTok%20and%20Google%20for%20failing%20to%20curb%20financial%20scams%20-%20EC.pdf', type: '受影響方跨國蒐證與申訴' },
+    { id: 11, name: 'ONCD／NSA／CISA', title: 'Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities', url: 'https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf', type: '政府風險評估與遷移方向' },
+    { id: 12, name: '八家科技公司聯合聲明', title: 'Joint statement on transition to post-quantum cryptography', url: 'https://openai.com/index/joint-statement-post-quantum-cryptography/', type: '產業共同支持 NIST PQC 遷移' },
+    { id: 13, name: 'Associated Press', title: 'OpenAI, Anthropic and Google back US push to tighten digital security standards', url: 'https://apnews.com/article/ai-artificial-intelligence-encryption-security-a3b2a091e71e6ab8c166fe07f1cbe0cf', type: '政府、產業與英國主管機關核對' },
+    { id: 14, name: 'TIME', title: 'Why the NSA and Big Tech Are Warning About AI and Encryption', url: 'https://time.com/article/2026/12/03/encryption-ai-cybersecurity-concerns/', type: '密碼學者觀點與遷移成本分析' },
+    { id: 15, name: 'Axios', title: 'Eight tech giants joined the NSA in urgent AI encryption warning', url: 'https://www.axios.com/2026/12/03/tech-giants-join-us-in-urgent-encryption-warning', type: '政府簡報背景與業界時程線索' },
+    { id: 16, name: 'UK National Cyber Security Centre', title: 'NCSC statement on recent post-quantum cryptography research', url: 'https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research', type: 'Anthropic 研究與現行 PQC 風險釐清' },
   ],
 };
