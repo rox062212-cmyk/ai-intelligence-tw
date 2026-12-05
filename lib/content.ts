@@ -29,6 +29,185 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    id: 'youtube-ai-music-payouts-2026-12-04',
+    image: '/news/youtube-ai-music-payouts.png',
+    imageAlt: '人類歌聲與合成音樂流經標示閘門，聲紋盾牌保護歌手並將訂閱分潤導向人類創作者的彩色概念圖',
+    category: 'AI 音樂與平台分潤',
+    title: 'YouTube 排除全 AI 音樂的訂閱分潤：新增歌手聲紋偵測，但不全面下架',
+    summary:
+      'YouTube 12 月 4 日宣布三項 AI 音樂措施：完全由 AI 生成的曲目將不再分配 YouTube Premium 與 YouTube Music 訂閱收入；參與計畫的歌手可用新工具偵測模仿其歌聲的生成內容並選擇是否要求移除；平台也會標示 AI 參與程度並降低低品質生成曲目在推薦中的擴散。政策不是全面禁止 AI 音樂，AI 輔助作品不會因此自動失去收入，廣告分潤仍受既有原創與反垃圾規則約束。',
+    publishedAt: '2026-12-05 14:09',
+    updatedAt: '2026-12-05 14:09',
+    tags: ['YouTube', 'YouTube Music', 'AI 音樂', '訂閱分潤', '聲音深偽', '創作者權利'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'YouTube 官方公告與說明文件確認訂閱分潤排除、歌聲相似度偵測、標示與推薦方向；Axios、Engadget 與 Los Angeles Times 分別核對政策範圍、廣告收入可能性、非全面下架及藝人控制。已確認的是政策開始分批推出，不代表所有 AI 相關音樂都會停權、廣告收入一律歸零，或偵測工具已能無誤辨識所有生成音訊。',
+    body: [
+      {
+        heading: '共同確認的事實：分潤、聲紋控制與推薦同時調整',
+        text: 'YouTube 官方、Axios、Engadget 與 Los Angeles Times 均確認，平台正把「完全由 AI 生成」的曲目排除於音樂訂閱收入池，同時向參與計畫的歌手與代表推出歌聲相似度偵測，讓權利人可要求移除或保留被偵測內容。YouTube 也表示會標示 AI 顯著參與的歌曲，並降低低品質生成曲目在 YouTube 與 YouTube Music 推薦中的擴散。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '政策邊界：不是全面禁令，也不是所有 AI 輔助創作都失去收入',
+        text: 'Axios 取得 YouTube 音樂業務主管 Waleed Diab 的說明：全 AI 曲目仍可能依一般規則取得廣告收入，平台並未像 Tidal 一樣宣布整類下架；使用 Lyria 或其他工具協助創作，也不等於自動失去推薦或收入。官方分類把「全 AI」「部分 AI」「無 AI」分開，並列出 AI 生成單一樂器層、協助旋律或僅生成音樂錄影帶畫面等部分使用案例。[2][5]',
+        citations: [2, 5],
+      },
+      {
+        heading: '執行難題：分類、誤判、申訴與廣告收入仍未完全透明',
+        text: '官方說明要求音樂夥伴透過 DDEX、CSV 或 YouTube Studio 揭露生成式 AI 使用，平台也可結合其他訊號自行判定；但尚未公布整體覆蓋時程、錯誤率、申訴速度、違規反覆上架處理或訂閱池重新分配方式。Engadget 指出，廣告收入仍須符合「真實、原創、非大量重複或操弄」等既有規則；聲紋工具目前提供移除選擇，還不能直接把模仿內容轉成權利人可分潤資產。[1][2][3][5]',
+        citations: [1, 2, 3, 5],
+      },
+      {
+        heading: '綜合判讀',
+        text: 'YouTube 選擇的不是「允許或禁止 AI」二分法，而是把辨識、曝光、收入與人格權分成不同控制層。這能降低大量低成本曲目稀釋訂閱池的誘因，同時保留 AI 輔助創作空間；風險則是分類權集中在平台，透明度和申訴機制會直接影響真正創作者。後續應追分批推出範圍、第三方音訊測試、誤判救濟、廣告分潤細節、聲紋工具資格，以及平台是否公開 AI 曲目數量與推薦影響。[1][2][3][4][5]',
+        citations: [1, 2, 3, 4, 5],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'YouTube', type: '官方公告', title: 'How we’re protecting and rewarding artists as AI changes music', url: 'https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/', date: '2026-12-04', reliability: '第一手官方來源', reliabilityNote: '確認訂閱分潤、歌聲偵測、標示與推薦政策；屬平台自述，未提供整體偵測正確率與覆蓋統計。' },
+      { id: 2, name: 'Axios', type: '新聞', title: 'YouTube cuts AI-generated music payouts, launches vocal likeness detection', url: 'https://www.axios.com/2026/12/04/youtube-ai-music-artist-protections', date: '2026-12-04', reliability: '可信媒體', reliabilityNote: '具名記者直接訪問 YouTube 全球錄製音樂業務主管，釐清不是全面下架、廣告收入仍可能存在及 AI 輔助作品邊界。' },
+      { id: 3, name: 'Engadget', type: '新聞', title: 'YouTube is cutting off AI music from subscription revenue', url: 'https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue/', date: '2026-12-04', reliability: '可信媒體', reliabilityNote: '獨立核對分潤與聲紋工具，補充廣告收入仍受既有原創與反大量重複內容規則限制。' },
+      { id: 4, name: 'Los Angeles Times', type: '新聞', title: 'How recording artists are combating deep fakes on YouTube', url: 'https://www.latimes.com/entertainment-arts/business/story/2026-12-04/how-recording-artists-are-combating-deep-fakes-on-youtube', date: '2026-12-04', reliability: '可信媒體', reliabilityNote: '具名娛樂產業記者核對歌聲深偽偵測、推薦調整與訂閱收入排除，提供藝人權利脈絡。' },
+      { id: 5, name: 'YouTube Help', type: '技術文件', title: 'Disclose Gen AI usage for music content', url: 'https://support.google.com/youtube/answer/17124251?hl=en', date: '2026-12-04', reliability: '第一手官方來源', reliabilityNote: '定義全 AI、部分 AI、無 AI 的申報方式與案例；與 YouTube 同一組織，僅用於執行細節，不作獨立來源計數。' },
+    ],
+  },
+  {
+    id: 'dumfries-house-ai-principles-2026-12-04',
+    image: '/news/dumfries-house-ai-principles.png',
+    imageAlt: '多方參與者圍繞透明 AI 核心，由人類雙手握住方向環並連結安全、公平、教育與環境符號的彩色概念圖',
+    category: '國際 AI 治理',
+    title: '英王與科技公司公布十項 AI 原則：共識聚焦人類控制，但不具監管效力',
+    summary:
+      '英王查爾斯三世與 Ditchley Foundation 12 月 4 日在白金漢宮公布 Dumfries House Principles，參與討論者包括 Google DeepMind、NVIDIA、OpenAI、Anthropic、Microsoft、Amazon，以及政府、學界與公民社會人士。十項原則主張 AI 應安全、誠實、透明，以人與環境為中心，公平分配利益與負擔，並由人類對重大決定負責。它是自願價值框架，不是法規、公司合約或具查核與處分機制的制度。',
+    publishedAt: '2026-12-05 14:08',
+    updatedAt: '2026-12-05 14:08',
+    tags: ['Dumfries House Principles', '英國', 'AI 治理', 'Google DeepMind', 'NVIDIA', 'OpenAI', 'Anthropic'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'Ditchley Foundation 原始公告確認框架、形成過程、參與群體與非監管定位；AP、Reuters 與 The Guardian 獨立核對白金漢宮活動、十項原則、科技公司參與與人類控制主軸。已確認的是原則發布與參與討論，不代表各公司承擔可執行法律義務、完成獨立稽核，或已把所有原則寫入產品政策。',
+    body: [
+      {
+        heading: '共同確認的事實：三個月閉門討論後公布十項共同原則',
+        text: 'Ditchley Foundation、AP、Reuters 與 The Guardian 均確認，英王查爾斯三世在白金漢宮主持發布 Dumfries House Principles。框架源自九月在蘇格蘭 Dumfries House 的會議，後續由 Ditchley 協調科技公司、政府、學界、公民社會與慈善領域的保密討論；Google DeepMind、NVIDIA、OpenAI、Anthropic、Microsoft、Amazon 等組織有人員參與。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '共同價值：安全、透明、公平與重大決策的人類責任',
+        text: '十項原則把 AI 視為人類進步工具，同時要求前沿研發保持審慎、系統在設計上安全誠實透明、利益與負擔公平分配，並擴大有尊嚴的工作與教育機會。AP 與 Reuters 特別指出，重大後果的決定仍應由人類掌控與承擔責任；這比單純追求能力或市場速度更接近一份跨部門價值底線。[2][3][4]',
+        citations: [2, 3, 4],
+      },
+      {
+        heading: '限制與不同觀點：共同語言不等於法規或可驗收承諾',
+        text: '主辦方明確說明，原則不是用來制定監管制度，也無法解決 AI 最終形態與人類自我理解等所有倫理問題。參與者的公開歡迎可證明政治與產業共識，但公告沒有列出每家公司的正式簽署義務、具體期限、外部稽核、違反後果或受影響者救濟。AP 引述英國研究者認為，英國可利用不直接參與美中競爭的地位協調對話；這仍是外交與規範影響力判讀，不是執法權。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '綜合判讀',
+        text: '這份原則的價值在於讓前沿實驗室、硬體業者與公共機構對「人類控制」使用同一套語言；不足之處則是缺乏可測量門檻。企業若要把它轉成治理，至少應公開高風險用途清單、能力與事故通報門檻、外部評估範圍、董事會責任、受影響者申訴與修復時程。後續應追參與公司是否逐項對應既有政策、是否公布年度進度、以及英國或其他政府會否把部分原則轉為採購或監管要求。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'The Ditchley Foundation', type: '官方公告', title: 'Ditchley launches the Dumfries House Principles on AI', url: 'https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai', date: '2026-12-04', reliability: '第一手官方來源', reliabilityNote: '確認原則、形成過程、參與群體與非監管定位；屬主辦方說明，未提供逐公司可執行義務。' },
+      { id: 2, name: 'Associated Press', type: '新聞', title: 'King Charles III and tech leaders unveil principles to head off existential risks of AI', url: 'https://apnews.com/article/king-charles-iii-royals-ai-5f2f92509d12c167bd21d9f0964b2625', date: '2026-12-04', reliability: '可信媒體', reliabilityNote: '具名記者現場核對發布、科技公司參與、十項原則內容與英國協調角色的外部觀點。' },
+      { id: 3, name: 'Reuters（LSE 免費轉載）', type: '新聞', title: 'King Charles and tech giants set out principles for human-centred AI', url: 'https://www.lse.co.uk/news/king-charles-and-tech-giants-set-out-principles-for-human-centred-ai-antfga0v5yi12v6.html', date: '2026-12-04', reliability: '可信媒體', reliabilityNote: '獨立核對活動、十項原則、人類責任、公平分配及非監管性質，並取得參與者公開回應。' },
+      { id: 4, name: 'The Guardian', type: '新聞', title: 'King Charles gathers tech bosses and prime minister at Buckingham Palace for AI summit', url: 'https://www.theguardian.com/media/live/2026/dec/04/us-donald-trump-bbc-plan-extend-licence-fee-netflix-prime-subscribers-latest-news-updates', date: '2026-12-04', reliability: '可信媒體', reliabilityNote: '現場新聞更新核對白金漢宮活動、參與企業與安全、透明、公平、環境等原則內容。' },
+    ],
+  },
+  {
+    id: 'qwen4-35b-a3b-open-weights-2026-12-04',
+    image: '/news/qwen4-35b-a3b.png',
+    imageAlt: '文字、影像與影片流進模組化專家模型核心，再連結多種運算晶片與開放模型套件的彩色概念圖',
+    category: '開放權重多模態模型',
+    title: '阿里釋出 Qwen4-35B-A3B 開放權重：多硬體首日支援，品質仍待獨立重測',
+    summary:
+      '阿里巴巴 Qwen 團隊 12 月 4 日在 Hugging Face 與 ModelScope 釋出 Qwen4-35B-A3B，採 Apache 2.0，支援文字、影像、影片輸入與原生 100 萬 token 上下文。模型約有 350 億主參數、每 token 啟用約 38 億，另有約 205 億 n-gram 嵌入參數；Hugging Face、vLLM 與 AMD 同日提供多框架與多晶片支援。發布與可執行性已確認，但多數品質圖表仍出自 Qwen，自主本機測試只覆蓋特定量化與硬體配置。',
+    publishedAt: '2026-12-05 14:07',
+    updatedAt: '2026-12-05 14:07',
+    tags: ['Qwen4', 'Alibaba', '開放權重', '多模態', 'vLLM', 'AMD', '長上下文'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'Qwen 原始儲存庫與模型卡確認權重、授權與架構；Hugging Face、vLLM、AMD 分別確認框架與硬體支援；WumboLabs 提供可追溯的單機量化測試，On The Wire 釐清官方基準尚未獲全面獨立驗證。可確認模型可下載與多平台啟動，不代表 100 萬 token 在所有硬體與任務皆可靠，也不能把供應商排行榜視為普遍品質結論。',
+    body: [
+      {
+        heading: '共同確認的事實：首個 Qwen4 開放模型以 Apache 2.0 釋出',
+        text: 'Qwen GitHub、Hugging Face、vLLM、AMD 與 On The Wire 均確認，Qwen4-35B-A3B 已在 Hugging Face Hub 與 ModelScope 提供權重，授權為 Apache 2.0。模型原生處理文字、影像與影片並輸出文字，標示 100 萬 token 上下文；主模型約 350 億參數，每 token 啟用約 38 億，另以約 205 億參數的分層 n-gram 嵌入擴充容量。[1][2][3][4][6]',
+        citations: [1, 2, 3, 4, 6],
+      },
+      {
+        heading: '工程價值：把容量放在低頻查表，並跨 NVIDIA、AMD、T-Head 部署',
+        text: 'Hugging Face 列出 Transformers、llama.cpp、vLLM、SGLang、MLX 等首日支援；vLLM 把大型 n-gram 表移到主機記憶體，只在每個 token 查少量列，並讓稀疏注意力的 100 萬 token KV cache 降到約 8 GiB。AMD 表示 BF16 與 FP8 checkpoint 可在單張 MI350X 或 MI355X 啟動，並公布特定併發與核心優化數據。這些結果證明可部署路徑存在，但數字仍依賴指定軟硬體、量化與取樣設定。[2][3][4]',
+        citations: [2, 3, 4],
+      },
+      {
+        heading: '獨立證據與限制：本機可跑不等於品質、長上下文與成本都已驗證',
+        text: 'WumboLabs 公開了 AMD Radeon AI PRO R9700、llama.cpp、特定 GGUF 量化的檔案雜湊、執行設定與速度測試，能獨立支持「量化版本可在消費級／工作站硬體運行」；它也明確把結果標為單一部署 benchmark，不是模型品質、完整上下文或服務建議。On The Wire 指出，發布時的主要能力比較仍是 Qwen 自己的圖表，尚缺跨資料集、跨語言與安全評測的全面重跑。[5][6]',
+        citations: [5, 6],
+      },
+      {
+        heading: '綜合判讀',
+        text: 'Qwen4-35B-A3B 的重要性不只在分數，而是同時把開放授權、影像／影片輸入、超長上下文與多硬體支援推到較小的啟用參數規模。它可能降低在地部署與特定代理工作負載的門檻，也會把瓶頸轉向主機記憶體、資料搬移、量化誤差與視覺前處理。採用者應先用自身語言、長文件、影像影片、安全與工具任務重測，再比較整機記憶體、首 token 延遲、持續吞吐與授權合規，不宜直接採用發布圖表作採購結論。[1][2][3][4][5][6]',
+        citations: [1, 2, 3, 4, 5, 6],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Alibaba Qwen Team', type: '技術文件', title: 'QwenLM/Qwen4', url: 'https://github.com/QwenLM/Qwen4', date: '2026-12-04', reliability: '第一手官方來源', reliabilityNote: '確認發布日期、下載位置與官方架構說明；能力數字屬開發者自述。' },
+      { id: 2, name: 'Hugging Face', type: '技術文件', title: 'Welcome Qwen 4: Cutting-edge intelligence on-device', url: 'https://huggingface.co/blog/qwen4', date: '2026-12-04', reliability: '研究或技術來源', reliabilityNote: '發布合作夥伴提供架構拆解、授權與框架支援；官方基準仍主要取自 Qwen。' },
+      { id: 3, name: 'vLLM Team／Inferact', type: '技術文件', title: 'Qwen4-35B-A3B on vLLM: Day-0 Support', url: 'https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b', date: '2026-12-04', reliability: '研究或技術來源', reliabilityNote: '開源推論框架團隊提供實作、硬體支援與特定測試條件；效能不可外推至所有負載。' },
+      { id: 4, name: 'AMD', type: '技術文件', title: 'Qwen4-35B-A3B on AMD Instinct GPUs: Day 0 support and optimization', url: 'https://www.amd.com/en/developer/resources/technical-articles/2026/day-0-support-for-qwen-4-0-on-amd-instinct-gpus.html', date: '2026-12-04', reliability: '研究或技術來源', reliabilityNote: '硬體供應商確認 MI350 系列部署與優化數據；屬自家平台測試，需第三方重跑。' },
+      { id: 5, name: 'WumboLabs／LocalMaxxing', type: '研究', title: 'Qwen4-35B-A3B evaluation and deployment evidence', url: 'https://wumbolabs.dev/evaluations/qwen4-35b-a3b/', date: '2026-12-04', reliability: '研究或技術來源', reliabilityNote: '提供檔案雜湊、硬體、執行參數與單機量化測試；範圍有限，不能代表一般模型品質或百萬上下文。' },
+      { id: 6, name: 'On The Wire', type: '新聞', title: 'Alibaba’s Qwen team releases Qwen4-35B-A3B open weights under Apache 2.0', url: 'https://onthewire.ai/article/alibaba-s-qwen-team-releases-qwen4-35b-a3b-open-weights-under-apache-2-0', date: '2026-12-04', reliability: '可信媒體', reliabilityNote: '編輯分析核對權重、授權與官方比較，並清楚標示發布時尚缺全面獨立結果。' },
+    ],
+  },
+  {
+    id: 'google-pillowfort-ai-game-canvas-2026-12-03',
+    image: '/news/google-pillowfort.png',
+    imageAlt: '創作者用觸控筆直接圈選可遊玩的 2D 與 3D 遊戲世界，周圍素材、角色與程式模組即時更新的彩色概念圖',
+    category: 'AI 遊戲創作工具',
+    title: 'Google Labs 推出 Pillowfort：可在遊戲畫面直接圈選修改，仍限七國早期預覽',
+    summary:
+      'Google Labs 12 月 3 日推出 Pillowfort 早期實驗，以 Gemini 4 生成與修改可在瀏覽器遊玩的 2D、3D 遊戲。創作者可從文字構想、草圖、資產或他人作品開始，直接在運行中的畫面圈選、繪圖與留言，分享可玩連結、允許重混，或匯出完整 ZIP。首波只開放美國、印度、日本、墨西哥、奈及利亞、巴基斯坦、菲律賓的 18 歲以上使用者，其他地區候補；品質、授權、安全與長期商業條款仍待實測。',
+    publishedAt: '2026-12-05 14:06',
+    updatedAt: '2026-12-05 14:06',
+    tags: ['Google Labs', 'Pillowfort', 'Gemini 4', '遊戲開發', 'Vibe Coding', '2D', '3D'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'Google 原始公告確認功能、合作測試者、資料使用說法與開放地區；TechCrunch、The Verge 與 XenoSpectrum 分別核對操作、合作、分享與地區限制。發布與功能範圍已確認，但外部報導多依賴產品展示，尚無長期專案、複雜遊戲、匯出程式品質、資產授權或大量協作的獨立壓力測試。',
+    body: [
+      {
+        heading: '共同確認的事實：從提示、草圖或重混開始，輸出可玩專案',
+        text: 'Google、TechCrunch、The Verge 與 XenoSpectrum 均確認，Pillowfort 是以 Gemini 4 為基礎的瀏覽器遊戲創作畫布，可建立、修改、分享與匯出 2D、3D 遊戲。使用者可回答機制、玩家與美術風格問題，輸入文字或上傳草圖和資產，也可從展示作品建立自己的可編輯副本。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '介面差異：把對話式生成改成畫面內指示與即時試玩',
+        text: 'Pillowfort 讓創作者在遊戲運行時暫停，直接圈選、繪圖、釘選留言，再搭配自然語言要求修改；處理更新時仍可繼續試玩。專案可用連結分享、讓他人重混，或匯出完整 ZIP。Google 表示上傳素材不會用於模型訓練；直接發布到 Playground 則列為未來數月功能，而非現已完成。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '限制與不同來源修正：早期實驗、地區有限，合作名單也曾更正',
+        text: '首波只向七國 18 歲以上使用者推出，其他地區進候補名單，台灣不在首批。XenoSpectrum 查到免費預覽中專案預設私密、連結觀看需符合資格並登入，重混預設關閉。The Verge 另更正 Google 初始資料中的合作方名稱：參與的是 ustwo studios，而非 Monument Valley 開發商 ustwo Games。這類修正提醒外界，展示內容與合作敘述仍需逐項核對。[1][3][4]',
+        citations: [1, 3, 4],
+      },
+      {
+        heading: '綜合判讀',
+        text: 'Pillowfort 把生成式遊戲工具從「聊天後等待一版結果」推向在可玩畫面中指示、測試、重混和接手程式碼，可能縮短原型迭代並讓非程式角色更直接參與。但真正決定能否進入製作流程的，不是範例遊戲，而是匯出程式可維護性、版本控制、多人衝突、第三方資產授權、效能、內容安全與平台條款。後續應追台灣開放、Playground 發布、Unity Spark 連接，以及獨立開發者對大型專案和失敗案例的測試。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Google Labs', type: '官方公告', title: 'Try Pillowfort, an experimental game creation tool built with game creators', url: 'https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/', date: '2026-12-03', reliability: '第一手官方來源', reliabilityNote: '確認產品、功能、合作測試者、上傳素材說法與開放地區；品質與可靠度屬供應商自述。' },
+      { id: 2, name: 'TechCrunch', type: '新聞', title: 'Google’s newest app is a collaborative game builder, Pillowfort', url: 'https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/', date: '2026-12-03', reliability: '可信媒體', reliabilityNote: '具名記者核對建立方式、畫面內標註、背景更新、協作、分享與 ZIP 匯出。' },
+      { id: 3, name: 'The Verge', type: '新聞', title: 'Google has a new game-making tool for co-creation with AI', url: 'https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming', date: '2026-12-03', reliability: '可信媒體', reliabilityNote: '具名記者核對功能、首發地區與其他競品，並公開更正合作工作室名稱。' },
+      { id: 4, name: 'XenoSpectrum', type: '新聞', title: 'Google Labs Launches Pillowfort, an AI Game Maker You Can Edit by Drawing on the Screen as You Play', url: 'https://xenospectrum.com/en/google-pillowfort-game-creation/', date: '2026-12-04', reliability: '可信媒體', reliabilityNote: '日本科技媒體補查首發可用性、分享登入、私密預設、重混控制與 Playground 關係。' },
+    ],
+  },
+  {
     id: 'nvidia-huang-senate-hearing-2026-12-03',
     image: '/news/nvidia-huang-senate-hearing.png',
     imageAlt: '空的美國參院聽證室中，先進 AI 晶片、全球供應鏈、合規文件與鎖頭共同呈現出口管制監督的彩色概念圖',
@@ -10806,6 +10985,46 @@ export const articles: Article[] = [
 
 export const calendarEvents = [
   {
+    id: 264,
+    date: '2026-12-04',
+    title: 'YouTube 排除全 AI 曲目的訂閱分潤並推出歌聲相似度偵測',
+    type: 'AI 音樂與平台政策',
+    company: 'YouTube／YouTube Music',
+    status: '已確認',
+    format: '分批推出／全 AI 曲目退出訂閱收入池，不等於全面下架或所有 AI 輔助作品失去收入',
+    source: 'https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/',
+  },
+  {
+    id: 261,
+    date: '2026-12-04',
+    title: 'Ditchley Foundation 公布十項 Dumfries House AI 原則',
+    type: '國際 AI 治理',
+    company: 'The Ditchley Foundation／AI 產業與公共領域參與者',
+    status: '已確認',
+    format: '自願人類中心原則／不是監管制度，未設定逐公司稽核、期限或違反後果',
+    source: 'https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai',
+  },
+  {
+    id: 262,
+    date: '2026-12-04',
+    title: 'Alibaba Qwen 團隊釋出 Qwen4-35B-A3B 開放權重',
+    type: '開放權重模型',
+    company: 'Alibaba Qwen Team／Hugging Face／開源推論生態',
+    status: '已確認',
+    format: 'Apache 2.0／文字、影像、影片輸入與 1M context；供應商品質基準待全面獨立重測',
+    source: 'https://github.com/QwenLM/Qwen4',
+  },
+  {
+    id: 263,
+    date: '2026-12-03',
+    title: 'Google Labs 推出 Pillowfort AI 遊戲創作早期預覽',
+    type: 'AI 遊戲創作工具',
+    company: 'Google Labs',
+    status: '已確認',
+    format: '七國 18 歲以上首發／其他地區候補；Playground 直接發布仍待未來更新',
+    source: 'https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/',
+  },
+  {
     id: 260,
     date: '2026-12-10',
     title: 'NVIDIA 須確認已保存參院指定的出口與董事會紀錄',
@@ -19256,7 +19475,7 @@ export const dailyBriefing20261203 = {
   ],
 };
 
-export const dailyBriefing = {
+export const dailyBriefing20261204 = {
   date: '2026 年 12 月 4 日',
   updatedAt: '10:12',
   readingMinutes: 6,
@@ -19364,5 +19583,132 @@ export const dailyBriefing = {
     { id: 14, name: 'TIME', title: 'Why the NSA and Big Tech Are Warning About AI and Encryption', url: 'https://time.com/article/2026/12/03/encryption-ai-cybersecurity-concerns/', type: '密碼學者觀點與遷移成本分析' },
     { id: 15, name: 'Axios', title: 'Eight tech giants joined the NSA in urgent AI encryption warning', url: 'https://www.axios.com/2026/12/03/tech-giants-join-us-in-urgent-encryption-warning', type: '政府簡報背景與業界時程線索' },
     { id: 16, name: 'UK National Cyber Security Centre', title: 'NCSC statement on recent post-quantum cryptography research', url: 'https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research', type: 'Anthropic 研究與現行 PQC 風險釐清' },
+  ],
+};
+
+export const dailyBriefing = {
+  date: '2026 年 12 月 5 日',
+  updatedAt: '14:09',
+  readingMinutes: 6,
+  title: 'AI 進入共同規則與實作分流：治理要可驗收，開放模型與創作工具加速下放',
+  summary:
+    '最近 24 小時共有四件事通過至少三個彼此獨立、免費且可直接閱讀來源門檻：Dumfries House 公布十項人類中心 AI 原則，Alibaba Qwen 釋出 Qwen4-35B-A3B 開放權重，Google Labs 推出可在遊戲畫面直接修改的 Pillowfort，YouTube 把全 AI 音樂排除於訂閱分潤並推出歌聲相似度偵測。四案共同顯示，AI 一面透過開放權重與新介面下放能力，一面由平台與跨部門原則重新分配責任、收入與控制權。',
+  lead:
+    '今天不是單一模型競賽，而是四種制度同時成形：國際倡議提出人類控制的共同語言；開放模型把多模態與長上下文帶到更多硬體；創作工具把提示式生成改成畫面內協作；音樂平台則直接調整曝光、人格權與收入。[1][2][5][6][7][11][12][13][15][16][17] 但證據邊界必須分清：自願原則不是法規，Qwen 的主要品質圖表仍多為供應商自測，Pillowfort 仍是七國早期預覽，YouTube 也沒有全面禁止 AI 音樂。',
+  sections: [
+    {
+      heading: '今日全貌：能力快速下放，治理開始決定誰能控制、獲利與申訴',
+      paragraphs: [
+        {
+          text: '四則消息可以排成一條鏈：Qwen4 降低在地部署與多硬體推論門檻；Pillowfort 把模型能力封裝成非程式角色也能使用的遊戲畫布；YouTube 面對大量生成內容後，把辨識結果連到推薦、分潤與聲音人格權；Dumfries House 原則則試圖替這些具體制度提供「安全、透明、公平、人類負責」的上位語言。[1][3][5][6][7][11][12][15][16]',
+          citations: [1, 3, 5, 6, 7, 11, 12, 15, 16],
+        },
+        {
+          text: '本次只把公開發布、可下載權重、可核對產品範圍與正式平台政策寫成事實。沒有把科技公司出席原則發布視為法律承諾，沒有把 Qwen 官方基準視為全面勝出，也沒有把 Pillowfort 展示片等同成熟製作環境，或把 YouTube 的訂閱池排除寫成廣告收入歸零與全面下架。[1][5][9][10][11][13][15][16][17][19]',
+          citations: [1, 5, 9, 10, 11, 13, 15, 16, 17, 19],
+        },
+      ],
+    },
+    {
+      heading: 'Dumfries House 原則：跨產業取得共同語言，卻尚未形成可執行責任',
+      paragraphs: [
+        {
+          text: '英王查爾斯三世與 Ditchley Foundation 在白金漢宮公布十項原則，參與討論者來自 Google DeepMind、NVIDIA、OpenAI、Anthropic、Microsoft、Amazon，以及政府、學界與公民社會。核心包括 AI 服務人與環境、設計上安全誠實透明、利益與負擔公平分配、擴大有尊嚴工作與教育，並由人類掌控重大決策。[1][2][3][4]',
+          citations: [1, 2, 3, 4],
+        },
+        {
+          text: '主辦方同時明說，這不是監管制度，也無法解決所有哲學與倫理問題。公告沒有逐公司簽署義務、期限、獨立稽核、違反後果或受害者救濟。因此它目前最接近外交與企業治理的共同詞彙表；只有當採購條款、董事會責任、能力門檻、事故通報與外部評估逐項對應，才會從宣示變成可驗收制度。[1][2][3]',
+          citations: [1, 2, 3],
+        },
+      ],
+    },
+    {
+      heading: 'Qwen4-35B-A3B：開放權重與多硬體生態成熟，但品質證據仍不對稱',
+      paragraphs: [
+        {
+          text: 'Alibaba Qwen 團隊以 Apache 2.0 釋出首個 Qwen4 開放模型，原生處理文字、影像與影片，標示 100 萬 token 上下文。架構約有 350 億主參數、每 token 啟用約 38 億，另用約 205 億 n-gram 嵌入擴充容量。Hugging Face、vLLM 與 AMD 同日提供 Transformers、llama.cpp、SGLang、MLX 及 NVIDIA、AMD、T-Head 等支援路徑。[5][6][7][8]',
+          citations: [5, 6, 7, 8],
+        },
+        {
+          text: 'vLLM 將大型 n-gram 表放到主機記憶體，並以稀疏注意力降低長上下文 KV cache，展示較小啟用參數如何把容量與計算成本分離。WumboLabs 的可追溯本機測試支持量化版本確能在特定 AMD 工作站硬體運行，卻也明確表示這不是模型品質、完整百萬上下文或服務建議。On The Wire 同樣指出，發布時的主要能力比較仍來自 Qwen，企業採用前必須用自身語言、資料與安全任務重跑。[7][8][9][10]',
+          citations: [7, 8, 9, 10],
+        },
+      ],
+    },
+    {
+      heading: 'Pillowfort：生成式開發從聊天框走進可玩畫布，製作級風險仍在畫布之外',
+      paragraphs: [
+        {
+          text: 'Google Labs 的 Pillowfort 讓使用者從文字構想、草圖、資產或他人作品開始，在瀏覽器建立 2D、3D 遊戲；創作者可暫停運行中的遊戲，在畫面直接圈選、繪圖、釘選留言，再搭配對話要求修改，最後分享可玩連結、允許重混或匯出 ZIP。Google 表示上傳素材不供訓練，直接發布到 Playground 則仍是未來功能。[11][12][13]',
+          citations: [11, 12, 13],
+        },
+        {
+          text: '產品首波只開放七國 18 歲以上使用者，台灣在候補範圍；XenoSpectrum 補查到專案預設私密、連結觀看需登入，重混預設關閉。The Verge 還更正了 Google 初始資料中的合作方名稱。這些細節顯示，真正進入商業製作前仍要驗證匯出程式、版本控制、多人衝突、第三方資產授權、效能與安全，而不能用展示遊戲替代壓力測試。[11][13][14]',
+          citations: [11, 13, 14],
+        },
+      ],
+    },
+    {
+      heading: 'YouTube AI 音樂政策：收入、推薦、標示與人格權被拆成四層控制',
+      paragraphs: [
+        {
+          text: 'YouTube 正把完全由 AI 生成的曲目排除於 Premium 與 YouTube Music 訂閱收入池，向參與計畫的歌手推出歌聲相似度偵測，標示 AI 顯著參與的歌曲，並降低低品質生成曲目在推薦中的擴散。歌手偵測到模仿內容後可以要求移除或保留；官方與多家媒體均確認政策已開始分批推出。[15][16][17][18]',
+          citations: [15, 16, 17, 18],
+        },
+        {
+          text: '這不是全面禁止 AI 音樂。Axios 引述 YouTube 主管說，全 AI 曲目仍可能依一般規則取得廣告收入，AI 輔助創作也不會自動失去推薦或收益；Help 文件把全 AI、部分 AI與無 AI 分類，並要求音樂夥伴申報，平台也可依其他訊號判定。最大未確定處因此轉向偵測正確率、申訴、分潤重算、聲紋工具資格與分類透明度。[16][17][19]',
+          citations: [16, 17, 19],
+        },
+      ],
+    },
+    {
+      heading: '市場、產業與企業影響：競爭優勢從模型能力延伸到制度與工作流程',
+      paragraphs: [
+        {
+          text: '對模型供應商，開放授權與多硬體首日支援會加快企業比較與替換，也迫使閉源服務證明其品質、管理與總持有成本差異。對創作軟體，畫面內標註、即時試玩與完整匯出會成為新基準；若只能產生展示而無法接進版本控制與資產流程，價值仍有限。[5][6][7][8][11][12]',
+          citations: [5, 6, 7, 8, 11, 12],
+        },
+        {
+          text: '對內容平台與權利人，辨識 AI 不再只是加標籤，而會影響曝光、分潤、移除與聲音人格權。企業採購也應把 Dumfries House 的抽象原則轉成具體問題：誰定義高風險、誰能查看原始證據、誰處理誤判、失敗後如何回滾與補償。能同時提供能力與可申訴治理的供應商，才可能在下一輪採購中建立長期信任。[1][3][15][16][17][19]',
+          citations: [1, 3, 15, 16, 17, 19],
+        },
+      ],
+    },
+    {
+      heading: '未確定處與後續觀察：追可重現測試、規則落地與受影響者救濟',
+      paragraphs: [
+        {
+          text: 'Dumfries House 原則要追逐公司政策映射、年度進度與政府採用；Qwen4 要追跨語言、百萬上下文、多模態安全與整機成本測試；Pillowfort 要追台灣開放、Playground 發布、Unity 連接、匯出專案與授權爭議；YouTube 則要追分類錯誤率、申訴時程、廣告分潤、歌聲偵測覆蓋與平台統計。[1][5][7][9][11][13][15][16][19]',
+          citations: [1, 5, 7, 9, 11, 13, 15, 16, 19],
+        },
+        {
+          text: 'AI 日曆新增 12 月 3 日 Pillowfort 早期預覽，以及 12 月 4 日 Dumfries House 原則、Qwen4 開放權重與 YouTube AI 音樂政策。另核對 NeurIPS 2026 三地會期、Tidal 12 月 9 日政策生效、NVIDIA 12 月 9 日機密聽證邀請與 12 月 10 日紀錄保存期限、AAAI‑27 與 MWC27；官方頁面未見延期或取消。',
+          citations: [],
+        },
+      ],
+    },
+  ],
+  conclusion:
+    '今天的綜合判讀是：AI 產業正在把「模型能做什麼」改寫成「誰能部署、誰能指示、誰能獲利、誰能提出異議」。開放權重與新創作介面讓能力更便宜、更接近工作現場；平台則用收入與推薦規則建立新的邊界；跨產業原則提供價值語言，卻仍缺真正的稽核與救濟。企業現在最值得投資的不是另一份口號，而是可重現評測、版本與來源紀錄、明確分類規則、可逆部署、申訴與補償，以及把抽象安全原則落到每個產品決策的責任人。這些機制若跟不上能力下放，開放與創作自由就可能被不透明的平台判定取代；若能跟上，AI 才可能同時擴大創作、競爭與可信度。',
+  sources: [
+    { id: 1, name: 'The Ditchley Foundation', title: 'Ditchley launches the Dumfries House Principles on AI', url: 'https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai', type: '原則、形成過程與非監管定位' },
+    { id: 2, name: 'Associated Press', title: 'King Charles III and tech leaders unveil principles to head off existential risks of AI', url: 'https://apnews.com/article/king-charles-iii-royals-ai-5f2f92509d12c167bd21d9f0964b2625', type: '發布現場、十項內容與英國協調角色' },
+    { id: 3, name: 'Reuters（LSE 免費轉載）', title: 'King Charles and tech giants set out principles for human-centred AI', url: 'https://www.lse.co.uk/news/king-charles-and-tech-giants-set-out-principles-for-human-centred-ai-antfga0v5yi12v6.html', type: '人類責任、公平分配與非監管性質' },
+    { id: 4, name: 'The Guardian', title: 'King Charles gathers tech bosses and prime minister at Buckingham Palace for AI summit', url: 'https://www.theguardian.com/media/live/2026/dec/04/us-donald-trump-bbc-plan-extend-licence-fee-netflix-prime-subscribers-latest-news-updates', type: '現場活動與參與企業核對' },
+    { id: 5, name: 'Alibaba Qwen Team', title: 'QwenLM/Qwen4', url: 'https://github.com/QwenLM/Qwen4', type: '權重、下載與官方架構原始文件' },
+    { id: 6, name: 'Hugging Face', title: 'Welcome Qwen 4: Cutting-edge intelligence on-device', url: 'https://huggingface.co/blog/qwen4', type: '模型架構、授權與框架支援' },
+    { id: 7, name: 'vLLM Team／Inferact', title: 'Qwen4-35B-A3B on vLLM: Day-0 Support', url: 'https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b', type: '多硬體部署與長上下文工程' },
+    { id: 8, name: 'AMD', title: 'Qwen4-35B-A3B on AMD Instinct GPUs: Day 0 support and optimization', url: 'https://www.amd.com/en/developer/resources/technical-articles/2026/day-0-support-for-qwen-4-0-on-amd-instinct-gpus.html', type: 'AMD 部署與指定條件效能' },
+    { id: 9, name: 'WumboLabs／LocalMaxxing', title: 'Qwen4-35B-A3B evaluation and deployment evidence', url: 'https://wumbolabs.dev/evaluations/qwen4-35b-a3b/', type: '可追溯單機量化測試與限制' },
+    { id: 10, name: 'On The Wire', title: 'Alibaba’s Qwen team releases Qwen4-35B-A3B open weights under Apache 2.0', url: 'https://onthewire.ai/article/alibaba-s-qwen-team-releases-qwen4-35b-a3b-open-weights-under-apache-2-0', type: '授權、發布與官方基準限制' },
+    { id: 11, name: 'Google Labs', title: 'Try Pillowfort, an experimental game creation tool built with game creators', url: 'https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/', type: '產品功能、資料說法與開放地區' },
+    { id: 12, name: 'TechCrunch', title: 'Google’s newest app is a collaborative game builder, Pillowfort', url: 'https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/', type: '畫面內標註、協作、分享與匯出' },
+    { id: 13, name: 'The Verge', title: 'Google has a new game-making tool for co-creation with AI', url: 'https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming', type: '首發範圍、功能與合作方修正' },
+    { id: 14, name: 'XenoSpectrum', title: 'Google Labs Launches Pillowfort, an AI Game Maker You Can Edit by Drawing on the Screen as You Play', url: 'https://xenospectrum.com/en/google-pillowfort-game-creation/', type: '日本可用性、私密與重混控制' },
+    { id: 15, name: 'YouTube', title: 'How we’re protecting and rewarding artists as AI changes music', url: 'https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/', type: '分潤、聲紋偵測、推薦與標示政策' },
+    { id: 16, name: 'Axios', title: 'YouTube cuts AI-generated music payouts, launches vocal likeness detection', url: 'https://www.axios.com/2026/12/04/youtube-ai-music-artist-protections', type: '主管訪談、非全面下架與廣告收入邊界' },
+    { id: 17, name: 'Engadget', title: 'YouTube is cutting off AI music from subscription revenue', url: 'https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue/', type: '政策核對與既有營利規則' },
+    { id: 18, name: 'Los Angeles Times', title: 'How recording artists are combating deep fakes on YouTube', url: 'https://www.latimes.com/entertainment-arts/business/story/2026-12-04/how-recording-artists-are-combating-deep-fakes-on-youtube', type: '歌聲深偽、推薦與創作者權利' },
+    { id: 19, name: 'YouTube Help', title: 'Disclose Gen AI usage for music content', url: 'https://support.google.com/youtube/answer/17124251?hl=en', type: '全 AI、部分 AI、無 AI 的分類與申報方式' },
   ],
 };
