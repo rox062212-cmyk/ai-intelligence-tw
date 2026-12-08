@@ -29,6 +29,139 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    id: 'meta-muse-eu-launch-2026-12-07',
+    image: '/news/meta-muse-eu-launch.png',
+    imageAlt: '個人 AI 代理跨越歐洲城市連結旅行、購物、郵件與行事曆，由使用者核准重要動作並以隱私盾牌保護帳密的彩色概念圖',
+    category: '個人 AI 代理與歐盟治理',
+    title: 'Meta Muse 正式進入歐盟：成人可用個人代理，歐盟執委會將監測實際上線',
+    summary:
+      'Meta 12 月 7 日宣布 Muse 個人 AI 代理向歐盟 18 歲以上使用者開放，可在 iOS、Android 與網頁使用，免費方案之外另有訂閱用量。Meta 表示代理能跨連接的應用與網站規畫並執行任務，重要郵件與購買前要取得同意，使用者可控制記憶與模型訓練選項；歐盟執委會證實事前已與 Meta 聯繫，將監測實際推出。可確認的是正式公告、商店上架與監管回應，不代表所有國家、WhatsApp 功能、連接器、付款方式與價格已完全一致。',
+    publishedAt: '2026-12-08 09:34',
+    updatedAt: '2026-12-08 09:34',
+    tags: ['Meta', 'Muse', '歐盟', 'AI 代理', 'WhatsApp', '隱私', 'AI Act'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'Meta 官方公告確認年齡、平台、任務能力與控制承諾；Reuters 核對正式上線與免費／訂閱模式；歐盟執委會公開記者會確認事前接觸及後續監測；Aftonbladet 直接觀察瑞典 App Store 與 Google Play 上架。已確認的是歐盟推出與公司承諾，不代表所有功能已在各會員國同時可用、隱私與安全承諾已經獨立稽核，或監管機關已完成合規認定。',
+    body: [
+      {
+        heading: '共同確認的事實：Muse 進入歐盟，成人可從 App 與網頁開始使用',
+        text: 'Meta、Reuters、歐盟執委會與瑞典 Aftonbladet 均確認 Muse 於 12 月 7 日在歐盟推出。Meta 列出 18 歲以上、iOS、Android 與 muse.ai，採免費基本用量加訂閱方案；Aftonbladet 直接觀察到瑞典 App Store 與 Google Play 上架。官方也表示同一個 Muse 可在 WhatsApp 對話，但可用性段落沒有逐國列出 WhatsApp、連接器、付款與歐元價格，不能把所有入口視為同步完整。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '產品承諾：跨網站執行任務，重要動作先由使用者核准',
+        text: 'Muse 由 Muse Spark 驅動，可把要求拆成計畫，在連接的應用與網站處理旅行、購物、郵件與個人空間。Meta 表示每個代理使用獨立雲端虛擬電腦，使用者選擇可連接的服務、可查看已做與下一步動作，寄信與購買前要確認；代理看不到密碼與付款資料，對話與虛擬電腦資料不送入廣告系統，使用者也可關閉將互動用於改進 AI 的選項。這些是產品方承諾，仍需外部測試驗證權限邊界、日誌完整性、錯誤動作與資料刪除。[1][2]',
+        citations: [1, 2],
+      },
+      {
+        heading: '監管與限制：歐盟已接觸 Meta，合規結果尚未確定',
+        text: '歐盟執委會在同日記者會表示，推出前已與 Meta 接觸，接下來將密切監測實際上線。這不是核准證書，也不是違規認定。代理橫跨通訊、購物與第三方服務，可能同時觸及 AI Act、DSA、GDPR、消費者保護與金融規則；真正關鍵是使用者同意能否細分、第三方資料如何處理、錯誤購買或寄信如何撤回，以及未成年人、敏感資料與跨境傳輸的防護。[3][4]',
+        citations: [3, 4],
+      },
+      {
+        heading: '綜合判讀',
+        text: 'Muse 在歐盟正式上線，代表通用個人代理開始從展示走向大規模跨服務執行；競爭焦點也從回答品質轉到權限、可追溯性與補救。企業和個人不應只看「能做多少事」，而要檢查每個連接器的最小權限、核准門檻、執行紀錄、撤回機制、訓練選項與資料保存。後續應追逐國功能差異、歐盟監管回應、獨立安全測試、錯誤交易率、退款與申訴，以及 Meta 是否公開實際使用與事故統計。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Meta', type: '官方公告', title: 'Meet Muse: Your Personal AI Agent, Now in the EU', url: 'https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/', date: '2026-12-07', reliability: '第一手官方來源', reliabilityNote: '確認推出日期、年齡、平台、任務範圍與資料控制承諾；屬產品方自述，未提供逐國功能表、外部稽核或事故統計。' },
+      { id: 2, name: 'Reuters（Euronext 免費轉載）', type: '新聞', title: 'Meta launches Muse AI agent in EU', url: 'https://live.euronext.com/en/financial-news/meta-launches-muse-ai-agent-eu', date: '2026-12-07', reliability: '可信媒體', reliabilityNote: '獨立核對歐盟正式上線、18 歲以上、App／網頁入口與免費加訂閱模式。' },
+      { id: 3, name: 'European Commission Audiovisual Service', type: '影片', title: 'EC Midday press briefing of 07/12/2026 — Meta / Muse Q&A', url: 'https://audiovisual.ec.europa.eu/en/media/video/I-299037', date: '2026-12-07', reliability: '第一手官方來源', reliabilityNote: '歐盟執委會發言人確認推出前已與 Meta 接觸，並將監測實際上線；沒有表示已完成合規審查。' },
+      { id: 4, name: 'Aftonbladet', type: '新聞', title: 'Metas AI-agent Muse lanseras i Sverige', url: 'https://www.aftonbladet.se/nyheter/a/M53BkJ/metas-ai-agent-muse-lanseras-i-sverige', date: '2026-12-07', reliability: '可信媒體', reliabilityNote: '瑞典具名新聞報導直接觀察 App Store 與 Google Play 上架，補足歐盟會員國實際可用與監管脈絡。' },
+    ],
+  },
+  {
+    id: 'nvidia-teter-transcript-release-2026-12-07',
+    image: '/news/nvidia-teter-transcript.png',
+    imageAlt: '國會聽證席前公開的刪節逐字稿連結美國、以色列、中國與先進網路晶片供應鏈，旁側顯示出口合規稽核清單的彩色概念圖',
+    category: 'AI 晶片出口與公司治理',
+    title: '眾院公開 NVIDIA 法務長逐字稿：揭露 Mellanox 非公開條件與客戶審查缺口',
+    summary:
+      '美國眾院兩委員會 12 月 7 日公開 NVIDIA 總法律顧問 Tim Teter 183 頁宣誓訪談逐字稿。紀錄顯示，NVIDIA 2020 年收購 Mellanox 時接受中國監管機關兩項未公開條件，其中一項涉及維持以色列工程與人力；Teter 也承認 2023 年客戶審查未必取得完整公司紀錄，當時沒有持續看見雲端客戶的下游客戶。逐字稿與多家媒體調查支持程序與原話存在，但「秘密協議協助規避出口管制」仍是媒體與議員的因果判讀，尚無法院或執法機關終局認定。',
+    publishedAt: '2026-12-08 09:33',
+    updatedAt: '2026-12-08 09:33',
+    tags: ['NVIDIA', 'Tim Teter', 'Mellanox', 'Megaspeed', '出口管制', '美國國會', '中國'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      '眾院官方發布與 183 頁逐字稿提供第一手宣誓紀錄；AP 核對非公開條件、Mellanox 背景與後續聽證；CBS 另查中國政府與公司文件並訪問貿易專家；El País 獨立比對 Teter 與黃仁勳說法。可確認逐字稿內容與公司治理缺口被公開，不代表 NVIDIA、個別高層或中國監管機關已被正式認定違法，也不能把議員用語直接當成協議法律效果。',
+    body: [
+      {
+        heading: '共同確認的事實：183 頁宣誓紀錄公開，訪談從閉門說法變成可逐句核對',
+        text: '眾院外交委員會與中國問題特別委員會 12 月 7 日公開 Teter 12 月 2 日訪談的 183 頁逐字稿。官方紀錄顯示訪談自上午 9:05 開始，四名委員會領袖在場；AP、CBS 與 El País 均據此核對 Mellanox、中國監管條件、Megaspeed 客戶審查、高階主管裝置安全與出口合規責任。[1][2][3][4][5]',
+        citations: [1, 2, 3, 4, 5],
+      },
+      {
+        heading: 'Mellanox 條件：確有兩項未公開條款，但法律與因果解讀仍有爭議',
+        text: '逐字稿中，Teter 同意中國政府公開的 Mellanox 核准文件另有兩項未公開條件，並說其中相關內容要求維持以色列的工程營運與人力，以免中國失去對該技術的供應。眾院主席把它描述成「不把關鍵技術移回美國」的秘密承諾；CBS 進一步查閱中國監管與公司文件，認為這套條件與後續供應有關。AP 同時指出，跨國併購接受監管條件並非罕見。能確認條款存在與 Teter 說法，不能單憑政治標籤斷定其非法或已造成特定出口規避。[2][3][4]',
+        citations: [2, 3, 4],
+      },
+      {
+        heading: '客戶審查缺口：法律責任與實際監控能力沒有對齊',
+        text: 'Teter 表示，2023 年 NVIDIA 會由業務與全球貿易合規團隊審查新雲端夥伴，但他不確定當時是否要求公司紀錄，也不知道團隊是否掌握 Megaspeed 的所有權變更；公司沒有持續看見雲端客戶的下游客戶，只在取得可能轉運資訊時負有停止出貨責任。他並說自己確定在 2025 年 10 月要求封鎖 Megaspeed 與 Speedmatrix，與政府先前引用的六月時間仍不一致。[2][3][5]',
+        citations: [2, 3, 5],
+      },
+      {
+        heading: '綜合判讀',
+        text: '這次新事件不是又一輪會後互控，而是第一手逐字紀錄終於可供外部比對。它把 NVIDIA 的治理問題收斂到三個可驗收點：併購條件是否充分向董事會與投資人揭露、客戶實質所有權與下游用途如何持續更新、法務與業務誰有最終阻擋權。後續應追 12 月 10 日機密聽證、紀錄保存回覆、董事會獨立調查、SEC／司法部／商務部文件及 NVIDIA 正式逐點答覆；在那之前，不把議員指控或公司辯解當成終局事實。[1][2][3][4][5]',
+        citations: [1, 2, 3, 4, 5],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'U.S. House Foreign Affairs Committee', type: '官方公告', title: 'Chairmen Mast and Moolenaar Release Complete Transcript of Tim Teter Transcribed Interview', url: 'https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-tim-teter-transcribed-interview', date: '2026-12-07', reliability: '第一手官方來源', reliabilityNote: '確認公開時間、受訪者、宣誓程序與兩委員會；主席評論屬政治立場，不是司法結論。' },
+      { id: 2, name: 'U.S. House Select Committee on the CCP', type: '技術文件', title: 'Interview of Timothy Teter — Redacted Transcript', url: 'https://chinaselectcommittee.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/teter-ti_r.pdf', date: '2026-12-07', reliability: '第一手官方來源', reliabilityNote: '183 頁宣誓逐字稿，可直接核對 Mellanox 條件、Megaspeed 審查與公司治理原話；刪節處仍限制完整判讀。' },
+      { id: 3, name: 'Associated Press', type: '新聞', title: 'Nvidia agreed to non public conditions with China to get key technology, testimony shows', url: 'https://apnews.com/article/nvidia-jensen-huang-congress-61bd6158b61db4a93d3865bf7333578f', date: '2026-12-07', reliability: '可信媒體', reliabilityNote: '具名記者以逐字稿核對非公開條件、公司與議員說法、Mellanox 交易背景及後續聽證。' },
+      { id: 4, name: 'CBS News', type: '新聞', title: 'Inside Nvidia\'s secret agreement with Beijing, hidden from the U.S. until last week', url: 'https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/', date: '2026-12-07', reliability: '可信媒體', reliabilityNote: '另查中國政府、公司文件並訪問貿易專家，補足協議形成與公開揭露背景；部分因果仍是調查判讀。' },
+      { id: 5, name: 'El País', type: '新聞', title: 'El abogado de Nvidia al Congreso de Estados Unidos: No sé en qué estaba pensando Jensen', url: 'https://elpais.com/us/2026-12-07/el-abogado-de-nvidia-al-congreso-de-estados-unidos-no-se-en-que-estaba-pensando-jensen.html', date: '2026-12-07', reliability: '可信媒體', reliabilityNote: '獨立閱讀逐字稿並比對 Teter 與黃仁勳在裝置安全、客戶審查與公司責任上的差異。' },
+    ],
+  },
+  {
+    id: 'google-photos-recap-2026-12-07',
+    image: '/news/google-photos-recap-2026.png',
+    imageAlt: '一年四季的非人物生活照片圍繞手機形成彩色時間環，使用者可替換照片、隱藏人物與選擇音樂的 AI 回顧概念圖',
+    category: '個人 AI 與影像回顧',
+    title: 'Google Photos 2026 Recap 全球推出：Gemini 寫個人故事，使用者可換圖與隱藏人物',
+    summary:
+      'Google Photos 12 月 7 日開始向全球 Android、iOS 使用者分批推出年度 Recap，依相片與影片整理年度片段、自拍數與常出現人物；啟用 Photos 內 Gemini 功能者，還會收到個人化標題與主題故事。使用者可替換或移除相片、排除特定人物、選擇配樂，再用 CapCut 範本編輯。全球推出與介面已由多家科技與攝影媒體核對，但內容選擇品質、敏感回憶處理與 Gemini 資料邊界仍缺獨立大規模測試。',
+    publishedAt: '2026-12-08 09:32',
+    updatedAt: '2026-12-08 09:32',
+    tags: ['Google Photos', 'Gemini', 'Recap', '個人化 AI', '隱私', '影像'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'Google 原始公告確認全球分批推出、Gemini 條件與編輯控制；9to5Google、Android Authority 與 PetaPixel 分別核對 Android／iOS 介面、功能與分享流程。已確認的是產品推出與可見控制，不代表 AI 選片、人物分組、個人故事或敏感內容處理已經外部驗證，也不能把 Google 提供的 17 億月活與 10 兆媒體數視為第三方統計。',
+    body: [
+      {
+        heading: '共同確認的事實：第三屆年度回顧全球分批上線',
+        text: 'Google、9to5Google、Android Authority 與 PetaPixel 均確認，2026 Recap 自 12 月 7 日起在最新版 Android、iOS 應用全球分批推出，可從 Memories 輪播或 Collections 找到。回顧依使用者當年媒體建立年度影片與統計，包括片段總數、自拍次數與最常拍攝人物；推出需要數天，並受帳號、版本與資格條件影響。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: 'Gemini 個人化與使用者控制：能寫故事，也能改掉不想重看的內容',
+        text: '啟用 Google Photos 內 Gemini 功能的帳號會得到個人化標題與主題故事，例如依年度媒體推測「無意間具備的職業」。使用者可替換相片、移除片段或讓特定人物不出現，並選擇配樂或使用 CapCut 範本繼續編輯。9to5Google 進一步描述 Edit、Share、Save 與更新 Recap 影片的操作，顯示這不是完全不可修改的自動產物。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '限制與風險：可編輯不等於敏感回憶一定先被正確避開',
+        text: 'Google 公告沒有提供選片與人物分組的錯誤率、敏感事件分類、兒童與家庭帳號差異，也沒有公布個人故事的幻覺或冒犯測試。人物排除與手動換圖能在分享前補救，但使用者仍可能先看到不想重現的片段；17 億月活與 10 兆相片影片是 Google 自報規模。媒體核對功能存在，不能替代針對資料使用、保留與模型邊界的獨立審查。[1][2][4]',
+        citations: [1, 2, 4],
+      },
+      {
+        heading: '綜合判讀',
+        text: '這次更新的意義不只是年終小功能，而是消費級 AI 直接替個人檔案建立敘事。Google 把生成式個人化與換圖、隱藏人物、分享前編輯放在同一流程，方向上比不可逆自動回顧更合理；但真正信任仍取決於預設、透明度與敏感內容防護。後續應追蹤地區功能差異、使用者回報、Gemini 開關與訓練資料說明、刪除後是否同步重算，以及 Google 是否公開錯誤與申訴數據。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Google Photos', type: '官方公告', title: 'Relive your favorite 2026 moments with Google Photos Recap', url: 'https://blog.google/products-and-platforms/products/photos/google-photos-recap-2026/', date: '2026-12-07', reliability: '第一手官方來源', reliabilityNote: '確認全球推出、Gemini 條件、統計、編輯與分享功能；使用規模與品質皆為公司自述。' },
+      { id: 2, name: '9to5Google', type: '新聞', title: 'Google Photos Recap 2026 rolling out on Android & iOS', url: 'https://9to5google.com/2026/12/07/google-photos-recap-2026/', date: '2026-12-07', reliability: '可信媒體', reliabilityNote: '具名 Google 產品記者核對 App 介面、編輯流程、入口與分批推出範圍。' },
+      { id: 3, name: 'Android Authority', type: '新聞', title: 'Google Photos Recap drops today with your favorite memories from 2026', url: 'https://www.androidauthority.com/google-photos-recap-2026-3743572/', date: '2026-12-07', reliability: '可信媒體', reliabilityNote: '獨立核對 Android／iOS 推出、Gemini 個人化及換圖、隱藏、配樂與範本功能。' },
+      { id: 4, name: 'PetaPixel', type: '新聞', title: 'Google Photos Recap Highlights Your Best Pictures of 2026', url: 'https://petapixel.com/2026/12/07/google-photos-recap-highlights-your-best-pictures-of-2026/', date: '2026-12-07', reliability: '可信媒體', reliabilityNote: '攝影專業媒體核對年度回顧、AI 故事、人物排除與分享控制，並清楚標示圖片來自 Google。' },
+    ],
+  },
+  {
     id: 'youtube-ai-music-payouts-2026-12-04',
     image: '/news/youtube-ai-music-payouts.png',
     imageAlt: '人類歌聲與合成音樂流經標示閘門，聲紋盾牌保護歌手並將訂閱分潤導向人類創作者的彩色概念圖',
@@ -10985,6 +11118,36 @@ export const articles: Article[] = [
 
 export const calendarEvents = [
   {
+    id: 267,
+    date: '2026-12-07',
+    title: 'Meta Muse 個人 AI 代理正式進入歐盟',
+    type: '個人 AI 代理與歐盟治理',
+    company: 'Meta／European Commission',
+    status: '已確認',
+    format: '18 歲以上／iOS、Android、網頁分批開放；歐盟執委會將監測實際上線與合規影響',
+    source: 'https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/',
+  },
+  {
+    id: 266,
+    date: '2026-12-07',
+    title: '美國眾院公開 NVIDIA 總法律顧問 Tim Teter 宣誓訪談逐字稿',
+    type: 'AI 晶片出口與公司治理',
+    company: '美國眾議院／NVIDIA',
+    status: '已確認',
+    format: '183 頁刪節逐字稿已公開／揭露 Mellanox 非公開條件與客戶審查缺口；相關法律責任尚無終局認定',
+    source: 'https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-tim-teter-transcribed-interview',
+  },
+  {
+    id: 265,
+    date: '2026-12-07',
+    title: 'Google Photos 2026 Recap 開始全球分批推出',
+    type: '個人 AI 與影像回顧',
+    company: 'Google Photos／Gemini',
+    status: '已確認',
+    format: 'Android、iOS 分批推出／Gemini 個人化需啟用 Photos 內相關功能，內容可換圖與排除人物',
+    source: 'https://blog.google/products-and-platforms/products/photos/google-photos-recap-2026/',
+  },
+  {
     id: 264,
     date: '2026-12-04',
     title: 'YouTube 排除全 AI 曲目的訂閱分潤並推出歌聲相似度偵測',
@@ -11056,13 +11219,13 @@ export const calendarEvents = [
   },
   {
     id: 257,
-    date: '2026-12-09',
-    title: '眾院情報委員會邀請黃仁勳出席 NVIDIA 國安機密聽證',
+    date: '2026-12-10',
+    title: '黃仁勳將出席眾院情報委員會 NVIDIA 國安機密聽證',
     type: '國會監督',
     company: '美國眾院情報委員會／NVIDIA',
-    status: '預計',
-    format: '正式邀請／閉門機密聽證；出席與內容仍待後續確認',
-    source: 'https://intelligence.house.gov/wp-content/uploads/2026/12/Jensen-Huang-Letter-Request-Classified-Hearing-120226.pdf',
+    status: '已確認',
+    format: '12 月 10 日閉門機密聽證／委員會已確認出席；內容與結果待會後可公開資料',
+    source: 'https://intelligence.house.gov/2026/12/04/nvidias-jensen-huang-set-to-appear-for-classified-hearing-before-house-intel-committee-on-december-10/',
   },
   {
     id: 256,
@@ -11271,8 +11434,8 @@ export const calendarEvents = [
     type: '國會監督',
     company: '美國眾議院／NVIDIA',
     status: '已確認',
-    format: '整日訪談已完成／議員稱部分答覆與黃仁勳矛盾；完整逐字稿未公開，相關指控尚無正式裁定',
-    source: 'https://apnews.com/article/jensen-huang-nvidia-trump-lutnick-chinese-spy-8772e75cc4e79ade3701c82ce4a9f697',
+    format: '整日訪談已完成／183 頁刪節逐字稿於 12 月 7 日公開；相關指控與法律責任尚無正式裁定',
+    source: 'https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-tim-teter-transcribed-interview',
   },
   {
     id: 218,
@@ -19586,7 +19749,7 @@ export const dailyBriefing20261204 = {
   ],
 };
 
-export const dailyBriefing = {
+export const dailyBriefing20261205 = {
   date: '2026 年 12 月 5 日',
   updatedAt: '14:09',
   readingMinutes: 6,
@@ -19710,5 +19873,113 @@ export const dailyBriefing = {
     { id: 17, name: 'Engadget', title: 'YouTube is cutting off AI music from subscription revenue', url: 'https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue/', type: '政策核對與既有營利規則' },
     { id: 18, name: 'Los Angeles Times', title: 'How recording artists are combating deep fakes on YouTube', url: 'https://www.latimes.com/entertainment-arts/business/story/2026-12-04/how-recording-artists-are-combating-deep-fakes-on-youtube', type: '歌聲深偽、推薦與創作者權利' },
     { id: 19, name: 'YouTube Help', title: 'Disclose Gen AI usage for music content', url: 'https://support.google.com/youtube/answer/17124251?hl=en', type: '全 AI、部分 AI、無 AI 的分類與申報方式' },
+  ],
+};
+
+export const dailyBriefing = {
+  date: '2026 年 12 月 8 日',
+  updatedAt: '09:34',
+  readingMinutes: 6,
+  title: 'AI 代理走進歐洲日常，治理證據與個人資料控制成為產品的一部分',
+  summary:
+    '最近 24 小時有三件事通過至少三個彼此獨立、免費且可直接閱讀來源門檻：Meta Muse 個人 AI 代理正式進入歐盟；美國眾院公開 NVIDIA 總法律顧問 Tim Teter 的 183 頁宣誓逐字稿；Google Photos 2026 Recap 全球分批上線，啟用 Gemini 者可取得個人化故事。三案分別把 AI 帶進跨服務執行、供應鏈治理與私人影像敘事，也共同把核准、紀錄、刪除與補救從政策口號推進到產品與董事會流程。',
+  lead:
+    '今天的主線不是模型又多會答題，而是 AI 開始替人做事、替個人資料建立故事，也迫使企業公開過去的決策紀錄。[1][5][6][10] Meta 要證明代理權限與重要動作核准在歐盟真實環境中有效；Google 要證明自動回顧不會把敏感記憶與個人資料控制交給不透明選片；NVIDIA 則因宣誓逐字稿公開，必須讓併購條件、客戶審查與出口合規責任接受逐句檢驗。[3][7][8][11][12][13]',
+  sections: [
+    {
+      heading: '今日全貌：AI 從回答介面走向行動、敘事與責任證據',
+      paragraphs: [
+        {
+          text: 'Meta Muse 把通用代理放進 App、網頁與通訊入口，能跨連接服務規畫並執行任務；Google Photos 用 Gemini 為整年度私人影像加上標題與主題故事；NVIDIA 事件則顯示，當 AI 晶片成為國安基礎設施，企業過去的交易條件、客戶所有權與內部阻擋權也會成為必須公開驗收的治理資料。[1][2][5][6][10][11]',
+          citations: [1, 2, 5, 6, 10, 11],
+        },
+        {
+          text: '本次只把正式推出、App 商店觀察、歐盟官方回應、眾院逐字稿與多家媒體可交叉核對內容寫成事實。沒有把 Meta 的隱私承諾當成已完成稽核，沒有把議員對 NVIDIA 的「秘密協議」用語直接當成違法結論，也沒有把 Google 的選片與個人故事視為已驗證可靠。[3][6][7][8][9][10][12][13]',
+          citations: [3, 6, 7, 8, 9, 10, 12, 13],
+        },
+      ],
+    },
+    {
+      heading: 'Muse 進入歐盟：代理規模化後，最小權限與可撤回性比展示更重要',
+      paragraphs: [
+        {
+          text: 'Meta 表示 Muse 已向歐盟 18 歲以上使用者開放，iOS、Android 與 muse.ai 採免費基本用量加訂閱方案。代理由 Muse Spark 驅動，可在連接的應用與網站處理旅行、購物、郵件與自訂空間；寄信或購買等重要動作前要取得同意。Reuters 核對推出與商業模式，Aftonbladet 直接看到瑞典 App Store、Google Play 上架。[1][2][4]',
+          citations: [1, 2, 4],
+        },
+        {
+          text: 'Meta 宣稱每個 Muse 使用獨立雲端虛擬電腦，代理看不到密碼與付款方法，對話與虛擬電腦資料不送入廣告系統，使用者可控制記憶和是否用互動改進 AI。歐盟執委會同日證實推出前已與 Meta 接觸，將監測實際上線。這表示監管焦點已從發布前承諾轉到逐國功能、第三方資料、錯誤交易、退款申訴與跨境資料流的可驗證結果。[1][3]',
+          citations: [1, 3],
+        },
+      ],
+    },
+    {
+      heading: 'NVIDIA 逐字稿：國安爭議從會後互控轉為可逐句核對的公司治理證據',
+      paragraphs: [
+        {
+          text: '眾院公開的 183 頁宣誓紀錄顯示，Teter 承認 NVIDIA 2020 年收購 Mellanox 時接受中國監管機關兩項未公開條件，其中相關內容涉及維持以色列工程營運與人力。眾院主席把它描述為不把關鍵技術移回美國的秘密承諾；AP、CBS 與 El País 皆核對逐字稿，CBS 另查中國政府與公司文件。條款存在可確認，是否非法或造成特定出口規避仍待正式調查。[5][6][7][8][9]',
+          citations: [5, 6, 7, 8, 9],
+        },
+        {
+          text: '逐字稿也暴露流程缺口：Teter 不確定 2023 年客戶審查是否要求公司紀錄，不知道團隊是否掌握 Megaspeed 所有權變更，也承認公司沒有持續看見雲端客戶的下游客戶；他確定自己在 2025 年 10 月要求封鎖 Megaspeed 與 Speedmatrix，與政府先前引用的六月時間不同。這些差異不等於已證明故意違法，卻足以要求董事會把客戶實質所有權、下游用途、阻擋權與紀錄保存變成一致流程。[6][7][9]',
+          citations: [6, 7, 9],
+        },
+      ],
+    },
+    {
+      heading: 'Google Photos Recap：個人 AI 直接整理人生資料，編輯權必須在分享前可見',
+      paragraphs: [
+        {
+          text: 'Google Photos 第三屆年度 Recap 在 Android、iOS 全球分批推出，整理年度相片與影片、自拍次數及常出現人物；啟用 Photos 內 Gemini 功能者會得到個人化標題與主題故事。9to5Google、Android Authority 與 PetaPixel 均核對介面、入口與功能，並確認使用者能替換或移除相片、排除特定人物、選擇配樂，再以 CapCut 範本編輯。[10][11][12][13]',
+          citations: [10, 11, 12, 13],
+        },
+        {
+          text: '可編輯是必要控制，卻不能取代預設安全。Google 沒有公布選片與人物分組錯誤率、敏感事件測試、個人故事幻覺或家庭帳號差異；17 億月活與 10 兆媒體也是公司自報。年度回顧的風險在於系統先替使用者決定什麼值得記住，之後才讓人修正。後續應檢查 Gemini 開關、資料使用與保存說明、刪除後重算、敏感回憶避免與申訴流程。[10][11][13]',
+          citations: [10, 11, 13],
+        },
+      ],
+    },
+    {
+      heading: '市場、產業與企業影響：治理控制正在變成產品功能與採購條件',
+      paragraphs: [
+        {
+          text: '對代理產品，企業採購不能只問模型能力，而要逐連接器檢查最小權限、核准門檻、執行日誌、回滾與退款；對個人化服務，必須把排除人物、刪除資料、關閉訓練與重算結果做成容易找到的控制。這些功能若只存在於說明頁而無法在真實錯誤後救濟，就不足以支撐大規模部署。[1][3][10][11]',
+          citations: [1, 3, 10, 11],
+        },
+        {
+          text: '對 AI 基礎設施供應商，NVIDIA 逐字稿使盡職調查、實質所有權、下游流向與董事會監督直接影響銷售資格、估值與國安審查。三案共同說明，可信 AI 不再只是模型安全報告，而是能否留下可查紀錄、讓人事前核准、事後撤回、外部審查並取得補救。[5][6][7][8]',
+          citations: [5, 6, 7, 8],
+        },
+      ],
+    },
+    {
+      heading: '未確定處與後續觀察：追實際部署、正式程序與獨立測試',
+      paragraphs: [
+        {
+          text: 'Muse 要追蹤各國功能與價格、WhatsApp 和第三方連接器、歐盟監測、錯誤交易與資安事件；NVIDIA 要追 12 月 10 日機密聽證、紀錄保存回覆、董事會獨立調查、SEC／司法部／商務部文件與逐點公司答覆；Google Photos 要追使用者回報、敏感內容、資料邊界與刪除重算。[1][3][5][6][10][11]',
+          citations: [1, 3, 5, 6, 10, 11],
+        },
+        {
+          text: 'AI 日曆已新增三件 12 月 7 日事件，並把黃仁勳機密聽證由 12 月 9 日邀請改為 12 月 10 日已確認出席。另重新核對 NeurIPS 2026 三地會期、Tidal 12 月 9 日政策、NVIDIA 12 月 10 日紀錄保存期限、AAAI‑27 與 MWC27；官方資料未顯示其他延期或取消。',
+          citations: [],
+        },
+      ],
+    },
+  ],
+  conclusion:
+    '今天的綜合判讀是：AI 產品正在同時取得「替人行動」與「替人定義資料意義」的權力，而企業治理紀錄也開始被迫公開。接下來真正能建立信任的不是更漂亮的代理展示或年度回顧，而是三種機制：重要動作必須事前核准且可撤回；個人資料必須能排除、刪除與重新計算；企業交易與客戶流向必須留下董事會和外部審查都能理解的證據。Meta、Google 與 NVIDIA 面對的場景不同，卻都會在同一件事上被驗收：當系統或決策出錯，誰能看見原始紀錄、誰有權停止、誰負責修復，以及受影響者是否能真正獲得補救。',
+  sources: [
+    { id: 1, name: 'Meta', title: 'Meet Muse: Your Personal AI Agent, Now in the EU', url: 'https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/', type: '歐盟推出、功能與資料控制承諾' },
+    { id: 2, name: 'Reuters（Euronext 免費轉載）', title: 'Meta launches Muse AI agent in EU', url: 'https://live.euronext.com/en/financial-news/meta-launches-muse-ai-agent-eu', type: '正式上線、年齡與商業模式核對' },
+    { id: 3, name: 'European Commission Audiovisual Service', title: 'EC Midday press briefing of 07/12/2026 — Meta / Muse Q&A', url: 'https://audiovisual.ec.europa.eu/en/media/video/I-299037', type: '事前接觸與後續監測官方回應' },
+    { id: 4, name: 'Aftonbladet', title: 'Metas AI-agent Muse lanseras i Sverige', url: 'https://www.aftonbladet.se/nyheter/a/M53BkJ/metas-ai-agent-muse-lanseras-i-sverige', type: '瑞典 App 商店實際上架觀察' },
+    { id: 5, name: 'U.S. House Foreign Affairs Committee', title: 'Chairmen Mast and Moolenaar Release Complete Transcript of Tim Teter Transcribed Interview', url: 'https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-tim-teter-transcribed-interview', type: '逐字稿公開程序原始公告' },
+    { id: 6, name: 'U.S. House Select Committee on the CCP', title: 'Interview of Timothy Teter — Redacted Transcript', url: 'https://chinaselectcommittee.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/teter-ti_r.pdf', type: '183 頁宣誓紀錄與原話' },
+    { id: 7, name: 'Associated Press', title: 'Nvidia agreed to non public conditions with China to get key technology, testimony shows', url: 'https://apnews.com/article/nvidia-jensen-huang-congress-61bd6158b61db4a93d3865bf7333578f', type: '條件、公司說法與後續程序核對' },
+    { id: 8, name: 'CBS News', title: 'Inside Nvidia\'s secret agreement with Beijing, hidden from the U.S. until last week', url: 'https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/', type: '中國監管與公司文件、貿易專家調查' },
+    { id: 9, name: 'El País', title: 'El abogado de Nvidia al Congreso de Estados Unidos: No sé en qué estaba pensando Jensen', url: 'https://elpais.com/us/2026-12-07/el-abogado-de-nvidia-al-congreso-de-estados-unidos-no-se-en-que-estaba-pensando-jensen.html', type: '逐字稿比對與公司治理差異' },
+    { id: 10, name: 'Google Photos', title: 'Relive your favorite 2026 moments with Google Photos Recap', url: 'https://blog.google/products-and-platforms/products/photos/google-photos-recap-2026/', type: '全球推出、Gemini 個人化與編輯控制' },
+    { id: 11, name: '9to5Google', title: 'Google Photos Recap 2026 rolling out on Android & iOS', url: 'https://9to5google.com/2026/12/07/google-photos-recap-2026/', type: 'App 介面、入口與編輯流程' },
+    { id: 12, name: 'Android Authority', title: 'Google Photos Recap drops today with your favorite memories from 2026', url: 'https://www.androidauthority.com/google-photos-recap-2026-3743572/', type: 'Android／iOS 推出與個人化功能核對' },
+    { id: 13, name: 'PetaPixel', title: 'Google Photos Recap Highlights Your Best Pictures of 2026', url: 'https://petapixel.com/2026/12/07/google-photos-recap-highlights-your-best-pictures-of-2026/', type: '攝影媒體核對與人物排除控制' },
   ],
 };
