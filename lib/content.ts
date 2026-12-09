@@ -29,6 +29,139 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    id: 'anthropic-cryptanalysis-policy-2026-12-08',
+    image: '/news/anthropic-cryptanalysis-policy.png',
+    imageAlt: 'AI 核心由透明防護層阻擋破壞性密碼分析，同時讓防禦程式與合法數學研究通過受控閘門的彩色概念圖',
+    category: 'AI 密碼安全與使用政策',
+    title: 'Anthropic 禁止 Claude 協助破解廣泛使用的密碼系統：三款前沿模型同步啟用新防護',
+    summary:
+      'Anthropic 12 月 8 日更新 Claude 使用政策，禁止用模型開發新的或改良的密碼破解方法，也禁止解答廣泛部署密碼系統所依賴、可能直接推進破譯的數學問題。防護已套用 Opus 5.5、Fable 5.2 與 Mythos 5.2，包含 Cyber Verification Program 客戶；公司估計 Opus 受影響工作階段少於 0.006%，並承認合法密碼設計、數論與複雜度研究可能被誤擋。政策與上線範圍可多方確認，但實際攔截率、誤判率與對開放模型的外溢效果尚未獨立驗證。',
+    publishedAt: '2026-12-09 10:10',
+    updatedAt: '2026-12-09 10:10',
+    tags: ['Anthropic', 'Claude', '密碼學', '資安', '使用政策', '數學研究', '後量子密碼'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'Anthropic 第一手更新確認禁令文字、三款模型、適用客戶與預估影響比例；AP、Reuters 與 TechCrunch 獨立核對政策，並補充近期密碼研究、NSA 討論與可能誤擋合法研究的脈絡。可確認的是服務政策與供應商防護已上線，不代表防護能阻止其他模型、開放權重或人工研究，也不代表公司估計的 0.006% 已由外部稽核。',
+    body: [
+      {
+        heading: '共同確認的事實：禁令與模型層防護同日生效，所有客戶都在範圍內',
+        text: 'Anthropic 表示，Claude 不得被用來開發新的或改良的方式破解廣泛使用的密碼系統，也不得解答其安全所依賴、會推進破譯的數學問題。公司同時在 Opus 5.5、Fable 5.2 與 Mythos 5.2 啟用新防護，連 Cyber Verification Program 客戶也不例外；Reuters、AP 與 TechCrunch 均核對這項政策變更。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '允許與禁止的邊界：修補弱加密仍可做，設計新密碼與純數學可能被誤擋',
+        text: '官方說明把加入加密、修正過時 cipher suite、弱隨機數與密碼程式錯誤列為仍可進行的防禦工作，也沒有禁止非密碼用途的量子演算法。另一方面，新的密碼設計、數論與計算複雜度研究可能與破譯路徑重疊而被攔截；Anthropic 承認會有 false positive，要求使用者透過 Claude Code 的回饋機制申報。[1][3]',
+        citations: [1, 3],
+      },
+      {
+        heading: '效果仍待驗證：0.006% 是公司估計，政策無法涵蓋外部與開放模型',
+        text: 'Anthropic 估計新防護影響不到 Opus 工作階段的 0.006%，但沒有公開測試集、攔截率、漏判率、不同語言表現或學術申訴處理時間。AP 與 TechCrunch 把政策放在 Anthropic、OpenAI 近期密碼研究及政府警示後理解；Reuters 另指出 NSA 曾討論更廣泛的研究限制。這些背景說明風險壓力，不能證明目前廣泛部署的加密已被破解，也不能證明一家公司服務條款足以阻止其他模型重現成果。[2][3][4]',
+        citations: [2, 3, 4],
+      },
+      {
+        heading: '綜合判讀',
+        text: '這是把雙重用途風險從公開聲明落到產品存取控制的一步，優點是明確承認合法研究會受副作用影響；缺點是外部仍無法衡量防護究竟擋住多少真正危險工作、犧牲多少防禦與基礎研究。後續應追透明測試、認證研究者申訴、跨模型重現、學界受影響案例，以及政策是否只把高風險研究移往更不透明的環境。企業使用者則應分開管理一般密碼修補、研究性數學與可能改進實際破譯的任務，不要把一次拒答誤當成完整安全控制。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Anthropic／Claude', type: '官方公告', title: 'Updates to our Usage Policy and cyber safeguards for cryptanalysis', url: 'https://claude.com/changelog/cyber-safeguards-cryptanalysis', date: '2026-12-08', reliability: '第一手官方來源', reliabilityNote: '確認禁令、模型範圍、所有客戶適用、允許的防禦工作與公司估計影響比例；防護成效和 0.006% 均為公司自述。' },
+      { id: 2, name: 'Associated Press', type: '新聞', title: 'Anthropic bars Claude from breaking cryptography as AI concerns mount', url: 'https://apnews.com/article/microsoft-artificial-intelligence-ai-brad-smith-d5b36b40e9086d99e62387ff016e37dc', date: '2026-12-08', reliability: '可信媒體', reliabilityNote: '獨立核對政策生效與近期密碼研究背景，並區分公司限制、政府警示與尚未形成的立即公共威脅。' },
+      { id: 3, name: 'TechCrunch', type: '新聞', title: 'Anthropic bans use of Claude to research vulnerabilities in widely used encryption', url: 'https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/', date: '2026-12-08', reliability: '可信媒體', reliabilityNote: '具名記者核對政策、合法研究誤擋風險及近期政府與產業時間線；部分技術背景仍依相關公司與媒體說法。' },
+      { id: 4, name: 'Reuters（Investing.com 免費轉載）', type: '新聞', title: 'Anthropic bars Claude use for new methods to break encryption', url: 'https://www.investing.com/news/stock-market-news/anthropic-bars-claude-use-for-new-methods-to-break-encryption-5074418', date: '2026-12-08', reliability: '可信媒體', reliabilityNote: '獨立核對三款模型、客戶範圍與政策文字，並提供 NSA 討論的採訪背景；未替公司驗證防護實際效果。' },
+    ],
+  },
+  {
+    id: 'microsoft-ai-safety-framework-2026-12-08',
+    image: '/news/microsoft-ai-safety-framework.png',
+    imageAlt: '前沿 AI 核心通過五層透明治理閘門，象徵能力限制、政府評估、雲端身分驗證、事故應變與國際協作的彩色概念圖',
+    category: '前沿 AI 治理與立法',
+    title: 'Microsoft 籲美國上半年完成 AI 安全立法：政府可暫停高風險模型發布',
+    summary:
+      'Microsoft 總裁 Brad Smith 12 月 8 日發布五點 AI 安全框架，要求美國國會在 2027 年上半年通過跨黨派立法：限制最危險能力、由政府評估前沿模型、要求雲端業者確認高風險客戶、建立事故應變與強化國際協作。白皮書主張政府應預先取得分級介入權，必要時可要求更多測試、限制活動或暫停發布。這是大型雲端與模型投資者的正式政策倡議，不是已提出、通過或生效的法案；實際門檻、主管機關、司法救濟與競爭影響仍未確定。',
+    publishedAt: '2026-12-09 10:09',
+    updatedAt: '2026-12-09 10:09',
+    tags: ['Microsoft', 'Brad Smith', 'AI 安全', '美國國會', '前沿模型', '雲端 KYC', '監管'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'Microsoft 官方部落格與白皮書確認五點主張和分級介入工具；GeekWire 取得 Smith 訪談並核對政府可延後發布的設計；AP 與 Sky News 分別核對華府演說、國會時程、雲端客戶查核與自律不足的立場。這些來源證實倡議存在，不代表國會已接受、法案文字已完成，或 Microsoft 對「失控」與事故風險的判讀已獲普遍共識。',
+    body: [
+      {
+        heading: '共同確認的事實：五點框架要求從公司自律走向法定政府評估',
+        text: 'Microsoft 要求國會在 2027 年上半年通過跨黨派 AI 安全法，內容涵蓋限制最危險能力、政府評估前沿模型、雲端供應商確認高風險客戶、AI 事故應變，以及國際協作。官方部落格與白皮書提供原始主張；GeekWire、AP 與 Sky News 均核對 Smith 在華府公開提出的政策方向。[1][2][3][4][5]',
+        citations: [1, 2, 3, 4, 5],
+      },
+      {
+        heading: '介入工具：不是單一禁令，而是從加強測試到暫停活動的分級權限',
+        text: '白皮書主張技術主管機關先評估證據，再依風險要求更多資訊、獨立測試、安全與監測，必要時對開發、部署、工具或算力設條件、限制或暫停，極高風險時才要求事前授權。GeekWire 進一步指出，政府可延後模型發布並要求修正；Sky News 將此比擬藥品監管式的法定審查。具體主管機關、司法標準與申訴程序尚未形成法案文字。[2][3][5]',
+        citations: [2, 3, 5],
+      },
+      {
+        heading: '不同立場與利益：大型雲端公司要求更強規則，也可能重塑市場門檻',
+        text: 'Smith 認為最危險能力不能只交給私人公司自律，並要求雲端業者像金融機構一樣核實取得前沿算力與高風險能力的客戶。AP 同時指出，國會領導人把完整 AI 立法列為中期工作，顯示 Microsoft 希望的上半年時程未必容易達成。大型雲端業者有資源承擔評估與身分查核，較小供應商、開放模型研究者與民權團體可能面臨不同成本；白皮書承諾兼顧競爭、創新與公民自由，但沒有提供完整成本與執行評估。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '綜合判讀',
+        text: '這份倡議的重要性，在於全球最大雲端業者之一主動要求政府取得可暫停前沿活動的權限，卻也因此必須接受利益衝突與市場集中度檢驗。真正可執行的制度需要明確定義前沿門檻、證據標準、獨立評估者、緊急措施期限、司法救濟、開放研究例外與中小業者成本。後續應追國會草案、主管機關選擇、產業與公民團體回應，以及 Microsoft 是否把同一標準落實到自己的模型投資、Azure 客戶審查與事故揭露。[1][2][3][4][5]',
+        citations: [1, 2, 3, 4, 5],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Microsoft', type: '官方公告', title: 'AI safety can\'t wait—We need bold action now to protect the public', url: 'https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/', date: '2026-12-08', reliability: '第一手官方來源', reliabilityNote: '確認五點框架、立法目標與公司立場；屬倡議方自述，沒有國會支持票數或法案文字。' },
+      { id: 2, name: 'Microsoft', type: '技術文件', title: 'AI Safety Can\'t Wait: A framework for bold action to protect the public', url: 'https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/AI-Safety-Cant-Wait.pdf', date: '2026-12-08', reliability: '第一手官方來源', reliabilityNote: '提供分級介入、能力限制、評估、雲端查核與事故應變細節；與來源 1 同屬 Microsoft，不重複計為獨立組織。' },
+      { id: 3, name: 'GeekWire', type: '新聞', title: 'Microsoft calls for AI safety law that would let the government halt dangerous model releases', url: 'https://www.geekwire.com/2026/microsoft-calls-for-ai-safety-law-that-would-let-the-government-halt-dangerous-model-releases/', date: '2026-12-08', reliability: '可信媒體', reliabilityNote: '具名記者取得 Brad Smith 訪談，核對華府活動、五點方案與政府延後發布的設計。' },
+      { id: 4, name: 'Associated Press', type: '新聞', title: 'Anthropic bars Claude from breaking cryptography as AI concerns mount', url: 'https://apnews.com/article/microsoft-artificial-intelligence-ai-brad-smith-d5b36b40e9086d99e62387ff016e37dc', date: '2026-12-08', reliability: '可信媒體', reliabilityNote: '現場核對 Smith 演說、雲端客戶查核、密碼能力立場與國會領導人對立法時程的不同看法。' },
+      { id: 5, name: 'Sky News', type: '新聞', title: 'Limit dangerous AI, says Microsoft boss, as Burnham discusses risks with OpenAI', url: 'https://news.sky.com/story/limit-dangerous-ai-says-microsoft-boss-as-burnham-discusses-risks-with-openai-13621547', date: '2026-12-08', reliability: '可信媒體', reliabilityNote: '獨立核對強制評估、法定主管權、自律不足與其他四項政策支柱；未驗證風險主張本身。' },
+    ],
+  },
+  {
+    id: 'nyt-spacexsi-grok-lawsuit-2026-12-07',
+    image: '/news/nyt-spacexsi-grok-lawsuit.png',
+    imageAlt: '新聞紙本與數位內容流向 AI 系統途中被透明法律邊界攔下，前景為聯邦法院訴狀與未決標記的彩色概念圖',
+    category: '生成式 AI 與新聞著作權',
+    title: '紐約時報起訴 SpaceXSI：指控 Grok 以文章訓練並即時重製付費內容',
+    summary:
+      '《紐約時報》12 月 7 日在美國加州北區聯邦法院起訴 SpaceX Super Intelligence（SpaceXSI），主張 Grok 未經授權使用數百萬篇時報作品訓練模型，並透過檢索增強即時抓取、逐字或近似重現新聞、食譜、體育與商品評測。41 頁訴狀提出著作權侵害與移除著作權管理資訊兩項請求，要求損害賠償、禁制令及銷毀含時報作品的模型與訓練集。訴狀與案號已可直接核對，但所有侵害、因果與損害內容仍是原告指控；SpaceX 在報導截稿前未公開答辯。',
+    publishedAt: '2026-12-09 10:08',
+    updatedAt: '2026-12-09 10:08',
+    tags: ['New York Times', 'SpaceXSI', 'Grok', '著作權', '新聞媒體', 'RAG', '訴訟'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'CourtListener 保存的 41 頁聯邦法院訴狀確認案號、當事人、主張與救濟請求；Axios、Washington Post 與 Ars Technica 獨立核對文件、時報聲明、產品背景與 SpaceX 未即時回應。可確認的是訴訟已提出與原告主張內容，不代表法院已判定 Grok 侵權、訓練資料確含特定數量作品、即時輸出必然違法，或模型銷毀請求會獲准。',
+    body: [
+      {
+        heading: '共同確認的事實：41 頁訴狀已入案，訓練與即時檢索同時成為爭點',
+        text: '案件編號 5:26-cv-15533，12 月 7 日向加州北區聯邦法院提出。訴狀把爭議分為兩層：一是主張 Grok 模型訓練時複製時報作品，二是指控聊天機器人透過檢索增強或 grounding 即時取得文章，再向使用者輸出逐字、近似摘要或風格化內容。Axios、Washington Post 與 Ars Technica 均以原始訴狀核對入案與核心主張。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '原告主張與救濟：從新聞到食譜、體育和商品評測，要求禁制與模型銷毀',
+        text: '訴狀主張未授權使用不限於即時新聞，還包含 The Athletic、Cooking、Wirecutter 等內容，並提出著作權侵害及移除著作權管理資訊兩項請求。原告要求法定與補償性賠償、返還利益、永久禁制令、陪審團審理，以及銷毀含時報作品的 Grok 模型和訓練資料。這些是請求，不是法院已命令執行的結果。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '反方與限制：被告尚未答辯，公平使用與輸出責任仍待法院建立紀錄',
+        text: 'Axios 與 Washington Post 表示 SpaceX 未立即回應置評；因此目前公開紀錄以原告文件與聲明為主。訴狀列出的輸出範例、付費牆繞過、訓練資料來源、商業替代與損害因果仍需被告答辯、證據開示與專家鑑定。案件也不能直接等同《紐約時報》先前對 OpenAI、Microsoft 或其他服務的訴訟結果，因產品架構、資料取得、輸出與授權事實可能不同。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '綜合判讀',
+        text: '這起訴訟把生成式 AI 與新聞的爭議從「訓練能否公平使用」擴大到模型是否以即時檢索替代原始媒體、是否保留來源與付費牆控制，以及平台如何分配讀者流量。出版商、模型公司與企業採購方都應保存訓練與檢索來源、授權範圍、引用顯示、輸出相似度測試與移除流程。後續關鍵是 SpaceXSI 答辯、法院對銷毀請求與 DMCA 主張的處理、證據開示，以及雙方是否提出可重現的輸出測試，而不是先把原告措辭當成既判事實。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'U.S. District Court／CourtListener', type: '技術文件', title: 'The New York Times Company v. SpaceX Super Intelligence LLC — Complaint', url: 'https://storage.courtlistener.com/recap/gov.uscourts.cand.485993/gov.uscourts.cand.485993.1.0.pdf', date: '2026-12-07', reliability: '第一手官方來源', reliabilityNote: '41 頁已入案訴狀，確認案號、當事人、法律請求與救濟；內容是原告指控，不是法院事實認定。' },
+      { id: 2, name: 'Axios', type: '新聞', title: 'NYT sues SpaceX AI unit, alleging Grok copyright infringement', url: 'https://www.axios.com/2026/12/08/new-york-times-nyt-spacex-grok-lawsuit', date: '2026-12-08', reliability: '可信媒體', reliabilityNote: '具名記者核對訴狀、時報聲明、作品類型、付費牆主張與 SpaceX 未即時回應。' },
+      { id: 3, name: 'The Washington Post', type: '新聞', title: 'N.Y. Times sues AI unit at Musk\'s SpaceX over alleged copyright violations', url: 'https://www.washingtonpost.com/business/2026/12/08/ny-times-sues-ai-unit-musks-spacex-over-alleged-copyright-violations/', date: '2026-12-08', reliability: '可信媒體', reliabilityNote: '獨立核對兩項法律請求、時報發言與既有訴訟背景；文章正文可直接閱讀。' },
+      { id: 4, name: 'Ars Technica', type: '新聞', title: 'New York Times sues SpaceX to stop Grok from stealing news in real time', url: 'https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/', date: '2026-12-08', reliability: '可信媒體', reliabilityNote: '具名科技法律記者分析即時新聞替代、模型銷毀請求與出版市場影響，並明確以原告主張表述。' },
+    ],
+  },
+  {
     id: 'meta-muse-eu-launch-2026-12-07',
     image: '/news/meta-muse-eu-launch.png',
     imageAlt: '個人 AI 代理跨越歐洲城市連結旅行、購物、郵件與行事曆，由使用者核准重要動作並以隱私盾牌保護帳密的彩色概念圖',
@@ -11118,6 +11251,36 @@ export const articles: Article[] = [
 
 export const calendarEvents = [
   {
+    id: 270,
+    date: '2026-12-08',
+    title: 'Anthropic 更新 Claude 密碼分析使用政策與模型防護',
+    type: 'AI 密碼安全與使用政策',
+    company: 'Anthropic／Claude',
+    status: '已確認',
+    format: 'Opus 5.5、Fable 5.2、Mythos 5.2 已套用／可能誤擋合法密碼設計與數學研究，效果待外部測試',
+    source: 'https://claude.com/changelog/cyber-safeguards-cryptanalysis',
+  },
+  {
+    id: 269,
+    date: '2026-12-08',
+    title: 'Microsoft 發布五點 AI 安全立法框架',
+    type: '前沿 AI 治理與立法',
+    company: 'Microsoft／美國國會',
+    status: '已確認',
+    format: '政策倡議與白皮書已發布／尚非已提出或通過的法案，主管機關與門檻待國會形成文字',
+    source: 'https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/',
+  },
+  {
+    id: 268,
+    date: '2026-12-07',
+    title: '紐約時報起訴 SpaceXSI／Grok 著作權侵害',
+    type: '生成式 AI 與新聞著作權',
+    company: 'The New York Times／SpaceX Super Intelligence',
+    status: '已確認',
+    format: '聯邦訴狀已入案／訓練、即時檢索、DMCA 與模型銷毀均為待審主張，尚無法院實體判決',
+    source: 'https://storage.courtlistener.com/recap/gov.uscourts.cand.485993/gov.uscourts.cand.485993.1.0.pdf',
+  },
+  {
     id: 267,
     date: '2026-12-07',
     title: 'Meta Muse 個人 AI 代理正式進入歐盟',
@@ -19876,7 +20039,7 @@ export const dailyBriefing20261205 = {
   ],
 };
 
-export const dailyBriefing = {
+export const dailyBriefing20261208 = {
   date: '2026 年 12 月 8 日',
   updatedAt: '09:34',
   readingMinutes: 6,
@@ -19981,5 +20144,112 @@ export const dailyBriefing = {
     { id: 11, name: '9to5Google', title: 'Google Photos Recap 2026 rolling out on Android & iOS', url: 'https://9to5google.com/2026/12/07/google-photos-recap-2026/', type: 'App 介面、入口與編輯流程' },
     { id: 12, name: 'Android Authority', title: 'Google Photos Recap drops today with your favorite memories from 2026', url: 'https://www.androidauthority.com/google-photos-recap-2026-3743572/', type: 'Android／iOS 推出與個人化功能核對' },
     { id: 13, name: 'PetaPixel', title: 'Google Photos Recap Highlights Your Best Pictures of 2026', url: 'https://petapixel.com/2026/12/07/google-photos-recap-highlights-your-best-pictures-of-2026/', type: '攝影媒體核對與人物排除控制' },
+  ],
+};
+
+export const dailyBriefing = {
+  date: '2026 年 12 月 9 日',
+  updatedAt: '10:10',
+  readingMinutes: 6,
+  title: 'AI 能力邊界同日進入政策、產品與法院：誰能阻止高風險行為成為核心問題',
+  summary:
+    '最近 24 小時有三件事通過至少三個彼此獨立、免費且可直接閱讀來源門檻：Anthropic 禁止 Claude 協助開發破解廣泛密碼系統的方法；Microsoft 要求美國在 2027 年上半年建立可評估、限制或暫停前沿 AI 的法定框架；《紐約時報》起訴 SpaceXSI，指控 Grok 未授權使用並即時重製新聞內容。三案把 AI 能力邊界分別交給供應商存取控制、政府公權力與法院證據程序，也共同暴露透明度、救濟與市場集中風險。',
+  lead:
+    '今天的主線不是模型能力又提高多少，而是當模型可以碰觸密碼系統、公共安全與新聞商業模式時，誰有權說「停」、依據什麼證據、受影響者如何申訴。[1][5][6][9] Anthropic 已在三款模型上部署禁制，但外部不知道誤判與漏判；Microsoft 要求政府預先取得分級介入權，卻仍只是大型業者的倡議；紐約時報的訴狀已入案，但侵害、損害與模型銷毀都還要經過答辯與審理。[2][3][4][7][8][10][11][12]',
+  sections: [
+    {
+      heading: '今日全貌：同一個「能力邊界」問題，分別由服務條款、立法與法院回答',
+      paragraphs: [
+        {
+          text: 'Anthropic 選擇在產品層阻擋高風險密碼分析；Microsoft 主張政府應能在前沿模型發布前測試、加條件甚至暫停活動；紐約時報則要求法院判斷訓練與即時檢索是否侵害著作權。三種機制的速度與正當性不同：供應商能立即上線，政府需要法定授權，法院則依具體當事人與證據逐案形成規則。[1][5][6][9]',
+          citations: [1, 5, 6, 9],
+        },
+        {
+          text: '本次只把已公告政策、已發布白皮書、已入案訴狀與多家媒體交叉核對內容寫成事實。沒有把 Claude 防護視為可阻止所有破譯研究，沒有把 Microsoft 的「失控」判讀視為國會共識，也沒有把紐約時報指控寫成法院已認定 Grok 侵權。[2][3][4][7][8][10][11][12]',
+          citations: [2, 3, 4, 7, 8, 10, 11, 12],
+        },
+      ],
+    },
+    {
+      heading: 'Anthropic 密碼分析禁令：服務供應商先設紅線，也承認合法研究會被誤擋',
+      paragraphs: [
+        {
+          text: '新政策禁止用 Claude 開發新的或改良的廣泛密碼破解方法，也限制解答實際安全所依賴、可能直接推進破譯的數學問題。防護已套用 Opus 5.5、Fable 5.2 與 Mythos 5.2，包含 Cyber Verification Program；Reuters、AP 與 TechCrunch 均獨立核對。修補弱 cipher suite、隨機數與密碼程式錯誤仍被列為允許的防禦工作。[1][2][3][4]',
+          citations: [1, 2, 3, 4],
+        },
+        {
+          text: '真正問題是可衡量性。Anthropic 稱受影響的 Opus 工作階段少於 0.006%，同時承認新密碼設計、數論與複雜度研究可能被誤擋；公司沒有公開完整測試集、漏判、跨語言或申訴時間。這種控制可以降低自家託管服務的風險，卻不涵蓋開放模型、其他供應商或人工研究，也可能把重要防禦與基礎研究推往較不透明的環境。[1][2][3][4]',
+          citations: [1, 2, 3, 4],
+        },
+      ],
+    },
+    {
+      heading: 'Microsoft 五點框架：把暫停權交給政府，但法定門檻與市場影響仍空白',
+      paragraphs: [
+        {
+          text: 'Microsoft 要求國會在 2027 年上半年立法，五點包括限制最危險能力、政府評估前沿模型、雲端業者確認高風險客戶、事故應變與國際合作。白皮書提出分級工具：要求資訊、測試與監測，對開發、部署、工具或算力加條件，必要時暫停活動，高風險時再要求事前授權。[5][6][7][8]',
+          citations: [5, 6, 7, 8],
+        },
+        {
+          text: '這既是治理提案，也是產業利益問題。大型雲端公司較能負擔客戶查核、政府測試與事故報告，也可能藉規則提高競爭門檻；AP 報導國會領導人把 AI 法案列為中期工作，顯示 Microsoft 希望的時程不一定成立。真正法案必須定義前沿門檻、主管機關、緊急措施期限、司法救濟、開放研究與中小業者成本，並檢查 Microsoft 是否對自家投資和 Azure 客戶採同一標準。[2][5][6][7][8]',
+          citations: [2, 5, 6, 7, 8],
+        },
+      ],
+    },
+    {
+      heading: '紐約時報訴 SpaceXSI：爭點從模型訓練延伸到即時新聞檢索與讀者替代',
+      paragraphs: [
+        {
+          text: '41 頁訴狀編號 5:26-cv-15533，主張 Grok 一方面用時報作品訓練模型，另一方面透過 RAG 或 grounding 即時取得文章，再重現或近似摘要新聞、體育、食譜與商品評測。原告提出著作權侵害與移除著作權管理資訊兩項請求，要求損害賠償、禁制令、陪審團審理，以及銷毀含時報作品的模型和訓練集。[9][10][11][12]',
+          citations: [9, 10, 11, 12],
+        },
+        {
+          text: '被告在報導截稿前尚未公開答辯，因此訓練資料來源、輸出相似度、付費牆繞過、商業替代與損害因果目前主要來自原告文件。這起案子的重要性是把「新聞被用來訓練」與「聊天機器人即時取代原始閱讀」放進同一訴訟，但法院仍需逐項判斷公平使用、DMCA、證據可重現性與救濟比例。[9][10][11][12]',
+          citations: [9, 10, 11, 12],
+        },
+      ],
+    },
+    {
+      heading: '市場、產業與企業影響：可證明的控制、來源與申訴將成為採購條件',
+      paragraphs: [
+        {
+          text: '模型供應商不能只宣告禁止高風險用途，而要提供可測試的分類、誤判、漏判與申訴資料；雲端業者若要承擔客戶查核，也要清楚界定資料使用、跨境責任與錯誤封鎖補救。企業採購則應要求高風險任務分流、執行紀錄、可停止權限和外部稽核，不把服務條款當成唯一防線。[1][5][6]',
+          citations: [1, 5, 6],
+        },
+        {
+          text: '媒體、資料供應商與 AI 開發者要保存資料取得、授權範圍、檢索來源、引用顯示與輸出相似度測試。即時 grounding 若能帶回流量與明確授權，可能成為合作；若繞過存取控制並替代原始內容，就會增加訴訟與供應中斷風險。企業使用第三方模型也需確認來源責任與被下架時的替代方案。[9][10][11][12]',
+          citations: [9, 10, 11, 12],
+        },
+      ],
+    },
+    {
+      heading: '未確定處與後續觀察：追透明測試、法案文字、答辯與既定日程',
+      paragraphs: [
+        {
+          text: 'Anthropic 要追防護測試、認證研究者申訴與跨模型重現；Microsoft 要追國會草案、主管機關、產業與公民團體回應；SpaceXSI 案要追答辯、證據開示、輸出測試、DMCA 與模型銷毀請求的法院處理。三案都應以後續文件與可重現證據更新，不以公司口號、原告指控或新聞熱度替代事實。[1][6][9]',
+          citations: [1, 6, 9],
+        },
+        {
+          text: 'AI 日曆新增 12 月 8 日 Anthropic 政策與 Microsoft 框架、12 月 7 日紐約時報訴訟。另重新核對 NeurIPS 2026 三地會期、Tidal 12 月 9 日政策、NVIDIA 12 月 10 日機密聽證與紀錄保存期限、AAAI‑27 及 MWC27；主辦方頁面未顯示延期或取消。Tidal 官方仍寫明 12 月 9 日開始執行，實際刪除與申訴數據待後續核對。',
+          citations: [],
+        },
+      ],
+    },
+  ],
+  conclusion:
+    '今天的綜合判讀是：AI 治理正從抽象安全承諾，進入三種可被驗收的制度——產品層能不能精準阻擋與讓合法使用者申訴，政府能不能在危機前取得有邊界的介入權，法院能不能根據可重現資料判斷訓練與即時輸出的責任。三者都不能單獨解決問題：供應商規則太集中、政府權力可能過廣、訴訟則慢且只處理已發生爭議。企業現在應同時建立技術控制、權責紀錄與外部救濟，把「誰能停止、誰能看見證據、誰能推翻錯誤決定」寫進產品、採購與董事會流程。真正可信的 AI，不是從不出錯，而是錯誤能被發現、被停止、被追責，也能讓受影響者有效申訴。',
+  sources: [
+    { id: 1, name: 'Anthropic／Claude', title: 'Updates to our Usage Policy and cyber safeguards for cryptanalysis', url: 'https://claude.com/changelog/cyber-safeguards-cryptanalysis', type: '禁令、模型範圍、允許工作與誤判說明' },
+    { id: 2, name: 'Associated Press', title: 'Anthropic bars Claude from breaking cryptography as AI concerns mount', url: 'https://apnews.com/article/microsoft-artificial-intelligence-ai-brad-smith-d5b36b40e9086d99e62387ff016e37dc', type: 'Anthropic 政策、Microsoft 演說與國會時程核對' },
+    { id: 3, name: 'TechCrunch', title: 'Anthropic bans use of Claude to research vulnerabilities in widely used encryption', url: 'https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/', type: '合法研究誤擋與近期密碼事件背景' },
+    { id: 4, name: 'Reuters（Investing.com 免費轉載）', title: 'Anthropic bars Claude use for new methods to break encryption', url: 'https://www.investing.com/news/stock-market-news/anthropic-bars-claude-use-for-new-methods-to-break-encryption-5074418', type: '模型、客戶範圍與 NSA 採訪背景' },
+    { id: 5, name: 'Microsoft', title: 'AI safety can\'t wait—We need bold action now to protect the public', url: 'https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/', type: '五點框架與立法目標原始公告' },
+    { id: 6, name: 'Microsoft', title: 'AI Safety Can\'t Wait: A framework for bold action to protect the public', url: 'https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/AI-Safety-Cant-Wait.pdf', type: '分級政府介入與事故應變細節' },
+    { id: 7, name: 'GeekWire', title: 'Microsoft calls for AI safety law that would let the government halt dangerous model releases', url: 'https://www.geekwire.com/2026/microsoft-calls-for-ai-safety-law-that-would-let-the-government-halt-dangerous-model-releases/', type: 'Brad Smith 訪談、華府活動與暫停設計' },
+    { id: 8, name: 'Sky News', title: 'Limit dangerous AI, says Microsoft boss, as Burnham discusses risks with OpenAI', url: 'https://news.sky.com/story/limit-dangerous-ai-says-microsoft-boss-as-burnham-discusses-risks-with-openai-13621547', type: '強制評估、主管權與政策支柱核對' },
+    { id: 9, name: 'U.S. District Court／CourtListener', title: 'The New York Times Company v. SpaceX Super Intelligence LLC — Complaint', url: 'https://storage.courtlistener.com/recap/gov.uscourts.cand.485993/gov.uscourts.cand.485993.1.0.pdf', type: '案號、主張、法律請求與救濟原始文件' },
+    { id: 10, name: 'Axios', title: 'NYT sues SpaceX AI unit, alleging Grok copyright infringement', url: 'https://www.axios.com/2026/12/08/new-york-times-nyt-spacex-grok-lawsuit', type: '訴狀、時報聲明與 SpaceX 未回應核對' },
+    { id: 11, name: 'The Washington Post', title: 'N.Y. Times sues AI unit at Musk\'s SpaceX over alleged copyright violations', url: 'https://www.washingtonpost.com/business/2026/12/08/ny-times-sues-ai-unit-musks-spacex-over-alleged-copyright-violations/', type: '兩項法律請求與既有訴訟背景' },
+    { id: 12, name: 'Ars Technica', title: 'New York Times sues SpaceX to stop Grok from stealing news in real time', url: 'https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/', type: '即時檢索、模型銷毀與出版市場分析' },
   ],
 };
