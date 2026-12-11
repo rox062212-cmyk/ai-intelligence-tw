@@ -2,6 +2,48 @@
 
 此檔只保存尚未達到正式發布門檻的事件。事件取得至少三個彼此獨立、免費且能直接閱讀的來源前，不得進入首頁或每日 AI 重點。
 
+## 2026-12-10 檢查（20:54 CST）
+
+檢查範圍固定為 2026-12-09 20:54 至 2026-12-10 20:54（台北時間）。交叉搜尋 AI 公司與研究機構、政府與監管文件、具編輯制度媒體、研究／技術來源、資安與產業媒體及具名社群線索；排除同一通訊社轉載、同一公司多頁充數、付費牆片段、內容農場、無署名改寫與無法核對原文的摘要。本次三件事通過至少三個彼此獨立、免費且直接討論同一事件的來源門檻並發布：Google Gemini Agent／Workspace Minis 全球擴大、OpenAI 推論能源與用水報告，以及 NVIDIA 延後 10-Q 的重大內控弱點與出口審查。文章均區分供應商或公司申報、獨立媒體核對、外部分析與尚未驗證的部署效果、完整環境足跡或法律結果。
+
+### 美國州政府失業保險系統遭 AI 輔助攻擊
+
+- 狀態：事件嚴重且 AP 已取得美國勞工部與州政府層級資訊，馬里蘭州也確認入口因資安事件暫停，但仍不足三個彼此獨立、直接核對同一波攻擊的完整來源；不發布。
+- 已有：AP 報導至少 17 州受影響、部分入口離線；Maryland Department of Labor 官方頁面確認 BEACON 入口因 cybersecurity incident 暫停。其他大量頁面主要重刊 AP 或只談一般 AI 網攻，不能重複計數。
+- 缺口：缺少另一州正式事故公告、CISA／DOL 技術通報或第三家媒體獨立採訪；攻擊者、AI 使用方式、入侵向量、資料外洩、停機範圍與復原時間仍不清楚。
+- 待追事項：DOL／CISA 聯合通報、各州事件頁、獨立鑑識、受影響人數、個資外洩通知與服務恢復。
+- 來源：https://apnews.com/article/dcaa6e2515043c3442e8b0be5e305b6e 、https://www.labor.md.gov/unemployment-insurance/technical-support/
+
+### NIST 超級智慧風險管理框架初稿
+
+- 狀態：第一手文件已發布並加入 AI 日曆，但窗口內缺少兩條具編輯或技術審查價值的獨立來源；不發布正式文章。
+- 已有：NIST 公告與 SP 2400-101 初稿可直接閱讀，並列出 2027 年 2 月 8 日意見截止；另有少量顧問評論。
+- 缺口：多數頁面只重述 NIST，尚缺 AI 安全研究者、產業實作者、民權／標準專家或具編輯制度媒體對適用範圍、可測量性與治理代價的獨立分析。
+- 待追事項：正式評論、技術團體回應、版本差異、實作測試與終稿時程。
+- 來源：https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks 、https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.2400-101.ipd.pdf
+
+### OpenAI 暴力風險介入措施
+
+- 狀態：公司宣布 24 小時暫停、關閉對話與部分家長通知，已加入 AI 日曆；獨立同事件證據鏈不足，不發布。
+- 已有：OpenAI 原始說明及少量產品報導可確認功能與公司自報的改善數字；AP 過去對個案的調查能提供背景，但不是對本次上線效果的獨立驗證。
+- 缺口：不足三個獨立來源直接核對推出範圍、判定標準、申訴、錯誤封鎖、家長通知與危機轉介效果；43% 與 60% 等成效數字仍是公司內部評估。
+- 待追事項：外部安全測試、臨床／危機介入專家分析、使用者申訴資料、未成年人與成人差異、誤判與隱私控制。
+- 來源：https://openai.com/index/violence-interventions-in-chatgpt/
+
+### Anthropic 預訓練失配研究
+
+- 狀態：研究可直接閱讀，但外部專業審查不足；不發布。
+- 已有：Anthropic Alignment Science 團隊發布 pretraining misalignment 實驗與方法說明，部分媒體與摘要頁轉述結論。
+- 缺口：未取得兩條彼此獨立、可重現實驗或檢查資料與因果解讀的專業來源；公司內多篇頁面只能算同一研究鏈。
+- 待追事項：程式碼與資料、外部重現、模型尺度與不同資料分布測試、其他研究團隊的反例或限制分析。
+- 來源：https://alignment.anthropic.com/2026/pretraining-misalignment/
+
+### AI 日曆核對
+
+- 重新核對執行日前後各 180 天並保留全部歷史。NeurIPS 官方仍列 Sydney 12 月 6–12 日、Atlanta／Paris 12 月 9–13 日；Tidal 官方仍列 12 月 9 日政策生效；NVIDIA 12 月 10 日機密聽證與紀錄保存期限維持已確認日程；AAAI‑27 仍為 2027 年 2 月 16–23 日；MWC27 仍為 2027 年 3 月 1–4 日。固定截止時間前未見延期或取消。
+- 新增 12 月 9 日 Google Gemini Agent／Minis、OpenAI 推論資源報告、NVIDIA 10-Q、OpenAI 暴力介入與 NIST 初稿，以及 2027 年 2 月 8 日 NIST 意見截止。NIST 與 OpenAI 事件雖為官方確認，仍因獨立來源不足而不發布文章。
+- 日曆中的預計與傳聞保持原標記，沒有以單一來源升格。核對來源：https://neurips.cc/Conferences/2026/Dates 、https://support.tidal.com/hc/en-us/articles/48031883413521-AI-Policy 、https://intelligence.house.gov/2026/12/04/nvidias-jensen-huang-set-to-appear-for-classified-hearing-before-house-intel-committee-on-december-10/ 、https://www.scott.senate.gov/media-center/press-releases/sen-tim-scott-issues-record-preservation-letter-to-nvidia/ 、https://aaai.org/conference/aaai/aaai-27/aaai-27-registration/ 、https://www.mwcbarcelona.com/about
+
 ## 2026-12-09 檢查（10:10 CST）
 
 檢查範圍固定為 2026-12-08 09:03 至 2026-12-09 09:03（台北時間）。交叉搜尋 AI 公司與研究機構、政府與法院文件、具編輯制度媒體、技術與資安來源、產業媒體及具名社群線索；排除同一通訊社轉載、同一公司多頁充數、付費牆片段、內容農場、無署名自動摘要與無法核對原文的彙整。本次三件事通過至少三個彼此獨立、免費且直接討論同一事件的來源門檻並發布：Anthropic 更新 Claude 密碼分析禁令與防護、Microsoft 發布五點 AI 安全立法框架，以及《紐約時報》起訴 SpaceXSI／Grok。文章均區分已發生的政策或訴訟程序、公司與原告主張、獨立媒體核對及尚未驗證的效果或法律結論。

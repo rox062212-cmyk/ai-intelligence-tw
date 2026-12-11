@@ -29,6 +29,320 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    id: 'nvidia-end-to-end-compliance-2026-12-10',
+    image: '/news/nvidia-end-to-end-compliance.png',
+    imageAlt: '機密聽證室中的完整 AI 運算系統由透明防護層保護，經檢查、追蹤與稽核流程連接全球雲端設施的彩色概念圖',
+    category: 'AI 晶片出口與國會監督',
+    title: '黃仁勳完成機密聽證：NVIDIA 將保留部分海外 AI 系統所有權並追蹤最終使用者',
+    summary:
+      'NVIDIA 執行長黃仁勳 12 月 10 日出席美國眾院情報委員會機密聽證，並在會前聲明提出「端到端合規」模式：對部分區域雲端供應商提供完整 Vera Rubin 系統、由 NVIDIA 保留所有權，要求揭露最終使用者，配合實體查驗、位置追蹤與政府情報共享。AP、Reuters、Axios 與 C-SPAN 均核對聽證及核心措施。可確認的是公司提出新政策並完成出席，不代表措施已全面部署、能阻止所有轉運，或國會與執法機關已認定既往責任。',
+    publishedAt: '2026-12-11 10:36',
+    updatedAt: '2026-12-11 10:36',
+    tags: ['NVIDIA', '黃仁勳', 'Vera Rubin', '出口管制', '雲端運算', '美國國會', '晶片追蹤'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      '黃仁勳會前書面聲明確認端到端合規、保留完整系統所有權、最終使用者揭露、實體查驗與情報共享；AP、Reuters 與 Axios 獨立核對措施、聽證進行及議員回應，C-SPAN 影像確認他完成出席。已確認的是政策承諾與程序，不代表新模式已覆蓋所有產品或客戶、定位與查驗技術已經外部驗證，也不代表既往出口或公司治理爭議已有終局法律結論。',
+    body: [
+      {
+        heading: '共同確認的事實：機密聽證完成，完整系統所有權成為新的出口控制工具',
+        text: '黃仁勳 12 月 10 日依眾院情報委員會要求出席閉門機密聽證。會前公開聲明表示，NVIDIA 將對區域雲端供應商採「端到端合規」模式，提供完整 Vera Rubin AI 基礎設施而非可拆售零件，並在使用期間保留系統所有權。AP、Reuters、Axios 與 C-SPAN 分別核對聲明、聽證進行與他離開國會的畫面。[1][2][3][4][5]',
+        citations: [1, 2, 3, 4, 5],
+      },
+      {
+        heading: '新措施的範圍：揭露最終使用者、實體查驗、位置追蹤與政府情報共享',
+        text: '聲明列出幾個互相連動的控制：雲端夥伴須揭露最終使用者，NVIDIA 可實體檢查系統並確認所在地，合作方不得轉售不屬於自己的設備，公司也會與美國政府分享情報以辨識未授權用途。這些安排把出口控制從單次賣出晶片，改成持續管理完整運算系統與算力服務；但公開資料沒有列出適用國家、客戶門檻、稽核頻率、違規處理與技術誤差。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '國會與公司立場：承認晶片遭轉運，不等於承認公司蓄意違法',
+        text: '黃仁勳在聲明中表示，近期報導似乎證實 NVIDIA 晶片被轉運到中國，並為自己在安全判斷上的疏失道歉。AP 引述會後議員質疑公司過去程序過於鬆散；Reuters 與 Axios 則把新措施放在中國轉運、客戶審查與公司治理調查的背景下。這些是公司承諾與政治回應，不能直接推導 NVIDIA、特定客戶或高層已被法院或執法機關認定違法。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '綜合判讀',
+        text: '保留完整系統所有權是一個結構性改變：NVIDIA 不只賣晶片，也可能成為持續承擔客戶查核、設備位置、轉售限制與服務中止責任的基礎設施控制者。它有助降低零件拆散與多層轉手的不透明度，卻同時擴大供應商對雲端客戶與最終使用者的資料掌握及市場權力。後續應追正式合約、適用客群、獨立稽核、政府規則、錯誤封鎖申訴，以及公司是否公開實際攔截與轉運事件，而不是只以會前聲明判斷成效。[1][2][3][4][5]',
+        citations: [1, 2, 3, 4, 5],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Jensen Huang／NVIDIA（Punchbowl 文件）', type: '技術文件', title: 'Statement of Jensen Huang — House Intelligence Committee', url: 'https://punchbowl.news/wp-content/uploads/2026.12.10-Statement-of-Jensen-Huang.pdf', date: '2026-12-10', reliability: '第一手官方來源', reliabilityNote: '會前書面聲明確認聽證目的、端到端合規、所有權、實體查驗、最終使用者揭露與情報共享；屬公司承諾，未提供部署稽核結果。' },
+      { id: 2, name: 'Associated Press', type: '新聞', title: "Nvidia CEO Jensen Huang's apology does little to calm roiling anger on Capitol Hill", url: 'https://apnews.com/article/80e060ae08258803638e588ab1c1a921', date: '2026-12-10', reliability: '可信媒體', reliabilityNote: '現場核對機密聽證、公司新合規模式、道歉與跨黨派議員回應。' },
+      { id: 3, name: 'Reuters', type: '影片', title: "Speakers outside Nvidia CEO Jensen Huang's hearing", url: 'https://www.youtube.com/watch?v=5YhPAHxNYz4', date: '2026-12-10', reliability: '可信媒體', reliabilityNote: '現場影像與編輯說明核對聽證進行、完整系統所有權、實體查驗及雲端最終使用者揭露。' },
+      { id: 4, name: 'Axios', type: '新聞', title: 'Jensen Huang unveils sweeping plan to combat Nvidia chip diversion', url: 'https://www.axios.com/2026/12/10/nvidia-jensen-huang-congress-chip-diversion', date: '2026-12-10', reliability: '可信媒體', reliabilityNote: '具名記者取得聲明並分析保留所有權、位置追蹤與區域雲端供應模式；部分成效仍是前瞻承諾。' },
+      { id: 5, name: 'C-SPAN', type: '影片', title: 'Jensen Huang departs Capitol after classified hearing', url: 'https://www.youtube.com/watch?v=Dr71mvasOyY', date: '2026-12-10', reliability: '可信媒體', reliabilityNote: '影像確認黃仁勳完成眾院情報委員會閉門聽證並離開國會；不揭露機密問答內容。' },
+    ],
+  },
+  {
+    id: 'openai-anthropic-sf-housing-2026-12-10',
+    image: '/news/openai-anthropic-sf-housing.png',
+    imageAlt: '兩股 AI 資金匯入透明住宅基金，再流向舊金山多處開始動工的公寓與無障礙住宅的彩色概念圖',
+    category: 'AI 產業與城市影響',
+    title: 'OpenAI、Anthropic 各投入 1 億美元：舊金山住宅基金要啟動最多 2,500 戶',
+    summary:
+      'OpenAI 與 Anthropic 12 月 10 日各承諾 1 億美元，成為總額 2.4 億美元「舊金山住宅催化基金」的主要出資方。基金由非營利 Housing Accelerator Fund 管理，計畫三年內以低成本貸款、優先股與補助，協助已核准但受建築及融資成本拖延的可負擔、混合收入與市場住宅動工；首筆 3,000 萬美元將支持 Treasure Island 的 100 戶長者住宅。金額與結構可多方確認，但 2,500 戶是目標，不是已完工成果，且至少 20% 資本保留給可負擔住宅並不等於其餘全屬公益住宅。',
+    publishedAt: '2026-12-11 10:35',
+    updatedAt: '2026-12-11 10:35',
+    tags: ['OpenAI', 'Anthropic', '舊金山', '住宅', '城市政策', '企業責任', 'AI 經濟'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'OpenAI 第一手公告確認最多 1 億美元貸款、基金用途與首個項目；San Francisco Standard、San Francisco Chronicle、Axios 與 ABC7 分別核對 Anthropic 同額承諾、總額、管理方、其他出資者、2,500 戶目標與批評意見。已確認的是資金承諾與基金設計，不代表所有款項已撥付、所有住宅已有最終融資或三年目標必然達成。',
+    body: [
+      {
+        heading: '共同確認的事實：兩家 AI 公司各承諾 1 億美元，基金總額 2.4 億美元',
+        text: 'OpenAI 表示將提供最多 1 億美元貸款；San Francisco Standard、Chronicle、Axios 與 ABC7 均確認 Anthropic 也承諾 1 億美元。Crankstart、Rippleworks 與個人慈善資金補足其餘部分，基金由 Housing Accelerator Fund 管理並獲市政府支持，目標三年內完成資金配置、推動最多 2,500 戶已核准但停滯的住宅。[1][2][3][4][5]',
+        citations: [1, 2, 3, 4, 5],
+      },
+      {
+        heading: '資金怎麼用：低成本融資填補缺口，第一案是長者可負擔住宅',
+        text: '基金不是單純捐款池，而會使用低於市場成本的貸款、優先股投資與部分補助，優先支持一年內可動工卻因利率、建築成本或融資缺口卡住的案件。首筆規畫為 Treasure Island 的 Alma Cove 提供 3,000 萬美元，興建 100 戶長者住宅，其中 33 戶保留給曾無家者。至少 20% 基金資本會保留給可負擔住宅，其餘可支持混合收入與市場住宅。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '不同立場與限制：企業回饋城市，但規模與可負擔比例仍受質疑',
+        text: '支持者認為，舊金山當前瓶頸從核准與分區轉向融資，企業資產負債表可以讓已完成審批的項目更快開工。批評者則指出，AI 產業同時推高當地租金與房價，2.4 億美元相較兩家公司估值與城市需求有限，且大部分資本可以投入市場住宅。這項基金能否改善可負擔性，取決於貸款條件、項目組合、完工時間與回收資金是否真正轉向可負擔住宅。[2][3][4]',
+        citations: [2, 3, 4],
+      },
+      {
+        heading: '綜合判讀',
+        text: '這是 AI 公司把地方外部成本轉成可量化城市投資的一次重要嘗試，但應以交付而非承諾驗收。真正指標包括實際撥付、開工與完工戶數、可負擔與市場住宅比例、受益住戶收入、每戶融資成本、基金回收再投入，以及是否伴隨更廣泛的交通、租戶保護與公共服務。若基金只讓少數高價項目重啟，影響有限；若低成本資金能循環並公開績效，才可能成為其他 AI 城市可複製的公共私營合作模式。[1][2][3][4][5]',
+        citations: [1, 2, 3, 4, 5],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'OpenAI', type: '官方公告', title: 'Investing in San Francisco', url: 'https://openai.com/index/investing-in-san-francisco-housing/', date: '2026-12-10', reliability: '第一手官方來源', reliabilityNote: '確認 OpenAI 最多 1 億美元貸款、基金用途、首筆 3,000 萬美元項目與公司立場；沒有提供所有項目與最終貸款條件。' },
+      { id: 2, name: 'The San Francisco Standard', type: '新聞', title: 'Anthropic and OpenAI headline $240M pledge to build housing in SF', url: 'https://sfstandard.com/2026/12/10/anthropic-openai-san-francisco-housing-fund/', date: '2026-12-10', reliability: '可信媒體', reliabilityNote: '地方具名記者核對兩家公司承諾、其他出資者、管理方、三年配置與市長立場。' },
+      { id: 3, name: 'San Francisco Chronicle', type: '新聞', title: 'OpenAI, Anthropic back housing fund aiming to unlock 2,500 S.F. homes in three years', url: 'https://www.sfchronicle.com/realestate/article/openai-anthropic-sf-housing-fund-22573318.php', date: '2026-12-10', reliability: '可信媒體', reliabilityNote: '深入核對基金工具、可負擔比例、首個項目、開工條件與過去科技業住宅承諾的限制。' },
+      { id: 4, name: 'Axios San Francisco', type: '新聞', title: 'OpenAI and Anthropic announce $240M SF housing fund', url: 'https://www.axios.com/local/san-francisco/2026/12/10/openai-anthropic-san-francisco-housing-fund', date: '2026-12-10', reliability: '可信媒體', reliabilityNote: '核對總額、城市住宅產量背景、批評意見與 Alma Cove 首筆投資。' },
+      { id: 5, name: 'ABC7 Bay Area', type: '影片', title: 'AI rivals OpenAI, Anthropic pledge $200M for affordable housing projects in San Francisco', url: 'https://www.youtube.com/watch?v=P6QrVTftpxE', date: '2026-12-10', reliability: '可信媒體', reliabilityNote: '地方電視新聞核對共同基金、首個 Treasure Island 計畫與預計春季動工。' },
+    ],
+  },
+  {
+    id: 'bfl-mimic-robotics-acquisition-2026-12-10',
+    image: '/news/bfl-mimic-robotics.png',
+    imageAlt: '生成式影像與動作模型化為靈巧機器手，處理電纜、布料與零件並連接工廠部署的彩色概念圖',
+    category: '實體 AI 與機器人',
+    title: 'Black Forest Labs 收購 mimic robotics：FLUX 從影像模型跨入工廠機器手',
+    summary:
+      'Black Forest Labs 12 月 10 日宣布以九位數金額收購蘇黎世 ETH 衍生公司 mimic robotics，60 多名成員將組成 Black Forest Labs Robotics。新部門要把 FLUX 世界／動作模型、靈巧機器手、穿戴式資料蒐集、控制系統與工廠部署整合成完整堆疊，同時以開放權重、API 與企業模型提供給其他機器人開發者。交易與組織整合可多方確認，但九位數是公司披露的區間，Audi 測試、排行榜與泛化能力仍主要來自公司及合作方資料，不代表已證明可大規模取代人工。',
+    publishedAt: '2026-12-11 10:34',
+    updatedAt: '2026-12-11 10:34',
+    tags: ['Black Forest Labs', 'mimic robotics', 'FLUX', '實體 AI', '機器人', '製造業', '併購'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'Black Forest Labs 第一手公告與新聞稿確認交易、九位數區間、60 多人、蘇黎世據點及產品方向；WIRED、Sifted、Tech.eu 與 The Decoder 獨立核對收購、團隊整合與工業應用，並補充歐洲製造與技術成熟度脈絡。已確認的是交易與策略，不代表供應商排行榜、Audi 部署範圍、收入、可靠度或「歐洲最大機器人新創收購」已由完整交易文件與獨立工廠數據驗證。',
+    body: [
+      {
+        heading: '共同確認的事實：mimic 併入新機器人部門，60 多人加入 Black Forest Labs',
+        text: 'Black Forest Labs 宣布完成收購 mimic robotics，稱交易為九位數金額；mimic 的 60 多名成員將組成 Black Forest Labs Robotics，蘇黎世成為 Freiburg 與舊金山之外的第三據點。WIRED、Sifted、Tech.eu 與 The Decoder 均獨立核對交易與新部門成立，交易精確價格則未公開。[1][2][3][4][5]',
+        citations: [1, 2, 3, 4, 5],
+      },
+      {
+        heading: '為何要整合：同一個世界模型從生成影片延伸到預測機器動作',
+        text: '兩家公司主張，能預測影像中物體如何移動與互動的世界模型，也能成為機器人動作控制的基礎。mimic 帶入靈巧手、穿戴式資料蒐集與工廠部署；Black Forest Labs 則帶入 FLUX 3、FLUX 3 Action 與模型訓練能力。新部門一方面向製造商交付完整系統，另一方面向其他機器人公司提供開放權重、API 與封閉企業模型。[1][2][4][5]',
+        citations: [1, 2, 4, 5],
+      },
+      {
+        heading: '產業價值與證據限制：真實工廠資料很重要，但商業規模仍未知',
+        text: 'WIRED 指出，完整堆疊讓模型可從工廠資料持續改進，並把歐洲既有製造與機器人研究基礎轉成實體 AI 優勢。公司表示共同模型已在 Audi 測試與部署，也與 BMW、Arvato 等合作；但沒有公開每個客戶的產線數、任務成功率、停機率、人工監督、收入或安全事故。排行榜第一與單點部署不足以證明可在不同工廠穩定泛化。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '綜合判讀',
+        text: '這筆交易反映生成式 AI 公司正在爭奪「資料—模型—硬體—部署」閉環。優勢是模型能直接從真實任務學習，責任也更集中；風險則是硬體安全、工人監督、資料權利與失敗責任不能再由供應商彼此推卸。後續應看完整交易文件、獨立工廠測試、跨機器平台泛化、每小時成本、故障與緊急停止，以及開放權重和封閉企業版本能力是否一致。[1][2][3][4][5]',
+        citations: [1, 2, 3, 4, 5],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Black Forest Labs', type: '官方公告', title: 'A note from the team: Black Forest Labs acquires mimic robotics', url: 'https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics', date: '2026-12-10', reliability: '第一手官方來源', reliabilityNote: '確認交易、團隊、產品方向與既有合作；九位數、排行榜與部署成效屬公司自述。' },
+      { id: 2, name: 'WIRED', type: '新聞', title: "An AI Startup Is Enlisting Robots to Break China's Grip on Manufacturing", url: 'https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/', date: '2026-12-10', reliability: '可信媒體', reliabilityNote: '具名記者取得雙方主管與外部機器人學者訪談，核對交易、工廠任務與歐洲製造脈絡。' },
+      { id: 3, name: 'Sifted', type: '新聞', title: 'Black Forest Labs acquires ETH spinout Mimic Robotics to bolster its physical AI bet', url: 'https://sifted.eu/articles/black-forest-labs-acquires-eth-spinout-mimic-robotics-to-bolster-its-physical-ai-bet', date: '2026-12-10', reliability: '可信媒體', reliabilityNote: '歐洲新創媒體核對 ETH 衍生背景、九位數交易與製造機器人方向。' },
+      { id: 4, name: 'Tech.eu', type: '新聞', title: 'Black Forest Labs buys Mimic Robotics in a nine-figure deal', url: 'https://tech.eu/2026/12/10/black-forest-labs-buys-mimic-robotics-in-a-nine-figure-deal/', date: '2026-12-10', reliability: '可信媒體', reliabilityNote: '獨立核對 60 多人團隊、實體 AI 策略與完整堆疊定位。' },
+      { id: 5, name: 'The Decoder', type: '新聞', title: 'AI image and video startup Black Forest Labs moves into manufacturing robots by acquiring mimic robotics', url: 'https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/', date: '2026-12-10', reliability: '可信媒體', reliabilityNote: '核對新機器人部門、FLUX 模型與製造應用；技術效果仍主要依公司資料。' },
+    ],
+  },
+  {
+    id: 'google-intelligent-eyewear-retail-2026-12-10',
+    image: '/news/google-intelligent-eyewear.png',
+    imageAlt: '無顯示器智慧眼鏡在眼鏡店展示，周圍以圖示呈現即時翻譯、導航、視覺協助與隱私指示燈的彩色產品圖',
+    category: '穿戴式 AI 與隱私',
+    title: 'Gemini 智慧眼鏡正式上市：售價 395 美元起，首批實測揭露能力與缺口',
+    summary:
+      'Google、Samsung、Warby Parker 與 Gentle Monster 合作的 Intelligent Eyewear 於 12 月 10 日在美國與南韓正式上市。產品沒有鏡片顯示器，以相機、麥克風、喇叭與 Gemini 提供視覺問答、翻譯、導航、音訊及手機連動；Warby Parker 版本 395 美元起，Gentle Monster 449 美元起。WIRED、TechRadar 與 Android Authority 的上市日實測確認舒適度與 Gemini 實用性，也指出部分功能受手機平台、地區與 App 支援限制。可確認產品已進入零售，不代表隱私承諾、續航與 AI 準確率已完成長期獨立驗證。',
+    publishedAt: '2026-12-11 10:33',
+    updatedAt: '2026-12-11 10:33',
+    tags: ['Google', 'Samsung', 'Gemini', '智慧眼鏡', 'Android XR', '穿戴式裝置', '隱私'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'Google 與 Samsung 官方資料確認合作方、12 月 10 日上市、硬體與隱私設計；WIRED、TechRadar 與 Android Authority 上市日實測分別核對實際配戴、Gemini、翻譯、導航、相機、音訊與平台限制。已確認的是零售上市與首批體驗，不代表供應商資料政策、9 小時續航、翻譯準確度、旁觀者保護與跨平台功能已由長期或大樣本測試證實。',
+    body: [
+      {
+        heading: '共同確認的事實：12 月 10 日進入零售，採無顯示器、全日配戴路線',
+        text: 'Google 與 Samsung 先前確認 Warby Parker、Gentle Monster 系列在 12 月 10 日於美國與南韓販售；WIRED、TechRadar 與 Android Authority 同日發布實機評測，確認產品已交付。眼鏡沒有鏡片顯示器，主要以 1,200 萬畫素相機、麥克風、喇叭、觸控與 Gemini 提供視覺問答、翻譯、導航、拍攝和音訊，Warby Parker 版 395 美元起，Gentle Monster 版 449 美元起。[1][2][3][4][5]',
+        citations: [1, 2, 3, 4, 5],
+      },
+      {
+        heading: '首批評測：Gemini 更實用、外型更像普通眼鏡，但功能仍不完整',
+        text: 'WIRED 認為 Gemini 語音助理與配戴舒適度優於早期智慧眼鏡；TechRadar 肯定外型與日常用途，同時指出距離完美仍有差距；Android Authority 一週評測則認為產品表現不差但仍「略顯不完整」，尤其通知、訊息與部分應用整合有限。這些評測提供真實使用證據，但樣本時間短、裝置與地區有限，不能外推所有臉型、處方鏡片、手機或語言。[3][4][5]',
+        citations: [3, 4, 5],
+      },
+      {
+        heading: '隱私與平台限制：外部指示燈存在，不等於旁觀者已充分知情',
+        text: '官方資料列出外部錄影指示燈、自動人臉遮蔽與實體電源開關，並表示部分影像不會進入 Gemini 歷史或用於廣告與訓練。實際能力仍受 Android／iPhone、支援 App、地區地圖與帳號設定影響。眼鏡能在公共空間持續取得視野與聲音，旁觀者可能無法理解指示燈代表的資料用途；後續仍需獨立核對錄影提示、資料保存、刪除與執法請求流程。[1][2][3][5]',
+        citations: [1, 2, 3, 5],
+      },
+      {
+        heading: '綜合判讀',
+        text: '這次上市把 AI 入口從手機螢幕移到日常視線，也把準確率、隱私、社交接受與售後服務綁在同一個消費產品上。沒有顯示器降低重量與干擾，卻讓使用者更依賴語音回饋與手機連線。企業與消費者應關注真實續航、錯誤導航或翻譯、旁觀者資料、不同手機的功能落差、處方鏡片成本及退貨率；若供應商只公布功能清單而不持續發布事故與資料統計，零售規模越大，信任風險也越高。[1][2][3][4][5]',
+        citations: [1, 2, 3, 4, 5],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Google', type: '官方公告', title: 'Intelligent eyewear collections with Gemini features', url: 'https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-collections-pre-order/', date: '2026-11-12', reliability: '第一手官方來源', reliabilityNote: '確認合作方、12 月 10 日零售日期、Gemini 功能與官方隱私設計；屬上市前供應商資料。' },
+      { id: 2, name: 'Samsung Mobile Press', type: '官方公告', title: 'Samsung Announces December Release for Intelligent Eyewear, Bringing a Smarter Way to See the World', url: 'https://www.samsungmobilepress.com/articles/samsung-intelligent-eyewear-december-release-smarter-way-see-world', date: '2026-11-12', reliability: '第一手官方來源', reliabilityNote: '確認美國、南韓上市、合作品牌、相機與最高 9 小時續航等規格；續航為供應商聲稱。' },
+      { id: 3, name: 'WIRED', type: '新聞', title: 'Warby Parker and Gentle Monster Intelligent Eyewear Review: Google Lens on Your Face', url: 'https://www.wired.com/review/warby-parker-and-gentle-monster-intelligent-eyewear-samsung-google/', date: '2026-12-10', reliability: '可信媒體', reliabilityNote: '上市日具名實測，核對配戴、Gemini、相機、隱私與平台限制。' },
+      { id: 4, name: 'TechRadar', type: '新聞', title: 'Samsung Intelligent Eyewear review', url: 'https://www.techradar.com/ai-platforms-assistants/gemini/samsung-intelligent-eyewear-review', date: '2026-12-10', reliability: '可信媒體', reliabilityNote: '獨立實測 Gentle Monster 與 Warby Parker 款式、舒適度、功能與缺點。' },
+      { id: 5, name: 'Android Authority', type: '影片', title: 'The Smart Glasses Era Has Begun | Google Intelligent Eyewear Review', url: 'https://www.youtube.com/watch?v=iWbaS2fa_Fs', date: '2026-12-10', reliability: '可信媒體', reliabilityNote: '一週實測核對相機、音訊、翻譯、導航、隱私、手機相容性與尚缺功能。' },
+    ],
+  },
+  {
+    id: 'google-gemini-agent-workspace-minis-2026-12-09',
+    image: '/images/google-gemini-agent-minis.png',
+    imageAlt: '中央 AI 協調核心連接郵件、文件、試算表、簡報與多個小型團隊代理的彩色概念圖',
+    category: '企業 AI 代理與多模型平台',
+    title: 'Google 將 Gemini Agent 推向全球企業：Workspace Minis 與競爭模型進入同一治理層',
+    summary:
+      'Google 12 月 9 日宣布 Gemini Agent 在網頁與行動端擴大為全球企業產品，並直接進入 Gmail、Chat、Docs、Sheets、Slides 與 Drive；個人及團隊可建立可重用的「Minis」，管理員則透過統一主控台控管。企業還可選用 Anthropic Claude Opus 5.5、Sonnet 5.5，OpenAI 模型預計下週進入預覽。官方功能、推出範圍與第三方模型選項獲 Axios、VentureBeat 交叉核對，但分批可用性、跨模型路由品質、實際權限隔離與成本仍待部署後驗證。',
+    publishedAt: '2026-12-10 20:54',
+    updatedAt: '2026-12-10 20:54',
+    tags: ['Google', 'Gemini Agent', 'Workspace', 'Minis', 'Anthropic', 'OpenAI', '企業代理'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'Google CEO 公告與 Workspace 產品文件確認全球擴大、Workspace 整合、Minis、管理員控制及第三方模型時程；Axios 與 VentureBeat 分別透過採訪與產品核對補充多模型策略、分批推出與企業治理脈絡。可確認的是產品和選項已公告，不代表所有地區與帳戶已同時取得，也不能由供應商示範推論跨模型品質、資料隔離或投資報酬。',
+    body: [
+      {
+        heading: '共同確認的事實：代理從獨立入口進入 Workspace，並加入個人與團隊 Minis',
+        text: 'Google 表示 Gemini Agent 將在網頁、行動端及 Gmail、Chat、Docs、Sheets、Slides、Drive 內分批推出；使用者可建立個人 Mini，團隊 Mini 則能以企業身分執行郵件與工作流程，初始不自動取得資料權限，須經分享與管理設定。Axios 與 VentureBeat 均核對全球擴大、Workspace 入口及可重用小型代理設計。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '多模型策略：Claude 先加入，OpenAI 模型仍是預覽時程',
+        text: '管理員可讓使用者在 Gemini Agent 內選擇 Claude Opus 5.5 與 Sonnet 5.5；Google 說 OpenAI 模型預計下週提供預覽。這代表 Google 想把企業代理的工作流、身分、連接器和治理層做成模型中立入口，但目前只能確認選項與時程，不能假定代理會自動替任務選到最佳模型，也不能把「支援」等同完整功能與資料處理方式一致。[1][3][4]',
+        citations: [1, 3, 4],
+      },
+      {
+        heading: '治理與市場影響：競爭重心從單一模型轉向工作入口、權限和可觀測性',
+        text: '官方文件強調統一管理主控台、企業資料控制與團隊 Mini 的共享邊界；VentureBeat 則把它放在 Microsoft、OpenAI、Anthropic 等企業代理競爭中理解。對企業而言，真正採購標準將是連接器最小權限、核准節點、執行紀錄、模型切換後的資料邊界、錯誤回滾與成本，而不是只比較聊天基準。Google 公布的使用量與效率敘述仍屬公司自報，尚無共同方法供外部審核。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '綜合判讀',
+        text: '這次推出最重要的不是又一個代理名稱，而是 Google 把 Workspace 入口、企業身分、可重用工作單元與競爭模型放進同一控制面。這可能降低多模型導入摩擦，也可能讓治理與切換能力更依賴單一平台。後續應逐地區追可用性、第三方模型的資料條款、Mini 權限繼承、人工核准、失敗復原、稽核日誌與總成本，並以真實跨應用任務測試，不把舞台示範視為穩定生產能力。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Google', type: '官方公告', title: 'Expanding Gemini Agent to businesses around the world', url: 'https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/', date: '2026-12-09', reliability: '第一手官方來源', reliabilityNote: '確認全球擴大、多模型選項、Minis 與公司策略；使用量、能力與差異化主張為 Google 自述。' },
+      { id: 2, name: 'Google Workspace', type: '官方公告', title: 'Introducing the Gemini Agent and Minis in Google Workspace', url: 'https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace', date: '2026-12-09', reliability: '第一手官方來源', reliabilityNote: '提供 Workspace 入口、團隊 Mini、管理主控台、初始權限與分批推出細節；與來源 1 同屬 Google，不重複計為獨立組織。' },
+      { id: 3, name: 'Axios', type: '新聞', title: 'Google expands Gemini Agent globally and adds rival AI models', url: 'https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic', date: '2026-12-09', reliability: '可信媒體', reliabilityNote: '具名記者採訪 Google Cloud 主管並核對全球推出、非 Google 模型與企業策略，未替公司驗證實際代理成效。' },
+      { id: 4, name: 'VentureBeat', type: '新聞', title: 'Google launches its Gemini Agent for Workspace with support for Anthropic, OpenAI and new Minis', url: 'https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees', date: '2026-12-09', reliability: '可信媒體', reliabilityNote: '獨立整理 Workspace 功能、模型選擇、治理和市場競爭，並區分立即可用與預覽時程。' },
+    ],
+  },
+  {
+    id: 'openai-inference-energy-water-report-2026-12-09',
+    image: '/images/openai-inference-energy-water.png',
+    imageAlt: '透明 AI 晶片在水滴與電力脈衝間平衡，背景延伸出長尾曲線與資料中心的彩色概念圖',
+    category: 'AI 基礎設施與環境成本',
+    title: 'OpenAI 公布推論能源與用水分布：中位數很小，重度長尾仍主導平均值',
+    summary:
+      'OpenAI 12 月 9 日發布技術報告，抽樣 2026 年 7 月 ChatGPT 與 Codex 約 0.1% 的推論查詢，涵蓋三家雲端、超過四分之一推論容量。公司估算中位查詢耗電 0.33 Wh、資料中心現場用水 0.002 mL；平均值則升到 2.9 Wh 與 0.97 mL，顯示少數重度工作形成長尾。WIRED 與 Sustainable AI Group 認為數量級可供比較，但指出這不是完整公司碳水盤查，也未涵蓋 API、訓練、晶片製造、建設與地區水壓。',
+    publishedAt: '2026-12-10 20:53',
+    updatedAt: '2026-12-10 20:53',
+    tags: ['OpenAI', 'ChatGPT', 'Codex', '能源', '用水', '資料中心', '推論'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'OpenAI 技術報告與說明頁提供抽樣範圍、方法、分位數與限制；WIRED 採訪外部研究者並核對數量級與缺口，Sustainable AI Group 獨立分析平均值和中位數的長尾差異。數據來自公司測量而非獨立稽核，只能描述該抽樣推論流量，不能代表 OpenAI 全部能源、用水或碳排足跡。',
+    body: [
+      {
+        heading: '共同確認的事實：0.33 Wh 是中位數，平均查詢為 2.9 Wh',
+        text: '報告以 2026 年 7 月 ChatGPT 與 Codex 隨機約 0.1% 查詢為樣本，涵蓋三家雲端與超過四分之一推論容量。中位查詢耗電 0.33 Wh、現場用水 0.002 mL；若計入美國電網間接用水，中位數為 0.91 mL，碳排為 0.15 g CO2e。平均耗電與現場用水分別是 2.9 Wh、0.97 mL，顯示不能只用中位數描述總資源需求。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '長尾是核心：少數大型推論使平均值甚至高於第 90 百分位',
+        text: 'OpenAI 報告列出的第 90 百分位耗電約 2.7 Wh、現場用水約 1.0 mL，而平均耗電 2.9 Wh，原因是極少數超大型工作把分布尾端拉長。WIRED 與 Sustainable AI Group 都提醒，日常簡短查詢的低中位數與整體容量需求可以同時成立；隨使用量擴張，效率提升也可能被更多、更長、更代理化的工作抵消。[1][3][4]',
+        citations: [1, 3, 4],
+      },
+      {
+        heading: '外部分析與限制：方法前進一步，但不是完整生命週期盤查',
+        text: 'WIRED 引述外部研究者認為部分數量級與既有估算相符，同時指出公司沒有公布足以重建所有結果的基礎資料。報告也沒有把 API 流量、模型訓練、晶片製造、資料中心建設與所有供應鏈資源納入單一每查詢指標；全美平均間接用水更不能取代地方水資源壓力。這些限制使報告適合建立測量基線，不適合宣稱 AI 的總環境衝擊已很小。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '綜合判讀',
+        text: '透明度的進步在於公開分布而不是只給單一「一杯水」類比：中位數揭示典型短查詢，平均與尾端則更接近容量規畫。企業採購與政策評估應要求按模型、任務長度、地區、時間與雲端拆分能源、水和碳排，並同時追總量、峰值與地方影響。後續重點是可重複方法、第三方稽核、API 與訓練納入、逐資料中心水壓，以及代理工作增加後長尾是否繼續擴大。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'OpenAI', type: '研究', title: 'Inference energy and water use', url: 'https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf', date: '2026-12-09', reliability: '研究或技術來源', reliabilityNote: '提供抽樣方法、分位數、平均值與明列限制；數據由受評公司自行測量，未經完整外部稽核。' },
+      { id: 2, name: 'OpenAI', type: '官方公告', title: 'How much water and electricity does AI use?', url: 'https://openai.com/index/how-much-water-and-electricity-does-ai-use/', date: '2026-12-09', reliability: '第一手官方來源', reliabilityNote: '以一般讀者語言說明報告與公司立場；與來源 1 同屬 OpenAI，不重複計為獨立組織。' },
+      { id: 3, name: 'WIRED', type: '新聞', title: 'OpenAI reveals how much energy and water its power users consume', url: 'https://www.wired.com/story/openai-power-users-water-and-energy-use/', date: '2026-12-09', reliability: '可信媒體', reliabilityNote: '採訪外部能源與永續研究者，核對數值並指出長尾、反彈效應與未揭露總足跡。' },
+      { id: 4, name: 'Sustainable AI Group', type: '研究', title: 'OpenAI inference energy and water report: what the distribution shows', url: 'https://sustainableaigroup.com/openai-dec2026', date: '2026-12-09', reliability: '研究或技術來源', reliabilityNote: '獨立專業分析中位數、平均值與重度尾端的解讀，沒有取得公司原始逐筆資料。' },
+    ],
+  },
+  {
+    id: 'nvidia-delayed-10q-controls-export-review-2026-12-09',
+    image: '/images/nvidia-10q-export-controls.png',
+    imageAlt: '高階 AI 晶片接受掃描、稽核與出口流程檢查，旁有受控貨箱通道的彩色概念圖',
+    category: 'AI 晶片出口與公司治理',
+    title: 'NVIDIA 延後提交 10-Q：承認重大內控缺失，台灣出貨與出口合規仍在審查',
+    summary:
+      'NVIDIA 12 月 9 日提交延後的季報，管理層認定截至 10 月 25 日揭露控制與程序無效，先前相關結論與報告不應再被依賴。公司同時審查經台灣交付、涉及一名未具名客戶的受管制產品，若發現違規可能自行通報；潛在罰款或處罰「可能重大」，但目前無法估算。SEC 原始文件與 AP、Bloomberg Law、Washington Post、El País 交叉確認的是內控弱點、調查範圍與條件式風險，不是已證明出口違法或已開罰。',
+    publishedAt: '2026-12-10 20:52',
+    updatedAt: '2026-12-10 20:52',
+    tags: ['NVIDIA', 'SEC', '10-Q', '內部控制', '出口管制', '台灣', 'AI 晶片'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'SEC 10-Q、申報索引與高階主管認證確認延後文件、重大弱點、不可依賴結論、台灣出貨審查和條件式重大風險；AP、Bloomberg Law、Washington Post 與 El País 獨立核對並補充監管、投資人與出口合規脈絡。文件沒有判定公司已違法，也未確認罰款金額，所有法律結果仍待調查。',
+    body: [
+      {
+        heading: '共同確認的事實：管理層認定揭露控制無效，先前結論不得再依賴',
+        text: 'NVIDIA 在延後提交的 10-Q 中表示，截至 2026 年 10 月 25 日，其揭露控制與程序並非有效；與先前內控結論相關的部分報告不應再被依賴。SEC 文件也列出補救中的重大弱點，AP、Bloomberg Law、Washington Post 與 El País 均核對這項正式揭露。[1][2][3][4][5][6]',
+        citations: [1, 2, 3, 4, 5, 6],
+      },
+      {
+        heading: '出口審查：台灣交付與未具名客戶在查，責任與金額尚未確定',
+        text: '公司正審查受管制產品經台灣交付、涉及一名未具名客戶的交易；若查出違規，可能向主管機關自行通報。NVIDIA 表示罰款或處罰合理可能發生且可能重大，但目前無法估算。這是會計與風險揭露語言，不是承認犯罪、不是執法機關結論，也不是已知罰款。[1][3][4][5][6]',
+        citations: [1, 3, 4, 5, 6],
+      },
+      {
+        heading: '調查範圍超過單一出貨：客戶、主管行為、公開揭露與董事會決策都受檢視',
+        text: '10-Q 表示，包括 SEC、司法部、商務部及州級機關在內的政府單位，正檢視 Megaspeed、其他客戶、出口合規、執行長黃仁勳的部分行為與關係、公開揭露及董事會決策。新聞報導將此與近期國會逐字稿及延遲申報連結，但調查存在不等於指控成立；公司補救能否恢復可靠申報，也要看控制設計、測試和外部查核。[1][3][4][5][6]',
+        citations: [1, 3, 4, 5, 6],
+      },
+      {
+        heading: '綜合判讀',
+        text: '對 AI 供應鏈而言，這份文件把出口合規從政策爭論變成財報可靠性、董事會監督與潛在重大負債問題。投資人和客戶應分開看三件事：已確認的內控缺失、仍在調查的交易與行為、尚未量化的法律結果。後續要追修正版控制、外部會計師意見、正式執法文件、客戶實質所有權和下游流向流程，以及公司是否能在下一期準時、可依賴地完成申報。[1][2][3][4][5][6]',
+        citations: [1, 2, 3, 4, 5, 6],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'U.S. Securities and Exchange Commission', type: '技術文件', title: 'NVIDIA Corporation Form 10-Q for the quarter ended October 25, 2026', url: 'https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm', date: '2026-12-09', reliability: '第一手官方來源', reliabilityNote: '正式季報原文，確認重大弱點、揭露控制結論、審查與條件式風險；屬公司依法申報，並非監管機關對違法的終局認定。' },
+      { id: 2, name: 'U.S. Securities and Exchange Commission', type: '技術文件', title: 'NVIDIA filing index and exhibits', url: 'https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm', date: '2026-12-09', reliability: '第一手官方來源', reliabilityNote: '確認申報時間、文件與附件；與來源 1 同一申報鏈，不重複計為獨立組織。' },
+      { id: 3, name: 'Associated Press', type: '新聞', title: 'Nvidia says internal control weaknesses could expose it to material penalties', url: 'https://apnews.com/article/4d11f1f603f376e65ce56a45adeed408', date: '2026-12-09', reliability: '可信媒體', reliabilityNote: '獨立核對 10-Q、內控失效、台灣交易審查與政府調查，並保持法律結果未定的表述。' },
+      { id: 4, name: 'Bloomberg Law', type: '新聞', title: 'Nvidia files latest quarterly report before final SEC deadline', url: 'https://news.bloomberglaw.com/securities-law/nvidia-files-latest-quarterly-report-before-final-sec-deadline', date: '2026-12-09', reliability: '可信媒體', reliabilityNote: '核對延後申報、SEC 時限、內控弱點與法律風險，提供證券申報脈絡。' },
+      { id: 5, name: 'The Washington Post', type: '新聞', title: 'Nvidia says it may owe large fines as it reviews chip shipments to Taiwan', url: 'https://www.washingtonpost.com/technology/2026/12/09/nvidia-says-it-may-owe-large-fines-it-reviews-chip-shipments-taiwan/', date: '2026-12-09', reliability: '可信媒體', reliabilityNote: '獨立核對台灣出貨、潛在罰款與調查背景；標題中的罰款仍是可能性而非既成結果。' },
+      { id: 6, name: 'El País', type: '新聞', title: 'Nvidia detects material weaknesses in its internal controls', url: 'https://elpais.com/us/2026-12-09/nvidia-detecta-debilidades-materiales-en-sus-controles-internos.html', date: '2026-12-09', reliability: '可信媒體', reliabilityNote: '以 SEC 文件核對內控、調查與風險，提供國際讀者可直接閱讀的補充觀察。' },
+    ],
+  },
+  {
     id: 'anthropic-cryptanalysis-policy-2026-12-08',
     image: '/news/anthropic-cryptanalysis-policy.png',
     imageAlt: 'AI 核心由透明防護層阻擋破壞性密碼分析，同時讓防禦程式與合法數學研究通過受控閘門的彩色概念圖',
@@ -11251,6 +11565,106 @@ export const articles: Article[] = [
 
 export const calendarEvents = [
   {
+    id: 274,
+    date: '2026-12-10',
+    title: 'Anthropic 發布 Model 7 自動化 AI 研發風險更新',
+    type: '前沿模型與 AI 研發風險',
+    company: 'Anthropic／METR',
+    status: '已確認',
+    format: '官方離週期風險更新已發布／Model 7 跨過自動化關鍵領域研發門檻；完整外部複核與未刪節證據仍不足',
+    source: 'https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf',
+  },
+  {
+    id: 273,
+    date: '2026-12-10',
+    title: 'OpenAI、Anthropic 成為舊金山住宅催化基金主要出資方',
+    type: 'AI 產業與城市影響',
+    company: 'OpenAI／Anthropic／Housing Accelerator Fund',
+    status: '已確認',
+    format: '兩家公司各承諾 1 億美元／基金總額 2.4 億美元，2,500 戶為三年目標而非已完工成果',
+    source: 'https://openai.com/index/investing-in-san-francisco-housing/',
+  },
+  {
+    id: 272,
+    date: '2026-12-10',
+    title: 'Black Forest Labs 收購 mimic robotics 並成立機器人部門',
+    type: '實體 AI 與機器人',
+    company: 'Black Forest Labs／mimic robotics',
+    status: '已確認',
+    format: '九位數交易區間、60 多人加入／精確價格、工廠規模與長期可靠度未公開',
+    source: 'https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics',
+  },
+  {
+    id: 271,
+    date: '2026-12-10',
+    title: 'Google、Samsung 智慧眼鏡正式進入美國與南韓零售',
+    type: '穿戴式 AI 與隱私',
+    company: 'Google／Samsung／Warby Parker／Gentle Monster',
+    status: '已確認',
+    format: '無顯示器 Gemini 智慧眼鏡／395 美元起；跨平台功能、長期續航與旁觀者隱私待持續實測',
+    source: 'https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-collections-pre-order/',
+  },
+  {
+    id: 276,
+    date: '2027-02-08',
+    title: 'NIST 超級智慧風險管理框架初稿意見徵集截止',
+    type: 'AI 安全標準與公共諮詢',
+    company: 'U.S. National Institute of Standards and Technology',
+    status: '已確認',
+    format: '公開徵詢截止日／文件仍是初稿，不代表美國政府已採用或形成強制標準',
+    source: 'https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks',
+  },
+  {
+    id: 275,
+    date: '2026-12-09',
+    title: 'NIST 發布超級智慧風險管理框架初稿',
+    type: 'AI 安全標準與公共諮詢',
+    company: 'U.S. National Institute of Standards and Technology',
+    status: '已確認',
+    format: '公開初稿與意見徵集／尚非終版或強制規範，因獨立同事件來源不足未發布正式文章',
+    source: 'https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks',
+  },
+  {
+    id: 274,
+    date: '2026-12-09',
+    title: 'NVIDIA 提交延後 10-Q 並揭露重大內控弱點',
+    type: 'AI 晶片出口與公司治理',
+    company: 'NVIDIA／U.S. Securities and Exchange Commission',
+    status: '已確認',
+    format: '正式季報已提交／台灣出貨、政府調查與潛在重大處罰仍在審查，並非已認定違法',
+    source: 'https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm',
+  },
+  {
+    id: 273,
+    date: '2026-12-09',
+    title: 'OpenAI 發布 ChatGPT／Codex 推論能源與用水報告',
+    type: 'AI 基礎設施與環境成本',
+    company: 'OpenAI／外部永續研究者',
+    status: '已確認',
+    format: '抽樣技術報告／公司自測且非完整生命週期盤查，API、訓練與供應鏈總量未納入',
+    source: 'https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf',
+  },
+  {
+    id: 272,
+    date: '2026-12-09',
+    title: 'Google Gemini Agent 全球擴大並推出 Workspace Minis',
+    type: '企業 AI 代理與多模型平台',
+    company: 'Google Workspace／Anthropic／OpenAI',
+    status: '已確認',
+    format: '全球分批推出／Claude 已列為選項，OpenAI 模型為下週預覽時程，實際帳戶可用性待逐區確認',
+    source: 'https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace',
+  },
+  {
+    id: 271,
+    date: '2026-12-09',
+    title: 'OpenAI 上線 ChatGPT 暴力風險介入措施',
+    type: '生成式 AI 安全與危機介入',
+    company: 'OpenAI',
+    status: '已確認',
+    format: '24 小時暫停、關閉對話及部分家長通知／公司成效數字待外部驗證，獨立同事件來源不足未發布正式文章',
+    source: 'https://openai.com/index/violence-interventions-in-chatgpt/',
+  },
+  {
     id: 270,
     date: '2026-12-08',
     title: 'Anthropic 更新 Claude 密碼分析使用政策與模型防護',
@@ -14170,6 +14584,115 @@ export const dailyBriefing20260917 = {
       url: 'https://www.scmp.com/tech/big-tech/article/3367832/huawei-quickens-ai-chip-pace-promises-next-entrant-3-quarters-early',
       type: '新聞',
     },
+  ],
+};
+
+export const dailyBriefing = {
+  date: '2026 年 12 月 10 日',
+  updatedAt: '20:54',
+  readingMinutes: 6,
+  title: 'AI 競爭進入企業執行、資源帳本與財報控制：能力之外，證據鏈成為新門檻',
+  summary:
+    '最近 24 小時有三件事通過至少三個彼此獨立、免費且可直接閱讀來源門檻：Google 把 Gemini Agent、Workspace Minis 與競爭模型帶進全球企業工作流；OpenAI 首次用分布方式公開 ChatGPT／Codex 推論能源與用水；NVIDIA 在延後 10-Q 中承認重大內控弱點，並揭露台灣出貨與出口合規審查。三案分別回答 AI 如何替企業執行、如何計算基礎設施成本，以及供應商如何證明自己的交易與揭露可靠。',
+  lead:
+    '今天的共同主題是「可驗證的控制面」。Google 想掌握企業代理的工作入口、權限與模型選擇；OpenAI 開始提供每次推論的資源分布，但仍缺完整生命週期與外部稽核；NVIDIA 則因正式財報承認控制無效，讓出口合規、董事會監督與潛在負債同時進入投資人視野。[1][2][5][7][9] 這三件事都不能只看漂亮的中位數、產品示範或新聞標題，必須追原始紀錄、長尾、例外與補救。[3][4][6][8][10][11][12][13][14]',
+  sections: [
+    {
+      heading: '今日全貌：代理負責做事、基礎設施負責供應、財報控制負責證明',
+      paragraphs: [
+        {
+          text: 'Google 把 Gemini Agent 放進 Gmail、Chat、Docs、Sheets、Slides 與 Drive，並讓員工與團隊建立可重用 Minis；OpenAI 把推論耗電與用水拆成中位數、平均與尾端；NVIDIA 的 10-Q 則揭露，當 AI 晶片銷售受出口規範約束，客戶資料、出貨紀錄、主管決策與董事會監督都會成為財報可靠性的一部分。[1][2][5][7][9]',
+          citations: [1, 2, 5, 7, 9],
+        },
+        {
+          text: '本次只把已公告產品、技術報告、SEC 申報及多家獨立媒體可交叉核對內容寫成事實。沒有把 Google 的全球擴大寫成所有帳戶同步可用，沒有用 0.33 Wh 宣稱 OpenAI 總環境衝擊很小，也沒有把 NVIDIA 的審查與潛在罰款寫成已證明違法或已開罰。[3][4][6][8][10][11][12][13][14]',
+          citations: [3, 4, 6, 8, 10, 11, 12, 13, 14],
+        },
+      ],
+    },
+    {
+      heading: 'Gemini Agent：企業多模型競爭從答案品質轉向入口、權限與工作流',
+      paragraphs: [
+        {
+          text: 'Google 表示 Gemini Agent 會在網頁、行動端與 Workspace 應用全球分批推出。個人 Mini 可重用指令與工作流程；團隊 Mini 能有企業身分並寄送郵件，但初始不自動取得資料，須經分享與管理設定。Axios 與 VentureBeat 獨立核對產品範圍、治理設計與市場定位。[1][2][3][4]',
+          citations: [1, 2, 3, 4],
+        },
+        {
+          text: '平台也讓管理員開放 Claude Opus 5.5、Sonnet 5.5，OpenAI 模型預計下週預覽。這讓 Google 從模型供應商變成多模型代理控制面，但「可以選」不等於會自動選對，也不證明資料邊界、權限繼承、跨應用失敗復原與總成本已成熟。企業應用真實任務測試連接器、人工核准、執行日誌與回滾。[1][3][4]',
+          citations: [1, 3, 4],
+        },
+      ],
+    },
+    {
+      heading: 'OpenAI 資源報告：典型查詢不大，重度推論仍決定容量與總量',
+      paragraphs: [
+        {
+          text: 'OpenAI 抽樣 2026 年 7 月約 0.1% ChatGPT 與 Codex 查詢，涵蓋三家雲端及超過四分之一推論容量。中位數為 0.33 Wh 電力、0.002 mL 現場用水；若計入美國電網間接用水則為 0.91 mL，碳排為 0.15 g CO2e。平均查詢卻升至 2.9 Wh 與 0.97 mL，說明分布尾端不能被典型值遮住。[5][6][7][8]',
+          citations: [5, 6, 7, 8],
+        },
+        {
+          text: 'WIRED 與 Sustainable AI Group 都把平均高於第 90 百分位的現象視為極端長尾訊號。報告沒有把 API、訓練、晶片製造、建設與所有供應鏈資源納入同一指標，也未提供完整原始資料供第三方重建。企業與政策制定者應同時看每次查詢、總量、峰值與所在地水壓，避免把效率改善誤當總足跡必然下降。[5][7][8]',
+          citations: [5, 7, 8],
+        },
+      ],
+    },
+    {
+      heading: 'NVIDIA 10-Q：內控弱點已確認，出口違法與罰款仍是待查問題',
+      paragraphs: [
+        {
+          text: 'NVIDIA 正式申報稱，截至 10 月 25 日揭露控制與程序無效，與先前內控結論相關的部分報告不應再被依賴。公司也審查受管制產品經台灣交付、涉及一名未具名客戶的交易；若發現違規可能自行通報，潛在罰款或處罰可能重大，但目前不能估算。[9][10][11][12][13][14]',
+          citations: [9, 10, 11, 12, 13, 14],
+        },
+        {
+          text: '文件還列出 SEC、司法部、商務部與州級機關對客戶、出口合規、主管行為、公開揭露及董事會決策的檢視。這些調查與條件式風險不能被寫成有罪結論；投資人真正要追的是補救控制是否有效、外部會計師如何評估、公司能否準時可靠申報，以及執法機關是否提出具體違規事實與金額。[9][11][12][13][14]',
+          citations: [9, 11, 12, 13, 14],
+        },
+      ],
+    },
+    {
+      heading: '市場、產業與企業影響：可觀測性正在取代單一性能，成為採購與估值條件',
+      paragraphs: [
+        {
+          text: '企業代理把資料與行動權集中到控制面後，採購不能只比較模型分數，而要逐模型、逐連接器確認權限、資料保存、人工核准、日誌、停用與回滾。若第三方模型都透過同一入口接入，平台鎖定可能從模型 API 轉移到身分、流程與組織記憶。[1][2][3][4]',
+          citations: [1, 2, 3, 4],
+        },
+        {
+          text: '環境與財務面也需要同樣的證據鏈：AI 服務要能從單次中位數回到長尾與總量，晶片供應商要能從客戶名稱回到實質所有權、下游流向與董事會決策。能留下可重建紀錄、讓外部查核並在錯誤後補救的公司，才更可能承受監管、資本與大型客戶的共同檢驗。[5][7][8][9][11]',
+          citations: [5, 7, 8, 9, 11],
+        },
+      ],
+    },
+    {
+      heading: '未確定處與後續觀察：追分批部署、第三方稽核、正式執法與日曆變動',
+      paragraphs: [
+        {
+          text: 'Gemini Agent 要追地區與方案可用性、OpenAI 預覽、Mini 權限與跨模型資料條款；OpenAI 資源報告要追外部重現、API／訓練納入與地區水壓；NVIDIA 要追控制補救、會計師意見、政府文件、客戶實質所有權與下一期申報。[1][2][5][7][9][11]',
+          citations: [1, 2, 5, 7, 9, 11],
+        },
+        {
+          text: 'AI 日曆新增 12 月 9 日 Google 代理、OpenAI 資源報告、NVIDIA 10-Q、OpenAI 暴力介入措施與 NIST 超級智慧框架初稿，以及 2027 年 2 月 8 日 NIST 意見截止。另重新核對 NeurIPS 2026、Tidal 12 月 9 日政策、NVIDIA 12 月 10 日機密聽證與紀錄保存期限、AAAI‑27 與 MWC27；本次鎖定的 20:54 截止時間前，官方頁面未顯示延期或取消。未滿三個獨立來源的事件只列日曆或待查，不發布文章。',
+          citations: [],
+        },
+      ],
+    },
+  ],
+  conclusion:
+    '今天的綜合判讀是：AI 產業的下一輪競爭，不只在於模型更強，而在於誰能把行動、資源與責任變成可查證的系統。Google 正把工作入口與多模型治理綁成平台；OpenAI 提供了比單一比喻更誠實的分布，但仍需完整邊界與外部稽核；NVIDIA 的文件則證明，缺少可靠控制時，技術領先也會轉化為財報、監管和供應鏈風險。企業現在應建立同一套底層能力：最小權限、逐步核准、端到端日誌、分布與總量並看、實質所有權與下游流向、獨立查核，以及錯誤後可停止、可回滾、可補救。真正的可信 AI，是能力越大，證據與制衡也同步增加。',
+  sources: [
+    { id: 1, name: 'Google', title: 'Expanding Gemini Agent to businesses around the world', url: 'https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/', type: '全球擴大、多模型選項與 Minis 原始公告' },
+    { id: 2, name: 'Google Workspace', title: 'Introducing the Gemini Agent and Minis in Google Workspace', url: 'https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace', type: 'Workspace 入口、權限與管理細節' },
+    { id: 3, name: 'Axios', title: 'Google expands Gemini Agent globally and adds rival AI models', url: 'https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic', type: '主管採訪、多模型策略與推出核對' },
+    { id: 4, name: 'VentureBeat', title: 'Google launches its Gemini Agent for Workspace with support for Anthropic, OpenAI and new Minis', url: 'https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees', type: '企業治理、功能與競爭脈絡' },
+    { id: 5, name: 'OpenAI', title: 'Inference energy and water use', url: 'https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf', type: '抽樣、分位數、平均值與限制原始報告' },
+    { id: 6, name: 'OpenAI', title: 'How much water and electricity does AI use?', url: 'https://openai.com/index/how-much-water-and-electricity-does-ai-use/', type: '一般讀者說明與公司解讀' },
+    { id: 7, name: 'WIRED', title: 'OpenAI reveals how much energy and water its power users consume', url: 'https://www.wired.com/story/openai-power-users-water-and-energy-use/', type: '外部專家、長尾與未揭露總足跡' },
+    { id: 8, name: 'Sustainable AI Group', title: 'OpenAI inference energy and water report: what the distribution shows', url: 'https://sustainableaigroup.com/openai-dec2026', type: '中位數、平均與重度尾端專業分析' },
+    { id: 9, name: 'U.S. Securities and Exchange Commission', title: 'NVIDIA Corporation Form 10-Q for the quarter ended October 25, 2026', url: 'https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm', type: '內控、台灣出貨、調查與風險原始申報' },
+    { id: 10, name: 'U.S. Securities and Exchange Commission', title: 'NVIDIA filing index and exhibits', url: 'https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm', type: '申報時間、文件與附件索引' },
+    { id: 11, name: 'Associated Press', title: 'Nvidia says internal control weaknesses could expose it to material penalties', url: 'https://apnews.com/article/4d11f1f603f376e65ce56a45adeed408', type: '內控、出口審查與調查核對' },
+    { id: 12, name: 'Bloomberg Law', title: 'Nvidia files latest quarterly report before final SEC deadline', url: 'https://news.bloomberglaw.com/securities-law/nvidia-files-latest-quarterly-report-before-final-sec-deadline', type: '延後申報、SEC 時限與證券法脈絡' },
+    { id: 13, name: 'The Washington Post', title: 'Nvidia says it may owe large fines as it reviews chip shipments to Taiwan', url: 'https://www.washingtonpost.com/technology/2026/12/09/nvidia-says-it-may-owe-large-fines-it-reviews-chip-shipments-taiwan/', type: '台灣出貨與條件式重大罰款核對' },
+    { id: 14, name: 'El País', title: 'Nvidia detects material weaknesses in its internal controls', url: 'https://elpais.com/us/2026-12-09/nvidia-detecta-debilidades-materiales-en-sus-controles-internos.html', type: '內控與政府調查國際報導' },
   ],
 };
 
@@ -20147,7 +20670,7 @@ export const dailyBriefing20261208 = {
   ],
 };
 
-export const dailyBriefing = {
+export const dailyBriefing20261209 = {
   date: '2026 年 12 月 9 日',
   updatedAt: '10:10',
   readingMinutes: 6,
