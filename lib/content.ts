@@ -11797,12 +11797,12 @@ export const calendarEvents = [
   {
     id: 257,
     date: '2026-12-10',
-    title: '黃仁勳將出席眾院情報委員會 NVIDIA 國安機密聽證',
+    title: '黃仁勳完成眾院情報委員會 NVIDIA 國安機密聽證',
     type: '國會監督',
     company: '美國眾院情報委員會／NVIDIA',
     status: '已確認',
-    format: '12 月 10 日閉門機密聽證／委員會已確認出席；內容與結果待會後可公開資料',
-    source: 'https://intelligence.house.gov/2026/12/04/nvidias-jensen-huang-set-to-appear-for-classified-hearing-before-house-intel-committee-on-december-10/',
+    format: '閉門機密聽證已完成／會前公開端到端合規、保留部分系統所有權與追蹤最終使用者方案；機密問答未公開',
+    source: 'https://punchbowl.news/wp-content/uploads/2026.12.10-Statement-of-Jensen-Huang.pdf',
   },
   {
     id: 256,
@@ -14587,7 +14587,7 @@ export const dailyBriefing20260917 = {
   ],
 };
 
-export const dailyBriefing = {
+export const dailyBriefing20261210 = {
   date: '2026 年 12 月 10 日',
   updatedAt: '20:54',
   readingMinutes: 6,
@@ -14693,6 +14693,121 @@ export const dailyBriefing = {
     { id: 12, name: 'Bloomberg Law', title: 'Nvidia files latest quarterly report before final SEC deadline', url: 'https://news.bloomberglaw.com/securities-law/nvidia-files-latest-quarterly-report-before-final-sec-deadline', type: '延後申報、SEC 時限與證券法脈絡' },
     { id: 13, name: 'The Washington Post', title: 'Nvidia says it may owe large fines as it reviews chip shipments to Taiwan', url: 'https://www.washingtonpost.com/technology/2026/12/09/nvidia-says-it-may-owe-large-fines-it-reviews-chip-shipments-taiwan/', type: '台灣出貨與條件式重大罰款核對' },
     { id: 14, name: 'El País', title: 'Nvidia detects material weaknesses in its internal controls', url: 'https://elpais.com/us/2026-12-09/nvidia-detecta-debilidades-materiales-en-sus-controles-internos.html', type: '內控與政府調查國際報導' },
+  ],
+};
+
+export const dailyBriefing = {
+  date: '2026 年 12 月 11 日',
+  updatedAt: '10:36',
+  readingMinutes: 6,
+  title: 'AI 從模型走向實體責任：晶片、機器人、穿戴裝置與城市成本同日被重新分配',
+  summary:
+    '最近 24 小時有四件事通過至少三個彼此獨立、免費且可直接閱讀來源門檻：黃仁勳完成眾院情報委員會機密聽證並提出 NVIDIA 端到端出口合規模式；OpenAI 與 Anthropic 各承諾 1 億美元支持舊金山住宅；Black Forest Labs 收購 mimic robotics，把 FLUX 世界模型延伸到工廠機器人；Google、Samsung 與眼鏡品牌合作的 Gemini 智慧眼鏡正式上市。四案共同顯示，AI 的價值與風險正在離開聊天介面，進入硬體所有權、製造現場、公共空間與城市生活成本。',
+  lead:
+    '今天的主線是「誰要為 AI 的實體後果負責」。NVIDIA 不再只把晶片賣出，而準備保留部分完整系統所有權並持續查核；Black Forest Labs 把模型、機器手與工廠部署收進同一組織；Gemini 智慧眼鏡把相機與助理帶到旁觀者面前；OpenAI 與 Anthropic 則開始用資產負債表回應 AI 熱潮加劇的地方住宅壓力。[1][6][11][16] 控制權更集中可能提高責任，也可能擴大供應商對客戶、工人、旁觀者與城市的影響，因此必須以可公開的交付與補救驗收。[2][8][12][18]',
+  sections: [
+    {
+      heading: '今日全貌：四件事都把 AI 從軟體承諾推向可被驗收的實體安排',
+      paragraphs: [
+        {
+          text: '黃仁勳完成閉門機密聽證，會前公開對區域雲端夥伴的新合規模式；Black Forest Labs 完成九位數區間的機器人收購；Google 與 Samsung 的眼鏡進入美國、南韓零售；兩家舊金山 AI 公司則成為 2.4 億美元住宅基金的主要出資者。這些事件分別改變晶片交付、機器人研發、日常感知與城市融資，不是單純的模型版本更新。[1][5][6][7][11][12][16][17][18]',
+          citations: [1, 5, 6, 7, 11, 12, 16, 17, 18],
+        },
+        {
+          text: '本次只把公開聲明、聽證出席、已完成收購、零售實機與具名地方採訪可交叉核對內容寫成事實。沒有把 NVIDIA 的新控制視為已證明能防止轉運，沒有把 2,500 戶寫成已建成，也沒有把供應商排行榜、9 小時續航或旁觀者隱私承諾當成長期外部驗證結果。[2][3][8][12][18][19][20]',
+          citations: [2, 3, 8, 12, 18, 19, 20],
+        },
+      ],
+    },
+    {
+      heading: 'NVIDIA 新合規模式：從一次性出貨改成持續控制完整 AI 系統',
+      paragraphs: [
+        {
+          text: '黃仁勳表示，對部分區域雲端供應商將交付完整 Vera Rubin 系統並保留所有權，要求揭露最終使用者、允許實體查驗與位置確認，也與政府共享辨識未授權用途的情報。Reuters、AP、Axios 與 C-SPAN 分別核對措施與聽證程序。公司同時承認近期報導似乎證實晶片遭轉運到中國，但這不等於承認蓄意違法，也不是執法機關的終局認定。[1][2][3][4][5]',
+          citations: [1, 2, 3, 4, 5],
+        },
+        {
+          text: '這會把 NVIDIA 從硬體供應商推向持續管理算力與客戶關係的控制者。好處是可減少零件拆散與多層轉售；代價是公司取得更多最終客戶、工作負載與設備位置資料，也可能讓中小雲端業者更依賴單一供應商。真正成效要看合約範圍、外部稽核、錯誤封鎖申訴、政府規則及實際攔截案例，而非只看會前聲明。[1][2][4]',
+          citations: [1, 2, 4],
+        },
+      ],
+    },
+    {
+      heading: '機器人與智慧眼鏡：世界模型同時進入工廠和公共空間',
+      paragraphs: [
+        {
+          text: 'Black Forest Labs 收購 mimic 後，要把 FLUX 的影像、影片與動作預測接到靈巧機器手、穿戴式資料蒐集、控制器與工廠部署。60 多人將加入新部門，並以完整系統服務製造商、以開放權重、API 和企業模型服務其他機器人公司。WIRED、Sifted、Tech.eu 與 The Decoder 均核對交易，但工廠任務成功率、收入、停機與安全資料仍未公開。[11][12][13][14][15]',
+          citations: [11, 12, 13, 14, 15],
+        },
+        {
+          text: 'Gemini 智慧眼鏡走的是另一條實體 AI 路線：不在鏡片顯示內容，而以相機、麥克風、喇叭和手機連線完成視覺問答、翻譯、導航與音訊。WIRED、TechRadar 與 Android Authority 的上市日實測肯定舒適度與 Gemini 實用性，也指出應用整合、地區、手機平台與功能完整度仍有限。外部錄影燈、自動人臉遮蔽與實體電源開關是必要設計，卻不能取代旁觀者知情、保存期限和刪除流程。[16][17][18][19][20]',
+          citations: [16, 17, 18, 19, 20],
+        },
+      ],
+    },
+    {
+      heading: '住宅基金：AI 公司開始承擔城市外部成本，但成果要以完工與可負擔性衡量',
+      paragraphs: [
+        {
+          text: 'OpenAI 與 Anthropic 各承諾 1 億美元，與其他出資者組成 2.4 億美元基金，透過低成本貸款、優先股與補助，協助已核准但受利率與建築成本拖延的住宅。首筆 3,000 萬美元將支持 Treasure Island 的 100 戶長者住宅；基金目標三年內推動最多 2,500 戶。[6][7][8][9][10]',
+          citations: [6, 7, 8, 9, 10],
+        },
+        {
+          text: '這筆資金很具體，但不是完成證明。至少 20% 資本保留給可負擔住宅，其餘可支持混合收入與市場住宅；批評者認為規模相對公司估值與城市需求仍小。後續應公開實際撥付、開工、完工、住戶收入、每戶成本、基金回收再投入與租戶影響，才能判斷它是可複製的城市合作，還是一次性的企業形象支出。[7][8][9]',
+          citations: [7, 8, 9],
+        },
+      ],
+    },
+    {
+      heading: '市場、產業與企業影響：控制權集中後，責任邊界不能再模糊',
+      paragraphs: [
+        {
+          text: '對晶片與雲端業者，出口合規將從客戶名單審查升級為設備、算力與最終使用者的持續治理；對製造商，採購實體 AI 要把任務成功率、故障、緊急停止、工人監督和資料權利寫進合約；對穿戴裝置，隱私與跨平台功能不只是設定頁，而是零售退貨、監管和社交接受度的核心品質。[1][11][16][18]',
+          citations: [1, 11, 16, 18],
+        },
+        {
+          text: '對城市與企業治理，AI 公司帶來就業、資本與稅基，也會推高辦公、住宅與公共服務壓力。住宅基金提供一個可量化的回應，但不應取代公共政策、稅收、租戶保護與基礎設施投資。四案的共同標準是：掌握更多控制權的公司，必須留下更多可供外部驗證的紀錄，並對錯誤提供停止、申訴與修復。[6][7][8][12][18]',
+          citations: [6, 7, 8, 12, 18],
+        },
+      ],
+    },
+    {
+      heading: '未確定處與後續觀察：追部署數據、完工成果與日曆變動',
+      paragraphs: [
+        {
+          text: 'NVIDIA 要追正式合約、適用客戶、政府規則與攔截統計；Black Forest Labs 要追獨立工廠測試、跨平台泛化、故障與成本；智慧眼鏡要追真實續航、翻譯及導航錯誤、旁觀者資料、退貨率與平台差異；住宅基金要追撥款、開工、完工及可負擔比例。任何供應商預測、目標或自評都不應在後續更新中被改寫成既成成果。[1][8][11][16]',
+          citations: [1, 8, 11, 16],
+        },
+        {
+          text: 'AI 日曆已把黃仁勳機密聽證由預計改為完成，新增住宅基金、Black Forest Labs 收購、Gemini 智慧眼鏡上市，以及 Anthropic Model 7 研發風險更新。另重新核對 NeurIPS 2026 三地會期、Tidal 12 月 9 日政策、AAAI‑27 與 MWC27；官方資料未顯示延期或取消。Anthropic 風險更新因目前缺少三條獨立同事件資料，僅列日曆與待查，不另發正式文章。',
+          citations: [],
+        },
+      ],
+    },
+  ],
+  conclusion:
+    '今天的綜合判讀是：AI 的下一階段競爭不只比模型能力，而是比誰能安全掌握硬體、真實世界資料、公共空間與城市資源。完整所有權、垂直整合、穿戴入口與企業基金都能讓責任更明確，也可能讓控制權更集中。可信的進步必須同時具備四項證據：技術在真實環境中的成功與失敗數據、受影響者可理解的資料與權限邊界、錯誤後可停止與申訴的機制，以及資金承諾轉成可量化交付。沒有這些證據，再大的投資、再完整的堆疊、再漂亮的上市展示，都只能算尚待驗證的承諾。',
+  sources: [
+    { id: 1, name: 'Jensen Huang／NVIDIA', title: 'Statement of Jensen Huang — House Intelligence Committee', url: 'https://punchbowl.news/wp-content/uploads/2026.12.10-Statement-of-Jensen-Huang.pdf', type: '端到端合規與機密聽證會前聲明' },
+    { id: 2, name: 'Associated Press', title: "Nvidia CEO Jensen Huang's apology does little to calm roiling anger on Capitol Hill", url: 'https://apnews.com/article/80e060ae08258803638e588ab1c1a921', type: '聽證、公司承諾與議員回應' },
+    { id: 3, name: 'Reuters', title: "Speakers outside Nvidia CEO Jensen Huang's hearing", url: 'https://www.youtube.com/watch?v=5YhPAHxNYz4', type: '聽證現場與新合規措施核對' },
+    { id: 4, name: 'Axios', title: 'Jensen Huang unveils sweeping plan to combat Nvidia chip diversion', url: 'https://www.axios.com/2026/12/10/nvidia-jensen-huang-congress-chip-diversion', type: '保留所有權、位置追蹤與產業分析' },
+    { id: 5, name: 'C-SPAN', title: 'Jensen Huang departs Capitol after classified hearing', url: 'https://www.youtube.com/watch?v=Dr71mvasOyY', type: '完成出席影像確認' },
+    { id: 6, name: 'OpenAI', title: 'Investing in San Francisco', url: 'https://openai.com/index/investing-in-san-francisco-housing/', type: '1 億美元貸款、用途與首個項目' },
+    { id: 7, name: 'The San Francisco Standard', title: 'Anthropic and OpenAI headline $240M pledge to build housing in SF', url: 'https://sfstandard.com/2026/12/10/anthropic-openai-san-francisco-housing-fund/', type: '基金總額、出資者與城市立場' },
+    { id: 8, name: 'San Francisco Chronicle', title: 'OpenAI, Anthropic back housing fund aiming to unlock 2,500 S.F. homes in three years', url: 'https://www.sfchronicle.com/realestate/article/openai-anthropic-sf-housing-fund-22573318.php', type: '融資結構、比例與完工限制' },
+    { id: 9, name: 'Axios San Francisco', title: 'OpenAI and Anthropic announce $240M SF housing fund', url: 'https://www.axios.com/local/san-francisco/2026/12/10/openai-anthropic-san-francisco-housing-fund', type: '住房產量、批評與首筆投資' },
+    { id: 10, name: 'ABC7 Bay Area', title: 'AI rivals OpenAI, Anthropic pledge $200M for affordable housing projects in San Francisco', url: 'https://www.youtube.com/watch?v=P6QrVTftpxE', type: '地方影像與 Treasure Island 項目' },
+    { id: 11, name: 'Black Forest Labs', title: 'A note from the team: Black Forest Labs acquires mimic robotics', url: 'https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics', type: '收購、團隊與產品方向' },
+    { id: 12, name: 'WIRED', title: "An AI Startup Is Enlisting Robots to Break China's Grip on Manufacturing", url: 'https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/', type: '主管與學者訪談、製造脈絡' },
+    { id: 13, name: 'Sifted', title: 'Black Forest Labs acquires ETH spinout Mimic Robotics to bolster its physical AI bet', url: 'https://sifted.eu/articles/black-forest-labs-acquires-eth-spinout-mimic-robotics-to-bolster-its-physical-ai-bet', type: '交易與 ETH 衍生背景' },
+    { id: 14, name: 'Tech.eu', title: 'Black Forest Labs buys Mimic Robotics in a nine-figure deal', url: 'https://tech.eu/2026/12/10/black-forest-labs-buys-mimic-robotics-in-a-nine-figure-deal/', type: '團隊與完整堆疊核對' },
+    { id: 15, name: 'The Decoder', title: 'AI image and video startup Black Forest Labs moves into manufacturing robots by acquiring mimic robotics', url: 'https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/', type: '新部門與模型方向核對' },
+    { id: 16, name: 'Google', title: 'Intelligent eyewear collections with Gemini features', url: 'https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-collections-pre-order/', type: '合作、上市、功能與隱私設計' },
+    { id: 17, name: 'Samsung Mobile Press', title: 'Samsung Announces December Release for Intelligent Eyewear', url: 'https://www.samsungmobilepress.com/articles/samsung-intelligent-eyewear-december-release-smarter-way-see-world', type: '上市市場與硬體規格' },
+    { id: 18, name: 'WIRED', title: 'Warby Parker and Gentle Monster Intelligent Eyewear Review: Google Lens on Your Face', url: 'https://www.wired.com/review/warby-parker-and-gentle-monster-intelligent-eyewear-samsung-google/', type: '上市日配戴、Gemini 與限制實測' },
+    { id: 19, name: 'TechRadar', title: 'Samsung Intelligent Eyewear review', url: 'https://www.techradar.com/ai-platforms-assistants/gemini/samsung-intelligent-eyewear-review', type: '兩品牌款式與日常使用實測' },
+    { id: 20, name: 'Android Authority', title: 'The Smart Glasses Era Has Begun | Google Intelligent Eyewear Review', url: 'https://www.youtube.com/watch?v=iWbaS2fa_Fs', type: '一週實測、平台與隱私缺口' },
   ],
 };
 
