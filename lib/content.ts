@@ -29,6 +29,51 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    id: 'g20-ai-cyber-control-2026-12-13',
+    image: '/news/g20-ai-cyber-control.png',
+    imageAlt: '國際領袖與科技業者圍繞受人類控制的 AI 核心，共同抵禦網路攻擊的彩色概念圖',
+    category: '國際 AI 治理與資安',
+    title: 'G20 前夕領袖會見三大 AI 公司：要求人類控制與協助抵禦 AI 驅動網攻',
+    summary:
+      'G20 邁阿密峰會正式開幕前，澳洲、加拿大、德國與墨西哥領袖與 OpenAI、Anthropic、Google 執行長會談。澳洲總理 Anthony Albanese 會後表示，三家公司承諾協助澳洲 Signals Directorate 與 Office of Cyber Security，並參與 2027 年安全標準立法討論；加拿大則推動發布前測試、資安事件分享與跨國科技穩定協調。官方逐字稿、AP、Guardian 與 SBS 均核對會談，但目前只有政治與企業承諾，G20 公報、強制義務、預算、技術接口與驗證期限仍未完成。',
+    publishedAt: '2026-12-14 09:43',
+    updatedAt: '2026-12-14 09:43',
+    tags: ['G20', 'AI 治理', 'AI 資安', 'OpenAI', 'Anthropic', 'Google', '人類控制', '澳洲', '加拿大'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      '澳洲總理正式記者會確認分別會見 OpenAI、Anthropic、Google 執行長、提出人類控制與透明要求，並稱三家公司承諾協助政府資安機關；AP、Guardian 與 SBS／AAP 分別核對澳洲、加拿大會談與政策主張，加拿大官方行前公告提供峰會議程背景。已確認的是會談、主張與初步承諾，不代表 G20 已通過共同規則、企業協助已有可稽核成果，或所有網攻均已證實由 AI 驅動。',
+    body: [
+      {
+        heading: '共同確認的事實：四國領袖與三家前沿 AI 公司在峰會前直接會談',
+        text: '澳洲總理 Anthony Albanese 在邁阿密記者會表示，他與德國、墨西哥、加拿大領袖先參與 G20 商業圓桌，之後分別會見 Anthropic 的 Dario Amodei、OpenAI 的 Sam Altman 與 Google 的 Sundar Pichai。Guardian 核對四國領袖與三家業者在週日會談；AP 另確認加拿大總理 Mark Carney 分別會見 Amodei 與 Altman。這些會談發生在 12 月 14–15 日正式峰會前，因此不能把領袖主張寫成 G20 已達成共識。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '澳洲的要求：人類控制、透明度，以及讓 AI 公司成為防禦而非攻擊加速器',
+        text: 'Albanese 說，他向三位執行長強調人類主體性、控制與透明，並要求業者協助澳洲 Signals Directorate 與 Office of Cyber Security 防禦近期網攻。他表示三位執行長承諾參與解決方案，澳洲也計畫在 2027 年把安全與資安標準立法。這是政府對會談結果的第一手說法；企業尚未各自公布協助範圍、資料分享、模型存取、責任或成效指標。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '加拿大與國際治理：發布前測試、事件分享和科技穩定機制仍在倡議階段',
+        text: '加拿大官方行前文件把前沿 AI 風險國際合作列為峰會重點；AP 報導 Carney 希望主要經濟體與前沿開發者就發布前測試及資安事件分享快速形成保障，並提出仿照 Financial Stability Board 的科技穩定機制。Guardian 同時指出美國政府對新規則較保留，顯示各國對強制程度、開放模型、國安與產業競爭仍有分歧。[2][4][5]',
+        citations: [2, 4, 5],
+      },
+      {
+        heading: '綜合判讀',
+        text: '這次會談的價值在於，AI 公司首度在本屆 G20 開幕前同時面對多個中型強權對人類控制與資安責任的直接要求；但它仍只是責任鏈的起點。真正可驗收的成果應包括共同公報、適用模型與事件定義、政府與企業的安全資料交換接口、敏感資訊保護、第三方測試、錯誤歸因修正、時程、預算與公開進度。若只有「協助」與「保持人類控制」等原則，企業可能提供展示或諮詢，卻無法證明網攻減少、模型濫用被攔截或受害者獲得補救。[1][2][3][4][5]',
+        citations: [1, 2, 3, 4, 5],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Prime Minister of Australia', type: '官方逐字稿', title: 'Press conference — Miami, USA', url: 'https://www.pm.gov.au/media/press-conference-miami-usa', date: '2026-12-14', reliability: '第一手官方來源', reliabilityNote: '確認會談對象、人類控制與透明要求、澳洲資安機關協助、企業承諾及 2027 年立法方向；屬澳洲政府對會談的敘述。' },
+      { id: 2, name: 'The Guardian', type: '新聞', title: 'AI giants urged to deliver cyber-attacks “solution” as world leaders arrive for G20', url: 'https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks', date: '2026-12-13', reliability: '可信媒體', reliabilityNote: '具名現場記者核對四國領袖、三家 AI 公司、澳洲與加拿大主張，也補充美國政策分歧。' },
+      { id: 3, name: 'SBS News／Australian Associated Press', type: '新聞', title: 'Fighting AI with AI: Anthony Albanese meets US technology leaders', url: 'https://www.sbs.com.au/news/article/anthony-albanese-dario-amodei-anthropic-ai-cyber-attacks-g20-miami/2b992zbvu', date: '2026-12-14', reliability: '可信媒體', reliabilityNote: '獨立核對 Albanese 與 Amodei 會談、商業圓桌、澳洲網攻背景與人類控制主張；部分後續結果仍待正式文件。' },
+      { id: 4, name: 'Associated Press', type: '新聞', title: 'Carney comes to the Trump-hosted G20 with global clout', url: 'https://apnews.com/article/carney-canada-trump-g20-trade-tariffs-davos-ff47fe18b5680b3084b0dad88f5294dd', date: '2026-12-13', reliability: '可信媒體', reliabilityNote: '核對 Carney 分別會見 Anthropic、OpenAI 執行長，以及發布前測試、事件分享與科技穩定機制主張。' },
+      { id: 5, name: 'Prime Minister of Canada', type: '官方公告', title: 'Prime Minister Carney to attend G20 Leaders’ Summit in Miami to strengthen global economic partnerships', url: 'https://www.pm.gc.ca/en/news/news-releases/2026/12/08/prime-minister-carney-attend-g20-leaders-summit-miami-strengthen', date: '2026-12-08', reliability: '第一手官方來源', reliabilityNote: '提供峰會日期、AI 議程與加拿大推動前沿 AI 風險合作的正式背景；早於會談，不單獨證明會後成果。' },
+    ],
+  },
+  {
     id: 'openai-gpt-63-astra-2026-12-11',
     image: '/news/openai-gpt-63-astra.png',
     imageAlt: '多模態 AI 推理核心同時處理程式碼、聲音、影片與長時間任務流程的彩色概念圖',
@@ -11700,6 +11745,16 @@ export const articles: Article[] = [
 
 export const calendarEvents = [
   {
+    id: 287,
+    date: '2026-12-13',
+    title: 'G20 前夕四國領袖會見 OpenAI、Anthropic、Google 執行長',
+    type: '國際 AI 治理與資安',
+    company: 'Australia／Canada／Germany／Mexico／OpenAI／Anthropic／Google',
+    status: '已確認',
+    format: '峰會前會談；人類控制、透明與 AI 網攻防禦承諾／G20 公報、強制標準、時程與驗證機制待公布',
+    source: 'https://www.pm.gov.au/media/press-conference-miami-usa',
+  },
+  {
     id: 286,
     date: '2026-12-11',
     title: 'OpenAI 推出 GPT‑6.3 Astra 與 Persistent mode',
@@ -14976,7 +15031,7 @@ export const dailyBriefing20261211 = {
   ],
 };
 
-export const dailyBriefing = {
+export const dailyBriefing20261213 = {
   date: '2026 年 12 月 13 日',
   updatedAt: '09:03',
   readingMinutes: 6,
@@ -15083,6 +15138,93 @@ export const dailyBriefing = {
     { id: 13, name: 'Nextgov/FCW', title: 'Trump gives civilian agencies 90 days to assess cyber risks on internet-facing systems', url: 'https://www.nextgov.com/cybersecurity/2026/12/trump-gives-civilian-agencies-90-days-assess-cyber-risks-internet-facing-systems/417749/', type: '期限、CISA 與執行責任分析' },
     { id: 14, name: 'Federal News Network', title: 'Trump directs agencies to take fast action on cyber gaps in response to AI threats', url: 'https://federalnewsnetwork.com/cybersecurity/2026/12/trump-directs-agencies-to-take-fast-action-on-cyber-gaps-in-response-to-ai-threats/', type: '動態清單、零信任、關鍵基礎設施與經費限制' },
     { id: 15, name: 'Scripps News', title: 'Trump orders federal review of cybersecurity posture as AI attacks test systems nationwide', url: 'https://www.scrippsnews.com/science-and-tech/data-privacy-and-cybersecurity/trump-orders-federal-review-of-cybersecurity-posture-as-ai-attacks-test-systems-nationwide', type: '政策與全美 AI 驅動攻擊背景核對' },
+  ],
+};
+
+export const dailyBriefing = {
+  date: '2026 年 12 月 14 日',
+  updatedAt: '09:43',
+  readingMinutes: 5,
+  title: 'G20 把 AI 控制與網攻責任推到領袖桌上：三大業者承諾協助，制度仍待落地',
+  summary:
+    '固定研究窗口 2026 年 12 月 13 日 09:43 至 12 月 14 日 09:43（台北時間）只有一件事通過至少三個彼此獨立、免費且可直接閱讀來源門檻：G20 邁阿密峰會開幕前，澳洲、加拿大、德國與墨西哥領袖與 OpenAI、Anthropic、Google 執行長直接會談，要求人類持續控制 AI、提高透明度，並讓業者協助防禦 AI 驅動網攻。會談與主張已由官方逐字稿及 AP、Guardian、SBS 核對，但正式公報、法律義務、資料分享接口、預算與驗證期限仍未形成。',
+  lead:
+    '今天的重點不是新模型，而是前沿模型公司的責任開始被放進多國領袖的資安與治理議程。澳洲要求三家公司協助 Signals Directorate 與 Office of Cyber Security，並參與 2027 年安全標準立法；加拿大倡議發布前測試、資安事件分享與跨國科技穩定機制。[1][3][4][5] 這代表政府不再只把 AI 公司視為供應商，也把它們視為可能放大風險、同時握有防禦能力的關鍵基礎設施夥伴。然而，政治會談只有在承諾被轉成可測試、可追責、可申訴的制度後，才算真正進展。[1][2][4]',
+  sections: [
+    {
+      heading: '今日全貌：四國領袖在正式峰會前，把人類控制與網攻防禦直接交給業者回答',
+      paragraphs: [
+        {
+          text: '澳洲總理 Anthony Albanese 的正式記者會確認，他與德國、墨西哥、加拿大領袖先參與 G20 商業圓桌，並分別會見 Anthropic 的 Dario Amodei、OpenAI 的 Sam Altman 與 Google 的 Sundar Pichai。Guardian 核對四國與三家業者的會談；AP 另確認加拿大總理 Mark Carney 與 Amodei、Altman 分別會面。[1][2][4]',
+          citations: [1, 2, 4],
+        },
+        {
+          text: '本次只把已發生的會談、政府公開主張與澳洲政府描述的企業承諾寫成事實。沒有把它寫成 G20 已通過 AI 法規，也沒有把近期每一起澳洲網攻都歸因於前沿模型，更沒有把「協助」等同於攻擊已減少。SBS 與 Guardian 都把會談放在近期網攻與峰會議程背景中，但實際歸因、援助範圍與效果仍待文件。[2][3]',
+          citations: [2, 3],
+        },
+      ],
+    },
+    {
+      heading: '澳洲的要求：人類主體性、控制與透明，企業也要協助政府防守',
+      paragraphs: [
+        {
+          text: 'Albanese 說，他向三位執行長強調人類主體性、控制與透明，並要求他們協助 Australian Signals Directorate 與 Office of Cyber Security。三位執行長承諾成為解決方案的一部分；澳洲預計在 2027 年把安全與資安標準立法，也希望業者參與制度設計。[1]',
+          citations: [1],
+        },
+        {
+          text: '這種合作可能提供威脅情報、模型濫用偵測、事件分析或防禦工具，但政府逐字稿尚未說明是哪一種，也沒有公布資料交換、分類資訊、採購、責任、時程與成果指標。業者若同時是風險來源、偵測工具與政策顧問，制度更需要第三方驗證和利益衝突管理，不能只依公司自報。[1][2][3]',
+          citations: [1, 2, 3],
+        },
+      ],
+    },
+    {
+      heading: '加拿大的方向：發布前測試與事件分享，嘗試把 AI 風險放進跨國穩定機制',
+      paragraphs: [
+        {
+          text: '加拿大行前公告把國際前沿 AI 風險合作列入峰會議程；AP 報導 Carney 希望主要經濟體與模型開發者就發布前測試、資安事件分享快速形成保障，並提出仿照 Financial Stability Board 的科技穩定協調機制。這種架構的優點是能跨境比較風險與事故，不必等每一國各自重新發明流程。[4][5]',
+          citations: [4, 5],
+        },
+        {
+          text: '難點是權限與激勵。各國對強制測試、開放權重、模型出口、商業機密與國安資訊的立場不同；Guardian 也指出美國政府較排斥新增監管。若未先定義「前沿模型」「重大事件」「可共享資料」與違反後果，跨國機制可能只剩自願報告，或被少數大國和大型公司主導。[2][4][5]',
+          citations: [2, 4, 5],
+        },
+      ],
+    },
+    {
+      heading: '市場、產業與企業影響：模型供應商將同時面對採購、國安與公共責任',
+      paragraphs: [
+        {
+          text: '對 OpenAI、Anthropic 與 Google，政府關係將不只關乎模型採購或資料中心投資，也包括發布前安全證據、濫用偵測、跨境事件通報和對公共網路的防禦支援。能提供可重現測試、清楚版本紀錄、事件時間線與修補證據的供應商，會比只提供安全宣言者更容易取得政府與關鍵基礎設施信任。[1][4]',
+          citations: [1, 4],
+        },
+        {
+          text: '對企業採購者，今天的訊號是不能把「模型有防護」當成完整控制。企業仍需保有自己的資產清單、最小權限、網路隔離、人工核准、日誌、供應商事件通知與替代方案。若未來 G20 或各國把這些要求制度化，採購條款、保險、稽核與董事會責任都會直接受影響。[1][2][5]',
+          citations: [1, 2, 5],
+        },
+      ],
+    },
+    {
+      heading: '未確定處與後續觀察：等聯合公報、立法文字與可量化交付',
+      paragraphs: [
+        {
+          text: '接下來要追 G20 聯合公報是否納入人類控制、發布前測試、事故分享與 AI 網攻；澳洲 2027 年法案如何定義模型與義務；加拿大科技穩定機制是否取得其他國家支持；三家公司是否各自公布對政府機關的協助範圍、資料保護、時程和成效。沒有這些文件，會談只能算方向確認。[1][2][4][5]',
+          citations: [1, 2, 4, 5],
+        },
+        {
+          text: 'AI 日曆已新增 12 月 13 日峰會前會談，並核對執行日前後各 180 天的既有日期。NeurIPS 2026 三地會期已依官方日程進入最後一天或結束；AAAI‑27 仍列 2027 年 2 月 16–23 日，MWC27 Barcelona 仍列 3 月 1–4 日，未見延期或取消。OpenAI 12 篇數學稿、Tracebit 遊戲誘餌研究與 Anthropic 49 萬人調查的原始發布均早於本次窗口，窗口內跟進未形成新的正式事件，因此不重複發布。',
+          citations: [],
+        },
+      ],
+    },
+  ],
+  conclusion:
+    '今天的綜合判讀是：AI 治理正在從公司自己的安全頁面，進入跨國領袖、國安機關與立法機關的共同責任鏈。這是必要進展，但也帶來新的集中風險——同一批大型模型公司可能同時定義威脅、提供防禦、協助立法並接受政府採購。可相信的制度不能只靠領袖與執行長互相承諾，而要把模型版本、測試方法、事件定義、資料交換、第三方驗證、期限、申訴和責任公開到足以被外部檢查。G20 會談讓問題進入正確的房間；下一步是讓每一個承諾都留下可追蹤的交付。',
+  sources: [
+    { id: 1, name: 'Prime Minister of Australia', title: 'Press conference — Miami, USA', url: 'https://www.pm.gov.au/media/press-conference-miami-usa', type: '會談、要求、企業承諾與立法方向原始逐字稿' },
+    { id: 2, name: 'The Guardian', title: 'AI giants urged to deliver cyber-attacks “solution” as world leaders arrive for G20', url: 'https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks', type: '四國領袖、三家 AI 公司、政策分歧與峰會現場核對' },
+    { id: 3, name: 'SBS News／Australian Associated Press', title: 'Fighting AI with AI: Anthony Albanese meets US technology leaders', url: 'https://www.sbs.com.au/news/article/anthony-albanese-dario-amodei-anthropic-ai-cyber-attacks-g20-miami/2b992zbvu', type: '澳洲會談、網攻背景與人類控制主張核對' },
+    { id: 4, name: 'Associated Press', title: 'Carney comes to the Trump-hosted G20 with global clout', url: 'https://apnews.com/article/carney-canada-trump-g20-trade-tariffs-davos-ff47fe18b5680b3084b0dad88f5294dd', type: '加拿大會談、發布前測試與事件分享方向核對' },
+    { id: 5, name: 'Prime Minister of Canada', title: 'Prime Minister Carney to attend G20 Leaders’ Summit in Miami to strengthen global economic partnerships', url: 'https://www.pm.gc.ca/en/news/news-releases/2026/12/08/prime-minister-carney-attend-g20-leaders-summit-miami-strengthen', type: '峰會日期、AI 議程與前沿風險合作背景' },
   ],
 };
 
