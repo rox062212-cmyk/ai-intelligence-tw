@@ -29,6 +29,139 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    id: 'google-gemini-consumer-agent-2026-12-14',
+    image: '/news/google-gemini-consumer-agent.png',
+    imageAlt: '個人 AI 代理連結郵件、行事曆、電話、採購與付款，並在執行前等待人類確認的彩色概念圖',
+    category: '個人 AI 代理與平台競爭',
+    title: 'Google 免費推出消費版 Gemini Agent：可代辦郵件、行程與採購，敏感動作仍須確認',
+    summary:
+      'Google 12 月 14 日開始把新的 Gemini Agent 免費提供給美國、加拿大、澳洲與南韓的合資格個人帳號。代理可在持續對話中連結 Gmail、Calendar 等服務，背景比較價格、追蹤事項與處理差事；美國使用者另可請它致電店家或透過 Google Pay 結帳。官方、Reuters、Ars Technica 與 TechCrunch 均核對推出與核心功能，但可靠度、誤操作率、跨地區可用性及長期個資影響仍缺少完整外部測試。',
+    publishedAt: '2026-12-15 09:56',
+    updatedAt: '2026-12-15 09:56',
+    tags: ['Google', 'Gemini Agent', 'AI 代理', 'Gmail', 'Calendar', 'Google Pay', '個人資料', '人類確認'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'Google 發布紀錄確認推出市場、免費資格、連接服務、背景任務與敏感操作確認；Reuters、Ars Technica 與 TechCrunch 分別核對上線、競爭背景、資料連接與代理操作。已確認的是功能與分批推出，不代表所有帳號立即可用，也不代表 Google 對安全、隱私及代理可靠度的說法已被獨立實測完全驗證。',
+    body: [
+      {
+        heading: '共同確認的事實：新的 Agent 分頁把持續對話、背景任務與 Google 服務連在一起',
+        text: 'Google 的 12 月 14 日發布紀錄顯示，Gemini Agent 正向美國、加拿大、澳洲與南韓的 18 歲以上合資格個人帳號分批推出，涵蓋網頁、Android、iOS 與桌面。使用者可連接 Gmail、Calendar 等服務，在同一個持續對話中同時交辦多個任務並查看進度。Reuters、Ars Technica 與 TechCrunch 都獨立核對上線和主要市場。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '能做什麼：從整理資訊走向寄信、打電話、比價與結帳',
+        text: '代理可以找出緊急郵件、草擬回覆、管理行程、比較價格與追蹤折扣；美國市場還可致電本地商家並以 Google Pay 完成採購。Google 表示寄出訊息、購買等動作要由使用者批准，登入與付款也會暫停或再次確認。這些設計降低無意操作風險，但仍需觀察代理是否正確理解收件人、價格、取消條件與使用者當下意圖。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '隱私與競爭：Google 的服務整合是優勢，也擴大單一代理看見的資料範圍',
+        text: 'Ars Technica 指出，Gemini Agent 的競爭優勢來自可選擇連接 Gmail、Drive、Calendar、Messages 與密碼管理等既有服務；Google 則稱代理在隔離的 Agent Compute Engine 中執行，並提供訓練退出控制。這些仍是供應商設計與承諾，外界尚缺少跨帳號隔離、提示注入、錯誤寄送、支付爭議、保存期限與刪除後重算的完整測試。[1][3]',
+        citations: [1, 3],
+      },
+      {
+        heading: '綜合判讀',
+        text: '這次推出把個人 AI 競爭從回答品質推進到「誰能安全地替人行動」。Google 擁有郵件、行事曆、瀏覽器、行動系統與付款入口，能降低代理跨服務摩擦，也讓錯誤或資料外洩的影響面更大。使用者與企業應先用低風險任務測試，限制連接服務與付款權限，保留操作紀錄、價格上限、取消窗口與一鍵停止；後續要追誤操作、退款、資安事故、地區差異、第三方稽核與實際可用率，而不是只看展示中的成功案例。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Google Gemini', type: '官方公告', title: 'Gemini Apps’ release updates & improvements — 2026.12.14', url: 'https://gemini.google/release-notes/?a289adb9_page=2', date: '2026-12-14', reliability: '第一手官方來源', reliabilityNote: '確認推出市場、資格、平台、連接服務、背景工作、致電、Google Pay 與敏感操作確認；安全與效能屬供應商自述。' },
+      { id: 2, name: 'Reuters（Investing.com 免費轉載）', type: '新聞', title: 'Google launches Gemini AI assistant to handle emails and errands', url: 'https://www.investing.com/news/stock-market-news/google-launches-google-ai-assistant-to-handle-emails-and-errands-5085732', date: '2026-12-14', reliability: '可信媒體', reliabilityNote: '獨立核對上線、免費市場、郵件／行程／採購能力、人類批准與 Meta、OpenAI 競爭背景。' },
+      { id: 3, name: 'Ars Technica', type: '新聞', title: 'The free Gemini Agent begins rolling out in Gemini app today', url: 'https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/', date: '2026-12-14', reliability: '可信媒體', reliabilityNote: '具名記者核對持續對話、服務連接、可選資料權限、Agent Compute Engine 與前代產品脈絡，也指出隱私控制仍需使用者理解。' },
+      { id: 4, name: 'TechCrunch', type: '新聞', title: 'Google’s new Gemini agent takes on Muse and Instinct', url: 'https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/', date: '2026-12-14', reliability: '可信媒體', reliabilityNote: '獨立核對致電、採購、任務摘要、推出市場與代理市場競爭；部分功能仍依 Google 示範。' },
+    ],
+  },
+  {
+    id: 'g20-ai-guardrails-opening-2026-12-14',
+    image: '/news/g20-ai-guardrails-opening.png',
+    imageAlt: '多國代表圍繞受透明安全環保護的 AI 核心，以人類控制的緊急停止裝置共同討論治理的彩色概念圖',
+    category: '國際 AI 治理與安全',
+    title: 'G20 開幕後 AI guardrails 出現初步共識：多國支持人類控制，但全球協議仍待 2027',
+    summary:
+      'G20 邁阿密峰會第一天，多國領袖從英國、芬蘭、新加坡到俄羅斯與中國都公開談及 AI 控制、資安與風險擴散；英國首相 Andy Burnham 推動以人類控制、防堵惡意使用、即時通報與獨立評估為核心的「Manchester Compact」，目標在 2027 年英國主辦峰會時形成協議。AP、Reuters、Guardian 與歐盟理事會資料確認議題進入領袖層級，但各方措辭、法律義務、驗證機制及美中支持程度仍未統一。',
+    publishedAt: '2026-12-15 09:55',
+    updatedAt: '2026-12-15 09:55',
+    tags: ['G20', 'AI guardrails', 'Manchester Compact', '人類控制', '獨立評估', '事故通報', '國際治理'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'AP 現場報導、Reuters 採訪、Guardian 峰會報導與歐盟理事會官方頁面都確認 AI 安全與人類中心治理進入開幕議程，多國領袖公開支持控制或標準；但「早期共識」是方向接近，不是 G20 已簽署共同公報或法律協議。英國四原則與 Manchester Compact 仍屬倡議，2027 年時程、參與國與執行方式未定。',
+    body: [
+      {
+        heading: '共同確認的事實：峰會第一天，AI 風險從會前會談進入多國領袖公開發言',
+        text: 'AP 報導，G20 第一場會議開始數小時內，芬蘭、英國、新加坡、俄羅斯與中國領袖都談到控制 AI、網路威脅或新興科技風險；歐盟理事會的峰會頁面也把安全、人類中心與全球標準列為正式立場。這是前一日企業會談之後的新進展：議題已進入公開領袖議程，但尚無完成的共同規則。[1][4]',
+        citations: [1, 4],
+      },
+      {
+        heading: '英國方案：以四項原則鋪路，目標在 2027 年形成 Manchester Compact',
+        text: 'Guardian 報導 Burnham 希望各國支持防堵惡意使用、保持人類控制、即時通報事故與把獨立評估嵌入實驗室；Reuters 採訪則概括為各層級人類控制、開發者透明、獨立驗證與以公益為目標。兩份描述方向相近但用語尚未完全一致，顯示共同文本仍在協商。英國目標是在 2027 年 11 月曼徹斯特峰會簽署，而不是本屆已完成。[2][3]',
+        citations: [2, 3],
+      },
+      {
+        heading: '分歧仍在：美中若不參與，全球規則可能只成為部分國家的自願標準',
+        text: 'Guardian 指出取得美國與中國支持仍是主要挑戰；Reuters 也寫到英國刻意避免把 guardrails 描述成削弱美國競爭力的監管，同時中國希望參與塑造全球治理。AP 記錄多國對風險的公開關切，卻沒有報導一份已通過的共同文本。是否涵蓋開放模型、軍事用途、重大事件定義、商業機密與違反後果，仍完全未定。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '綜合判讀',
+        text: '這次峰會的實質成果是把「人類控制、事故通報、透明與獨立評估」推成跨國政治語彙，而不是建立了可執行的全球監管。對模型公司與政府採購者，這些原則可能先變成測試、通報與稽核條款；對中小國與開放研究社群，則需防止標準只由少數大國和大型實驗室制定。後續應追正式公報、Manchester Compact 草案、國家具名支持、適用模型、第三方存取、事件門檻、申訴與制裁，並以可比較的交付驗收政治承諾。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Associated Press', type: '新聞', title: 'Finland’s Stubb warns of coming “AI catastrophe” at G20 summit', url: 'https://apnews.com/article/g20-ai-stubb-warning-16f0bec01ed72b81d1e79657cd195fb4', date: '2026-12-14', reliability: '可信媒體', reliabilityNote: '現場核對多國領袖在開幕會議的 AI 發言與英國 2027 協議目標；「早期共識」不等於正式協議。' },
+      { id: 2, name: 'The Guardian', type: '新聞', title: 'Burnham begins push for G20 deal on AI but says getting US and China onboard will be “challenge”', url: 'https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety', date: '2026-12-14', reliability: '可信媒體', reliabilityNote: '具名現場記者核對四原則、Manchester Compact、加拿大支持與美中協商難度。' },
+      { id: 3, name: 'Reuters（Investing.com 免費轉載）', type: '新聞', title: 'A Saturday night warning fuels Burnham’s global AI push', url: 'https://ca.investing.com/news/economy-news/a-saturday-night-warning-fuels-burnhams-global-ai-push-5012792', date: '2026-12-14', reliability: '可信媒體', reliabilityNote: '具名採訪核對英國四原則、2027 時程、與美中互動及峰會期間企業會談；部分風險預測來自匿名業界警告。' },
+      { id: 4, name: 'European Council／Council of the EU', type: '官方公告', title: 'G20 summit, United States, 14–15 December 2026', url: 'https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/', date: '2026-12-14', reliability: '第一手官方來源', reliabilityNote: '確認峰會日期與歐盟推動負責任、安全、人類中心 AI 全球標準的正式立場；不單獨證明 G20 全體同意。' },
+    ],
+  },
+  {
+    id: 'meta-project-vellum-books-2026-12-14',
+    image: '/news/meta-project-vellum-books.png',
+    imageAlt: '大型書籍掃描工廠把實體書轉為 AI 訓練資料，前景以法律天平呈現著作權爭議的彩色概念圖',
+    category: 'AI 訓練資料與著作權',
+    title: '法院文件揭露 Meta「Project Vellum」：已買 239 萬本書，2,000 萬本只是規劃上限',
+    summary:
+      '新公開的訴訟文件顯示，Meta 曾以 Project Vellum 大量購買、裁切並掃描實體書，2025 年 10 月內部進度約為購入 239 萬本、掃描 123 萬本；另有一項長期規劃上看 2,000 萬本，並評估在一至兩週花 2,000 萬至 8,000 萬美元買入 100 萬本。404 Media 公開文件、TNW、Engadget 與法院爭議文件交叉確認計畫存在，但 2,000 萬本與 100 萬本急購是提案而非已完成，訓練是否構成公平使用也仍在法律爭議中。',
+    publishedAt: '2026-12-15 09:54',
+    updatedAt: '2026-12-15 09:54',
+    tags: ['Meta', 'Project Vellum', 'AI 訓練資料', '書籍掃描', '著作權', '公平使用', '法院文件'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      '404 Media 取得並公開法院展品，法院 discovery dispute 文件確認 Project Vellum 與法律審查脈絡；TNW、Engadget 與 XenoSpectrum 分別核對規模、供應鏈、公司回應及內部進度。239 萬本購入與 123 萬本掃描是 2025 年內部快照；2,000 萬本、100 萬本急購及 8,000 萬美元是計畫或評估，不能寫成已完成。著作權侵害與公平使用仍待法院逐案判斷。',
+    body: [
+      {
+        heading: '共同確認的事實：Meta 建立實體書購買與破壞式掃描流程，規模已有百萬本等級',
+        text: '404 Media 取得並公開的法院展品顯示，Meta 在 Project Vellum 中購買實體書、裁切書脊、掃描頁面並轉成訓練資料；法院 discovery dispute 也確認 Project Vellum 文件涉及長期法律意見與風險分析。XenoSpectrum 對內部進度表的整理顯示，截至 2025 年 10 月 28 日約購入 239 萬本、完成掃描 123 萬本與 OCR 108 萬本。這些是內部紀錄，不等於每本都已進入最終模型訓練。[1][2][5]',
+        citations: [1, 2, 5],
+      },
+      {
+        heading: '規劃與實績要分開：2,000 萬本、100 萬本兩週急購都不是已完成數字',
+        text: '內部簡報曾提出長期掃描約 2,000 萬本，也評估在一至兩週花 2,000 萬至 8,000 萬美元取得 100 萬本，並討論德州 supersite、承包商與買下書店或私人藏書。TNW 與 Engadget 都提醒，文件沒有證明這些擴張提案全部實現；可確認的完成量應以內部快照為準。[1][3][4][5]',
+        citations: [1, 3, 4, 5],
+      },
+      {
+        heading: '法律與產業立場：購買一本書不自動解決複製、訓練與市場替代爭議',
+        text: '文件顯示 Meta 在 Anthropic 案判決後，將購買後掃描視為比盜版來源更可辯護的路徑。Meta 向 Engadget 表示，法院曾認為此類訓練可屬公平使用，但沒有回答 Vellum 是否仍運作；出版商與作者則在多起訴訟中主張未授權複製侵害市場。既有判決高度依個案事實，不能把一家公司對判決的解讀寫成所有書籍掃描都已合法。[2][4]',
+        citations: [2, 4],
+      },
+      {
+        heading: '綜合判讀',
+        text: 'Project Vellum 說明，AI 訓練資料爭議正在從網路抓取轉成實體供應鏈、工業掃描與資本支出。購買實體副本可改善來源紀錄，卻不會自動取得著作權人的複製或模型訓練授權；破壞書籍也帶來保存、稀有版本、語言偏差與供應鏈外部成本。企業應保存 ISBN、版本、權利狀態、掃描與 OCR 品質、採用模型及刪除鏈；後續要追完整展品、Meta 正式答辯、法院對公平使用與損害的判斷，以及出版商是否提出可大規模授權的替代市場。[1][2][3][4][5]',
+        citations: [1, 2, 3, 4, 5],
+      },
+    ],
+    sources: [
+      { id: 1, name: '404 Media', type: '技術文件', title: 'Meta wanted an “army of contractors” on book eating duty', url: 'https://www.404media.co/meta-project-vellum/', date: '2026-12-14', reliability: '研究或技術來源', reliabilityNote: '取得並公開法院展品，核對德州 supersite、擴張提案、供應鏈與內部簡報；部分文件仍有刪節。' },
+      { id: 2, name: 'U.S. District Court filing（Kadrey v. Meta）', type: '技術文件', title: 'Case 3:23-cv-03417-VC, Document 889 — Discovery dispute', url: 'https://chatgptiseatingtheworld.com/wp-content/uploads/2026/11/Kadrey-Discovery-Dispute-gov.uscourts.cand_.415175.889.0.pdf', date: '2026-11-25', reliability: '第一手官方來源', reliabilityNote: '法院提交文件確認 Project Vellum、法律意見與 privilege 爭議；屬訴訟程序與雙方主張，不是法院對合法性的終局裁判。' },
+      { id: 3, name: 'The Next Web', type: '新聞', title: 'Meta’s Project Vellum eyed 1M books in two weeks, Politico reports', url: 'https://thenextweb.com/news/meta-project-vellum-book-scanning-politico', date: '2026-12-14', reliability: '可信媒體', reliabilityNote: '核對 2,000 萬本規劃、急購預算、掃描設備供應與不同觀點；明示未自行審閱全部法院文件。' },
+      { id: 4, name: 'Engadget', type: '新聞', title: 'Court docs detail Meta’s plans to buy millions of dollars worth of books for AI training', url: 'https://www.engadget.com/2345900/court-docs-detail-meta-plan-to-buy-millions-of-dollars-worth-of-books-for-ai-training/', date: '2026-12-14', reliability: '可信媒體', reliabilityNote: '獨立整理法院文件、未完成數字與 Meta 正式回應，清楚區分提案和實績。' },
+      { id: 5, name: 'XenoSpectrum', type: '新聞', title: 'Meta bought 2.39 million books for AI training, and an internal test showed STEM titles mattered most', url: 'https://xenospectrum.com/en/meta-project-vellum-ai-textbooks/', date: '2026-12-14', reliability: '研究或技術來源', reliabilityNote: '逐項整理法院展品中的購入、掃描、OCR、語言與品質數據；數字來自 Meta 內部快照，並非外部盤點。' },
+    ],
+  },
+  {
     id: 'g20-ai-cyber-control-2026-12-13',
     image: '/news/g20-ai-cyber-control.png',
     imageAlt: '國際領袖與科技業者圍繞受人類控制的 AI 核心，共同抵禦網路攻擊的彩色概念圖',
@@ -11745,6 +11878,36 @@ export const articles: Article[] = [
 
 export const calendarEvents = [
   {
+    id: 290,
+    date: '2026-12-14',
+    title: 'Google 向四國個人帳號推出免費 Gemini Agent',
+    type: '個人 AI 代理與平台競爭',
+    company: 'Google／Gemini',
+    status: '已確認',
+    format: '美國、加拿大、澳洲、南韓分批推出／郵件、行程、致電與採購；跨區可用性、可靠度、退款與個資影響待外部驗證',
+    source: 'https://gemini.google/release-notes/?a289adb9_page=2',
+  },
+  {
+    id: 289,
+    date: '2026-12-14',
+    title: 'G20 開幕會議把 AI guardrails 納入多國領袖議程',
+    type: '國際 AI 治理與安全',
+    company: 'G20／United Kingdom／European Union／各國政府',
+    status: '已確認',
+    format: '多國公開支持人類控制、通報或安全標準／Manchester Compact 仍是 2027 年倡議，尚無具約束力共同文本',
+    source: 'https://apnews.com/article/g20-ai-stubb-warning-16f0bec01ed72b81d1e79657cd195fb4',
+  },
+  {
+    id: 288,
+    date: '2026-12-14',
+    title: '法院展品公開 Meta Project Vellum 百萬本級書籍掃描規模',
+    type: 'AI 訓練資料與著作權',
+    company: 'Meta／作者與出版商／U.S. District Court',
+    status: '已確認',
+    format: '2025 年內部快照約購入 239 萬本、掃描 123 萬本／2,000 萬本與兩週急購 100 萬本屬規劃，合法性仍待法院判斷',
+    source: 'https://www.404media.co/meta-project-vellum/',
+  },
+  {
     id: 287,
     date: '2026-12-13',
     title: 'G20 前夕四國領袖會見 OpenAI、Anthropic、Google 執行長',
@@ -15141,7 +15304,7 @@ export const dailyBriefing20261213 = {
   ],
 };
 
-export const dailyBriefing = {
+export const dailyBriefing20261214 = {
   date: '2026 年 12 月 14 日',
   updatedAt: '09:43',
   readingMinutes: 5,
@@ -15225,6 +15388,114 @@ export const dailyBriefing = {
     { id: 3, name: 'SBS News／Australian Associated Press', title: 'Fighting AI with AI: Anthony Albanese meets US technology leaders', url: 'https://www.sbs.com.au/news/article/anthony-albanese-dario-amodei-anthropic-ai-cyber-attacks-g20-miami/2b992zbvu', type: '澳洲會談、網攻背景與人類控制主張核對' },
     { id: 4, name: 'Associated Press', title: 'Carney comes to the Trump-hosted G20 with global clout', url: 'https://apnews.com/article/carney-canada-trump-g20-trade-tariffs-davos-ff47fe18b5680b3084b0dad88f5294dd', type: '加拿大會談、發布前測試與事件分享方向核對' },
     { id: 5, name: 'Prime Minister of Canada', title: 'Prime Minister Carney to attend G20 Leaders’ Summit in Miami to strengthen global economic partnerships', url: 'https://www.pm.gc.ca/en/news/news-releases/2026/12/08/prime-minister-carney-attend-g20-leaders-summit-miami-strengthen', type: '峰會日期、AI 議程與前沿風險合作背景' },
+  ],
+};
+
+export const dailyBriefing = {
+  date: '2026 年 12 月 15 日',
+  updatedAt: '09:56',
+  readingMinutes: 6,
+  title: 'AI 代理開始替人行動，治理與訓練資料也同步走向可稽核責任鏈',
+  summary:
+    '固定研究窗口 2026 年 12 月 14 日 09:56 至 12 月 15 日 09:56（台北時間）有三件事通過至少三個彼此獨立、免費且可直接閱讀來源門檻：Google 向四國個人帳號推出免費 Gemini Agent；G20 開幕會議讓人類控制、事故通報與獨立評估形成初步政治共識；新公開法院文件則揭露 Meta Project Vellum 已達百萬本級的實體書購買與掃描。三案共同把 AI 競爭從「模型回答」推進到「誰能行動、誰提供資料、誰留下可檢查證據」。',
+  lead:
+    '今天的三件事看似分散，其實在同一條責任鏈上：Gemini Agent 取得替使用者寄信、安排、致電與付款的權限；Meta 的掃描流程把實體書轉為模型訓練資產；G20 領袖則嘗試用人類控制、透明、通報與獨立評估約束這些能力。[1][5][9] 能力越接近日常行動與大規模資料取得，越不能只靠服務條款或政治宣示。真正可驗收的制度，必須知道模型用了什麼、代理做了什麼、何時取得批准、錯誤如何停止，以及受影響者如何申訴與獲得補救。[2][6][12]',
+  sections: [
+    {
+      heading: '今日全貌：產品、國際治理與資料供應鏈同時進入「可行動、可追蹤」階段',
+      paragraphs: [
+        {
+          text: 'Google 把新的 Agent 分頁免費推向美國、加拿大、澳洲與南韓；G20 第一場會議中，多國領袖公開談 AI 控制與資安；Meta 內部掃描計畫則因著作權訴訟展品而曝光。三件事都有第一手發布或法院文件，並由多家具名媒體交叉核對，不是只依單一公司新聞稿或匿名社群傳聞。[1][2][3][5][6][7][9][10][12]',
+          citations: [1, 2, 3, 5, 6, 7, 9, 10, 12],
+        },
+        {
+          text: '本次沒有把 Google 的安全設計寫成零風險，沒有把 G20 的早期共識寫成已簽署全球協議，也沒有把 Meta 的 2,000 萬本規劃上限寫成已完成。可確認的是推出市場、公開發言、內部進度與文件存在；可靠度、法律效果和擴張規模仍需後續證據。[1][5][9][11][13]',
+          citations: [1, 5, 9, 11, 13],
+        },
+      ],
+    },
+    {
+      heading: 'Gemini Agent：Google 把既有服務優勢轉成代理能力，也放大單點失誤影響',
+      paragraphs: [
+        {
+          text: 'Gemini Agent 可在持續對話中讀取已授權的 Gmail、Calendar 等服務，背景處理郵件、行程、比價與追蹤；美國使用者另可讓它致電商家或透過 Google Pay 購買。Google 表示寄信、付款與敏感步驟要由人批准，登入時也會暫停。Reuters、Ars Technica 與 TechCrunch 均核對推出與主要功能。[1][2][3][4]',
+          citations: [1, 2, 3, 4],
+        },
+        {
+          text: '最大的優勢也是最大的治理問題：同一代理能看見郵件、檔案、行程、訊息與付款入口。Google 宣稱使用隔離運算環境並提供訓練退出，但外界仍缺跨帳號隔離、提示注入、錯誤寄送、退款與刪除後重算測試。使用者應從低風險任務開始，限制連接服務、付款額度與聯絡人範圍，並保留逐步核准和一鍵停止。[1][3]',
+          citations: [1, 3],
+        },
+      ],
+    },
+    {
+      heading: 'G20 guardrails：國際政治開始共享語言，卻還沒有共享規則',
+      paragraphs: [
+        {
+          text: 'AP 記錄芬蘭、英國、新加坡、俄羅斯與中國領袖都在第一天談到控制 AI、網路威脅或新興科技風險；歐盟也正式主張推動安全、人類中心的全球標準。英國希望用 Manchester Compact 整合人類控制、防堵惡意使用、事故通報、透明與獨立評估，目標放在 2027 年曼徹斯特峰會。[5][6][7][8]',
+          citations: [5, 6, 7, 8],
+        },
+        {
+          text: 'Guardian 與 Reuters 對四項原則的用語尚有差異，美國與中國是否支持同一文本也未確定。這表示「共識」目前只到方向層級，不能取代適用模型、重大事件、第三方存取、商業機密、申訴與制裁。若細節缺席，guardrails 可能變成各國自行解讀的自願口號；若由少數大國和實驗室壟斷，也可能抬高開放研究與中小業者成本。[5][6][7]',
+          citations: [5, 6, 7],
+        },
+      ],
+    },
+    {
+      heading: 'Project Vellum：資料競爭從網路抓取變成書籍、掃描設備與法律預算',
+      paragraphs: [
+        {
+          text: '法院展品顯示，Meta 以 Project Vellum 購買實體書、裁切書脊、掃描並做 OCR。2025 年 10 月內部快照約有 239 萬本購入、123 萬本完成掃描、108 萬本完成 OCR；長期 2,000 萬本、兩週取得 100 萬本及 2,000 萬至 8,000 萬美元預算是提案，不是實績。404 Media、TNW、Engadget 與 XenoSpectrum 對這個區分一致。[9][11][12][13]',
+          citations: [9, 11, 12, 13],
+        },
+        {
+          text: 'Meta 把購買後掃描視為比盜版來源更可辯護，並向 Engadget 主張法院曾認為此類訓練可屬公平使用；作者與出版商則主張未授權複製與市場替代。購買一冊實體書不等於自動取得複製與模型訓練權，既有判決也依個案事實而異。企業若採用這類資料，至少要保存 ISBN、版本、權利狀態、掃描品質、採用模型與刪除鏈。[10][12]',
+          citations: [10, 12],
+        },
+      ],
+    },
+    {
+      heading: '市場、產業與企業影響：資料來源、行動授權與外部檢查會一起進入採購',
+      paragraphs: [
+        {
+          text: 'Google 的推出會迫使 Meta、OpenAI 與其他代理產品在價格、服務整合與主動性上競爭；真正能建立企業信任的差異，將是連接器最小權限、敏感動作確認、完整日誌、退款與錯誤補救。G20 原則若轉成政府採購，這些產品控制可能先於成文法成為市場最低門檻。[1][2][5][6]',
+          citations: [1, 2, 5, 6],
+        },
+        {
+          text: 'Project Vellum 則顯示高品質訓練資料會直接影響書籍、掃描設備、OCR 服務與內容授權市場。若法院要求更完整的來源與損害證據，模型公司就不能只證明資料「可取得」，還要證明取得、複製、保留、使用與刪除的每一步都有依據。這會提高合規成本，也可能催生可查權利狀態和按用途付費的授權基礎設施。[9][10][12][13]',
+          citations: [9, 10, 12, 13],
+        },
+      ],
+    },
+    {
+      heading: '未確定處與後續觀察：追事故、共同文本、法院程序與既定日程',
+      paragraphs: [
+        {
+          text: 'Gemini Agent 要追實際帳號可用率、錯誤寄送與交易、退款、提示注入、資料保存與第三方稽核；G20 要追閉幕公報、Manchester Compact 草案、美中具名支持、適用模型與執行機制；Project Vellum 要追完整展品、Meta 答辯、法院對公平使用與市場損害的判斷，以及是否形成可行授權替代方案。[1][5][9][10][12]',
+          citations: [1, 5, 9, 10, 12],
+        },
+        {
+          text: 'AI 日曆新增三件 12 月 14 日已確認事件。另重新核對 NeurIPS 2026 三地會期已於 12 月 13 日結束、AAAI‑27 仍為 2027 年 2 月 16–23 日、MWC Barcelona 仍列 2027 年 3 月 1–4 日，未發現延期或取消；Tidal 12 月 9 日政策仍維持已生效。既有歷史、預計與傳聞標記全部保留。',
+          citations: [],
+        },
+      ],
+    },
+  ],
+  conclusion:
+    '今天的綜合判讀是：AI 產業正在同時擴張三種權力——代理替人行動、模型公司大量取得人類作品、政府試圖定義可接受的邊界。三者若分開治理，責任會在平台、資料供應商與國家之間轉移；若用同一條可稽核責任鏈處理，則每個高風險動作都要能回答五個問題：資料從哪裡來、誰授權使用、代理何時取得批准、誰能立即停止、錯誤後如何補救。真正可信的 AI，不是只在介面上顯示一個確認按鈕，也不是在峰會寫下原則，而是讓來源、權限、行動、事故與救濟都留下外部能檢查的證據。',
+  sources: [
+    { id: 1, name: 'Google Gemini', title: 'Gemini Apps’ release updates & improvements — 2026.12.14', url: 'https://gemini.google/release-notes/?a289adb9_page=2', type: '推出市場、功能、連接服務與確認機制原始公告' },
+    { id: 2, name: 'Reuters（Investing.com 免費轉載）', title: 'Google launches Gemini AI assistant to handle emails and errands', url: 'https://www.investing.com/news/stock-market-news/google-launches-google-ai-assistant-to-handle-emails-and-errands-5085732', type: '上線、免費市場、批准動作與競爭背景核對' },
+    { id: 3, name: 'Ars Technica', title: 'The free Gemini Agent begins rolling out in Gemini app today', url: 'https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/', type: '服務連接、資料權限、運算隔離與前代脈絡分析' },
+    { id: 4, name: 'TechCrunch', title: 'Google’s new Gemini agent takes on Muse and Instinct', url: 'https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/', type: '致電、採購、任務與代理競爭核對' },
+    { id: 5, name: 'Associated Press', title: 'Finland’s Stubb warns of coming “AI catastrophe” at G20 summit', url: 'https://apnews.com/article/g20-ai-stubb-warning-16f0bec01ed72b81d1e79657cd195fb4', type: '多國領袖發言與英國 2027 協議目標' },
+    { id: 6, name: 'The Guardian', title: 'Burnham begins push for G20 deal on AI but says getting US and China onboard will be “challenge”', url: 'https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety', type: '四原則、Manchester Compact 與美中分歧' },
+    { id: 7, name: 'Reuters（Investing.com 免費轉載）', title: 'A Saturday night warning fuels Burnham’s global AI push', url: 'https://ca.investing.com/news/economy-news/a-saturday-night-warning-fuels-burnhams-global-ai-push-5012792', type: '四原則、峰會會談與 2027 時程核對' },
+    { id: 8, name: 'European Council／Council of the EU', title: 'G20 summit, United States, 14–15 December 2026', url: 'https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/', type: '峰會與安全、人類中心 AI 全球標準官方立場' },
+    { id: 9, name: '404 Media', title: 'Meta wanted an “army of contractors” on book eating duty', url: 'https://www.404media.co/meta-project-vellum/', type: '法院展品、掃描流程、擴張提案與供應鏈' },
+    { id: 10, name: 'U.S. District Court filing（Kadrey v. Meta）', title: 'Case 3:23-cv-03417-VC, Document 889 — Discovery dispute', url: 'https://chatgptiseatingtheworld.com/wp-content/uploads/2026/11/Kadrey-Discovery-Dispute-gov.uscourts.cand_.415175.889.0.pdf', type: 'Project Vellum 與法律審查脈絡原始程序文件' },
+    { id: 11, name: 'The Next Web', title: 'Meta’s Project Vellum eyed 1M books in two weeks, Politico reports', url: 'https://thenextweb.com/news/meta-project-vellum-book-scanning-politico', type: '2,000 萬本規劃、急購與設備供應分析' },
+    { id: 12, name: 'Engadget', title: 'Court docs detail Meta’s plans to buy millions of dollars worth of books for AI training', url: 'https://www.engadget.com/2345900/court-docs-detail-meta-plan-to-buy-millions-of-dollars-worth-of-books-for-ai-training/', type: '提案與實績區分、法院脈絡與 Meta 回應' },
+    { id: 13, name: 'XenoSpectrum', title: 'Meta bought 2.39 million books for AI training, and an internal test showed STEM titles mattered most', url: 'https://xenospectrum.com/en/meta-project-vellum-ai-textbooks/', type: '購入、掃描、OCR 與資料選擇逐項整理' },
   ],
 };
 
