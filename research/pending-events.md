@@ -2030,3 +2030,33 @@
 - 新增 12 月 10 日 Anthropic Model 7 風險更新、舊金山住宅基金、Black Forest Labs 收購 mimic robotics，以及 Gemini 智慧眼鏡零售上市；前三件與上市事件均以已確認狀態及原始／官方來源記錄。
 - 黃仁勳 12 月 10 日眾院情報委員會機密聽證由「預計」更新為「已完成」，來源改為會前書面聲明及現場紀錄。
 - 重新核對 NeurIPS 2026（Sydney 12 月 6–12 日；Atlanta／Paris 12 月 9–13 日）、Tidal 12 月 9 日政策、AAAI-27（2027 年 2 月 16–23 日）與 MWC27 Barcelona（2027 年 3 月 1–4 日）；主辦方或官方頁面未見延期或取消。既有歷史與狀態均保留。
+# 2026-12-16 檢查（10:04 CST）
+
+檢查範圍固定為 2026-12-15 10:08 至 2026-12-16 10:04（台北時間）。交叉搜尋官方公告與文件、具編輯制度媒體、研究與技術來源、產業與資安媒體及具名線索；排除同一通訊社轉載、同一公司多頁充數、付費牆片段、無署名摘要與無法回查原文的彙整。本次四件事通過至少三個彼此獨立、免費且直接討論同一事件的來源門檻並發布：G20 Doral 最終宣言、OpenAI 聯邦與國際 AI 機構提案、Tax AI Data Centers Act，以及 Pope Leo XIV 對致命自主武器禁令的正式訊息。
+
+### Anthropic Economic Index「Undercurrents」
+
+- 狀態：原始研究與資料可直接閱讀，Axios 另以 Anthropic 提供的資料報導工作用途變化，但固定窗口內仍不足兩條能獨立檢查因果、統計設計與替代解釋的外部來源；不發布正式文章。
+- 已有：Anthropic 報告以 BEA、CES、CPS 與自家 Claude 使用／問卷資料估計，高 AI 暴露產業自 2025 年後的生產力成長加速較快，同時承認 AI 未必是原因，工資與失業也沒有清楚差異。
+- 缺口：需要獨立勞動經濟學者檢查 exposure 指標、差異中的差異設計、遠距工作／利率／貿易等混淆因素，以及非 Claude 使用資料；供應商報告、PDF 與同一研究團隊資料頁只能算一條研究鏈。
+- 待追事項：外部重算、同行評論、其他模型／企業資料、產業組成敏感度、工資與職缺的領先或落後效果。
+- 來源：https://www.anthropic.com/research/economic-index-december-2026-report 、https://www.axios.com/2026/12/15/ai-anthropic-claude-work
+
+### Michigan 對 Meta 詐騙廣告訴訟
+
+- 狀態：訴狀、Reuters、CBS Detroit 等來源可直接閱讀，且 AI 廣告工具是重要爭點；但訴訟在 12 月 14 日已正式提交，早於本次固定窗口。12 月 15 日跟進報導沒有形成新的法院裁定、Meta 政策變更或獨立技術驗證，不以較晚刊登時間重新包裝。
+- 證據限制：訴狀中的收入、內部明知、詐騙廣告與 Advantage+ 作用均是原告主張；Meta 否認並表示將抗辯，法院尚未認定責任。
+- 待追事項：法院排程、Meta 答辯、證據開示、AI 廣告生成與投放的可重現測試、受害者資料與任何禁制令。
+- 來源：https://www.michigan.gov/ag/-/media/Project/Websites/AG/releases/2026/December/Meta-Platforms-and-Instagram-Complaint.pdf 、https://www.investing.com/news/stock-market-news/michigan-sues-meta-over-allegedly-profiting-from-scam-advertisements-5088330 、https://www.cbsnews.com/detroit/news/michigan-ag-sues-meta-platforms/
+
+### 英國 CMA 對 WhatsApp 第三方 AI 代理的臨時命令
+
+- 狀態：CMA 正式命令、Reuters 與 AP 可核對，但臨時措施在 12 月 14 日發布，早於本次固定窗口；12 月 15 日社群與解讀沒有形成新的監管決定，不重複發布。
+- 待追事項：Meta 是否完全遵循、實際條款與費用、第三方代理恢復範圍、調查終局、使用者隱私控制與可能的司法挑戰。
+- 來源：https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk 、https://www.investing.com/news/stock-market-news/uks-competition-watchdog-orders-meta-to-allow-rival-ai-agents-to-operate-on-whatsapp-5085768
+
+### AI 日曆核對
+
+- 新增 2026 年 12 月 15 日 G20 Doral Declaration、OpenAI 聯邦／國際 AI 機構提案、Tax AI Data Centers Act 與 Pope Leo XIV 致命自主武器禁令四件已確認事件；狀態均區分「正式文本／提案已發布」與「尚未成為強制制度」。
+- 重新核對執行日前後各 180 天並保留全部歷史。NeurIPS 2026 已依原定 12 月 6–13 日三地會期結束；NIST 超級智慧風險管理框架意見截止仍為 2027 年 2 月 8 日；AAAI‑27 仍列 2 月 16–23 日；MWC Barcelona 仍列 3 月 1–4 日。未找到延期或取消。
+- 既有預計與傳聞狀態保留，沒有以單一來源新增或升格傳聞。核對來源：https://neurips.cc/Conferences/2026/Dates 、https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks 、https://aaai.org/conference/aaai/aaai-27/aaai-27-registration/ 、https://www.mwcbarcelona.com/about

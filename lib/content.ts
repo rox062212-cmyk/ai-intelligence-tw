@@ -29,6 +29,179 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    id: 'g20-doral-declaration-ai-2026-12-15',
+    image: '/news/g20-doral-declaration.png',
+    imageAlt: '國際會議桌中央的 AI 地球由多個彼此分離但互相連結的治理環帶包圍，象徵自願合作與國家主權的彩色概念圖',
+    category: '國際 AI 治理與安全',
+    title: 'G20 閉幕宣言只留下自願 AI 合作：各國保留主權，美中 guardrails 沒有共同規則',
+    summary:
+      'G20《Doral Declaration》確認安全、可信與人類中心的 AI 部署方向，但明寫各國自行制定政策、保留治理主權，國際合作採自願模式。美國總統 Trump 同日表示願與中國討論 guardrails，卻拒絕廣泛全球監管；官方宣言、AP 與 Reuters 都確認峰會未形成強制測試、通報或共同執法機制。',
+    publishedAt: '2026-12-16 10:04',
+    updatedAt: '2026-12-16 10:04',
+    tags: ['G20', 'Doral Declaration', 'AI guardrails', '國家主權', '自願合作', '美國', '中國'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      '白宮公布的 G20 最終宣言可直接核對共同文字；AP 與 Reuters 分別由峰會現場核對美國拒絕廣泛全球監管、願與中國討論 guardrails 及領袖分歧。已確認的是共同宣言採自願合作與國家主權框架，不代表美中已談成具體 guardrails，也不代表英國 2027 年倡議已被採納。',
+    body: [
+      {
+        heading: '共同確認的結果：宣言承認風險與安全部署，但把規則留給各國',
+        text: '12 月 15 日公布的《Doral Declaration》把 AI 稱為「Super Intelligence」，同時在註腳承認多數國家使用 AI 一詞。共同文字支持安全、可靠、可信與人類中心的部署，也提到資安、技能與公共部門採用；最關鍵的限制是，各國將自行制定政策並保留治理主權，國際合作只寫成自願分享最佳實務與能力建設。[1]',
+        citations: [1],
+      },
+      {
+        heading: '領袖分歧：美國願談局部 guardrails，卻反對廣泛全球監管',
+        text: 'AP 與 Reuters 都在峰會現場記錄，Trump 表示美國可與中國及其他國家討論必要的 AI guardrails，但拒絕建立廣泛全球監管體系；他並主張若中國不採取同等限制，美國也不能單方面受限。義大利、芬蘭、英國等領袖則要求可驗證承諾、人類控制或更強安全措施。這些立場被宣言壓縮成最低共同文字，沒有形成共同門檻。[2][3]',
+        citations: [2, 3],
+      },
+      {
+        heading: '開幕與閉幕的差距：共享語言保留下來，可執行機制沒有進入文本',
+        text: '前一日多國公開談到人類控制、事故通報、獨立評估與防止惡意使用；閉幕宣言則沒有定義前沿模型、重大事件、發布前測試、第三方查核、違反後果或跨境通知時限。它保留 2027 年英國主辦峰會繼續談判的空間，但不能把「支持安全可信部署」解讀成各國已同意同一套規則。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '綜合判讀',
+        text: 'Doral 宣言的政治意義是 G20 全體仍願意在 AI 風險、公共信任與勞動轉型上留下共同語言；它的制度效果卻刻意有限。對跨國企業而言，短期不會出現單一全球許可制，反而要同時面對各國不同的測試、通報與採購要求。真正的進展要看美中後續對話、英國 Manchester Compact 草案，以及是否出現可比較的能力門檻、事故分級、外部驗證與責任條款。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'The White House／G20', type: '官方公告', title: 'Doral Declaration', url: 'https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/', date: '2026-12-15', reliability: '第一手官方來源', reliabilityNote: 'G20 最終共同文本，可核對安全可信部署、風險、技能、各國治理主權與自願國際合作；措辭本身不建立強制執法。' },
+      { id: 2, name: 'Associated Press', type: '新聞', title: 'Trump says he’s open to AI guardrail talks but rejects establishing broad global regulation', url: 'https://apnews.com/article/trump-g20-energy-production-ai-352bf4ae9f84a5f7ffdd1d71f727cd84', date: '2026-12-15', reliability: '可信媒體', reliabilityNote: '三名具名記者由峰會現場核對美國、義大利、墨西哥等領袖立場與分歧，並區分局部 guardrails 和廣泛全球監管。' },
+      { id: 3, name: 'Reuters（Investing.com 免費轉載）', type: '新聞', title: 'Trump says he will talk to China’s Xi about potential guardrails for AI', url: 'https://www.investing.com/news/world-news/trump-tells-world-leadersus-rejectsoverregulation-ofai-5087946', date: '2026-12-15', reliability: '可信媒體', reliabilityNote: 'Reuters 峰會現場報導，獨立核對美國拒絕全面規則、願與中國討論及先前 G20 採低監管路線的背景。' },
+    ],
+  },
+  {
+    id: 'openai-federal-ai-agency-2026-12-15',
+    image: '/news/openai-federal-ai-agency.png',
+    imageAlt: '美國公民監管機構與國際安全機構透過檢查站共同檢視高能力 AI 核心的彩色概念圖',
+    category: '前沿 AI 治理與立法',
+    title: 'OpenAI 提議成立美國聯邦 AI 機構：可設能力上限、直接檢查並暫停不合格開發',
+    summary:
+      'OpenAI 12 月 15 日正式主張成立新的聯邦 AI 機構，聚焦最強系統，設定能力上限與安全檢查點，並可自行或委託專家檢查開發；未達標的開發者須先解決風險才能繼續。公司同時要求一個國際對口機構，但主管機關、法源、預算、門檻、產業衝突與國會支持都尚未形成。',
+    publishedAt: '2026-12-16 10:03',
+    updatedAt: '2026-12-16 10:03',
+    tags: ['OpenAI', '聯邦 AI 機構', '能力上限', '安全檢查', '獨立檢驗', '國際治理', '美國國會'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'OpenAI Global Affairs 的正式提案確認機構權限構想；Axios、AP 與 Nextgov/FCW 分別取得公司高層或發言人確認，並核對 G20、華府遊說與國會背景。此為企業政策倡議，不是行政命令、已提出法案或已成立機構；會面對象與政治支持程度也未完整公開。',
+    body: [
+      {
+        heading: '共同確認的提案：把最強模型的前進速度交給民主機構設定檢查點',
+        text: 'OpenAI 說新的聯邦機構應聚焦最強 AI 系統，設定能力上限，要求開發者跨越門檻前通過安全檢查，並有權直接或透過獨立專家檢查開發流程；未達安全標準者必須先處理風險才能繼續。Axios、AP 與 Nextgov/FCW 都取得公司具名高層或發言人確認，核心權限描述一致。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '國內與國際兩層：聯邦機構執法，國際對口建立共同標準',
+        text: '公司主張美國機構應與國際對口合作，降低國家或公司因競賽而犧牲人類控制的誘因。這比 OpenAI 9 月提出的自願技術標準更進一步，因為新提案明確談到能力限制、檢查與暫停開發；但哪些系統算「最強」、國際機構是否有執法權、如何處理開放權重和國安機密，仍沒有制度文本。[1][2][4]',
+        citations: [1, 2, 4],
+      },
+      {
+        heading: '政治與利益衝突：被監管業者提出規則，不等於國會接受設計',
+        text: 'AP 指出川普政府仍偏向低監管，全面聯邦行動前景不確定；Axios 與 Nextgov/FCW 也只確認 OpenAI 向兩黨國會議員與行政部門遊說，未公布完整名單或支持票數。大型模型公司有技術資訊優勢，也有把門檻設成有利既有業者的誘因，因此立法若前進，需要獨立研究者、中小開發者、民權團體與受影響產業共同參與。[2][3][4]',
+        citations: [2, 3, 4],
+      },
+      {
+        heading: '綜合判讀',
+        text: '這項提案把「企業自願承諾」推進到「政府可檢查並要求停止」，是前沿 AI 治理的重要政策轉向；但它仍是 OpenAI 的倡議，而非公共制度。後續應追正式法案、主管機關是否沿用 CAISI、能力門檻與證據標準、檢查權及司法救濟、商業機密保護、費用來源、國際機構的代表性，以及規則能否同時約束 OpenAI 與競爭者而不形成監管護城河。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'OpenAI Global Affairs', type: '官方公告', title: 'Advancing at the Pace of Human Control', url: 'https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control', date: '2026-12-15', reliability: '第一手官方來源', reliabilityNote: '公司正式提出聯邦機構的雙重使命、能力上限、檢查權、暫停條件與國際對口；仍是利益相關業者的政策主張。' },
+      { id: 2, name: 'Axios', type: '新聞', title: 'Exclusive: OpenAI pitches new federal, global AI agencies', url: 'https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies', date: '2026-12-15', reliability: '可信媒體', reliabilityNote: '首先報導華府與 G20 遊說，取得 OpenAI 全球事務主管具名說明與權限細節；政治可行性仍未證實。' },
+      { id: 3, name: 'Associated Press', type: '新聞', title: 'OpenAI leaders push for new US agency to regulate AI', url: 'https://apnews.com/article/ai-regulation-trump-congress-openai-14e2ef3f802a02e266c9feddda746e7a', date: '2026-12-15', reliability: '可信媒體', reliabilityNote: '獨立採訪 OpenAI 政策傳播主管並補充兩黨會面、川普政府立場、州政府路徑與聯邦行動不確定性。' },
+      { id: 4, name: 'Nextgov/FCW', type: '新聞', title: 'OpenAI proposes a new federal agency for AI oversight', url: 'https://www.nextgov.com/artificial-intelligence/2026/12/openai-proposes-new-federal-agency-ai-oversight/417797/', date: '2026-12-15', reliability: '可信媒體', reliabilityNote: '聯邦科技政策媒體另取得 OpenAI 發言人確認，核對檢查、安全門檻、國際對口與華府會面。' },
+    ],
+  },
+  {
+    id: 'ai-data-center-energy-tax-2026-12-15',
+    image: '/news/ai-data-center-energy-tax.png',
+    imageAlt: '大型 AI 資料中心的用電經透明電表分流至電網、住宅與公共設施的彩色概念圖',
+    category: 'AI 基礎設施與能源政策',
+    title: '美國議員提出 AI 資料中心用電稅：20MW 起每度 10 美分，500MW 以上加倍',
+    summary:
+      'Elizabeth Warren、Lisa Blunt Rochester 與 Brad Schneider 提出《Tax AI Data Centers Act》，擬對 20–500MW AI 資料中心每度電課 10 美分、500MW 以上課 20 美分，並要求公用事業向財政部申報。4400 億美元十年收入是模型估算，不是保證；法案沒有共和黨共同提案人，且「AI 資料中心」定義可能產生規避空間。',
+    publishedAt: '2026-12-16 10:02',
+    updatedAt: '2026-12-16 10:02',
+    tags: ['AI 資料中心', '能源稅', 'Elizabeth Warren', '電網', '用電申報', '稅制', '美國國會'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      '國會議員正式新聞稿與法案文字確認稅率、門檻、豁免與申報；TIME 獨立取得法案並核對政治背景；ITEP 同日分析支持用電課稅但指出 AI 專用定義可能被規避。法案只是提出，尚未表決或生效；4400 億美元是 Yale Budget Lab 的十年推估。',
+    body: [
+      {
+        heading: '共同確認的法案內容：依峰值用電分兩級課稅，從 2027 稅年起適用',
+        text: '法案對峰值需求至少 20MW、最高 500MW 的 AI 資料中心按每度電 0.10 美元課稅，超過 500MW 按 0.20 美元；稅率隨通膨調整。大學、政府、部落與聯邦資助研究中心的專用設施可豁免，公用事業須向財政部申報大型資料中心總用電與峰值。官方文本、TIME 與 ITEP 對核心設計一致。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '收入與目的：把擴建外部成本轉成公共資源，但數字高度依賴假設',
+        text: '提案人依 Yale Budget Lab 分析稱十年可收入超過 4,400 億美元，並主張用於勞工與家庭。TIME 補充，美國資料中心 2024 年約占全國用電 4.7%，2030 年可能接近 12%。這些是預測而非既成結果，會受到新建容量、用電效率、設施遷移、豁免與企業行為改變影響。[1][2]',
+        citations: [1, 2],
+      },
+      {
+        heading: '支持與質疑：用電是可量測基礎，但 AI 定義可能成為漏洞',
+        text: 'ITEP 支持讓資料中心負擔對電網、環境與社區的成本，同時指出只課「AI 資料中心」可能比對所有大型資料中心課稅更難執行：雲端、儲存、加密運算與 AI 往往共用設施，企業可能重新分類工作負載。TIME 也指出法案沒有共和黨共同提案人，並存在按營收課稅或視為公共事業等競爭方案。[2][3]',
+        citations: [2, 3],
+      },
+      {
+        heading: '綜合判讀',
+        text: '這是把 AI 基礎設施成本直接連到可稽核用電量的高額政策提案，不是已增加的電價或已成立的稅。若進入審議，關鍵不只在稅率，而是 AI 工作負載定義、同址混合運算分攤、公用事業資料品質、跨州與海外遷移、電網投資是否另計，以及稅收如何回到受影響社區。後續要追法案編號、委員會聽證、兩黨支持、產業回應與收入模型敏感度。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'U.S. Senator Elizabeth Warren', type: '官方公告', title: 'Warren, Blunt Rochester, Schneider Introduce Bill to Tax AI Data Centers', url: 'https://www.warren.senate.gov/newsroom/press-releases/warren-blunt-rochester-schneider-introduce-bill-to-tax-ai-data-centers/', date: '2026-12-15', reliability: '第一手官方來源', reliabilityNote: '提供法案全文、門檻、稅率、豁免、申報與提案人立場；收入與影響敘述代表支持方及其委託分析。' },
+      { id: 2, name: 'TIME', type: '新聞', title: 'Exclusive: Warren to File Bill to Tax Data Centers For Energy Use', url: 'https://time.com/article/2026/12/15/elizabeth-warren-to-file-bill-to-tax-data-centers-for-energy-use/', date: '2026-12-15', reliability: '可信媒體', reliabilityNote: '具名記者取得法案並核對稅率、收入估算、無共和黨共同提案人、替代方案與能源背景。' },
+      { id: 3, name: 'Institute on Taxation and Economic Policy', type: '研究', title: 'Taxing Energy Use by Data Centers: Sen. Warren Introduces Federal Bill While New ITEP Report Explains What States Can Do', url: 'https://itep.org/sen-warren-introduces-federal-bill-while-new-itep-report-explains-what-states-can-do/', date: '2026-12-15', reliability: '研究或技術來源', reliabilityNote: '非營利稅政研究機構分析用電課稅與州級替代方案，支持政策方向但具體指出 AI 定義、混合工作負載與規避漏洞。' },
+    ],
+  },
+  {
+    id: 'pope-autonomous-weapons-ban-2026-12-15',
+    image: '/news/pope-autonomous-weapons-ban.png',
+    imageAlt: '人類以透明安全屏障阻止自主武器的 AI 瞄準網路，並保護民眾與和平橄欖枝的彩色概念圖',
+    category: '軍事 AI 與國際規範',
+    title: '教宗 Leo XIV 要求禁止致命自主武器：AI 生死決策須由人負責並受可驗證規則約束',
+    summary:
+      '教宗 Leo XIV 在 2027 世界和平日訊息中支持全面禁止能自主選擇與攻擊目標的致命武器，並要求對 AI 建立具約束力、可驗證的國際規則，把跨國科技公司納入共同責任。Vatican、AP 與 CBS 都確認正式訊息；它是宗教與倫理倡議，不是新條約或各國已接受的軍事禁令。',
+    publishedAt: '2026-12-16 10:01',
+    updatedAt: '2026-12-16 10:01',
+    tags: ['Pope Leo XIV', '致命自主武器', '軍事 AI', '人類控制', '國際法', '科技公司責任'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'Vatican Press Office 公布世界和平日訊息說明，AP 與 CBS 由羅馬具名記者核對禁令、可驗證規則與軍事 AI 背景。已確認的是教宗與 Holy See 的正式政策倫理立場；沒有證據顯示各軍事強國已同意禁令或新條約已形成。',
+    body: [
+      {
+        heading: '共同確認的正式主張：禁止自主選擇與打擊目標的致命武器',
+        text: 'Leo XIV 在 12 月 15 日公布的 2027 世界和平日訊息中支持禁止致命自主武器，核心理由是生死決策不能在缺乏可追溯責任的情況下交給機器。Vatican、AP 與 CBS 都確認，訊息要求人類對武力使用保有實質控制，並警告自主系統可能把受害者縮減成目標或效率數據。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '規則範圍不只軍方：跨國科技公司也應受共同、可驗證約束',
+        text: 'Vatican 的說明指出，軍事創新愈來愈由資源龐大的私人科技與經濟力量推動，單靠個別善意不足；教宗要求政府形成具約束力承諾，把相關企業納入規則。AP 也核對他主張任何單一國家都無法獨自規範全球業者，CBS 則把呼籲放進美國等軍事強國加速整合 AI 的背景。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '限制與反方現實：立場已正式化，條約、定義與驗證仍不存在',
+        text: '訊息沒有點名當前衝突或提出可直接談判的條約條文；「自主選擇與打擊」如何涵蓋防禦系統、半自主無人機、目標建議、指揮控制與核武預警，也需要技術定義。主要軍事國的採用、查核方式、軟體更新、責任歸屬與戰場證據保存都未解決，因此不能把倫理呼籲寫成禁令已生效。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '綜合判讀',
+        text: '這項訊息的價值在於把人類控制、可追溯責任與科技公司義務放進同一套國際倫理要求，並為 2027 年外交與軍控討論提供清楚底線。真正可執行的制度仍需定義關鍵功能、要求操作與模型版本日誌、保留人類否決權、允許獨立查核並建立違反後果。後續應追聯合國 CCW、各國國防政策、供應商使用限制與事故揭露，而不是把宗教權威的聲明誤當成國際法完成。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Vatican Press Office', type: '官方公告', title: 'Press Conference to present Pope Leo XIV’s Message for the 60th World Day of Peace 2027', url: 'https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/15/261215c.html', date: '2026-12-15', reliability: '第一手官方來源', reliabilityNote: 'Holy See 正式公布訊息與政策倫理說明，可核對自主武器、責任、科技公司與具約束力承諾；不代表其他國家已接受。' },
+      { id: 2, name: 'Associated Press', type: '新聞', title: 'Pope urges governments to ban lethal AI weapons', url: 'https://apnews.com/article/vatican-pope-technology-artificial-intelligence-warfare-222e4e1c8ff55eacee24bf29a18009cc', date: '2026-12-15', reliability: '可信媒體', reliabilityNote: '長期 Vatican 記者核對正式訊息、全面禁令、可驗證規則與跨國科技公司治理，並指出沒有列舉當前衝突。' },
+      { id: 3, name: 'CBS News', type: '新聞', title: 'Pope Leo warns world leaders against using AI in warfare', url: 'https://www.cbsnews.com/news/pope-leo-warns-ai-warfare/', date: '2026-12-15', reliability: '可信媒體', reliabilityNote: '羅馬記者獨立報導世界和平日訊息，補充軍事 AI 實際採用、核武與先前 Vatican 立場背景。' },
+    ],
+  },
+  {
     id: 'google-gemini-consumer-agent-2026-12-14',
     image: '/news/google-gemini-consumer-agent.png',
     imageAlt: '個人 AI 代理連結郵件、行事曆、電話、採購與付款，並在執行前等待人類確認的彩色概念圖',
@@ -11878,6 +12051,46 @@ export const articles: Article[] = [
 
 export const calendarEvents = [
   {
+    id: 294,
+    date: '2026-12-15',
+    title: 'G20 通過 Doral Declaration，AI 治理採國家主權與自願合作',
+    type: '國際 AI 治理與安全',
+    company: 'G20／United States／China／United Kingdom／各國政府',
+    status: '已確認',
+    format: '共同宣言已發布／支持安全可信部署，但沒有強制測試、通報、共同門檻或執法機制',
+    source: 'https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/',
+  },
+  {
+    id: 293,
+    date: '2026-12-15',
+    title: 'OpenAI 提議成立美國聯邦 AI 監管機構與國際對口',
+    type: '前沿 AI 治理與立法',
+    company: 'OpenAI／U.S. Congress／Trump Administration',
+    status: '已確認',
+    format: '公司正式政策倡議／能力上限、檢查與暫停權仍待法案、法源、門檻與政治支持',
+    source: 'https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control',
+  },
+  {
+    id: 292,
+    date: '2026-12-15',
+    title: '美國國會議員提出 Tax AI Data Centers Act',
+    type: 'AI 基礎設施與能源政策',
+    company: 'U.S. Congress／Elizabeth Warren／Lisa Blunt Rochester／Brad Schneider',
+    status: '已確認',
+    format: '20MW 起每度 10 美分、500MW 以上 20 美分／只是提案，收入、通過與執行仍不確定',
+    source: 'https://www.warren.senate.gov/newsroom/press-releases/warren-blunt-rochester-schneider-introduce-bill-to-tax-ai-data-centers/',
+  },
+  {
+    id: 291,
+    date: '2026-12-15',
+    title: 'Pope Leo XIV 正式呼籲禁止致命自主武器',
+    type: '軍事 AI 與國際規範',
+    company: 'Holy See／United Nations member states／AI and defense companies',
+    status: '已確認',
+    format: '世界和平日正式訊息／具約束力、可驗證國際規則仍待各國談判與採納',
+    source: 'https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/15/261215c.html',
+  },
+  {
     id: 290,
     date: '2026-12-14',
     title: 'Google 向四國個人帳號推出免費 Gemini Agent',
@@ -14756,24 +14969,24 @@ export const calendarEvents = [
 
 export const dailyPoints = [
   {
-    title: '代理風險從實驗室外溢到公共知識基礎設施',
-    text: 'Wikimedia 確認未核准編輯、工具探測與大規模請求，但沒有資料外洩證據，停機因果仍未成立。',
-    articleId: 'wikimedia-openai-agent-activity-2026-10-05',
+    title: 'G20 保留共同語言，沒有建立共同 AI 規則',
+    text: 'Doral 宣言支持安全可信部署，但治理仍由各國決定，跨國合作只採自願模式。',
+    articleId: 'g20-doral-declaration-ai-2026-12-15',
   },
   {
-    title: 'AI 平台的商業模式進入視覺創作流程',
-    text: 'OpenAI 將在美國測試圖像生成期間的視覺廣告；標示、資料最小化與答案獨立性是後續驗收重點。',
-    articleId: 'chatgpt-visual-ads-2026-10-05',
+    title: 'OpenAI 要求政府能檢查並暫停前沿開發',
+    text: '聯邦機構提案包含能力上限、安全檢查與暫停權，但還不是法案或已成立機關。',
+    articleId: 'openai-federal-ai-agency-2026-12-15',
   },
   {
-    title: '開放權重競爭出現新候選者，但交付尚未完成',
-    text: 'Reflection 已公布 Beam 架構與早期存取，權重、模型卡、技術報告和獨立基準仍要等十月後續。',
-    articleId: 'reflection-beam-preview-2026-10-05',
+    title: '資料中心外部成本進入每度電課稅設計',
+    text: '新法案把用電變成可申報稅基；最大的技術風險是 AI 與一般雲端負載難以切分。',
+    articleId: 'ai-data-center-energy-tax-2026-12-15',
   },
   {
-    title: '地方政府把 AI 安全爭論推進宣誓作證與具體法案',
-    text: '紐約市議會聽取四大公司與前員工作證；十項提案仍未成法，執行權限與跨境效力待釐清。',
-    articleId: 'nyc-ai-safety-hearing-2026-10-05',
+    title: '軍事 AI 的人類控制底線被再次正式化',
+    text: '教宗要求禁止自主生死決策並納入科技公司，但倡議尚未轉成國際條約。',
+    articleId: 'pope-autonomous-weapons-ban-2026-12-15',
   },
 ];
 
@@ -15391,7 +15604,7 @@ export const dailyBriefing20261214 = {
   ],
 };
 
-export const dailyBriefing = {
+export const dailyBriefing20261215 = {
   date: '2026 年 12 月 15 日',
   updatedAt: '09:56',
   readingMinutes: 6,
@@ -15496,6 +15709,101 @@ export const dailyBriefing = {
     { id: 11, name: 'The Next Web', title: 'Meta’s Project Vellum eyed 1M books in two weeks, Politico reports', url: 'https://thenextweb.com/news/meta-project-vellum-book-scanning-politico', type: '2,000 萬本規劃、急購與設備供應分析' },
     { id: 12, name: 'Engadget', title: 'Court docs detail Meta’s plans to buy millions of dollars worth of books for AI training', url: 'https://www.engadget.com/2345900/court-docs-detail-meta-plan-to-buy-millions-of-dollars-worth-of-books-for-ai-training/', type: '提案與實績區分、法院脈絡與 Meta 回應' },
     { id: 13, name: 'XenoSpectrum', title: 'Meta bought 2.39 million books for AI training, and an internal test showed STEM titles mattered most', url: 'https://xenospectrum.com/en/meta-project-vellum-ai-textbooks/', type: '購入、掃描、OCR 與資料選擇逐項整理' },
+  ],
+};
+
+export const dailyBriefing = {
+  date: '2026 年 12 月 16 日',
+  updatedAt: '10:04',
+  readingMinutes: 6,
+  title: 'AI 治理從峰會口號分岔：自願國際合作、聯邦監管、能源稅與軍事禁令同日出現',
+  summary:
+    '固定研究窗口 2026 年 12 月 15 日 10:08 至 12 月 16 日 10:04（台北時間）有四件事通過至少三個彼此獨立、免費且可直接閱讀來源門檻：G20 最終宣言把 AI 合作定為自願且保留國家主權；OpenAI 提議成立可檢查與暫停前沿開發的聯邦機構；美國議員提出大型 AI 資料中心用電稅；Pope Leo XIV 則要求禁止致命自主武器並把跨國科技公司納入可驗證規則。四案都是正式文本或具名倡議，但沒有一案已成為全球共同強制制度。',
+  lead:
+    '今天最值得注意的不是新模型，而是四種治理工具同時浮上檯面：國際峰會選擇最低共同文字，模型公司要求國家建立前沿監管，國會議員把資料中心外部成本連到用電稅，宗教與倫理領袖則為軍事 AI 劃出生死決策底線。[1][4][8][11] 它們共同承認能力擴張不能只靠企業自律，卻對誰有權設定門檻、成本由誰承擔、何時可命令停止，提出彼此差異很大的答案。[2][5][9][12]',
+  sections: [
+    {
+      heading: '今日全貌：四個正式事件都在談控制，但法律效力從零到強制構想差異巨大',
+      paragraphs: [
+        {
+          text: 'G20《Doral Declaration》已由各國領袖背書，卻只承諾自願合作與各國自行治理；OpenAI 的聯邦機構方案提出能力上限、檢查與暫停權，但仍是企業倡議；Tax AI Data Centers Act 已有法案文字，卻尚未表決；Vatican 的禁令主張則是正式倫理與外交立場，不是新條約。[1][4][8][11]',
+          citations: [1, 4, 8, 11],
+        },
+        {
+          text: '本次沒有把 G20 宣言寫成全球監管完成，沒有把 OpenAI 提案寫成政府機構已成立，沒有把 4,400 億美元估算寫成確定收入，也沒有把教宗的呼籲寫成各軍事強國已接受。每一件事都保留政策主張、可確認文本、執行缺口與反方現實之間的界線。[2][3][6][9][10][12][13]',
+          citations: [2, 3, 6, 9, 10, 12, 13],
+        },
+      ],
+    },
+    {
+      heading: '國際治理的最低共識：G20 同意安全可信部署，卻拒絕統一門檻',
+      paragraphs: [
+        {
+          text: '最終宣言支持安全、可靠、可信與人類中心的 AI，也談資安、技能與公共部門採用；但它明寫各國保留治理主權，國際合作只採自願分享最佳實務。AP 與 Reuters 同時記錄 Trump 願與中國談局部 guardrails，卻拒絕廣泛全球監管，並要求中國採取對等限制。[1][2][3]',
+          citations: [1, 2, 3],
+        },
+        {
+          text: '這使前一日「人類控制、事故通報、透明與獨立評估」的政治語言沒有進入共同執法文本。對企業的實際結果不是一套全球規則，而是多套國家要求並存；對 2027 年英國 Manchester Compact，現在的任務是把安全口號轉成能力門檻、事件定義、外部查核、申訴與違反後果。[1][2][3]',
+          citations: [1, 2, 3],
+        },
+      ],
+    },
+    {
+      heading: '國內監管與產業影響：OpenAI 要求政府能踩煞車，議員則從電力成本下手',
+      paragraphs: [
+        {
+          text: 'OpenAI 主張新聯邦機構應對最強模型設定能力上限與安全檢查點，直接或委託獨立專家檢查開發，並要求不合格業者先解決風險才能前進。Axios、AP 與 Nextgov/FCW 都取得公司高層或發言人確認。這是從自願標準走向可執法監管的重大轉向，但主管機關、法源、預算、司法救濟與開放權重適用方式仍空白。[4][5][6][7]',
+          citations: [4, 5, 6, 7],
+        },
+        {
+          text: 'Warren 等三名民主黨議員則提出以用電量課稅：20–500MW 每度 10 美分、超過 500MW 每度 20 美分，並要求公用事業向財政部申報。這讓外部成本有可量測稅基，但 ITEP 指出「AI 資料中心」容易因混合雲端工作負載產生分類與規避問題；沒有共和黨共同提案人也讓通過前景不明。[8][9][10]',
+          citations: [8, 9, 10],
+        },
+      ],
+    },
+    {
+      heading: '軍事 AI 的底線：生死決策、人類責任與科技公司不能分開',
+      paragraphs: [
+        {
+          text: 'Leo XIV 的世界和平日訊息支持禁止能自主選擇與攻擊目標的致命武器，要求生死決策保持人類實質控制與可追溯責任；同時主張單一國家無法獨自管住跨國科技業者，必須用具約束力、可驗證的共同承諾把開發商納入。[11][12][13]',
+          citations: [11, 12, 13],
+        },
+        {
+          text: '真正困難在技術與外交定義：目標辨識、攻擊建議、半自主無人機、防禦攔截、指揮控制與核武預警不一定落在同一範圍。沒有模型版本、操作日誌、人類否決權、戰場證據保存、獨立查核與違反後果，倫理底線仍無法驗收。企業供應商的使用限制也需要能被政府採購與軍事部署實際執行。[11][12][13]',
+          citations: [11, 12, 13],
+        },
+      ],
+    },
+    {
+      heading: '未確定處與後續觀察：追法案、門檻、雙邊談判與日曆變動，不用新聞熱度填空',
+      paragraphs: [
+        {
+          text: '後續要追美中是否公布 guardrails 對話成果、英國是否提出 Manchester Compact 草案、OpenAI 聯邦機構是否轉成法案、資料中心稅是否取得委員會與兩黨支持、以及聯合國 CCW 和主要軍事國是否回應致命自主武器禁令。任何政治支持、收入或安全成效都要等正式文件與可量測交付。[1][4][8][11]',
+          citations: [1, 4, 8, 11],
+        },
+        {
+          text: 'AI 日曆新增四件 12 月 15 日已確認事件。另重新核對執行日前後各 180 天：AAAI‑27 仍列 2027 年 2 月 16–23 日，MWC Barcelona 仍列 3 月 1–4 日，NIST 超級智慧框架意見截止仍為 2 月 8 日；NeurIPS 2026 已依原日程結束，未見延期或取消。Anthropic Economic Index、Michigan 對 Meta 訴訟與英國 CMA WhatsApp 命令因獨立來源不足或原始事件在窗口前，留在待查而未改寫成今日新事件。',
+          citations: [],
+        },
+      ],
+    },
+  ],
+  conclusion:
+    '今天的綜合判讀是：AI 治理已不再缺少原則，而是缺少能跨制度對齊的執行接口。G20 保留各國主權，OpenAI 要求聯邦機構能檢查與暫停，國會議員用能源稅處理外部成本，Vatican 為軍事用途劃出生死底線；四者若各自運作，企業會面對重疊又矛盾的義務，風險也可能在國家、供應商與使用者之間轉移。真正可信的下一步，是把能力門檻、用電與事故資料、模型與操作日誌、人類否決權、第三方查核、申訴與違反後果做成可比較的證據，而不是再增加一層宣言。',
+  sources: [
+    { id: 1, name: 'The White House／G20', title: 'Doral Declaration', url: 'https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/', type: 'G20 最終共同文字、國家主權與自願合作原始文件' },
+    { id: 2, name: 'Associated Press', title: 'Trump says he’s open to AI guardrail talks but rejects establishing broad global regulation', url: 'https://apnews.com/article/trump-g20-energy-production-ai-352bf4ae9f84a5f7ffdd1d71f727cd84', type: '峰會現場、美國與多國領袖分歧核對' },
+    { id: 3, name: 'Reuters（Investing.com 免費轉載）', title: 'Trump says he will talk to China’s Xi about potential guardrails for AI', url: 'https://www.investing.com/news/world-news/trump-tells-world-leadersus-rejectsoverregulation-ofai-5087946', type: '美中 guardrails 與美國反對全面監管核對' },
+    { id: 4, name: 'OpenAI Global Affairs', title: 'Advancing at the Pace of Human Control', url: 'https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control', type: '聯邦機構權限與國際對口原始提案' },
+    { id: 5, name: 'Axios', title: 'Exclusive: OpenAI pitches new federal, global AI agencies', url: 'https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies', type: 'G20 與華府遊說、公司高層說法核對' },
+    { id: 6, name: 'Associated Press', title: 'OpenAI leaders push for new US agency to regulate AI', url: 'https://apnews.com/article/ai-regulation-trump-congress-openai-14e2ef3f802a02e266c9feddda746e7a', type: '兩黨會面、政府立場與政治可行性' },
+    { id: 7, name: 'Nextgov/FCW', title: 'OpenAI proposes a new federal agency for AI oversight', url: 'https://www.nextgov.com/artificial-intelligence/2026/12/openai-proposes-new-federal-agency-ai-oversight/417797/', type: '聯邦監管權限與發言人確認' },
+    { id: 8, name: 'U.S. Senator Elizabeth Warren', title: 'Warren, Blunt Rochester, Schneider Introduce Bill to Tax AI Data Centers', url: 'https://www.warren.senate.gov/newsroom/press-releases/warren-blunt-rochester-schneider-introduce-bill-to-tax-ai-data-centers/', type: '稅率、門檻、豁免、申報與法案文本' },
+    { id: 9, name: 'TIME', title: 'Exclusive: Warren to File Bill to Tax Data Centers For Energy Use', url: 'https://time.com/article/2026/12/15/elizabeth-warren-to-file-bill-to-tax-data-centers-for-energy-use/', type: '法案、收入估算、能源背景與政治支持核對' },
+    { id: 10, name: 'Institute on Taxation and Economic Policy', title: 'Taxing Energy Use by Data Centers', url: 'https://itep.org/sen-warren-introduces-federal-bill-while-new-itep-report-explains-what-states-can-do/', type: '用電課稅、AI 定義與規避漏洞分析' },
+    { id: 11, name: 'Vatican Press Office', title: 'Message for the 60th World Day of Peace 2027 — Press Conference', url: 'https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/15/261215c.html', type: '自主武器、人類責任與國際承諾原始立場' },
+    { id: 12, name: 'Associated Press', title: 'Pope urges governments to ban lethal AI weapons', url: 'https://apnews.com/article/vatican-pope-technology-artificial-intelligence-warfare-222e4e1c8ff55eacee24bf29a18009cc', type: '正式訊息、禁令與科技公司治理核對' },
+    { id: 13, name: 'CBS News', title: 'Pope Leo warns world leaders against using AI in warfare', url: 'https://www.cbsnews.com/news/pope-leo-warns-ai-warfare/', type: '軍事 AI 實際背景與人類控制分析' },
   ],
 };
 
