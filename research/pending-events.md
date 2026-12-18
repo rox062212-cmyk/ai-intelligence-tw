@@ -2060,3 +2060,34 @@
 - 新增 2026 年 12 月 15 日 G20 Doral Declaration、OpenAI 聯邦／國際 AI 機構提案、Tax AI Data Centers Act 與 Pope Leo XIV 致命自主武器禁令四件已確認事件；狀態均區分「正式文本／提案已發布」與「尚未成為強制制度」。
 - 重新核對執行日前後各 180 天並保留全部歷史。NeurIPS 2026 已依原定 12 月 6–13 日三地會期結束；NIST 超級智慧風險管理框架意見截止仍為 2027 年 2 月 8 日；AAAI‑27 仍列 2 月 16–23 日；MWC Barcelona 仍列 3 月 1–4 日。未找到延期或取消。
 - 既有預計與傳聞狀態保留，沒有以單一來源新增或升格傳聞。核對來源：https://neurips.cc/Conferences/2026/Dates 、https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks 、https://aaai.org/conference/aaai/aaai-27/aaai-27-registration/ 、https://www.mwcbarcelona.com/about
+
+# 2026-12-18 檢查（10:11 CST）
+
+檢查範圍固定為 2026-12-17 10:11 至 2026-12-18 10:11（台北時間）。交叉搜尋 AI 公司與研究機構、政府及國會文件、具編輯制度媒體、研究／技術評測、產業媒體與具名社群線索；排除同一通訊社轉載、同一公司多個頁面充數、付費牆片段、內容農場、無署名摘要與無法回查原文的彙整。本次三件事通過至少三個彼此獨立、免費且直接討論同一事件的來源門檻並發布：Mistral 5 Nano／Flash 開放權重預覽、Claude Quick Write 與語音任務／即時翻譯更新，以及 Howard Lutnick 參院 AI 晶片出口管制聽證。三篇均區分可確認的發布或證詞、第三方初測、供應商／政治立場與尚未公開或重現的限制。
+
+### Meta Muse Realtime Voice 開放開發者 API
+
+- 狀態：第一手開發者文章可直接閱讀，但固定窗口內不足兩條具獨立測試或採訪價值的外部來源；不發布正式文章。
+- 已有：Meta developer blog 確認 Muse Realtime Voice 經 WebSocket 提供 speech-to-speech、11 種語言、200 多種聲音、每分鐘 0.02 美元加代理推理 token，並可把工具工作委派給既有代理或 Meta 模型。
+- 缺口：目前外部頁面主要重述官方資料，沒有足夠獨立來源測試端到端延遲、語言與口音品質、工具委派可靠度、60 分鐘 session、音訊保存、內容安全、成本與 Meta Realtime Avatar 整合。
+- 待追事項：開發者實測、隱私／安全文件、語言品質、斷線與重試、代理工具失敗處理及企業部署條款。
+- 來源：https://dev.meta.ai/resources/blog/introducing-muse-realtime-voice
+
+### NVIDIA 董事會與 Megaspeed 後續調查
+
+- 狀態：TechCrunch 等媒體報導參院將要求 NVIDIA 董事公開作證，但本次可直接閱讀的正式傳票／聽證日期與三條獨立同事件來源尚不足；不另發正式文章。
+- 已有：12 月 17 日 Lutnick 公開聽證、委員會先前保存函與數家媒體對董事會後續作證的報導。
+- 缺口：缺少委員會正式聽證公告、完整傳票或自願出席條款、確定日期、證人名單與 NVIDIA 回應。Lutnick 聽證已另文處理，不能用同一事件的背景報導補足新事件門檻。
+- 待追事項：參院正式公告、董事會與公司書面回應、許可與物流文件、Megaspeed 關係企業流向及司法程序。
+
+### 窗口外或尚未形成新事件的線索
+
+- Google 與 FTC 的 10 億美元兒童 AI／學校搜尋和解、四州要求九家 AI 公司對高風險模型接受外部監督的訴訟，以及 Meta Muse Image 2／Video 2 的核心宣布，都在本次固定窗口起點前完成；窗口內後續評論沒有形成新裁定、產品變更或外部驗證，不以較晚刊登時間重新包裝。
+- Mistral 5 的首日社群本機推論與量化測試仍為小樣本、硬體條件不一，已作為後續驗證線索而未拿來替代正式技術來源。Claude Quick Write 的社群反應也不能代替跨語言準確率、無障礙與企業隱私稽核。
+- 未把匿名融資、模型代號、付費牆摘要、單一社群貼文或同一新聞稿的轉載升格為正式情報。
+
+### AI 日曆核對
+
+- 新增 2026 年 12 月 17 日 Mistral 5 Nano／Flash、Claude Quick Write／語音更新與 Lutnick 參院出口管制聽證三件已確認事件；每筆均區分已發布／已完成與外部重測、正式規則或責任認定尚未完成。
+- 重新核對執行日前後各 180 天並保留全部歷史。NeurIPS 2026 官方頁仍顯示 Sydney 12 月 6–12 日、Atlanta／Paris 12 月 9–13 日並已依日程結束；NIST SI RMF 2.0 意見截止仍為 2027 年 2 月 8 日；AAAI‑27 仍列 2027 年 2 月 16–23 日；MWC27 Barcelona 仍列 3 月 1–4 日，未找到延期或取消。
+- 既有預計與傳聞狀態全部保留，沒有以單一來源新增或升格傳聞。核對來源：https://neurips.cc/Conferences/2026/Dates 、https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks 、https://aaai.org/conference/aaai/aaai-27/aaai-27-registration/ 、https://www.mwcbarcelona.com/about
