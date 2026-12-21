@@ -2091,3 +2091,34 @@
 - 新增 2026 年 12 月 17 日 Mistral 5 Nano／Flash、Claude Quick Write／語音更新與 Lutnick 參院出口管制聽證三件已確認事件；每筆均區分已發布／已完成與外部重測、正式規則或責任認定尚未完成。
 - 重新核對執行日前後各 180 天並保留全部歷史。NeurIPS 2026 官方頁仍顯示 Sydney 12 月 6–12 日、Atlanta／Paris 12 月 9–13 日並已依日程結束；NIST SI RMF 2.0 意見截止仍為 2027 年 2 月 8 日；AAAI‑27 仍列 2027 年 2 月 16–23 日；MWC27 Barcelona 仍列 3 月 1–4 日，未找到延期或取消。
 - 既有預計與傳聞狀態全部保留，沒有以單一來源新增或升格傳聞。核對來源：https://neurips.cc/Conferences/2026/Dates 、https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks 、https://aaai.org/conference/aaai/aaai-27/aaai-27-registration/ 、https://www.mwcbarcelona.com/about
+
+# 2026-12-21 檢查（10:03 CST）
+
+檢查範圍固定為 2026-12-20 10:03 至 2026-12-21 10:03（台北時間）。交叉搜尋官方議事與政策文件、AI 公司公告、具編輯制度媒體、研究／技術來源、產業團體及具名社群線索；排除同一通訊社轉載、付費牆摘要、無署名彙整與無法回查原文的內容。本次只有美國參院一致同意通過 S.6088《Export Controls Modernization Act》達到至少三個彼此獨立、免費且直接討論同一事件的來源門檻，已發布正式文章與每日重點。
+
+### Anthropic 限制下一代 Opus 協助 LLM pretraining 研究
+
+- 狀態：原始宣布早於本次固定窗口；不以 12 月 20 日的爭議反應重新包裝為今日新事件。
+- 已有：Anthropic Responsible Scaling Officer 的公開說明、Axios 對 NVIDIA 與 Elon Musk 等反應的報導，以及多個技術社群討論。
+- 缺口：需要在新限制實際上線後取得可重現測試、API 與產品 fallback 行為、誤擋範圍、研究者與安全團隊影響，以及與競爭防衛動機的可核對證據。社群批評與供應商立場不能替代產品實測。
+- 待追事項：下一代 Opus 上線日期、公開 policy／model card、LLM 與非 LLM 研究邊界、受影響學術機構、申訴或例外流程及外部紅隊結果。
+
+### Satya Nadella 批評 AI 實驗室的資安定價與研究優先順序
+
+- 狀態：窗口內有 AP 具名報導，但不足三條彼此獨立、直接討論同一事件的免費來源；不發布。
+- 已有：AP 12 月 21 日報導 Nadella 主張資安用途應按運算成本定價，並推廣可使用多家前沿模型的 cyber model system。
+- 缺口：缺少 Microsoft 完整訪談、演講逐字稿或正式技術／定價文件，也沒有 OpenAI、Anthropic、客戶或獨立資安研究者對同一提案的可直接閱讀回應。不能由一篇報導推定新產品或價格政策已生效。
+- 待追事項：Microsoft 原始文件、適用產品、計價方式、模型供應商回應、資安使用資格與濫用防護。
+
+### Elissa Slotkin 的「cyber or AI 9/11」警告與國會集中管轄主張
+
+- 狀態：單一具名 Axios 專訪中的政治判斷；不發布。
+- 已有：Slotkin 專訪與民主黨支持單一委員會處理 AI 立法的背景。
+- 缺口：沒有正式決議、委員會規則、法案文本、兩黨程序共識或第三方風險模型支持 12–18 個月預測；不能把警告寫成已確認威脅時程。
+- 待追事項：第 120 屆國會委員會架構、正式授權、法案文本、資安機關評估與反方程序意見。
+
+### AI 日曆核對
+
+- 新增 2026 年 12 月 20 日 S.6088 參院一致同意通過事件，狀態標記為「已確認參院程序完成／仍待眾院、總統與實施規則」，避免誤寫為法律已生效。
+- 重新核對執行日前後各 180 天並保留全部歷史。NeurIPS 2026 官方頁仍顯示 Sydney 12 月 6–12 日、Atlanta／Paris 12 月 9–13 日並已依日程結束；NIST SI RMF 2.0 意見截止仍為 2027 年 2 月 8 日；AAAI‑27 仍列 2027 年 2 月 16–23 日；MWC27 Barcelona 仍列 3 月 1–4 日，未找到延期或取消。
+- 既有預計與傳聞狀態全部保留，沒有以單一來源新增或升格傳聞。核對來源：https://neurips.cc/Conferences/2026/Dates 、https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks 、https://aaai.org/conference/aaai/aaai-27/aaai-27-registration/ 、https://www.mwcbarcelona.com/about

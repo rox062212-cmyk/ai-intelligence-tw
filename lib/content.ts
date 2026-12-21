@@ -29,6 +29,52 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    id: 'us-senate-ai-chip-export-package-2026-12-20',
+    image: '/news/us-senate-ai-chip-export-package.png',
+    imageAlt: '先進 AI 晶片依序穿過定位驗證、國會審查與半導體設備管制閘門的彩色概念圖',
+    category: 'AI 晶片出口管制',
+    title: '美國參院一致通過 AI 晶片出口管制套案：定位驗證、國會審查與盟友設備管制綁在一起',
+    summary:
+      '美國參院在年度國防授權法案程序失敗後，以一致同意通過 S.6088《Export Controls Modernization Act》。套案納入 Chip Security、AI OVERWATCH、MATCH、BLADE 與提高違規罰則等措施，下一步仍須眾院通過與總統簽署；科技產業團體則警告追蹤與法定凍結可能傷害美國產品信任與出口競爭力。',
+    publishedAt: '2026-12-21 10:03',
+    updatedAt: '2026-12-21 10:03',
+    tags: ['AI 晶片', '出口管制', 'Chip Security Act', 'AI OVERWATCH Act', 'MATCH Act', 'S.6088', '美國國會'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      '美國參院 Daily Press 官方紀錄確認 S.6088 於 12 月 20 日凌晨以一致同意列入通過項目；AP、Anadolu Agency 與 The Hill 分別核對套案、程序、眾院下一步與政治背景。已確認的是參院通過，不是法案已生效；最終條文、眾院票數、總統簽署、商務部規則與技術標準仍未完成。',
+    body: [
+      {
+        heading: '共同確認的程序：國防法案卡關後，參院把出口管制拆成獨立套案通過',
+        text: '美國參院 Daily Press 的 12 月 19 日至 20 日議事紀錄，把 S.6088《Export Controls Modernization Act》列在凌晨一致同意通過的項目。AP、Anadolu Agency 與 The Hill 也分別確認，原先想綁進 FY2027 國防授權法案的措施，在該法案未能取得 60 票推進後，被改以獨立套案處理。這是參院程序完成，不代表已成為法律；眾院仍須通過相同文字，之後才會送交總統。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '三層主要控制：晶片定位、國會審查與盟友設備規則',
+        text: '套案的核心三件措施分別處理不同缺口：Chip Security Act 要求商務部為受管制晶片建立定位驗證或其他防轉運機制；AI OVERWATCH Act 強化對向中國等高風險目的地輸出先進 AI 晶片的限制與國會審查；MATCH Act 要求美國與盟友協調半導體製造設備管制。The Hill 另指出套案還包含針對大型模型蒸餾的 BLADE Act，以及提高《Export Control Reform Act》違規罰則的內容。[2][3][4][6]',
+        citations: [2, 3, 4, 6],
+      },
+      {
+        heading: '支持與反方：國安派強調堵住轉運，科技業擔心信任與競爭力成本',
+        text: '支持者把近期 NVIDIA／Megaspeed 調查與先進晶片疑似流入中國視為行政執法不足的證據，主張以追蹤、法定限制與盟友協調補漏洞。[2][3][4] 產業團體在先前聯名信中則反對把三案寫入法律：他們擔心晶片追蹤會讓盟友把美國產品視為可被監控或停用，AI OVERWATCH 的法定限制降低政策調整速度，MATCH 也可能傷害美國設備商並加速客戶轉向中國替代品。這些是可核對的政策立場，不是已被實證的經濟結果。[5]',
+        citations: [2, 3, 4, 5],
+      },
+      {
+        heading: '綜合判讀',
+        text: '這次參院通過把出口管制從「許可與事後執法」推向三個可驗收層次：晶片能否證明位置、行政部門的高風險許可能否被國會檢視、盟友能否同步限制製造設備。但最難的部分尚未落地：定位機制如何防偽造與拆除、是否形成實質遠端停用、盟國與企業資料怎麼保護、誤判如何申訴，以及規則能否在不把客戶推向替代供應商的情況下真正降低中國取得算力的機會。下一個確認點是眾院表決與最終條文，而不是把參院一致同意直接等同政策已生效。[1][2][4][5][6]',
+        citations: [1, 2, 4, 5, 6],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'U.S. Senate Daily Press', type: '官方公告', title: 'Saturday, December 19 – Sunday, December 20, 2026 Senate floor log', url: 'https://www.dailypress.senate.gov/?gsid=5f0daca0-5f2a-4bb7-9304-5456a6997737', date: '2026-12-20', reliability: '第一手官方來源', reliabilityNote: '參院官方即時議事紀錄，確認 S.6088 列入一致同意通過項目與當夜程序；不提供完整政策效果分析。' },
+      { id: 2, name: 'Associated Press', type: '新聞', title: 'Congress acts to tighten AI export controls in aftermath of Nvidia probes', url: 'https://apnews.com/article/nvidia-lutnick-huang-export-controls-ai-chips-154d0d0aa1d72b540fdd49ca5e1e7cac', date: '2026-12-20', reliability: '可信媒體', reliabilityNote: '具名國會記者獨立核對參院通過、三項主要法案、Megaspeed／NVIDIA 背景與眾院下一步。' },
+      { id: 3, name: 'Anadolu Agency', type: '新聞', title: 'US Senate passes bill to tighten chip export controls amid claims of diversion to China', url: 'https://u.aa.com.tr/en/americas/us-senate-passes-bill-to-tighten-chip-export-controls-amid-claims-of-diversion-to-china/4165357', date: '2026-12-20', reliability: '可信媒體', reliabilityNote: '獨立核對 S.6088、無修正通過、商務部許可與定位驗證要求，以及仍待眾院批准。' },
+      { id: 4, name: 'The Hill（AOL 免費轉載）', type: '新聞', title: 'Senate unanimously passes chip bills amid Nvidia fallout', url: 'https://www.aol.com/articles/senate-unanimously-passes-chip-bills-170211000.html', date: '2026-12-20', reliability: '可信媒體', reliabilityNote: '具名國會記者核對一致同意程序、五項套案內容、眾院 suspension of the rules 門檻與支持者立場。' },
+      { id: 5, name: 'Information Technology Industry Council 等產業團體', type: '官方公告', title: 'Letter opposing the Chip Security Act, AI OVERWATCH Act, and MATCH Act', url: 'https://portal.itic.org/documents/NDAAExportControlsLetter.pdf', date: '2026-09-03', reliability: '第一手官方來源', reliabilityNote: '科技與產業團體對三項措施的正式反方立場，能核對其信任、競爭力與政策僵化疑慮；不代表其預測已發生。' },
+      { id: 6, name: 'U.S. Senator Tom Cotton', type: '官方公告', title: 'Chip Security Act — bill text', url: 'https://www.cotton.senate.gov/wp-content/uploads/media/doc/chips.pdf', date: '2025-05-08', reliability: '第一手官方來源', reliabilityNote: '可核對晶片安全機制、商務部標準與報告要求的原始法案設計；S.6088 最終整合文字仍須以正式公布版本為準。' },
+    ],
+  },
+  {
     id: 'mistral-5-nano-flash-2026-12-17',
     image: '/news/mistral-5-nano-flash.png',
     imageAlt: '歐洲研究室中一小一大兩個開放權重 AI 運算核心連接長序列資料流的彩色概念圖',
@@ -12183,6 +12229,16 @@ export const articles: Article[] = [
 
 export const calendarEvents = [
   {
+    id: 298,
+    date: '2026-12-20',
+    title: '美國參院一致通過 AI 晶片出口管制套案 S.6088',
+    type: 'AI 晶片出口管制與國家安全',
+    company: 'U.S. Senate／U.S. Department of Commerce／半導體與 AI 產業',
+    status: '已確認',
+    format: '參院以一致同意通過／納入定位驗證、國會審查、盟友設備管制、模型蒸餾與罰則；仍待眾院、總統與實施規則',
+    source: 'https://www.dailypress.senate.gov/?gsid=5f0daca0-5f2a-4bb7-9304-5456a6997737',
+  },
+  {
     id: 297,
     date: '2026-12-17',
     title: 'Mistral 發布 Mistral 5 Nano／Flash 開放權重預覽',
@@ -15875,6 +15931,81 @@ export const dailyBriefing20261215 = {
 };
 
 export const dailyBriefing = {
+  date: '2026 年 12 月 21 日',
+  updatedAt: '10:03',
+  readingMinutes: 5,
+  title: 'AI 晶片管制從行政許可走向可驗證控制：美國參院把定位、國會審查與盟友設備規則綁成套案',
+  summary:
+    '固定研究窗口 2026 年 12 月 20 日 10:03 至 12 月 21 日 10:03（台北時間）只有一件事通過至少三個彼此獨立、免費且可直接閱讀來源門檻：美國參院以一致同意通過 S.6088《Export Controls Modernization Act》，把晶片定位驗證、國會對高風險出口的審查、盟友半導體設備管制、對大型模型蒸餾的限制與更高違規罰則整合。這是參院程序完成，不是法律已生效；眾院表決、總統簽署與實施規則仍是關鍵未確定處。',
+  lead:
+    '今天真正的變化不是又多一份出口管制倡議，而是參院在國防授權法案卡關後，仍把多條 AI 計算供應鏈管制拆出並以一致同意推進。[1][2][4] 支持者把 NVIDIA／Megaspeed 調查視為行政執法留下漏洞的證據；產業反方則警告，晶片追蹤與法定凍結可能傷害美國產品在盟友市場的信任與競爭力。[2][5] 兩邊都同意先進算力流向需要治理，分歧在於要把控制寫進硬體、法律與盟友規則到什麼程度。',
+  sections: [
+    {
+      heading: '今日全貌：五項措施從晶片本體一路延伸到模型蒸餾與罰則',
+      paragraphs: [
+        {
+          text: '參院官方議事紀錄確認 S.6088 在 12 月 20 日凌晨列入一致同意通過項目。AP、Anadolu Agency 與 The Hill 分別核對，套案至少涵蓋 Chip Security、AI OVERWATCH、MATCH、BLADE，以及提高《Export Control Reform Act》違規罰則。原本想附在 FY2027 國防授權法案的出口管制措施，在該案未能取得 60 票推進後改走獨立程序。[1][2][3][4]',
+          citations: [1, 2, 3, 4],
+        },
+        {
+          text: '本次沒有把「參院通過」寫成「美國已實施」。眾院仍要通過相同文字，總統也須簽署；商務部之後還要把適用晶片、定位或防轉運技術、許可流程、盟友協調、稽核與申訴做成規則。任何媒體把它簡化為立即生效的中國晶片禁令，都超過現有證據。[1][2][3][4]',
+          citations: [1, 2, 3, 4],
+        },
+      ],
+    },
+    {
+      heading: '三個關鍵控制點：知道晶片在哪、限制誰能批准、同步誰能賣設備',
+      paragraphs: [
+        {
+          text: 'Chip Security Act 處理轉運與失聯：要求商務部為受管制晶片建立定位驗證或其他安全機制。AI OVERWATCH Act 處理行政裁量：加強對中國等高風險目的地輸出先進 AI 晶片的限制與國會審查。MATCH Act 處理供應鏈替代：要求美國與盟友協調半導體製造設備管制，避免只限制美國業者卻由其他供應國補位。[2][3][4][6]',
+          citations: [2, 3, 4, 6],
+        },
+        {
+          text: '這三層能否形成有效閉環，取決於技術與外交細節。定位若只靠可被偽造的軟體訊號，可能增加法遵表格卻未降低轉運；若演變成遠端停用，又會帶來後門、誤鎖、資料主權與關鍵基礎設施風險。盟友若不接受相同門檻，設備管制也可能只把市場與研發收入移向替代供應商。[5][6]',
+          citations: [5, 6],
+        },
+      ],
+    },
+    {
+      heading: '產業與企業影響：半導體、雲端與買方都會面對更深的可追溯義務',
+      paragraphs: [
+        {
+          text: '若法案完成，晶片公司需要把安全機制、韌體更新、客戶驗證與位置資料納入產品週期；雲端與轉售商要證明最終使用者與遠端存取路徑；跨國企業採購則要確認設備是否可能被監控、限制或誤判。法遵成本不會只落在 NVIDIA，也會傳導到伺服器整合商、資料中心、模型訓練客戶與盟國設備商。[2][4][5][6]',
+          citations: [2, 4, 5, 6],
+        },
+        {
+          text: '產業團體先前聯名反對三項主要措施，理由包括追蹤要求可能降低盟友對美國產品的信任、AI OVERWATCH 讓快速變動的出口政策被法律凍結、MATCH 可能削弱美國設備商競爭力。這些疑慮應被納入設計，但仍是政策預測；同樣地，支持者所稱一定能阻止中國取得先進算力，也必須用轉運率、違規偵測、盟友採用與市場替代資料驗證。[5]',
+          citations: [5],
+        },
+      ],
+    },
+    {
+      heading: '未確定處、日曆與後續觀察：下一個事實節點在眾院，不在政治口號',
+      paragraphs: [
+        {
+          text: '近期應追眾院是否依 suspension of the rules 取得三分之二支持、兩院文字是否一致、總統是否簽署，以及商務部會不會先行公布定位規則。之後才是技術標準、離線判定、防偽造與防拆、位置資料保存、盟國互認、誤鎖救濟和第三方稽核。法案名稱相同不代表最終義務相同，必須以正式公布文字逐條核對。[1][4][6]',
+          citations: [1, 4, 6],
+        },
+        {
+          text: 'AI 日曆新增 12 月 20 日參院通過 S.6088 的已確認節點。重新核對執行日前後各 180 天：NeurIPS 2026 仍依 Sydney 12 月 6–12 日、Atlanta／Paris 12 月 9–13 日完成；NIST SI RMF 2.0 意見截止仍為 2027 年 2 月 8 日；AAAI‑27 仍列 2 月 16–23 日；MWC27 Barcelona 仍列 3 月 1–4 日，未見延期或取消。Anthropic 對下一代 Opus 的 LLM pretraining 研究限制原始公告早於本窗口；Nadella 的資安定價批評與 Slotkin 的 AI／資安警告目前也不足三條同事件來源，因此只留待查。',
+          citations: [],
+        },
+      ],
+    },
+  ],
+  conclusion:
+    '今天的綜合判讀是：美國 AI 晶片政策正在從「出口前核准」轉向「出口後仍可驗證、國會可介入、盟友同步管制」的持續控制模式。這比單一禁令更接近供應鏈現實，但也更容易把安全機制變成信任、隱私與市場競爭的新風險。企業現在應把最終使用者、遠端存取、韌體與位置資料治理納入採購；政策制定者則必須證明新控制能降低實際轉運，而不是只增加可規避的合規流程。最重要的事實邊界仍是：參院已通過，法律尚未生效。',
+  sources: [
+    { id: 1, name: 'U.S. Senate Daily Press', title: 'Saturday, December 19 – Sunday, December 20, 2026 Senate floor log', url: 'https://www.dailypress.senate.gov/?gsid=5f0daca0-5f2a-4bb7-9304-5456a6997737', type: '參院一致同意與 S.6088 議事程序原始紀錄' },
+    { id: 2, name: 'Associated Press', title: 'Congress acts to tighten AI export controls in aftermath of Nvidia probes', url: 'https://apnews.com/article/nvidia-lutnick-huang-export-controls-ai-chips-154d0d0aa1d72b540fdd49ca5e1e7cac', type: '參院通過、三項主要法案、調查背景與眾院下一步' },
+    { id: 3, name: 'Anadolu Agency', title: 'US Senate passes bill to tighten chip export controls amid claims of diversion to China', url: 'https://u.aa.com.tr/en/americas/us-senate-passes-bill-to-tighten-chip-export-controls-amid-claims-of-diversion-to-china/4165357', type: 'S.6088、許可與定位驗證要求、眾院程序核對' },
+    { id: 4, name: 'The Hill（AOL 免費轉載）', title: 'Senate unanimously passes chip bills amid Nvidia fallout', url: 'https://www.aol.com/articles/senate-unanimously-passes-chip-bills-170211000.html', type: '一致同意、五項套案、眾院門檻與支持者立場' },
+    { id: 5, name: 'Information Technology Industry Council 等產業團體', title: 'Letter opposing the Chip Security Act, AI OVERWATCH Act, and MATCH Act', url: 'https://portal.itic.org/documents/NDAAExportControlsLetter.pdf', type: '產業對信任、競爭力與法定僵化的正式反方立場' },
+    { id: 6, name: 'U.S. Senator Tom Cotton', title: 'Chip Security Act — bill text', url: 'https://www.cotton.senate.gov/wp-content/uploads/media/doc/chips.pdf', type: '晶片安全機制、商務部標準與報告要求原始法案文字' },
+  ],
+};
+
+export const dailyBriefing20261218 = {
   date: '2026 年 12 月 18 日',
   updatedAt: '10:11',
   readingMinutes: 6,
