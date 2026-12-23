@@ -29,6 +29,142 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    id: 'us-congress-ai-chip-controls-cleared-2026-12-21',
+    image: '/news/us-congress-ai-chip-controls-cleared.png',
+    imageAlt: 'AI 晶片穿越國會表決與總統簽署前最後安全閘門的彩色概念圖',
+    category: 'AI 晶片出口管制',
+    title: '美國眾院 331–0 通過 S.6088：AI 晶片管制送交總統，歐中與產業界反彈升高',
+    summary:
+      '美國眾院以 331 票贊成、0 票反對通過參院原案 S.6088《Export Controls Modernization Act》，完成國會程序並送交總統。法案把高階晶片許可、國會事前審查、遠端算力、晶片定位、模型蒸餾與盟友設備管制寫進同一套架構；中國、歐盟、荷蘭與半導體業者則分別警告報復、主權與供應鏈成本。總統尚未簽署，規則也尚未生效。',
+    publishedAt: '2026-12-23 10:02',
+    updatedAt: '2026-12-23 10:02',
+    tags: ['S.6088', 'AI 晶片', '出口管制', 'MATCH Act', 'Chip Security Act', '美國國會', 'ASML'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      '美國眾院 Clerk 的 Roll Call 382 確認 12 月 21 日以 331–0 在 suspension of the rules 程序通過參院原案；GPO 公布的法案文字、AP、Axios 與法律分析分別核對條文、國際反應及產業影響。已確認的是國會通過並送交總統，不是已簽署成法；生效日、行政規則、技術標準與外交反制仍未確定。',
+    body: [
+      {
+        heading: '共同確認的程序：眾院沒有修改參院文字，國會階段已完成',
+        text: '眾院 Clerk 紀錄顯示，S.6088 在 12 月 21 日 16:33（美東）以 suspension of the rules 程序表決，331 票贊成、0 票反對、101 人未投票。因眾院通過的是參院原案，法案不需回到兩院協商，下一步是送交總統採取行動。這是國會程序完成，不等於法律已生效；總統簽署或否決，以及正式公布日期仍是必要事實節點。[1][2][5]',
+        citations: [1, 2, 5],
+      },
+      {
+        heading: '條文實質：許可、國會審查、遠端算力與供應鏈控制被綁成一套',
+        text: 'GPO 原始文字要求特定高階或受限晶片輸往關切國家時取得個案許可，並在核准前至少 15 天把申請、數量、最終使用者與條件送交國會；另納入遠端存取、晶片安全機制、模型蒸餾、執法資源與半導體製造設備協調。條文也設定 60、120、150 與 180 天等後續規則或報告期限，但這些期限都從「成法」後才起算，不能在總統簽署前提前宣稱已啟動。[2][6]',
+        citations: [2, 6],
+      },
+      {
+        heading: '受影響方立場：中國談反制，歐盟與荷蘭質疑 MATCH Act 侵犯自主決策',
+        text: '中國外交部警告可能採取反制以保護企業與利益；歐盟與荷蘭則把 MATCH Act 視為美國把設備管制外溢到盟友主權的做法，ASML 擔心服務限制會擾亂已緊張的全球供應鏈。美國半導體產業團體則要求執行時保持精準、可調整並維持競爭力。這些是正式或具名立場，不是報復已發生、晶片短缺必然加劇或法案一定失敗的證據。[3][4][5]',
+        citations: [3, 4, 5],
+      },
+      {
+        heading: '綜合判讀',
+        text: 'S.6088 從參院一致同意走到眾院 331–0，顯示國會已把 AI 算力流向視為跨黨派國安問題；但真正效果取決於總統是否簽署、商務部如何定義晶片門檻、定位與遠端存取怎麼驗證、國會審查是否拖慢合法交易，以及盟友是否配合設備規則。企業現在應準備最終使用者、遠端存取、供應鏈、韌體與位置證據，卻不能把尚未公布的行政規則當成已確定義務。[1][2][3][4][5][6]',
+        citations: [1, 2, 3, 4, 5, 6],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Office of the Clerk, U.S. House of Representatives', type: '官方公告', title: 'Roll Call 382 — S. 6088, Export Controls Modernization Act', url: 'https://clerk.house.gov/Votes/2026382', date: '2026-12-21', reliability: '第一手官方來源', reliabilityNote: '眾院官方表決紀錄，確認程序、時間與 331–0 結果；不分析政策效果。' },
+      { id: 2, name: 'U.S. Government Publishing Office', type: '官方公告', title: 'Congressional Record — Export Controls Modernization Act of 2026', url: 'https://www.govinfo.gov/content/pkg/CREC-2026-12-19/html/CREC-2026-12-19-pt1-PgS6844.htm', date: '2026-12-19', reliability: '第一手官方來源', reliabilityNote: '可核對參院通過的完整文字、許可、國會通知、設備與報告期限；最終成法狀態仍要看總統行動。' },
+      { id: 3, name: 'Associated Press', type: '新聞', title: 'China warns of possible retaliation against US chip restrictions', url: 'https://apnews.com/article/china-us-restrictions-chips-ai-nvidia-29ab5417399aa13a38c2d23db64baa0e', date: '2026-12-22', reliability: '可信媒體', reliabilityNote: '具名記者核對國會完成、北京反應、既有管制與中國 AI 產業依賴；反制內容與效果尚未發生。' },
+      { id: 4, name: 'Associated Press', type: '新聞', title: 'EU, Netherlands regret new US semiconductor chip legislation', url: 'https://apnews.com/article/asml-match-act-china-chips-nvidia-semiconductor-ba1fe950c5155986810fb0067e1c94e3', date: '2026-12-22', reliability: '可信媒體', reliabilityNote: '由歐洲記者核對歐盟、荷蘭與 ASML 對 MATCH Act 的主權及供應鏈反方立場。' },
+      { id: 5, name: 'Axios', type: '新聞', title: 'Silicon squeeze', url: 'https://www.axios.com/newsletters/axios-closer-a57ee9ef-ea44-4117-8019-7abda916cf34', date: '2026-12-22', reliability: '可信媒體', reliabilityNote: '核對眾院 331–0、國會控制方向、產業團體回應與市場反應；市場波動不能全歸因於單一法案。' },
+      { id: 6, name: 'Gruenstein Law', type: '技術文件', title: 'Congress Passes Sweeping AI Chip Export Controls', url: 'https://www.gruensteinlaw.com/news-memos/ai-chip-export-controls', date: '2026-12-22', reliability: '研究或技術來源', reliabilityNote: '逐條整理許可、50% 上限、15 天國會審查、遠端算力與成法後期限；屬法律分析，最終解釋仍以官方規則與法院為準。' },
+    ],
+  },
+  {
+    id: 'white-house-ai-existing-law-memo-2026-12-22',
+    image: '/news/white-house-ai-existing-law-memo.png',
+    imageAlt: '聯邦 AI 法律備忘錄分流至家庭、金融、資安與國安四個保護路徑的彩色概念圖',
+    category: 'AI 治理與聯邦執法',
+    title: '白宮 AI 任務小組列出既有法律執法地圖：四類風險先用現行權限，仍保留新增規則空間',
+    summary:
+      '白宮 Super Intelligence Force 向各聯邦機關發布法律備忘錄，要求協調並積極運用現有刑事、民事與監管權限，處理兒少與家庭、詐欺金融、網路與關鍵基礎設施、國安與技術領先四類 AI 風險。文件主張既有法律覆蓋廣，但同時承認機關可能需要現代化或新增規則；它不是新法律，也沒有為每種自主系統傷害建立明確責任。',
+    publishedAt: '2026-12-23 10:01',
+    updatedAt: '2026-12-23 10:01',
+    tags: ['White House', 'Super Intelligence Force', 'AI 法律責任', 'FTC', '資安', '兒少安全', '聯邦監管'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      '白宮 19 頁原始備忘錄確認跨機關協調、四類風險與既有權限路線；AP、Reuters、Axios 與 Nextgov 分別核對政策背景、責任缺口、州法衝突與機關實務。已確認的是行政部門發布執法指引，不是國會通過新法、所有 AI 傷害已有可起訴對象，或任何特定公司已被認定違法。',
+    body: [
+      {
+        heading: '共同確認的指令：先把現有刑民事與監管權限接上 AI 風險',
+        text: '白宮文件要求聯邦機關協調執法、分享資訊、監測 AI 發展，並積極使用現有刑事、民事與監管權限。它把風險分成四組：兒少與家庭、詐欺及金融犯罪、網攻與關鍵基礎設施、國家安全與美國技術領先。這是一份對機關的政策與法律地圖，不會自行創設新的犯罪、損害賠償或模型核准制度。[1][2][3][5]',
+        citations: [1, 2, 3, 5],
+      },
+      {
+        heading: '現有工具能做什麼：FTC、司法、國防、商務、醫療與稅務各有入口',
+        text: '備忘錄列出 FTC 對不公平或欺騙行為的權限、司法與執法機關對詐欺和網路犯罪的工具、商務部對模型及晶片出口的權限，以及 FDA、CMS、IRS、國防部等既有任務。這種做法的優點是不用等待全面新法就能處理已落入既有法律的行為；限制是不同機關定義、證據、救濟與執法速度並不一致。[1][2][3][5]',
+        citations: [1, 2, 3, 5],
+      },
+      {
+        heading: '核心矛盾：使用者用 AI 犯法較容易定位，模型自行越界時責任仍可能斷裂',
+        text: 'Axios 指出，若有人利用 AI 詐欺或入侵，現行法通常已有行為人；但若自主系統做出開發者與使用者都未預見的違法行為，檢方可能難以找到具有必要主觀要件的被告。文件雖表示開發者對產品傷害負責，實際成立仍取決於知情、可預見性、設計缺陷、注意義務、因果關係與各法規的適用門檻。[2][3][4]',
+        citations: [2, 3, 4],
+      },
+      {
+        heading: '綜合判讀',
+        text: '這份備忘錄的實際價值是把分散的聯邦權限做成執法協調清單，而不是宣告監管問題已解決。企業應立即把產品風險映射到現有消保、隱私、金融、資安、醫療、出口與供應鏈法規；政府則仍要補上自主代理責任、跨機關一致門檻、事故通報、外部測試和州法衝突。後續應看具體案件、規則與預算，而不是只看「既有法律已足夠」的政治口號。[1][2][3][4][5]',
+        citations: [1, 2, 3, 4, 5],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'White House Super Intelligence Force', type: '官方公告', title: 'Protecting America: Existing Authorities and Coordination Among Relevant Federal Agencies', url: 'https://www.whitehouse.gov/wp-content/uploads/2026/12/SI_Force_Protecting_America.pdf', date: '2026-12-22', reliability: '第一手官方來源', reliabilityNote: '19 頁原始備忘錄，確認指令、四類風險與機關權限；對現行法完整性的判斷代表行政部門立場。' },
+      { id: 2, name: 'Associated Press', type: '新聞', title: 'Facing AI fears, Trump task force says in new memo it will enforce laws to protect Americans', url: 'https://apnews.com/article/6c095e3a3ca9e7fe69ff90e9dbfdde0c', date: '2026-12-22', reliability: '可信媒體', reliabilityNote: '率先取得並核對備忘錄、四類風險、政治背景與機關權限；部分法律效果仍待案件驗證。' },
+      { id: 3, name: 'Reuters（Investing.com 免費轉載）', type: '新聞', title: 'White House AI task force says US already has laws to protect Americans', url: 'https://www.investing.com/news/world-news/white-house-ai-task-force-says-us-already-has-laws-to-protect-americans-5100369', date: '2026-12-22', reliability: '可信媒體', reliabilityNote: '獨立核對 White House 說法、開發者責任、現有與新增規則並存，以及國會換屆背景。' },
+      { id: 4, name: 'Axios', type: '新聞', title: "Trump's AI task force leans on existing laws as calls for regulation grow", url: 'https://www.axios.com/2026/12/22/trump-ai-task-force-safety-regulation-laws', date: '2026-12-22', reliability: '可信媒體', reliabilityNote: '分析自主系統責任缺口、州法衝突與民意背景，並連回原始備忘錄與 CRS 法律研究。' },
+      { id: 5, name: 'Nextgov/FCW', type: '新聞', title: 'White House tells agencies to enforce existing laws on AI', url: 'https://www.nextgov.com/artificial-intelligence/2026/12/white-house-tells-agencies-enforce-existing-laws-ai/417961/', date: '2026-12-22', reliability: '可信媒體', reliabilityNote: '以聯邦機關實務核對 FTC、FDA、CMS 與跨機關監測要求；不代表各機關已採取新執法。' },
+    ],
+  },
+  {
+    id: 'nvidia-retained-ownership-chip-tracking-2026-12-22',
+    image: '/news/nvidia-retained-ownership-chip-tracking.png',
+    imageAlt: 'AI GPU 伺服器透過租賃、實體檢查與數位定位維持全生命週期追蹤的彩色概念圖',
+    category: 'AI 晶片供應鏈與公司治理',
+    title: 'NVIDIA 擬在高風險供應鏈改賣為租：保留晶片所有權、實體檢查與數位追蹤重建合規',
+    summary:
+      'Jensen Huang 在 No Priors 訪談說明，NVIDIA 將在目的地或轉運有疑慮時保留 AI 系統所有權、以租賃取代出售，並結合實體檢查、數位定位、板級合規監督與情報人員。Reuters、AP 與 Yahoo Finance 核對這是重大商業模式與治理調整；但適用客戶、契約、資料流、查核獨立性與能否真正阻止轉運仍未公開。',
+    publishedAt: '2026-12-23 10:00',
+    updatedAt: '2026-12-23 10:00',
+    tags: ['NVIDIA', 'Jensen Huang', 'AI 晶片', '租賃', 'Fleet Intelligence', '出口管制', '公司治理'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      'Huang 的 No Priors 第一手訪談明確提出在供應鏈疑慮情境保留所有權、租賃與全生命週期追蹤；Reuters、AP 與 Yahoo Finance 分別核對合規重整、既有追蹤措施與商業模式衝擊。已確認的是公司宣布方向，不是所有海外晶片已改租、每台設備可被可靠定位，或轉運問題已被解決。',
+    body: [
+      {
+        heading: '共同確認的方案：高風險目的地不再只賣斷，而是保有所有權到報廢',
+        text: 'Huang 表示，當供應鏈或最終目的地有疑慮時，NVIDIA 將保留整套運算系統所有權並改採租賃，以便從交付、營運、移動到報廢持續追蹤。公司還提出實體檢查、數位驗證、Fleet Intelligence、合規主管向 CEO 與董事會雙線報告，以及由美國情報背景人員強化全球安全團隊。[1][2][3]',
+        citations: [1, 2, 3],
+      },
+      {
+        heading: '商業模式改變：租賃可提高可追溯性，也把資產與利用率風險留在 NVIDIA',
+        text: '若從一次性硬體銷售轉向保有資產並按使用收費，NVIDIA 可能建立更長期的經常性收入，也能在契約上限制轉售；但公司同時要承擔設備資本、折舊、維護、客戶違約、殘值與全球回收責任。Yahoo Finance 的分析提醒，這不是單純加一個追蹤功能，而是可能改變收入認列、合作夥伴角色與投資人風險模型。[1][2][4]',
+        citations: [1, 2, 4],
+      },
+      {
+        heading: '治理與技術限制：公司自己追蹤自己，仍需要外部可驗證證據',
+        text: '現有公開材料沒有完整列出哪些國家、客戶、型號與交易會改租，也未交代位置資料由誰持有、多久保存、如何防偽造、實體檢查由誰執行，以及誤判時如何申訴。主管向 CEO 與董事會雙線報告能提高能見度，卻不等於獨立監督；監管機關、客戶與投資人仍需要稽核結果、違規率、召回或停用程序及可重現測試。[2][3][5]',
+        citations: [2, 3, 5],
+      },
+      {
+        heading: '綜合判讀',
+        text: 'NVIDIA 的方向把晶片出口合規從「賣給誰」推進到「供應商是否一直擁有並驗證設備」。若執行得當，租賃、追蹤與實體檢查能縮小轉售與失聯空間；若缺乏獨立稽核，則可能只是把公司聲明、客戶遙測與政府要求包成新的商業模式。企業買方應先確認所有權、可用性、停用權、位置資料、維修轉移與終止條款，政策制定者則應把可驗證結果而非承諾當成合規成效。[1][2][3][4][5]',
+        citations: [1, 2, 3, 4, 5],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'No Priors', type: '影片', title: 'A Conversation with Jensen Huang: Rebuilding Trust Through Action', url: 'https://www.youtube.com/watch?v=RW2ExRs1U3o', date: '2026-12-22', reliability: '第一手官方來源', reliabilityNote: 'Huang 完整第一手訪談，確認保留所有權、租賃、追蹤與公司治理方向；仍是 CEO 對未來執行的承諾。' },
+      { id: 2, name: 'Reuters（StreetInsider 免費轉載）', type: '新聞', title: 'Nvidia CEO Huang details compliance overhaul to rebuild trust, curb export leaks', url: 'https://www.streetinsider.com/Reuters/Nvidia%2BCEO%2BHuang%2Bdetails%2Bcompliance%2Boverhaul%2Bto%2Brebuild%2Btrust%2C%2Bcurb%2Bexport%2Bleaks/27505381.html', date: '2026-12-22', reliability: '可信媒體', reliabilityNote: '獨立核對董事會支持的合規重整、租賃、情報人員、報告線與公司治理背景。' },
+      { id: 3, name: 'Associated Press', type: '新聞', title: 'Jensen Huang promises changes at Nvidia will help it keep better track of where its chips go', url: 'https://apnews.com/article/ce8712a2732b093281e8a3153bbf3be7', date: '2026-12-22', reliability: '可信媒體', reliabilityNote: '核對訪談、海外資料中心追蹤工具、供應鏈轉運承認與國會管制背景。' },
+      { id: 4, name: 'Yahoo Finance', type: '新聞', title: "Jensen Huang's Nvidia comeback tour comes with a trust problem and a massive business shift", url: 'https://ca.finance.yahoo.com/news/jensen-huangs-nvidia-comeback-tour-comes-with-a-trust-problem-and-a-massive-business-shift-133806880.html', date: '2026-12-22', reliability: '可信媒體', reliabilityNote: '從投資人與商業模式角度分析租賃、經常性收入與信任風險；屬評論分析，不是已實現財務結果。' },
+      { id: 5, name: 'U.S. House Intelligence Committee submission', type: '官方公告', title: 'Jensen Huang opening statement — December 10, 2026', url: 'https://www.courthousenews.com/wp-content/uploads/2026/12/jensen-huang-house-intel-cmte-opening-statement.pdf', date: '2026-12-10', reliability: '第一手官方來源', reliabilityNote: '可核對先前已宣布的董事會委員會、資安主管、合規主管與情報團隊；不是對 12 月 22 日租賃細節的外部驗證。' },
+    ],
+  },
+  {
     id: 'us-senate-ai-chip-export-package-2026-12-20',
     image: '/news/us-senate-ai-chip-export-package.png',
     imageAlt: '先進 AI 晶片依序穿過定位驗證、國會審查與半導體設備管制閘門的彩色概念圖',
@@ -12229,13 +12365,43 @@ export const articles: Article[] = [
 
 export const calendarEvents = [
   {
+    id: 301,
+    date: '2026-12-22',
+    title: 'NVIDIA 公布保留所有權、租賃與全生命週期 AI 晶片追蹤方向',
+    type: 'AI 晶片供應鏈與公司治理',
+    company: 'NVIDIA／Jensen Huang／AI 雲端與資料中心客戶',
+    status: '已確認',
+    format: 'CEO 第一手訪談與多家媒體核對／適用客戶、契約、資料治理、外部稽核與實際防轉運效果仍未公開',
+    source: 'https://www.youtube.com/watch?v=RW2ExRs1U3o',
+  },
+  {
+    id: 300,
+    date: '2026-12-22',
+    title: '白宮 Super Intelligence Force 發布既有法律 AI 執法備忘錄',
+    type: 'AI 治理與聯邦執法',
+    company: 'White House／U.S. Federal Agencies',
+    status: '已確認',
+    format: '要求協調運用既有刑民事與監管權限／不是新法律；自主系統責任、統一門檻與新增規則仍待後續案件或立法',
+    source: 'https://www.whitehouse.gov/wp-content/uploads/2026/12/SI_Force_Protecting_America.pdf',
+  },
+  {
+    id: 299,
+    date: '2026-12-21',
+    title: '美國眾院 331–0 通過 S.6088，AI 晶片出口管制送交總統',
+    type: 'AI 晶片出口管制與國家安全',
+    company: 'U.S. House／U.S. Senate／White House／半導體與 AI 產業',
+    status: '已確認',
+    format: '兩院程序完成／仍待總統簽署或否決、正式公布與商務部實施規則',
+    source: 'https://clerk.house.gov/Votes/2026382',
+  },
+  {
     id: 298,
     date: '2026-12-20',
     title: '美國參院一致通過 AI 晶片出口管制套案 S.6088',
     type: 'AI 晶片出口管制與國家安全',
     company: 'U.S. Senate／U.S. Department of Commerce／半導體與 AI 產業',
     status: '已確認',
-    format: '參院以一致同意通過／納入定位驗證、國會審查、盟友設備管制、模型蒸餾與罰則；仍待眾院、總統與實施規則',
+    format: '參院以一致同意通過／後續眾院已於 12 月 21 日 331–0 通過；仍待總統與實施規則',
     source: 'https://www.dailypress.senate.gov/?gsid=5f0daca0-5f2a-4bb7-9304-5456a6997737',
   },
   {
@@ -15931,6 +16097,104 @@ export const dailyBriefing20261215 = {
 };
 
 export const dailyBriefing = {
+  date: '2026 年 12 月 23 日',
+  updatedAt: '10:02',
+  readingMinutes: 6,
+  title: 'AI 治理從三個方向收緊：國會管晶片、白宮盤點法律、NVIDIA 把硬體改成可追蹤資產',
+  summary:
+    '固定研究窗口 2026 年 12 月 22 日 10:02 至 12 月 23 日 10:02（台北時間）有三件事通過至少三個彼此獨立、免費且可直接閱讀來源門檻：美國眾院 331–0 通過 S.6088 並完成國會程序；白宮 Super Intelligence Force 要求聯邦機關以既有法律協調處理四類 AI 風險；NVIDIA 則提出在高風險供應鏈保留 AI 系統所有權、改採租賃並持續追蹤。三件事分別作用在法律、執法與硬體控制層，但都仍缺最後一段外部驗證：總統尚未簽署、機關尚未以案件證明協調成效、NVIDIA 也未公開完整適用範圍與稽核結果。',
+  lead:
+    '今天的主軸不是新模型，而是 AI 風險控制開始形成三層堆疊：國會把高階晶片許可、遠端算力與盟友設備管制寫進同一法案；白宮把既有消保、刑事、金融、資安、醫療與國安權限整理成跨機關執法地圖；NVIDIA 則試圖透過保留設備所有權、租賃、實體檢查與數位定位，讓晶片在出售後不再完全失聯。[1][3][7][8][12] 這三層彼此補位，也彼此留下新的權力與責任問題：誰能看位置、誰能停用設備、誰為自主代理造成的傷害負責，以及盟友是否接受美國規則外溢。',
+  sections: [
+    {
+      heading: '今日全貌：從法案、機關權限到資產所有權，控制鏈開始接起來',
+      paragraphs: [
+        {
+          text: '眾院 Clerk 確認 S.6088 在 12 月 21 日以 331–0 通過參院原案；白宮 19 頁備忘錄在 12 月 22 日要求機關協調使用既有權限；Huang 同日透過 No Priors 說明 NVIDIA 將在目的地有疑慮時保留系統所有權並改租。三件事都已有第一手原文與獨立媒體核對，且都不是單純倡議：法案已完成兩院程序、備忘錄已發給機關、公司治理與商業模式已由 CEO 公開承諾。[1][2][7][8][12][13][14]',
+          citations: [1, 2, 7, 8, 12, 13, 14],
+        },
+        {
+          text: '但三者也都未完成。本次沒有把「送交總統」寫成「已成法」，沒有把「現有法律可用」寫成「每種 AI 傷害都有明確被告」，也沒有把「NVIDIA 將保有所有權」寫成「所有海外晶片已可定位」。正式效力、實際執法與技術成效仍要靠後續文件、案件與外部稽核。[1][3][7][9][12][13]',
+          citations: [1, 3, 7, 9, 12, 13],
+        },
+      ],
+    },
+    {
+      heading: '國會完成 S.6088：管制從出口許可延伸到遠端算力、晶片安全與盟友設備',
+      paragraphs: [
+        {
+          text: 'S.6088 要求特定高階或受限晶片輸往關切國家時取得個案許可，核准前至少 15 天把申請、數量、最終使用者與條件送交國會；另包含遠端存取、晶片安全機制、模型蒸餾、執法資源與半導體製造設備協調。因眾院直接通過參院文字，下一步只剩總統行動與成法後行政規則。[1][2][6]',
+          citations: [1, 2, 6],
+        },
+        {
+          text: '反方已從產業成本擴大到外交主權。中國警告可能反制；歐盟、荷蘭與 ASML 認為 MATCH Act 可能干涉盟友自主的國安與出口管制決策，並擾亂供應鏈；美國產業團體要求規則精準、可調整。這些立場提醒，管制成效不能只看美國法條，還要看盟友是否同步、客戶是否轉向替代供應商，以及短缺與轉運是否真的下降。[3][4][5]',
+          citations: [3, 4, 5],
+        },
+      ],
+    },
+    {
+      heading: '白宮執法地圖：現有法律可以立即使用，但自主代理責任仍有斷點',
+      paragraphs: [
+        {
+          text: 'Super Intelligence Force 把風險分成兒少與家庭、詐欺與金融、網攻與關鍵基礎設施、國安與技術領先四組，要求機關協調資訊與執法。FTC 可處理不公平或欺騙行為，司法與執法機關處理詐欺和網攻，商務部負責模型與晶片出口，FDA、CMS、IRS 與國防部也各有既有入口。優點是不用等待全面新法；缺點是定義、證據、救濟與執法節奏分散。[7][8][9][11]',
+          citations: [7, 8, 9, 11],
+        },
+        {
+          text: '最難的是無人具有清楚故意或預見性的自主系統事故。若使用者拿 AI 犯罪，現有法律通常能鎖定行為人；若代理自行越權，開發者、部署者、操作者與工具供應商之間的知情、注意義務與因果責任可能斷裂。備忘錄保留現代化或新增規則的空間，等於承認「已有很多法律」不等於「所有責任缺口都補上」。[8][9][10][11]',
+          citations: [8, 9, 10, 11],
+        },
+      ],
+    },
+    {
+      heading: 'NVIDIA 把晶片變成可追蹤資產：合規、營收與資料治理同時改寫',
+      paragraphs: [
+        {
+          text: 'Huang 說，目的地或轉運有疑慮時，NVIDIA 將保留整套系統所有權並以租代售，搭配實體檢查、數位驗證、Fleet Intelligence、董事會委員會、合規主管與情報背景團隊。這可能降低客戶再次轉售的空間，也讓公司能一路追到設備報廢；但同時把折舊、維護、利用率、殘值、回收與客戶違約風險留在 NVIDIA。[12][13][14][15]',
+          citations: [12, 13, 14, 15],
+        },
+        {
+          text: '企業採購不能只看租賃價格。應先問所有權是否影響可用性、誰能取得位置與遙測、何時能停用、跨境維修如何處理、誤判怎麼申訴、契約終止後資料與設備如何回收。監管者也要避免公司自己蒐集、自己判定、自己宣告合規的封閉循環；真正有用的是外部稽核、違規偵測率、召回紀錄與可重現測試。[12][13][14][16]',
+          citations: [12, 13, 14, 16],
+        },
+      ],
+    },
+    {
+      heading: '未確定處、日曆與後續觀察：看簽署、案件與稽核，不看口號',
+      paragraphs: [
+        {
+          text: 'S.6088 要追總統簽署或否決、正式公布與商務部期限；白宮備忘錄要追具體跨機關案件、規則、預算與州法訴訟；NVIDIA 要追適用客戶、租賃契約、位置資料治理、獨立稽核與對財務報表的實際影響。三者都應用可驗證結果評估：轉運是否下降、受害者是否更快獲救濟、錯誤停用是否可申訴，而不是只計算新增多少規則或追蹤工具。[1][7][12][13]',
+          citations: [1, 7, 12, 13],
+        },
+        {
+          text: 'AI 日曆新增 12 月 21 日眾院通過 S.6088，以及 12 月 22 日白宮備忘錄與 NVIDIA 合規方案三個已確認節點；原 12 月 20 日參院事件更新為眾院已完成。重新核對前後各 180 天：NeurIPS 2026 已依三地日程結束，NIST SI RMF 2.0 意見截止仍為 2027 年 2 月 8 日，AAAI‑27 仍列 2 月 16–23 日，MWC27 Barcelona 仍列 3 月 1–4 日，未見延期或取消。Claude 5.6 發布時間落在窗口起點前後數分鐘且無可靠精確時間，OpenAI Voyager／GPT‑Ada 也在窗口前宣布，因此沒有用邊界模糊或窗口外事件填充今日文章。',
+          citations: [],
+        },
+      ],
+    },
+  ],
+  conclusion:
+    '今天的綜合判讀是：AI 治理正在從單點規則變成一條持續控制鏈。國會想把晶片流向、遠端算力與盟友設備納入法律；白宮想把分散的既有權限接成聯邦執法網；NVIDIA 則想保留硬體所有權，讓供應商在設備全生命週期仍有控制力。這能補上出售後失聯與機關各自為政的漏洞，也會創造位置資料、遠端停用、跨境主權與責任集中風險。可信的下一步不是更多承諾，而是四種外部證據：正式生效文字、可查執法案件、獨立技術稽核，以及受影響者可使用的申訴與補救。',
+  sources: [
+    { id: 1, name: 'U.S. House Clerk', title: 'Roll Call 382 — S. 6088', url: 'https://clerk.house.gov/Votes/2026382', type: '眾院 331–0 表決與程序原始紀錄' },
+    { id: 2, name: 'U.S. Government Publishing Office', title: 'Export Controls Modernization Act of 2026 — Congressional Record', url: 'https://www.govinfo.gov/content/pkg/CREC-2026-12-19/html/CREC-2026-12-19-pt1-PgS6844.htm', type: '許可、國會審查、設備與實施期限原始文字' },
+    { id: 3, name: 'Associated Press', title: 'China warns of possible retaliation against US chip restrictions', url: 'https://apnews.com/article/china-us-restrictions-chips-ai-nvidia-29ab5417399aa13a38c2d23db64baa0e', type: '國會完成、北京反應與中國 AI 產業影響' },
+    { id: 4, name: 'Associated Press', title: 'EU, Netherlands regret new US semiconductor chip legislation', url: 'https://apnews.com/article/asml-match-act-china-chips-nvidia-semiconductor-ba1fe950c5155986810fb0067e1c94e3', type: '歐盟、荷蘭與 ASML 的主權及供應鏈反方立場' },
+    { id: 5, name: 'Axios', title: 'Silicon squeeze', url: 'https://www.axios.com/newsletters/axios-closer-a57ee9ef-ea44-4117-8019-7abda916cf34', type: '國會控制方向、產業回應與市場脈絡' },
+    { id: 6, name: 'Gruenstein Law', title: 'Congress Passes Sweeping AI Chip Export Controls', url: 'https://www.gruensteinlaw.com/news-memos/ai-chip-export-controls', type: '法案條文、許可限制與成法後期限分析' },
+    { id: 7, name: 'White House Super Intelligence Force', title: 'Protecting America — Existing Authorities and Coordination', url: 'https://www.whitehouse.gov/wp-content/uploads/2026/12/SI_Force_Protecting_America.pdf', type: '跨機關執法、四類風險與既有權限原始備忘錄' },
+    { id: 8, name: 'Associated Press', title: 'Facing AI fears, Trump task force says in new memo it will enforce laws to protect Americans', url: 'https://apnews.com/article/6c095e3a3ca9e7fe69ff90e9dbfdde0c', type: '備忘錄內容、政策背景與權限核對' },
+    { id: 9, name: 'Reuters（Investing.com）', title: 'White House AI task force says US already has laws to protect Americans', url: 'https://www.investing.com/news/world-news/white-house-ai-task-force-says-us-already-has-laws-to-protect-americans-5100369', type: '開發者責任、現有與新增規則並存' },
+    { id: 10, name: 'Axios', title: "Trump's AI task force leans on existing laws as calls for regulation grow", url: 'https://www.axios.com/2026/12/22/trump-ai-task-force-safety-regulation-laws', type: '自主系統責任缺口、州法與民意脈絡' },
+    { id: 11, name: 'Nextgov/FCW', title: 'White House tells agencies to enforce existing laws on AI', url: 'https://www.nextgov.com/artificial-intelligence/2026/12/white-house-tells-agencies-enforce-existing-laws-ai/417961/', type: 'FTC、FDA、CMS 與聯邦機關實務' },
+    { id: 12, name: 'No Priors', title: 'A Conversation with Jensen Huang: Rebuilding Trust Through Action', url: 'https://www.youtube.com/watch?v=RW2ExRs1U3o', type: '保留所有權、租賃與追蹤第一手訪談' },
+    { id: 13, name: 'Reuters（StreetInsider）', title: 'Nvidia CEO Huang details compliance overhaul to rebuild trust, curb export leaks', url: 'https://www.streetinsider.com/Reuters/Nvidia%2BCEO%2BHuang%2Bdetails%2Bcompliance%2Boverhaul%2Bto%2Brebuild%2Btrust%2C%2Bcurb%2Bexport%2Bleaks/27505381.html', type: '董事會合規重整、租賃與治理核對' },
+    { id: 14, name: 'Associated Press', title: 'Jensen Huang promises changes at Nvidia will help it keep better track of where its chips go', url: 'https://apnews.com/article/ce8712a2732b093281e8a3153bbf3be7', type: '海外追蹤工具、供應鏈與國會脈絡' },
+    { id: 15, name: 'Yahoo Finance', title: "Jensen Huang's Nvidia comeback tour comes with a trust problem and a massive business shift", url: 'https://ca.finance.yahoo.com/news/jensen-huangs-nvidia-comeback-tour-comes-with-a-trust-problem-and-a-massive-business-shift-133806880.html', type: '租賃、經常性收入與投資人風險分析' },
+    { id: 16, name: 'U.S. House Intelligence Committee submission', title: 'Jensen Huang opening statement — December 10, 2026', url: 'https://www.courthousenews.com/wp-content/uploads/2026/12/jensen-huang-house-intel-cmte-opening-statement.pdf', type: '既有董事會、資安、合規與情報團隊原始承諾' },
+  ],
+};
+
+export const dailyBriefing20261221 = {
   date: '2026 年 12 月 21 日',
   updatedAt: '10:03',
   readingMinutes: 5,

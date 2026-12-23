@@ -2122,3 +2122,35 @@
 - 新增 2026 年 12 月 20 日 S.6088 參院一致同意通過事件，狀態標記為「已確認參院程序完成／仍待眾院、總統與實施規則」，避免誤寫為法律已生效。
 - 重新核對執行日前後各 180 天並保留全部歷史。NeurIPS 2026 官方頁仍顯示 Sydney 12 月 6–12 日、Atlanta／Paris 12 月 9–13 日並已依日程結束；NIST SI RMF 2.0 意見截止仍為 2027 年 2 月 8 日；AAAI‑27 仍列 2027 年 2 月 16–23 日；MWC27 Barcelona 仍列 3 月 1–4 日，未找到延期或取消。
 - 既有預計與傳聞狀態全部保留，沒有以單一來源新增或升格傳聞。核對來源：https://neurips.cc/Conferences/2026/Dates 、https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks 、https://aaai.org/conference/aaai/aaai-27/aaai-27-registration/ 、https://www.mwcbarcelona.com/about
+
+# 2026-12-23 檢查（10:02 CST）
+
+檢查範圍固定為 2026-12-22 10:02 至 2026-12-23 10:02（台北時間）。交叉搜尋官方法案與表決、白宮文件、公司第一手訪談、具編輯制度媒體、法律與產業分析、具名社群及市場線索；排除同一通訊社轉載、付費牆片段、無署名彙整與無法回查原文的摘要。本次三件事通過至少三個彼此獨立、免費且直接討論同一事件的來源門檻並發布：美國眾院 331–0 通過 S.6088 並送交總統、白宮 Super Intelligence Force 發布既有法律 AI 執法備忘錄、NVIDIA 公布保留 AI 系統所有權與租賃／追蹤方向。
+
+### Claude Opus 5.6／Sonnet 5.6 發布時間位於窗口邊界
+
+- 狀態：暫不作為 12 月 23 日新事件發布。
+- 已有：Anthropic 原始發布、Claude changelog、AWS Bedrock 上架、Artificial Analysis 初步評測與多家媒體／使用者測試均可直接閱讀，來源數量本身足夠。
+- 排除原因：官方頁只標示 12 月 21 日；可核對的促銷條件指向 12 月 21 日上午 10 時（美西）附近，換算約為台北 12 月 22 日 02:00，距本次窗口起點 10:02 約八小時，屬窗口外。其他頁面缺少足以證明發布晚於窗口起點的精確時間，不以模糊邊界重新包裝。
+- 待追事項：獨立長任務與安全測試、pretraining reroute 誤判率、企業 ZDR、3D Builds 實用性、Sonnet 免費方案限制，以及後續是否形成新的可驗證事件。
+- 來源：https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6 、https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6 、https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/
+
+### OpenAI Voyager／GPT-Ada
+
+- 狀態：原始宣布在 12 月 21 日，早於本次固定窗口；不發布為今日新事件。
+- 已有：OpenAI 官方影片與方案頁、具名媒體對合作夥伴與付費早期存取的報導，以及晶片、機器人與科學應用示例。
+- 證據限制：目前能力、成本、存取條件與安全界線大量來自 OpenAI 與合作夥伴敘述；一般開發者無法重現，不能把邀請制案例直接外推為公開模型表現。
+- 待追事項：完整 model/system card、獨立評測、合作契約與資料條款、實際模型版本、Voyager 擴大開放與任何安全事故。
+- 來源：https://www.youtube.com/watch?v=k6k-l4MAPCg
+
+### 窗口內但未形成獨立正式事件的其他線索
+
+- 中國與歐盟／荷蘭對 S.6088 的反應已作為眾院通過事件的受影響方與反方來源整合，不拆成多篇文章重複計數；除非後續出現正式報復、司法程序或實際出口規則，才另立新事件。
+- Jensen Huang 的道歉、繼任團隊與 NVIDIA 租賃／追蹤方案來自同一場 No Priors 訪談；本次只發布與 AI 晶片供應鏈直接相關的公司治理與商業模式，不把個人道歉或接班安排拆成額外 AI 情報。
+- Anthropic 自我改進時程、AI 研究限制反彈、OpenAI 內部代理事件與多項產品更新在本窗口主要是延續先前公告或單一付費牆／彙整線索，沒有新的三方可驗證程序或產品節點；均未升格。
+
+### AI 日曆核對
+
+- 新增 2026 年 12 月 21 日眾院 331–0 通過 S.6088，以及 12 月 22 日白宮 AI 執法備忘錄與 NVIDIA 保留所有權／租賃追蹤方案三個已確認節點；原 12 月 20 日參院事件同步更新為眾院後續程序已完成，仍明確標記總統與實施規則未完成。
+- 重新核對執行日前後各 180 天並保留全部歷史。NeurIPS 2026 官方仍顯示 Sydney 12 月 6–12 日、Atlanta／Paris 12 月 9–13 日且已依日程結束；NIST SI RMF 2.0 意見截止仍為 2027 年 2 月 8 日；AAAI‑27 仍列 2027 年 2 月 16–23 日；MWC27 Barcelona 仍列 3 月 1–4 日，未找到延期或取消。
+- 既有預計與傳聞狀態全部保留，沒有以單一來源新增或升格傳聞。核對來源：https://neurips.cc/Conferences/2026/Dates 、https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks 、https://aaai.org/conference/aaai/aaai-27/aaai-27-registration/ 、https://www.mwcbarcelona.com/about
