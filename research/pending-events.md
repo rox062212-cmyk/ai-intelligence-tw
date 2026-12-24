@@ -2154,3 +2154,20 @@
 - 新增 2026 年 12 月 21 日眾院 331–0 通過 S.6088，以及 12 月 22 日白宮 AI 執法備忘錄與 NVIDIA 保留所有權／租賃追蹤方案三個已確認節點；原 12 月 20 日參院事件同步更新為眾院後續程序已完成，仍明確標記總統與實施規則未完成。
 - 重新核對執行日前後各 180 天並保留全部歷史。NeurIPS 2026 官方仍顯示 Sydney 12 月 6–12 日、Atlanta／Paris 12 月 9–13 日且已依日程結束；NIST SI RMF 2.0 意見截止仍為 2027 年 2 月 8 日；AAAI‑27 仍列 2027 年 2 月 16–23 日；MWC27 Barcelona 仍列 3 月 1–4 日，未找到延期或取消。
 - 既有預計與傳聞狀態全部保留，沒有以單一來源新增或升格傳聞。核對來源：https://neurips.cc/Conferences/2026/Dates 、https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks 、https://aaai.org/conference/aaai/aaai-27/aaai-27-registration/ 、https://www.mwcbarcelona.com/about
+
+## 2026-12-24 檢查（10:36 CST）
+
+固定窗口為台北時間 2026-12-23 10:36 至 2026-12-24 10:36。查核官方公告及申報、國際和台灣具名報導、技術及研究發布，以及公開產業線索。美中釜山貿易安排延期、SK hynix 基金出資及 Palo Alto Networks／Terra Security 簽約通過門檻，三篇各納入 5、4、4 個免費原文。價格轉述與同一通訊社轉載均按原始證據鏈計算。
+
+### 尚未刊載的線索
+
+- **銀行與消費者金融代理。** [美聯社](https://apnews.com/article/63f72f88299f32a39278ca4db9e6df96)整理多家銀行的帳戶條款與業界回應。各銀行生效日、責任條文及受影響的相同產品或條款變更，仍缺三個可獨立核對的同事件來源。待核對更新後的合約原文與適用帳戶。
+- **Cloudflare 事件應變需求。** [TechCrunch](https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/)的即時報導引用 Cloudflare 自家應變服務資料，其他稿件多回溯到同一份公司統計。需要公開樣本、比較基期及獨立的同事件資料，才能解讀服務請求變化。
+- **METR 評估與 OpenAI 安全審查。** [METR 原報告](https://metr.org/anthropic-control-assessment-dec-2026.pdf)及 [OpenAI 原公告](https://openai.com/index/openai-safety-cases-update/)均標為 12 月 22 日，12 月 23 日有多家深入跟進。這次未找到可確認於窗口內首發的評估或政策版本；後續若有修訂、正式外部查核或新政策文件，可按新進展追蹤。
+- **窗口前已公布。** 經濟部的[台灣 11 月外銷訂單](https://www.moea.gov.tw/Mns/Populace/news/News.aspx?kind=1&menu_id=40&news_id=124900)、[Mistral Discovery](https://mistral.ai/news/mistral-discovery/)與 [Friend 配件訂閱](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/)的首發早於本次窗口。窗口內延伸報導有分析價值，是否出現新事件取決於下一份統計、合作方文件或正式推出條件。
+
+### AI 日曆核對
+
+- 檢查範圍為 2026-06-27 至 2027-06-22，保留日期範圍內外既有歷史。新增三項刊載事件、OpenAI GPT-5.6 模型選項變更，以及 CES、GTC、ICLR、SAIS 四項主辦方已公布的活動。更新 S.6088 登錄與待決進度，並將 Anthropic 1 月時限節點連向具體政策公告。美中延期後的新到期日 2027-07-10 記在公告節點。
+- 核對已結束的 NeurIPS、仍待到期的 NIST 意見期、AAAI-27、MWC27、歐洲理事會 2 月 5 日 AI 討論、Google Farciennes 1 月 7 日聽證，以及近期 API 退場與企業預定事項。未在核對的原始公告中發現上述日期的延期或取消。
+- [OpenAI 模型公告](https://help.openai.com/en/articles/9624314-model-release-notes)、[OpenAI API 退場日程](https://developers.openai.com/api/docs/deprecations)、[NIST 意見期](https://www.nist.gov/itl/ai-risk-management-framework/ai-rmf-development-request-information)、[AAAI-27](https://aaai.org/conference/aaai/aaai-27/)、[MWC27](https://www.mwcbarcelona.com/about)、[NVIDIA GTC](https://www.nvidia.com/gtc/faq/)、[ICLR 2027](https://iclr.cc/)、[USENIX SAIS](https://www.usenix.org/conference/sais27)

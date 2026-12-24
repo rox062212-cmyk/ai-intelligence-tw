@@ -29,6 +29,129 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    id: 'us-china-trade-truce-july-2027',
+    image: '/news/us-china-trade-truce-july-2027.png',
+    imageAlt: '夕陽下兩條貨運航線匯向停放半導體貨箱的碼頭',
+    category: 'AI 晶片與國際貿易',
+    title: '美中貿易休戰延至 2027 年 7 月 10 日，AI 晶片管制法案仍待美方決定',
+    summary:
+      '美國財長 Bessent 與貿易代表 Greer 宣布，原定 1 月 10 日到期的美中釜山安排延長六個月。關稅與部分稀土限制暫時維持原安排，國會已通過的 S.6088 仍待總統處置。半導體業須分別追蹤貨品關稅、材料供應和高階設備與算力出口許可。',
+    publishedAt: '2026-12-24 10:36',
+    updatedAt: '2026-12-24 10:36',
+    tags: ['美中貿易', '稀土', 'AI 晶片', '出口管制', 'S.6088'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      '美方聯合聲明宣布延長。Axios、AFP 與 The Guardian 交叉核對日期及既有安排，GPO 登錄本可查法案文字。中國端的逐項執行通知及美國總統對法案的正式行動仍待核實。',
+    body: [
+      {
+        heading: '共同確認的事實',
+        text: '美東 12 月 23 日，美國財長 Scott Bessent 與貿易代表 Jamieson Greer 聯合宣布，美中釜山貿易安排從 2027 年 1 月 10 日延至 7 月 10 日。AFP 另報導，川普在佛州活動上也確認延長並表示可避免關稅進一步升高。Axios 與 The Guardian 都把這次延期放在 2025 年相互調降或暫緩部分貿易限制、以及 2026 年 9 月已延長兩個月的脈絡下理解。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '美方強調穩定貿易，北京仍對晶片法案表達反對',
+        text: 'Bessent 與 Greer 把延期連結到避免經濟受干擾及重建關鍵產業。AFP 發稿時尚未取得中國對本次延長的正式回應。The Guardian 報導，北京已就另一條政策線上的新一輪 AI 晶片限制提出警告。既有稀土安排延續的範圍仍要看主管機關通知和實際許可，各類材料的交期也可能不同。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '晶片法案仍有自己的程序與時程',
+        text: 'GPO 已公開 S.6088 登錄本，涉及特定高階晶片的出口許可、部分遠端運算存取與盟友半導體設備管制。報導截點仍待總統決定。若法案生效，條文中的行政時程與各地實施方式仍要以正式公布為準。七月的新貿易到期日，與晶片法案的總統處置及後續規則，應分別記錄。[2][3][4][5]',
+        citations: [2, 3, 4, 5],
+      },
+      {
+        heading: '綜合判讀',
+        text: '貿易延期為依賴材料和設備供應的台灣廠商降低一項近期到期風險，但留給客戶與供應商的問題各有時鐘。投標與長約要分別核對報價的關稅前提、稀土相關零組件交期、最終使用者及交付地適用的許可，再看總統決定、主管機關文本與盟友回應是否改變原先估算。[2][3][4][5]',
+        citations: [2, 3, 4, 5],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Scott Bessent／Jamieson Greer', type: '官方公告', title: 'Joint statement with U.S. Trade Representative Greer', url: 'https://x.com/SecScottBessent/status/2135840599979045340', date: '2026-12-23', reliability: '第一手官方來源', reliabilityNote: '美國財長在官方帳號張貼的聯合聲明；可透過原貼文及 Axios 逐段核對美方說法。' },
+      { id: 2, name: 'Axios', type: '新聞', title: 'U.S. and China agree to extend trade truce by 6 months', url: 'https://www.axios.com/2026/12/23/china-trade-truce-chips', date: '2026-12-23', reliability: '可信媒體', reliabilityNote: '連結官員原始聲明，核對此前延期、稀土背景與待決晶片法案。' },
+      { id: 3, name: 'AFP（CNA 刊載）', type: '新聞', title: 'US says China trade truce extended until Jul 10', url: 'https://www.channelnewsasia.com/world/us-china-trade-truce-extended-jul-10-6734941', date: '2026-12-24', reliability: '可信媒體', reliabilityNote: '法新社核對總統在佛州的公開發言、關稅意義及北京當時尚未正式評論本次延期。' },
+      { id: 4, name: 'The Guardian', type: '新聞', title: 'US and China agree to extend trade truce for another six months', url: 'https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce', date: '2026-12-23', reliability: '可信媒體', reliabilityNote: '具名獨立報導串起稀土安排、法案與中國公開立場；以內文確認舊期限是一月、新期限是七月。' },
+      { id: 5, name: 'U.S. Government Publishing Office', type: '官方公告', title: 'S. 6088 – Export Controls Modernization Act of 2026 (Enrolled Bill)', url: 'https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm', date: '2026-12-22', reliability: '第一手官方來源', reliabilityNote: '法案登錄本可核對條文與以成法為起點的期限；用於政策背景，延期事實由前四個來源核對。' },
+    ],
+  },
+  {
+    id: 'sk-hynix-ai-semiconductor-fund-2026-12-24',
+    image: '/news/sk-hynix-ai-semiconductor-fund.png',
+    imageAlt: '堆疊的高頻寬記憶體封裝和彩色矽晶圓，後方有層疊玻璃',
+    category: 'AI 晶片與產業投資',
+    title: 'SK hynix 計畫向 AI 與半導體基金出資 100 億美元，2027 年按季投入',
+    summary:
+      'SK hynix 申報董事會通過對外部 AI 與半導體基金出資，規劃 2027 年 1 至 12 月按季以現金投入，預計由外部管理人運作。金額與期限可隨情勢調整，標的、管理人與實際撥款仍待揭露。',
+    publishedAt: '2026-12-24 10:36',
+    updatedAt: '2026-12-24 10:36',
+    tags: ['SK hynix', 'AI 投資', '半導體', 'AI 基礎設施', '資本配置'],
+    verified: true,
+    evidenceLevel: '官方確認',
+    evidenceNote:
+      'SK hynix 的韓國 DART 申報確認董事會決議、間接投資、按季現金出資與可調整條件。韓聯社、Reuters 及 edaily 各自核對，申報尚未指名實際標的或出資完成金額。',
+    body: [
+      {
+        heading: '共同確認的事實',
+        text: 'SK hynix 於韓國時間 12 月 24 日申報，董事會 12 月 23 日通過對 AI／半導體基金出資 100 億美元，公告折合約 13.4 兆韓元。公司預計先設立外部基金，再於 2027 年 1 至 12 月按季分批支付現金，以間接投資參與 AI 產業成長並提高投資回報。金額與期間可隨投資進度與經營環境調整。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '財務背景與資金用途',
+        text: 'Reuters 把決議放在 AI 基礎設施需求推升記憶體價格和公司獲利的背景，並引述公司表示股東回饋政策維持原安排。韓聯社與 edaily 較著重現金支付方式及可變動條件。基金支出、晶圓廠設備採購與記憶體量產各有不同程序，外部管理安排尚未提供可換算成產能的資料。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '綜合判讀',
+        text: '半導體供應商正用基金擴大對 AI 產業成長的曝險。外部管理能把資金投向公司本身產能之外的機會，但投資回報、供應鏈合作與現金流影響仍要透過正式配置驗證。往後先看管理人與投資範圍，其次看季度實際出資與已公開交易，最後再判斷是否形成可觀察的產業效果。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'SK hynix／韓國金融監督院 DART', type: '官方公告', title: 'SK하이닉스／투자판단관련주요경영사항', url: 'https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800001', date: '2026-12-24', reliability: '第一手官方來源', reliabilityNote: '公司原始申報，確認董事會決議、金額、期限、間接投資與按季現金付款；金額及期間可變動。' },
+      { id: 2, name: 'Yonhap News Agency', type: '新聞', title: 'SK hynix to invest US$10 bln in AI, semiconductor fund', url: 'https://en.yna.co.kr/view/AEN20261224000800320', date: '2026-12-24', reliability: '可信媒體', reliabilityNote: '獨立核對外部基金、現金分批付款，以及投資規模與期間可調整。' },
+      { id: 3, name: 'Reuters（MarketScreener 刊載）', type: '新聞', title: 'SK Hynix says it will invest $10 billion in AI, semiconductors', url: 'https://ae.marketscreener.com/news/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors-ce7959dad18eff25', date: '2026-12-24', reliability: '可信媒體', reliabilityNote: '核對外部管理人與財務背景，並補充公司對股東回饋政策的表態。' },
+      { id: 4, name: 'edaily', type: '新聞', title: 'SK하이닉스, 내년 AI·반도체 펀드에 13.4조원 출자', url: 'https://marketin.edaily.co.kr/News/ReadE?newsId=02637126645681800', date: '2026-12-24', reliability: '可信媒體', reliabilityNote: '韓國具名財經報導，確認董事會日期、間接投資方式及 2027 年每季出資安排。' },
+    ],
+  },
+  {
+    id: 'palo-alto-terra-security-acquisition-2026-12-23',
+    image: '/news/palo-alto-terra-security-acquisition.png',
+    imageAlt: '翠綠和琥珀色的玻璃防護元件拼合在企業伺服器上方',
+    category: '企業 AI 與資安併購',
+    title: 'Palo Alto Networks 同意收購 Terra Security，規劃把持續安全評估納入 Cortex',
+    summary:
+      'Palo Alto Networks 宣布已簽署收購 Terra Security 協議，預定於公司 2027 財年第三季完成交割，之後整合進 Cortex。雙方未公開交易價格，媒體估值有差異，整合排程與成效尚待驗證。',
+    publishedAt: '2026-12-24 10:36',
+    updatedAt: '2026-12-24 10:36',
+    tags: ['Palo Alto Networks', 'Terra Security', 'Cortex', '企業資安', '併購'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote:
+      '收購方公告、TechCrunch、CTech 與 Globes 均確認已簽署協議。財年第三季是附條件的預期交割期，買方未公開交易條件，媒體對金額的估值不一致。',
+    body: [
+      {
+        heading: '共同確認的事實',
+        text: 'Palo Alto Networks 於美國時間 12 月 23 日宣布已與以色列企業資安新創 Terra Security 達成收購協議。買方預期在 2027 財年第三季、符合慣常交割條件後完成交易，再把 Terra 整合進 Cortex。公司並表示 Terra 已可透過 Unit 42 的服務取得。交割與 Cortex 整合各有自己的時程。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '公司看好持續評估，外部報導對價格有分歧',
+        text: '買方主張，企業應把安全評估作為常態工作，並把結果接到既有安全營運。TechCrunch 著重企業防禦與產品整合；CTech 報導約 5.5 億美元，Globes 則報導約 5 億美元。TechCrunch 引述的是 CTech 的估計，屬同一條價格消息。買方公告沒有金額，兩種數字皆維持媒體估值。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+      {
+        heading: '綜合判讀',
+        text: '這筆交易反映大型資安平台希望把持續評估、事件處理及修復追蹤放進同一套企業流程。對企業的價值要用實際成果判斷，例如修補需要多久、哪些系統有覆蓋、稽核是否保有明確的責任與核准紀錄。後續可等交割公告、整合後的服務範圍與定價，以及客戶提供的獨立成果資料。[1][2][3][4]',
+        citations: [1, 2, 3, 4],
+      },
+    ],
+    sources: [
+      { id: 1, name: 'Palo Alto Networks', type: '官方公告', title: 'Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders', url: 'https://www2.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-terra-security--bringing-agentic-offensive-security-to-defenders', date: '2026-12-23', reliability: '第一手官方來源', reliabilityNote: '確認協議、附條件交割時程與 Cortex、Unit 42 的產品計畫；成效與財務條件尚待驗證。' },
+      { id: 2, name: 'TechCrunch', type: '新聞', title: 'Palo Alto Networks to acquire Terra Security to tackle AI security threats', url: 'https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/', date: '2026-12-23', reliability: '可信媒體', reliabilityNote: '具名報導核對企業產品與收購策略；交易金額轉引 CTech，只計為同一條價格線索。' },
+      { id: 3, name: 'CTech／Calcalist', type: '新聞', title: 'Palo Alto to acquire two-year-old Israeli AI cyber startup Terra for $550 million', url: 'https://www.calcalistech.com/ctechnews/article/cn64e4wv6', date: '2026-12-23', reliability: '可信媒體', reliabilityNote: '以色列科技媒體自行報導投資人背景及 5.5 億美元估值，交易雙方並未確認金額。' },
+      { id: 4, name: 'Globes', type: '新聞', title: 'Palo Alto Networks buys Israel’s Terra Security for $500m', url: 'https://en.globes.co.il/en/article-palo-alto-networks-buys-israels-terra-security-for-500m-1001568780', date: '2026-12-23', reliability: '可信媒體', reliabilityNote: '以色列財經媒體獨立報導同一交易與產業併購背景，估值與 CTech 有差距。' },
+    ],
+  },
+  {
     id: 'us-congress-ai-chip-controls-cleared-2026-12-21',
     image: '/news/us-congress-ai-chip-controls-cleared.png',
     imageAlt: 'AI 晶片穿越國會表決與總統簽署前最後安全閘門的彩色概念圖',
@@ -12365,6 +12488,90 @@ export const articles: Article[] = [
 
 export const calendarEvents = [
   {
+    id: 309,
+    date: '2026-12-24',
+    title: 'SK hynix 申報對 AI／半導體基金出資 100 億美元',
+    type: 'AI 晶片與產業投資',
+    company: 'SK hynix',
+    status: '已確認',
+    format: '韓國 12 月 24 日公開申報／規劃 2027 年按季以現金出資，金額與期間可調整',
+    source: 'https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800001',
+  },
+  {
+    id: 308,
+    date: '2026-12-23',
+    title: '美中釜山貿易安排宣布延長六個月',
+    type: 'AI 晶片與國際貿易',
+    company: 'U.S. Treasury／USTR／中國',
+    status: '已確認',
+    format: '美方宣布新期限為 2027 年 7 月 10 日／S.6088 另循美國立法程序，個別品項仍須核對許可',
+    source: 'https://www.axios.com/2026/12/23/china-trade-truce-chips',
+  },
+  {
+    id: 307,
+    date: '2026-12-23',
+    title: 'Palo Alto Networks 宣布簽署 Terra Security 收購協議',
+    type: '企業 AI 與資安併購',
+    company: 'Palo Alto Networks／Terra Security',
+    status: '已確認',
+    format: '已簽署協議／買方預期 2027 財年第三季交割，須滿足交割條件',
+    source: 'https://www2.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-terra-security--bringing-agentic-offensive-security-to-defenders',
+  },
+  {
+    id: 306,
+    date: '2026-12-23',
+    title: 'OpenAI 開始調整 Chat、Work 與 Codex 的 GPT-5.6 模型選項',
+    type: '模型退場',
+    company: 'OpenAI',
+    status: '已確認',
+    format: '原定美西時間 10:00 開始／Codex 多數使用者的 Sol、Terra 選項已移除，API、Daybreak Blue 與特定資料落地工作區有各自規則',
+    source: 'https://help.openai.com/en/articles/9624314-model-release-notes',
+  },
+  {
+    id: 305,
+    date: '2027-06-07',
+    endDate: '2027-06-08',
+    title: 'USENIX Secure Agentic-AI Systems（SAIS ’27）',
+    type: 'AI 安全研究',
+    company: 'USENIX',
+    status: '已確認',
+    format: '美國加州聖塔克拉拉實體會議／主辦方公告',
+    source: 'https://www.usenix.org/conference/sais27',
+  },
+  {
+    id: 304,
+    date: '2027-04-26',
+    endDate: '2027-04-30',
+    title: 'ICLR 2027 國際學習表徵會議',
+    type: 'AI 研究',
+    company: 'ICLR',
+    status: '已確認',
+    format: '美國舊金山 Moscone Center／主辦方公告',
+    source: 'https://iclr.cc/',
+  },
+  {
+    id: 303,
+    date: '2027-03-15',
+    endDate: '2027-03-18',
+    title: 'NVIDIA GTC 2027 開發者大會',
+    type: 'AI 晶片與開發者活動',
+    company: 'NVIDIA',
+    status: '已確認',
+    format: '美國加州聖荷西實體會議／後續另安排較完整的線上議程',
+    source: 'https://www.nvidia.com/gtc/faq/',
+  },
+  {
+    id: 302,
+    date: '2027-01-06',
+    endDate: '2027-01-09',
+    title: 'CES 2027 消費電子展',
+    type: 'AI 產業展會',
+    company: 'Consumer Technology Association',
+    status: '已確認',
+    format: '美國拉斯維加斯實體展／包括 AI、運算硬體及創新政策議程',
+    source: 'https://www.ces.tech/press-releases/us-and-global-government-leaders-headline-innovation-policy-programming-at-ces-2027',
+  },
+  {
     id: 301,
     date: '2026-12-22',
     title: 'NVIDIA 公布保留所有權、租賃與全生命週期 AI 晶片追蹤方向',
@@ -12391,7 +12598,7 @@ export const calendarEvents = [
     type: 'AI 晶片出口管制與國家安全',
     company: 'U.S. House／U.S. Senate／White House／半導體與 AI 產業',
     status: '已確認',
-    format: '兩院程序完成／仍待總統簽署或否決、正式公布與商務部實施規則',
+    format: '兩院程序完成，GPO 已公布登錄本／美中延期聲明未處理此案，仍待總統處置及後續規則',
     source: 'https://clerk.house.gov/Votes/2026382',
   },
   {
@@ -13222,7 +13429,7 @@ export const calendarEvents = [
     company: 'Anthropic',
     status: '已確認',
     format: '嚴重／高風險漏洞原則 30 天、其他漏洞 45 天；必要時可縮短或延長',
-    source: 'https://www.anthropic.com/responsible-disclosure-policy',
+    source: 'https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines',
   },
   {
     id: 210,
@@ -16097,6 +16304,84 @@ export const dailyBriefing20261215 = {
 };
 
 export const dailyBriefing = {
+  date: '2026 年 12 月 24 日',
+  updatedAt: '10:36',
+  readingMinutes: 5,
+  title: '美中延長貿易休戰，AI 產業繼續投入算力供應與企業資安',
+  summary:
+    '12 月 23 日 10:36 至 12 月 24 日 10:36（台北時間）有三件事通過查證門檻。美中將釜山貿易安排延至 2027 年 7 月 10 日，美國 AI 晶片管制法案仍待處置。SK hynix 規劃向外部基金出資 100 億美元，Palo Alto Networks 則同意收購 Terra Security，瞄準企業持續安全評估。',
+  lead:
+    '今天的三則消息，分別影響 AI 專案能在哪裡取得硬體、供應鏈資金如何配置，以及企業如何持續管理部署風險。貿易延期先移除一個一月到期點；韓國記憶體龍頭把資金配置擴到外部基金；美國資安公司希望把持續評估接入既有安全營運。對同一個 AI 專案，硬體到貨、資本到位和持續安全審查各有不同的驗證時程。[1][2][5][6][8][10][11]',
+  sections: [
+    {
+      heading: '貿易與晶片管制各走一條時間線',
+      paragraphs: [
+        {
+          text: '美國財長 Bessent 與貿易代表 Greer 宣布，原定 2027 年 1 月 10 日到期的美中釜山安排延至 7 月 10 日。法新社核對川普隨後公開談到避免關稅升高，Axios 與 The Guardian 則補上先前部分稀土限制暫緩的背景。對有多國供應商的企業，既有安排延長能降低近期重談報價的壓力，材料許可與到貨速度仍需向供應商核實。[1][2][3][4]',
+          citations: [1, 2, 3, 4],
+        },
+        {
+          text: 'S.6088 已有國會通過的登錄文字，截至核對時仍待總統處置。其內容涉及受限晶片的出口許可、遠端運算使用及與盟友的設備管制安排。台灣企業在估算跨境專案時，可以用兩張時程表分別追貿易條件與晶片許可，並在報價中標清哪些交付條件須等主管機關文件。即使關稅維持現狀，交付給特定客戶的高階系統仍可能受另一套程序影響。[2][3][4][5]',
+          citations: [2, 3, 4, 5],
+        },
+      ],
+    },
+    {
+      heading: '記憶體景氣讓供應商有更多資本配置選項',
+      paragraphs: [
+        {
+          text: 'SK hynix 在韓國 DART 公告，董事會同意對 AI 與半導體外部基金出資 100 億美元，計畫在 2027 年按季以現金支付。韓聯社和 edaily 分別核對間接投資、分批方式與期間；Reuters 把這次安排放在記憶體需求與獲利走強的脈絡，並補充管理人由外部選任。公告保留調整金額和期間的空間，因此季度現金支付與基金實際投資需要分別追蹤。[6][7][8][9]',
+          citations: [6, 7, 8, 9],
+        },
+        {
+          text: '基金能讓一家記憶體供應商參與既有產品線以外的 AI 產業投資。管理人與投資範圍尚未公開，現在量化不了對於新產能、價格或台灣供應商訂單的影響。市場接下來可觀察基金組成、費用安排、公開標的與實際付款，再區分財務回報和產業合作兩種結果。這些指標比把整筆承諾金額直接算進某種晶片的資本支出更貼近文件。[6][7][8][9]',
+          citations: [6, 7, 8, 9],
+        },
+      ],
+    },
+    {
+      heading: '企業資安併購把焦點移向日常營運',
+      paragraphs: [
+        {
+          text: 'Palo Alto Networks 同意收購 Terra Security，目標於 2027 財年第三季在條件達成後交割，再將產品整合進 Cortex。兩家以色列媒體報導的估值不同，TechCrunch 引述 CTech 的數字，買方則未公開價格。可核對的交易進度目前在簽約，價格、整合功能與供應商承諾的成效仍需更多文件。[10][11][12][13]',
+          citations: [10, 11, 12, 13],
+        },
+        {
+          text: '對企業而言，模型和代理接觸的系統越多，安全評估越需要跟著系統變更走。平台整合可能降低在評估報告與修補工單之間轉手的成本，但效果取決於資料權限、工作能否留痕、主管能否掌握待辦，以及供應商是否提供可獨立核對的修補與覆蓋數據。採購時值得追的是實際服務、價格和合同責任。[10][11][12][13]',
+          citations: [10, 11, 12, 13],
+        },
+      ],
+    },
+    {
+      heading: '接下來觀察三種實際進度',
+      paragraphs: [
+        {
+          text: '政策線看 S.6088 的正式處置和各地對貿易延期的落實；資金線看基金管理人、分期出資與標的；企業營運線看 Terra 是否交割、何時整合，以及客戶能否量化改善。日曆已核對 NIST 意見期、AAAI‑27 與 MWC27 等既有節點，新增 CES 2027、NVIDIA GTC、ICLR 和 USENIX SAIS 等由主辦方公布的場次。[1][3][5][6][10]',
+          citations: [1, 3, 5, 6, 10],
+        },
+      ],
+    },
+  ],
+  conclusion:
+    '這三則消息放在一起，顯示擴大 AI 投入還要有相應的交付與治理能力。貿易安排延長給供應鏈更多準備時間，基金承諾能為新項目提供資金，資安併購則可能縮短風險辨識到修補的距離。接下來用生效文件、季度撥款及客戶營運結果驗證這三項影響。[1][3][5][6][8][10][11]',
+  sources: [
+    { id: 1, name: 'Scott Bessent／Jamieson Greer', title: 'Joint statement with U.S. Trade Representative Greer', url: 'https://x.com/SecScottBessent/status/2135840599979045340', type: '美方宣布釜山安排延長' },
+    { id: 2, name: 'Axios', title: 'U.S. and China agree to extend trade truce by 6 months', url: 'https://www.axios.com/2026/12/23/china-trade-truce-chips', type: '延期、稀土與晶片管制時間線' },
+    { id: 3, name: 'AFP（CNA 刊載）', title: 'US says China trade truce extended until Jul 10', url: 'https://www.channelnewsasia.com/world/us-china-trade-truce-extended-jul-10-6734941', type: '總統公開發言與關稅影響' },
+    { id: 4, name: 'The Guardian', title: 'US and China agree to extend trade truce for another six months', url: 'https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce', type: '既有安排與中國對晶片法案的立場' },
+    { id: 5, name: 'U.S. Government Publishing Office', title: 'S. 6088 – Export Controls Modernization Act of 2026 (Enrolled Bill)', url: 'https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm', type: '已通過兩院的法案文字' },
+    { id: 6, name: 'SK hynix／DART', title: 'SK하이닉스／투자판단관련주요경영사항', url: 'https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800001', type: '董事會決議與原始申報' },
+    { id: 7, name: 'Yonhap News Agency', title: 'SK hynix to invest US$10 bln in AI, semiconductor fund', url: 'https://en.yna.co.kr/view/AEN20261224000800320', type: '金額、現金與投資條件核對' },
+    { id: 8, name: 'Reuters（MarketScreener 刊載）', title: 'SK Hynix says it will invest $10 billion in AI, semiconductors', url: 'https://ae.marketscreener.com/news/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors-ce7959dad18eff25', type: '外部管理、記憶體市場與股東回饋' },
+    { id: 9, name: 'edaily', title: 'SK하이닉스, 내년 AI·반도체 펀드에 13.4조원 출자', url: 'https://marketin.edaily.co.kr/News/ReadE?newsId=02637126645681800', type: '韓國財經媒體核對分期出資' },
+    { id: 10, name: 'Palo Alto Networks', title: 'Palo Alto Networks to Acquire Terra Security', url: 'https://www2.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-terra-security--bringing-agentic-offensive-security-to-defenders', type: '交易公告、交割條件與產品整合' },
+    { id: 11, name: 'TechCrunch', title: 'Palo Alto Networks to acquire Terra Security to tackle AI security threats', url: 'https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/', type: '企業資安產品脈絡' },
+    { id: 12, name: 'CTech／Calcalist', title: 'Palo Alto to acquire two-year-old Israeli AI cyber startup Terra for $550 million', url: 'https://www.calcalistech.com/ctechnews/article/cn64e4wv6', type: '以色列產業背景與未確認金額' },
+    { id: 13, name: 'Globes', title: 'Palo Alto Networks buys Israel’s Terra Security for $500m', url: 'https://en.globes.co.il/en/article-palo-alto-networks-buys-israels-terra-security-for-500m-1001568780', type: '在地併購市場與不同估值' },
+  ],
+};
+
+export const dailyBriefing20261223 = {
   date: '2026 年 12 月 23 日',
   updatedAt: '10:02',
   readingMinutes: 6,
