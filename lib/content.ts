@@ -27,7 +27,53 @@ export type Article = {
   sources: Source[];
 };
 
+const ling33FlashSources: Source[] = [
+  { id: 1, name: 'Ant Group（Business Wire 新聞稿）', type: '官方公告', title: 'Ant Group Open-Sources Ling-3.3-flash with Major Agentic Gains and Up to 2.75x Throughput at the Same Model Scale', url: 'https://www.sttinfo.fi/tiedote/72617663/ant-group-open-sources-ling-33-flash-with-major-agentic-gains-and-up-to-275x-throughput-at-the-same-model-scale?lang=en&publisherId=58763726', date: '2026-12-26', reliability: '第一手官方來源', reliabilityNote: '可核對正式公告、規格與 2.75 倍吞吐量的公司自測條件。' },
+  { id: 2, name: 'inclusionAI', type: '技術文件', title: 'inclusionAI/Ling-3.3-flash', url: 'https://huggingface.co/inclusionAI/Ling-3.3-flash', date: '2026-12-25', reliability: '第一手官方來源', reliabilityNote: '模型開發者公布權重、MIT 授權、輸入輸出、架構與部署配置。' },
+  { id: 3, name: '螞蟻百靈開發者平台', type: '官方公告', title: '更新日志', url: 'https://developer.ant-ling.com/zh-CN/docs/getting-started/changelog/', date: '2026-12-26', reliability: '第一手官方來源', reliabilityNote: '12 月 26 日更新條目記錄平台上線、兩種 API 介面與支援的輸入。' },
+  { id: 4, name: '螞蟻百靈開發者平台', type: '技術文件', title: 'Ling', url: 'https://developer.ant-ling.com/zh-CN/docs/models/ling', date: '2026-12-27（查閱）', reliability: '第一手官方來源', reliabilityNote: '運營方列明託管平台的輸入範圍。與新聞稿、模型卡及更新紀錄屬同一公司證據鏈。' },
+  { id: 5, name: 'Artificial Analysis', type: '研究', title: 'Ling 3.3 Flash – Intelligence, Performance & Price Analysis', url: 'https://artificialanalysis.ai/models/ling-3-3-flash', date: '2026-12-25', reliability: '研究或技術來源', reliabilityNote: '獨立評測提供同級模型比較、總分與輸出詞元量，未在此頁提供該模型的服務輸出速度或公開價格比較。' },
+  { id: 6, name: 'FOSS Post', type: '新聞', title: 'Ant Group Releases Ling-3.3-flash, A 560B Open-Weight Model Under MIT License', url: 'https://fosspost.org/blog/ant-group-releases-ling-3-3-flash-a-560b-open-weight-model-under-mit-license/', date: '2026-12-26', reliability: '可信媒體', reliabilityNote: '具名作者查核版本提交、權重與框架部署；另引 Artificial Analysis 評測，該部分沿用評測原始證據。' },
+];
+
 export const articles: Article[] = [
+  {
+    id: 'ling-33-flash-open-weights-2026-12-26',
+    image: '/news/ling-33-flash-open-weights.png',
+    imageAlt: '文件、照片與影片膠卷匯入伺服器上方的彩色玻璃稜鏡',
+    category: 'AI 模型與開放權重',
+    title: '螞蟻正式公布 Ling‑3.3‑flash，開放權重支援影片，託管 API 先提供文字與圖片',
+    summary: '螞蟻 12 月 26 日正式公告並記錄託管 API 上線。模型權重採 MIT 授權，總參數 5,600 億、每詞元啟用約 250 億。獨立評測取得 41 分，自行部署仍需核算多卡資源、輸出量與長文件任務成功率。',
+    publishedAt: '2026-12-27 09:03',
+    updatedAt: '2026-12-27 09:03',
+    tags: ['螞蟻集團', 'inclusionAI', 'Ling-3.3-flash', '多模態', '開放權重', '企業推論'],
+    verified: true,
+    evidenceLevel: '官方確認',
+    evidenceNote: '螞蟻正式公告及平台日誌確認 12 月 26 日發布與上線，較早的模型卡及權重可由 FOSS Post 依提交紀錄核對。Artificial Analysis 提供獨立測試。公司吞吐量數字只適用於所列硬體與工作負載。',
+    body: [
+      {
+        heading: '共同確認的事實',
+        text: '螞蟻於 12 月 26 日發布正式新聞稿，百靈平台同日記錄 Ling‑3.3‑flash 上線。公開權重與模型卡先於正式公告可查，FOSS Post 由版本紀錄確認模型卡於 12 月 25 日上線。模型採 MIT 授權，混合專家架構有 5,600 億總參數，每詞元啟用約 250 億，標示 100 萬詞元上下文。[1][2][3][5][6]',
+        citations: [1, 2, 3, 5, 6],
+      },
+      {
+        heading: '開放權重與託管 API 的輸入範圍',
+        text: '模型卡及 Artificial Analysis 列出文字、圖片和影片輸入，以及文字輸出。百靈平台則公告可用 Chat Completions 與 Messages 介面傳入文字和圖片，產品文件明列平台目前無影片理解。企業若要分析影片，可先核對權重部署所需的硬體、視覺前處理與資料留存條件。[2][3][4][5][6]',
+        citations: [2, 3, 4, 5, 6],
+      },
+      {
+        heading: '公司測吞吐量，外部評測量到輸出開銷',
+        text: '螞蟻的長上下文程式生成測試，在 8 張 H20‑3E、啟用 DSpark 且維持相同延遲約束下，128K 至 256K 輸入的最高請求吞吐量達前代 2.75 倍。Artificial Analysis 以另一套方法評估，綜合指標 41 分，同規模開放權重組中位數 30 分，該基準平均每項任務約產生 19.5 萬輸出詞元，高於組內中位數 13.4 萬。外部評測頁未提供服務端速度，兩組結果各回答不同的營運問題。[1][5][6]',
+        citations: [1, 5, 6],
+      },
+      {
+        heading: '綜合判讀',
+        text: '開放權重讓企業多了一個可固定版本、可自行安排資料存放位置的選擇。每步啟用的參數影響計算，承載整套權重仍需配置顯示記憶體和並行資源。模型卡的四卡或八卡配置可作為測試起點，採購前應量測多圖或長文件的成功率、首詞元延遲、重試次數與每件驗收通過工作的總成本。[2][4][5][6]',
+        citations: [2, 4, 5, 6],
+      },
+    ],
+    sources: ling33FlashSources,
+  },
   {
     id: 'us-china-trade-truce-july-2027',
     image: '/news/us-china-trade-truce-july-2027.png',
@@ -12488,6 +12534,26 @@ export const articles: Article[] = [
 
 export const calendarEvents = [
   {
+    id: 310,
+    date: '2026-12-26',
+    title: '螞蟻公布 Ling‑3.3‑flash，百靈平台 API 上線',
+    type: '開放權重與多模態模型',
+    company: 'Ant Group／inclusionAI',
+    status: '已確認',
+    format: '正式新聞稿與平台日誌均為 12 月 26 日／託管 API 支援文字與圖片，公開權重也支援影片輸入',
+    source: 'https://developer.ant-ling.com/zh-CN/docs/getting-started/changelog/',
+  },
+  {
+    id: 312,
+    date: '2026-12-25',
+    title: '中國商務部回應美國總統擬簽署 S.6088',
+    type: 'AI 晶片與出口管制',
+    company: '中國商務部／美國白宮',
+    status: '已確認',
+    format: '美國總統於 12 月 24 日公開表示將簽署；中國商務部 25 日反對並表示可能採取反制／仍待正式簽署及具體實施措施',
+    source: 'https://www.mofcom.gov.cn/syxwfb/art/2026/art_9c02d085f8f9496fbd75a9a66b6f3790.html',
+  },
+  {
     id: 309,
     date: '2026-12-24',
     title: 'SK hynix 申報對 AI／半導體基金出資 100 億美元',
@@ -12526,6 +12592,17 @@ export const calendarEvents = [
     status: '已確認',
     format: '原定美西時間 10:00 開始／Codex 多數使用者的 Sol、Terra 選項已移除，API、Daybreak Blue 與特定資料落地工作區有各自規則',
     source: 'https://help.openai.com/en/articles/9624314-model-release-notes',
+  },
+  {
+    id: 311,
+    date: '2027-06-20',
+    endDate: '2027-06-24',
+    title: 'CVPR 2027 電腦視覺與模式辨識會議',
+    type: 'AI 研究',
+    company: 'CVPR／Computer Vision Foundation',
+    status: '已確認',
+    format: '美國西雅圖／6 月 20–21 日工作坊及教學，6 月 22–24 日主會議',
+    source: 'https://cvpr.thecvf.com/Conferences/2027/Dates',
   },
   {
     id: 305,
@@ -16304,6 +16381,67 @@ export const dailyBriefing20261215 = {
 };
 
 export const dailyBriefing = {
+  date: '2026 年 12 月 27 日',
+  updatedAt: '09:03',
+  readingMinutes: 4,
+  title: '百靈開放新模型權重，企業部署仍要算硬體、輸入範圍與任務成本',
+  summary: '12 月 26 日 09:03 至 12 月 27 日 09:03（台北時間），螞蟻正式公布 Ling‑3.3‑flash 及百靈平台 API 上線，是本次通過查證門檻的事件。對比較多模態模型的團隊，這次發布同時帶來自行部署的選擇，以及可以和公司宣傳對照的外部評測。',
+  lead: '同一個模型名稱現在對應兩種用法。權重可依 MIT 授權下載，自行部署時可接收文字、圖片和影片，輸出文字。百靈託管端則開放文字和圖片。要估算業務效果，先從資料能送進哪一個環境談起，再分別核算硬體、流程與輸出成本。[1][2][3][4][5]',
+  sections: [
+    {
+      heading: '今日全貌：權重先公開，正式公告與 API 隨後跟上',
+      paragraphs: [
+        {
+          text: 'FOSS Post 追溯版本提交，發現模型檔案與模型卡先行公開。螞蟻在 12 月 26 日發布正式新聞稿，百靈平台的同日更新紀錄列出 Chat Completions 和 Messages 兩種介面。對開發者而言，權重出現在儲存庫與託管服務開放是兩個交付節點，各自有可核對的文件。',
+          citations: [1, 2, 3, 6],
+        },
+        {
+          text: '此次模型總參數 5,600 億，每詞元約啟用 250 億，標示 100 萬詞元上下文，與前代維持相同參數規模。螞蟻把這一代的重點放在複雜、多步的代理工作。產品文件列出跨檔案修改、讀取截圖和核對多份文件等任務，實際工作品質仍須隨資料格式、工具與測試集評估。',
+          citations: [1, 2, 4, 5],
+        },
+      ],
+    },
+    {
+      heading: '消息關聯：同一模型的加速與輸出量要一起讀',
+      paragraphs: [
+        {
+          text: '螞蟻所稱最高 2.75 倍，指指定長上下文程式生成測試中的請求吞吐量。測試使用 8 張 H20‑3E 與 DSpark，比較前代時維持同一延遲約束，輸入長度為 128K 至 256K 詞元。換成較短的工作、多張圖片或不同併發量，應另測首詞元延遲、整項工作時間和可同時服務的使用者數。',
+          citations: [1, 2, 6],
+        },
+        {
+          text: 'Artificial Analysis 以自己的基準得到綜合 41 分，同量級開放權重組的中位數是 30。它也記錄每項基準任務平均約 19.5 萬個輸出詞元，組內中位數約 13.4 萬。這組數值衡量該測試所見的輸出量，實際多步流程還要計入失敗重跑、工具回傳和人工覆核。若模型提高正確率，較多詞元是否值得，要用每件通過驗收的總成本判斷。',
+          citations: [5, 6],
+        },
+      ],
+    },
+    {
+      heading: '市場與企業影響：開放權重讓部署條件更容易比較',
+      paragraphs: [
+        {
+          text: '託管方案可以從文件、圖片與截圖工作開始驗證。若需求包括影片，平台文件明列目前的輸入限制，自部署路徑則可以從模型卡支援的模態出發，再查影片取樣、輸入大小、資料保存和誰能看到中間結果。同一團隊可以用同一批資料比較兩種交付方式，先把存取方式與實測得分分欄記錄。',
+          citations: [2, 3, 4, 5],
+        },
+        {
+          text: '自行部署的門檻仍取決於整套權重、服務並行與工作尖峰。開發者提供四張 GB300 或八張 H200／B200 等配置，FOSS Post 也拆解了混合專家與不同框架的部署差異。對推論服務商，競爭在於能否把模型轉成可預測的吞吐量、延遲和可靠度。對採購團隊，MIT 授權增加了固定版本與自行管控資料的選擇，顯示記憶體、運維和重新驗收仍要入帳。',
+          citations: [1, 2, 6],
+        },
+      ],
+    },
+    {
+      heading: '未確定處與後續觀察',
+      paragraphs: [
+        {
+          text: '接下來看三項資料。第一是外部團隊能否在不同硬體和併發條件下重現加速。第二是長文件混有相互矛盾條款時，模型能否引用正確頁碼、標出分歧，並把高風險回覆交給人員審查。第三是百靈平台會否擴大影片輸入或增加企業交付選項。模型卡、平台日誌與獨立評測各自可追蹤其中一部分，單靠總分難以估出這些工作的可靠度。',
+          citations: [1, 2, 3, 4, 5, 6],
+        },
+      ],
+    },
+  ],
+  conclusion: 'Ling‑3.3‑flash 為多模態代理提供另一個可自行部署的選擇，也把權重、託管服務與企業驗收之間的差異具體化。現有資料支持把它列入評估，下一步要靠具代表性的文件、圖片或影片工作，量出正確率、硬體負擔和每件通過驗收的成本。[2][4][5][6]',
+  sources: ling33FlashSources.map(({ id, name, title, url, type }) => ({ id, name, title, url, type })),
+};
+
+export const dailyBriefing20261224 = {
   date: '2026 年 12 月 24 日',
   updatedAt: '10:36',
   readingMinutes: 5,

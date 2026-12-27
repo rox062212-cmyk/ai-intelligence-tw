@@ -2171,3 +2171,20 @@
 - 檢查範圍為 2026-06-27 至 2027-06-22，保留日期範圍內外既有歷史。新增三項刊載事件、OpenAI GPT-5.6 模型選項變更，以及 CES、GTC、ICLR、SAIS 四項主辦方已公布的活動。更新 S.6088 登錄與待決進度，並將 Anthropic 1 月時限節點連向具體政策公告。美中延期後的新到期日 2027-07-10 記在公告節點。
 - 核對已結束的 NeurIPS、仍待到期的 NIST 意見期、AAAI-27、MWC27、歐洲理事會 2 月 5 日 AI 討論、Google Farciennes 1 月 7 日聽證，以及近期 API 退場與企業預定事項。未在核對的原始公告中發現上述日期的延期或取消。
 - [OpenAI 模型公告](https://help.openai.com/en/articles/9624314-model-release-notes)、[OpenAI API 退場日程](https://developers.openai.com/api/docs/deprecations)、[NIST 意見期](https://www.nist.gov/itl/ai-risk-management-framework/ai-rmf-development-request-information)、[AAAI-27](https://aaai.org/conference/aaai/aaai-27/)、[MWC27](https://www.mwcbarcelona.com/about)、[NVIDIA GTC](https://www.nvidia.com/gtc/faq/)、[ICLR 2027](https://iclr.cc/)、[USENIX SAIS](https://www.usenix.org/conference/sais27)
+
+## 2026-12-27 檢查（09:03 CST）
+
+固定窗口為台北時間 2026-12-26 09:03 至 2026-12-27 09:03。查核公司與政府文件、具名媒體、模型儲存庫、獨立評測、開發者文件與公開產業線索。螞蟻 12 月 26 日正式發布 Ling‑3.3‑flash 及百靈平台 API 上線通過門檻，六份可免費閱讀的原文來自開發者、Artificial Analysis 和 FOSS Post 三條獨立證據鏈。較早公開的權重、模型卡與評測各按原日期記錄。
+
+### 尚未刊載的線索
+
+- **美國眾院立法撰稿人力。** [Axios](https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt)引述準任委員會主席談增聘。[The Next Web](https://thenextweb.com/news/us-house-ai-written-bills-drafting-staff-axios)獨立核對[撥款表](https://www.appropriations.senate.gov/wp-content/uploads/media/doc/lbfy27_jes.pdf)與[既有證詞](https://docs.house.gov/meetings/AP/AP24/20260317/119054/HHRG-119-AP24-Wstate-BurkeW-20260317.pdf)，但增聘意向仍回到同一專訪。較高撥款與歷年案件數可核對，第三條能核對新決定、人數或起始日的來源仍待取得。
+- **Amazon 與外部購物代理。** [The Next Web](https://thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft)引述 Financial Times 報導 CEO 對接洽進度的說法。其他可讀跟進主要承接同一採訪，尚缺 Amazon、Meta 或 OpenAI 可核對的接入條款與另外兩條具獨立證據的免費原文。
+- **中國訓練資料政策。** [國家數據局](https://www.nda.gov.cn/sjj/ywpd/sjzg/1225/20261225215628469257796_pc.html)確認會議為 12 月 25 日；窗口內[央視跟進](https://www.nda.gov.cn/sjj/swdt/mtsy/1226/20261226205949563503024_pc.html)報導加快資料規則，[IT之家](https://m.ithome.com/html/1047894.htm)回指央視。待查正式政策公布、適用範圍和實施日期。
+- **研究與銀行線索。** [UC Santa Cruz](https://news.ucsc.edu/2026/12/worlds-most-energy-efficient-llm-uses-brain-inspired-chips/)的 Loihi 2 語言模型研究說明發表於 12 月 18 日，窗口內 TechRadar 報導未構成新研究發布。[Europa Press](https://www.europapress.es/economia/finanzas-00340/noticia-bbva-incluye-clausula-contratos-blindarse-frente-mal-uso-agentes-ia-clientes-20261221114850.html)對 BBVA 契約變動的報導發表於 12 月 21 日，窗口內摘要仍回到該報導。兩件均留待有新進展時核對。
+
+### AI 日曆核對
+
+- 回看 2026-06-30 至 2027-06-25 的現有資料，保留歷史。新增 Ling‑3.3‑flash 正式公告與 API 節點、S.6088 擬簽署及中方回應的後續節點，以及 2027-06-20 至 06-24 的 CVPR 會議。S.6088 的登錄本與總統表示將簽署均已可核對，本次未找到正式簽署文本。
+- 重新比對 NeurIPS 已結束日程、CES、NIST 意見期、AAAI、MWC、GTC、ICLR、SAIS 與 OpenAI API 公告，以及近期公司和政策日程。在查得的原始頁面中未發現這些日期延期或取消，保留預計及傳聞的既有標記。
+- [百靈平台更新日誌](https://developer.ant-ling.com/zh-CN/docs/getting-started/changelog/)、[中國商務部答問](https://www.mofcom.gov.cn/syxwfb/art/2026/art_9c02d085f8f9496fbd75a9a66b6f3790.html)、[AP 對總統表態的報導](https://apnews.com/article/315ba62255081296ea4ecfecb404d7b1)、[CVPR 主辦方日程](https://cvpr.thecvf.com/Conferences/2027/Dates)、[歐洲理事會 2 月 5 日會議](https://www.consilium.europa.eu/en/meetings/european-council/2027/02/05/)、[NeurIPS 日程](https://neurips.cc/Conferences/2026/Dates)、[NIST 意見期](https://www.nist.gov/itl/ai-risk-management-framework/ai-rmf-development-request-information)、[OpenAI API 退場日程](https://developers.openai.com/api/docs/deprecations)
