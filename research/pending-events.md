@@ -2188,3 +2188,19 @@
 - 回看 2026-06-30 至 2027-06-25 的現有資料，保留歷史。新增 Ling‑3.3‑flash 正式公告與 API 節點、S.6088 擬簽署及中方回應的後續節點，以及 2027-06-20 至 06-24 的 CVPR 會議。S.6088 的登錄本與總統表示將簽署均已可核對，本次未找到正式簽署文本。
 - 重新比對 NeurIPS 已結束日程、CES、NIST 意見期、AAAI、MWC、GTC、ICLR、SAIS 與 OpenAI API 公告，以及近期公司和政策日程。在查得的原始頁面中未發現這些日期延期或取消，保留預計及傳聞的既有標記。
 - [百靈平台更新日誌](https://developer.ant-ling.com/zh-CN/docs/getting-started/changelog/)、[中國商務部答問](https://www.mofcom.gov.cn/syxwfb/art/2026/art_9c02d085f8f9496fbd75a9a66b6f3790.html)、[AP 對總統表態的報導](https://apnews.com/article/315ba62255081296ea4ecfecb404d7b1)、[CVPR 主辦方日程](https://cvpr.thecvf.com/Conferences/2027/Dates)、[歐洲理事會 2 月 5 日會議](https://www.consilium.europa.eu/en/meetings/european-council/2027/02/05/)、[NeurIPS 日程](https://neurips.cc/Conferences/2026/Dates)、[NIST 意見期](https://www.nist.gov/itl/ai-risk-management-framework/ai-rmf-development-request-information)、[OpenAI API 退場日程](https://developers.openai.com/api/docs/deprecations)
+
+## 2026-12-28 檢查（21:43 CST）
+
+固定窗口為台北時間 2026-12-27 21:43 至 2026-12-28 21:43。檢索公司及政府公告、具名媒體、法院及技術公開資料、研究發布及社群線索。美國 S.6088 總統表態轉變、中國 AI 草案初審、新加坡 Megaspeed 起訴、Mistral Vibe 公開證實資安事件通過門檻。四篇共連結 18 份免費原文。將同一通訊社的轉載按一條來源計數，主管機關、被報導方與媒體引述關係分別標示。
+
+### 尚未刊載的線索
+
+- **HBM4E 8 層 32GB 量產。** [SK hynix](https://news.skhynix.com/en/mass-production-hbm4e/)的 12 月 27 日正式公告、[韓聯社](https://en.yna.co.kr/view/AEN20261227000500320?section=k-biz/index)及[이투데이](https://www.etoday.co.kr/news/view/2665501?trc=right_hot_news_estudio)都能查到。公司公告在本次晚上窗口起點前已見報，列入已確認日曆。客戶認證、供貨量與交付時間另追。
+- **Cohere 與 Aleph Alpha 交割。** [Aleph Alpha](https://aleph-alpha.com/en/blog/cohere-and-aleph-alpha-complete-business-combination/)與 [Cohere](https://cohere.com/fr/blog/cohere-and-aleph-alpha-complete-business-combination)均已於 12 月 23 日公布交割及人事，27 日彙整沒有新交割進度。
+- **模型產品與醫療聊天評測。** 具名社群中的模型規模、硬體及產品傳聞仍待可直接查閱的正式規格和獨立同事件報導。醫療聊天評測的彙整線索仍待原始研究、適用問題範圍與另兩條具獨立證據價值的同研究來源，未引用彙整中的數字。
+- **年度回顧與市場評論。** [Axios](https://www.axios.com/2026/12/28/ai-labs-politics-public-china)及[美聯社](https://apnews.com/article/3e174e88e48daf3d6eea18df1e387463)的觀察提供背景，評論和市場對來年的預估未作為單獨正式事件。
+
+### AI 日曆核對
+
+- 檢查範圍 2026-07-01 至 2027-06-26。保留既有節點，新增四項文章進展、HBM4E 量產、S.6088 預計成法日及 Megaspeed 預計再開庭。12 月 25 日中方回應節點補註 27 日美方立場更新。1 月 1 日及 2 月 22 日保留預計狀態，待法律或法院正式文件確認。
+- 比對 [NeurIPS](https://neurips.cc/Conferences/2026/Dates)、[CES](https://live.ces.tech/)、[NIST 意見截止](https://www.nist.gov/itl/ai-risk-management-framework/ai-rmf-development-request-information)、[AAAI](https://aaai.org/conference/aaai/aaai-27/)、[MWC](https://www.mwcbarcelona.com/about)、[GTC](https://www.nvidia.com/gtc/faq/)、[ICLR](https://iclr.cc/)、[USENIX SAIS](https://www.usenix.org/conference/sais27)、[CVPR](https://cvpr.thecvf.com/Conferences/2027/Dates)、[歐洲理事會](https://www.consilium.europa.eu/en/meetings/european-council/2027/02/05/)與 [OpenAI API](https://developers.openai.com/api/docs/deprecations) 公開時程。上述已刊節點未見延期或取消。

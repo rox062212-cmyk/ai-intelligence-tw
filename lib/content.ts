@@ -27,6 +27,36 @@ export type Article = {
   sources: Source[];
 };
 
+const usChipNoSignatureSources: Source[] = [
+  { id: 1, name: 'U.S. Government Publishing Office', type: '官方公告', title: 'S. 6088 – Export Controls Modernization Act of 2026 (Enrolled Bill)', url: 'https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm', date: '2026-12-22', reliability: '第一手官方來源', reliabilityNote: '國會登錄文本，可核對適用範圍和分階段實施條款。' },
+  { id: 2, name: 'U.S. National Archives', type: '官方公告', title: 'The Constitution of the United States: A Transcription', url: 'https://www.archives.gov/founding-docs/constitution-transcript', date: '2026-12-28（查閱）', reliability: '第一手官方來源', reliabilityNote: '第一條第七款說明總統未退回法案時的成法條件與休會例外。' },
+  { id: 3, name: 'Reuters（Fidelity 刊載）', type: '新聞', title: 'Trump won’t sign China AI chip bill but will let it become law', url: 'https://www.fidelity.com/news/article/technology/202612271747RTRSNEWSCOMBINED_L6N48205X_1', date: '2026-12-27', reliability: '可信媒體', reliabilityNote: '具名記者核對總統最新表態、先前說法及國會支持者的回應情形。' },
+  { id: 4, name: 'Associated Press（WRAL 刊載）', type: '新聞', title: 'Trump says he won’t sign chips export control bill but it will become law without him', url: 'https://www.wral.com/news/ap/c71d4-trump-says-he-won-t-sign-chips-export-control-bill-but-it-can-become-law-without-him/', date: '2026-12-27', reliability: '可信媒體', reliabilityNote: '美聯社獨立報導，說明預計成法日期、國會立場與程序。' },
+  { id: 5, name: 'CBS News', type: '新聞', title: 'Trump says he won’t sign chip export control bill, but will allow it to move forward', url: 'https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/', date: '2026-12-27', reliability: '可信媒體', reliabilityNote: '具名報導直接核對公開聲明和先前媒體採訪，補足白宮立場變化。' },
+  { id: 6, name: '中國商務部', type: '官方公告', title: '商務部新聞發言人就美擬簽署《2026年出口管制現代化法案》答記者問', url: 'https://www.mofcom.gov.cn/syxwfb/art/2026/art_9c02d085f8f9496fbd75a9a66b6f3790.html', date: '2026-12-25', reliability: '第一手官方來源', reliabilityNote: '受影響方的公開立場，早於美國總統改變說法。' },
+];
+
+const chinaAiLawSources: Source[] = [
+  { id: 1, name: '新華社', type: '新聞', title: '我國人工智能法草案提請審議', url: 'https://www1.xinhuanet.com/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html', date: '2026-12-28', reliability: '可信媒體', reliabilityNote: '官方通訊社當日程序說明，公布草案架構及章節數。公開頁為程序報導及概要。' },
+  { id: 2, name: '中國新聞網', type: '新聞', title: '人工智能法草案提請全國人大常委會會議初次審議', url: 'https://www.chinanews.com/gn/2026/12-28/10755837.shtml', date: '2026-12-28', reliability: '可信媒體', reliabilityNote: '謝雁冰、周昕具名北京報導，可比對同日送審與五項草案重點。' },
+  { id: 3, name: '第一財經', type: '新聞', title: '人工智能法草案提請審議，如何促發展、強治理', url: 'https://m.yicai.com/news/103510407.html', date: '2026-12-28', reliability: '可信媒體', reliabilityNote: '安然然原創報導，整理既有分項規範及學界對綜合立法的分歧。程序事實引用新華社。' },
+  { id: 4, name: 'The Next Web', type: '新聞', title: 'China’s first AI law reaches lawmakers with special rules for ‘key AI’', url: 'https://thenextweb.com/news/china-ai-law-draft-first-reading-key-ai', date: '2026-12-28', reliability: '可信媒體', reliabilityNote: '具名報導比對現行規章及立法進程。通過年份屬受引專業媒體預估。' },
+  { id: 5, name: '全國人大視頻頻道', type: '影片', title: '趙樂際主持召開十四屆全國人大常委會第七十七次委員長會議', url: 'https://v.npc.gov.cn/2026/12/21/VIDEadoC9ir0BQZIskctJqJ5261221.shtml', date: '2026-12-22', reliability: '第一手官方來源', reliabilityNote: '立法機關公布會議排程。實際送審日期與概要由 12 月 28 日原文核對。' },
+];
+
+const megaspeedChargeSources: Source[] = [
+  { id: 1, name: 'Singapore Police Force', type: '官方公告', title: 'Megaspeed International Pte Ltd Charged For Conspiring To Illegally Transfer Servers Containing Nvidia Chips, Which Were Benefits Of Criminal Conduct', url: 'https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct', date: '2026-12-28', reliability: '第一手官方來源', reliabilityNote: '警方公布兩項控罪、設備數目、估值和調查狀態。' },
+  { id: 2, name: 'Associated Press', type: '新聞', title: 'Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips', url: 'https://apnews.com/article/singapore-megaspeed-charges-nvidia-chips-transfers-98d10c6a918aaebd940a7efabb7768c2', date: '2026-12-28', reliability: '可信媒體', reliabilityNote: '核對押後日期，區分新加坡控罪與美國另案。' },
+  { id: 3, name: 'Reuters（Investing.com 刊載）', type: '新聞', title: 'Singapore prosecutors charge Megaspeed in case linked to Nvidia chips', url: 'https://www.investing.com/news/stock-market-news/singapore-prosecutors-charge-megaspeed-in-case-linked-to-nvidia-chips-5104264', date: '2026-12-28', reliability: '可信媒體', reliabilityNote: '獨立詢問律師及相關企業，核對交易脈絡和控罪。' },
+  { id: 4, name: 'CNA', type: '新聞', title: 'Megaspeed International to be charged with offences linked to alleged criminal proceeds', url: 'https://www.channelnewsasia.com/singapore/megaspeed-be-charged-criminal-proceeds-6735476', date: '2026-12-24', reliability: '可信媒體', reliabilityNote: 'Lydia Lam 在開庭前查閱法院資料，核對兩項控罪的法律依據。起訴發生日期以警方公告為準。' },
+];
+
+const mistralVibeDisclosureSources: Source[] = [
+  { id: 1, name: 'Reuters（Euronext 刊載）', type: '新聞', title: 'France’s Mistral says security incident hit sandboxes', url: 'https://live.euronext.com/en/financial-news/frances-mistral-says-security-incident-hit-sandboxes', date: '2026-12-27', reliability: '可信媒體', reliabilityNote: '刊載 Mistral 對事件及處置措施的直接聲明。未查得公司另行發布的公開公告。' },
+  { id: 2, name: 'AFP（Boursorama 刊載）', type: '新聞', title: '« Incident de sécurité » en novembre chez Mistral, qui a depuis renforcé sa plateforme', url: 'https://www.boursorama.com/actualite-economique/actualites/incident-de-securite-en-novembre-chez-mistral-qui-a-depuis-renforce-sa-plateforme-d87a16b34522f3825b7afd6c3e2ce07c', date: '2026-12-28', reliability: '可信媒體', reliabilityNote: '法新社取得公司直接回覆及通知內容，核對影響範圍與已採取的措施。' },
+  { id: 3, name: 'Actu.ai', type: '新聞', title: 'Mistral Vibe : incident de sécurité des 3 et 4 novembre 2026, utilisateurs concernés, données exposées et accès à remplacer', url: 'https://www.actu.ai/mistral-vibe-incident-securite-sandboxes-3-4-novembre-2026-qui-est-concerne-que-faire-80284.html', date: '2026-12-28', reliability: '可信媒體', reliabilityNote: '具名編輯報導，依通知分析可能波及的使用情境、替換憑證與待釐清事項。' },
+];
+
 const ling33FlashSources: Source[] = [
   { id: 1, name: 'Ant Group（Business Wire 新聞稿）', type: '官方公告', title: 'Ant Group Open-Sources Ling-3.3-flash with Major Agentic Gains and Up to 2.75x Throughput at the Same Model Scale', url: 'https://www.sttinfo.fi/tiedote/72617663/ant-group-open-sources-ling-33-flash-with-major-agentic-gains-and-up-to-275x-throughput-at-the-same-model-scale?lang=en&publisherId=58763726', date: '2026-12-26', reliability: '第一手官方來源', reliabilityNote: '可核對正式公告、規格與 2.75 倍吞吐量的公司自測條件。' },
   { id: 2, name: 'inclusionAI', type: '技術文件', title: 'inclusionAI/Ling-3.3-flash', url: 'https://huggingface.co/inclusionAI/Ling-3.3-flash', date: '2026-12-25', reliability: '第一手官方來源', reliabilityNote: '模型開發者公布權重、MIT 授權、輸入輸出、架構與部署配置。' },
@@ -37,6 +67,87 @@ const ling33FlashSources: Source[] = [
 ];
 
 export const articles: Article[] = [
+  {
+    id: 'us-chip-export-no-signature-2026-12-28',
+    image: '/news/us-chip-export-no-signature.png',
+    imageAlt: '未署名的文件旁放著鋼筆與一枚藍金色晶片',
+    category: 'AI 晶片與出口管制',
+    title: '川普改稱讓 AI 晶片管制法案在未簽署下成法，外媒指向 1 月 1 日',
+    summary: '川普在美東 12 月 27 日改稱不會簽署 S.6088，但會讓法案往前走。美聯社報導預計 2027 年 1 月 1 日成法。高階晶片許可、海外設備管制與合規措施仍須按條文和後續文件逐項追蹤。',
+    publishedAt: '2026-12-28 21:43',
+    updatedAt: '2026-12-28 21:43',
+    tags: ['S.6088', 'AI 晶片', '美國國會', '出口管制'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote: 'Reuters、美聯社與 CBS 各自核對總統表態。GPO 有法案登錄本，國家檔案館有程序原文。截至 12 月 28 日截點，成法日期屬預計。',
+    body: [
+      { heading: '共同確認的事實', text: '川普在美東 12 月 27 日表示，他會讓《2026 年出口管制現代化法案》繼續走立法程序，但不會簽署。Reuters、美聯社與 CBS 均報導這項表態，並指出它改變了他在 12 月 24 日公開表示將簽署的立場。兩院已通過法案，GPO 可查國會登錄本。[1][3][4][5]', citations: [1, 3, 4, 5] },
+      { heading: '成法程序與產業措施有不同時程', text: '美國憲法第一條第七款規定，總統在送達後十天內未退回法案，星期日不計，只要國會休會未妨礙退回，法案即可在未簽署下成法。美聯社報導預計日期為 1 月 1 日。登錄本分別規範高階晶片出口許可、部分遠端運算使用、晶片轉用防範及盟友設備管制，適用條件和時程須逐項核對。[1][2][4]', citations: [1, 2, 4] },
+      { heading: '行政部門與受影響方的考量', text: '川普批評國會做法可能損害對中關係。中國商務部在他改變說法前已反對法案，主張規定會擾動供應鏈並保留回應空間。這些是兩方的政策立場。Reuters 報導法案支持者著眼於強化國會監督及防止轉用，相關企業仍要看正式成法及後續執行資料。[1][3][4][5][6]', citations: [1, 3, 4, 5, 6] },
+      { heading: '綜合判讀', text: '美中貿易安排延期與晶片管制各有程序。台灣伺服器、設備與雲端供應商可先按交易盤點晶片型號、交付地、客戶、最終使用者及遠端算力使用者，再逐一對照正式成法、主管機關文件與各地規定。對固定期限的報價與交付承諾，日期應回到適用條款核對。[1][2][3][4][6]', citations: [1, 2, 3, 4, 6] },
+    ],
+    sources: usChipNoSignatureSources,
+  },
+  {
+    id: 'china-ai-law-first-reading-2026-12-28',
+    image: '/news/china-ai-law-first-reading.png',
+    imageAlt: '紅色議事桌上攤開有分頁標籤的草案文件',
+    category: 'AI 治理與法規',
+    title: '中國《人工智能法》草案首次送審，擬為「關鍵 AI」設特別規範',
+    summary: '中國全國人大常委會 12 月 28 日初次審議六章 81 條草案。公開概要提出分級分類、全生命週期安全及對關鍵 AI 的規範。企業仍須等草案全文、分類定義及與現行規則的銜接方式。',
+    publishedAt: '2026-12-28 21:43',
+    updatedAt: '2026-12-28 21:43',
+    tags: ['人工智能法', '中國', 'AI 治理', '分級分類'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote: '新華社及中國新聞網當日具名報導可核對程序。第一財經與 The Next Web 各自整理立法原則、學界看法與既有規則。草案概要可公開查閱，適用條款待全文。',
+    body: [
+      { heading: '共同確認的事實', text: '12 月 28 日，《中華人民共和國人工智能法》草案提請第十四屆全國人大常委會第二十六次會議初次審議。立法機關先前已公告 28 日至 31 日的會議日程。公開的送審概要列出六章 81 條，涵蓋發展、治理、國際合作及法律責任，並提出全生命週期安全、分級分類監管及關鍵 AI 特別規範。[1][2][3][4][5]', citations: [1, 2, 3, 4, 5] },
+      { heading: '從分項規章走向綜合立法', text: '中國已有生成式 AI 服務與科技倫理等分項規範。第一財經整理的學界分歧，有一方重視統一法律基礎，有一方擔心綜合法規跟不上技術演進和應用差異。The Next Web 同樣把這次送審放在既有服務規章與未來法律依據的關係下。兩者都未提供定稿或已生效條款。[1][3][4]', citations: [1, 3, 4] },
+      { heading: '綜合判讀', text: '部署在中國市場的企業可先查哪些產品已有生成式 AI、資料、標示或行業規範，再追蹤草案是否為模型研發、平台提供與下游使用分配不同義務。公開概要仍不足以判定何者屬「關鍵 AI」、安全義務如何落地與過渡期多久。下一個可驗證的節點是全文、徵求意見或下一輪審議，生效時間仍待法定程序。[1][2][3][4]', citations: [1, 2, 3, 4] },
+    ],
+    sources: chinaAiLawSources,
+  },
+  {
+    id: 'singapore-megaspeed-server-charges-2026-12-28',
+    image: '/news/singapore-megaspeed-server-charges.png',
+    imageAlt: '物流倉庫的檢驗桌上放著一台伺服器，後方排列運輸箱',
+    category: 'AI 晶片供應鏈與司法',
+    title: '新加坡起訴 Megaspeed，兩項控罪涉及 576 台 NVIDIA 晶片伺服器',
+    summary: '新加坡警方 12 月 28 日公布，Megaspeed 被控串謀轉移 576 台含 NVIDIA 晶片的伺服器，設備估值約 1.6184 億美元。這是新加坡一案的指控，法院尚未裁判，與美國另案須分別核對。',
+    publishedAt: '2026-12-28 21:43',
+    updatedAt: '2026-12-28 21:43',
+    tags: ['Megaspeed', 'NVIDIA', '新加坡', '伺服器', '出口管制'],
+    verified: true,
+    evidenceLevel: '官方確認',
+    evidenceNote: '警方、Reuters、美聯社與 CNA 可交叉核對控罪及程序。法律責任、去向及其他當事方的責任以各案後續裁判為準。',
+    body: [
+      { heading: '共同確認的事實', text: '新加坡警方表示，Megaspeed International 於 12 月 28 日面對兩項刑事控罪，是相關調查中第七家被起訴的公司。警方指控它與 Aperia International 串謀，將 576 台含 NVIDIA 晶片的伺服器非法轉給 Superphi，估值約 1.6184 億美元。CNA 此前查閱法院紀錄，核對兩項控罪均涉及涉嫌犯罪所得的移轉。[1][2][3][4]', citations: [1, 2, 3, 4] },
+      { heading: '本地起訴與美國另案', text: '美聯社將新加坡的犯罪所得控罪與美方的出口管制調查分開，並指出 Megaspeed 在其所述美國案件中未被起訴。Reuters 報導 Megaspeed 的律師拒絕評論。美聯社報導新加坡案押後到 2 月 22 日。最終用途、設備型號與跨境流向不能只從此次起訴推斷。[1][2][3]', citations: [1, 2, 3] },
+      { heading: '綜合判讀', text: '警方把調查從採購聲明延伸到後續交易及設備移轉。對供應商與設備買方，查核時要把採購單、實際設備序號、交付簽收及後續控制方對在一起。2 月 22 日是下一個已報導的程序日期，企業仍應分別追蹤法院資料與主管機關公告。[1][2][3][4]', citations: [1, 2, 3, 4] },
+    ],
+    sources: megaspeedChargeSources,
+  },
+  {
+    id: 'mistral-vibe-sandbox-disclosure-2026-12-28',
+    image: '/news/mistral-vibe-sandbox-disclosure.png',
+    imageAlt: '藍紫色機房中，一個琥珀色玻璃工作空間獨立放置',
+    category: '企業 AI 與資安',
+    title: 'Mistral 確認部分 Vibe 雲端工作區遭未授權存取，公開說明資料暴露範圍',
+    summary: 'Mistral 向媒體確認，11 月 3 日及 4 日建立且事發時運行的部分 Vibe 雲端工作區受到影響。公司稱已撤銷失竊的系統憑證，並通知受影響客戶，但無法確定各工作區究竟哪些資料被複製。',
+    publishedAt: '2026-12-28 21:43',
+    updatedAt: '2026-12-28 21:43',
+    tags: ['Mistral AI', 'Vibe', '企業資安', '雲端工作區'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote: 'Reuters 與 AFP 取得公司公開回覆，Actu.ai 具名整理通知與受影響範圍。事件本身在 11 月，12 月 24 日已通知客戶，本次更新點是 12 月 27 日對外確認。',
+    body: [
+      { heading: '共同確認的事實', text: 'Mistral 於 12 月 27 日向媒體確認，未經授權的第三方進入部分 Vibe 雲端工作區。公司稱在數小時內控制事態、撤銷失竊的系統憑證、停用受影響環境並直接通知客戶。AFP 與 Actu.ai 取得的細節將範圍限於 11 月 3 日及 4 日建立、當時仍在運行的部分沙箱，客戶通知日期為 12 月 24 日。[1][2][3]', citations: [1, 2, 3] },
+      { heading: '確定的存取與仍待釐清的資料外流', text: '通知列出原始碼、上傳檔案、工作階段內容及部分憑證可能暴露，取決於當時各工作區實際接入的服務及檔案。AFP 的補充說明和專業媒體對通知的分析都指出，Mistral 無法逐一確認被複製的內容。公開回覆也未列出受影響客戶的總數。[1][2][3]', citations: [1, 2, 3] },
+      { heading: '綜合判讀', text: '對收到通知的企業，承包商也可能使用同一工作區，應由資安與開發團隊共同查閱當時的專案、連接與存取資料，替換可能暴露的憑證並檢查相關日誌。後續關鍵在於供應商能否提供更精確的受影響清單、調查時序，以及能協助客戶釐清下游影響的紀錄。[1][2][3]', citations: [1, 2, 3] },
+    ],
+    sources: mistralVibeDisclosureSources,
+  },
   {
     id: 'ling-33-flash-open-weights-2026-12-26',
     image: '/news/ling-33-flash-open-weights.png',
@@ -12534,6 +12645,77 @@ export const articles: Article[] = [
 
 export const calendarEvents = [
   {
+    id: 313,
+    date: '2026-12-28',
+    endDate: '2026-12-31',
+    title: '中國《人工智能法》草案提請初次審議',
+    type: 'AI 治理與法規',
+    company: '全國人大常委會',
+    status: '已確認',
+    format: '12 月 28 日送審／常委會會期至 31 日，草案適用範圍與生效時程仍待後續程序',
+    source: chinaAiLawSources[0].url,
+  },
+  {
+    id: 314,
+    date: '2026-12-28',
+    title: '新加坡起訴 Megaspeed 涉嫌移轉 NVIDIA 晶片伺服器',
+    type: 'AI 晶片與司法',
+    company: 'Singapore Police Force／Megaspeed International',
+    status: '已確認',
+    format: '兩項控罪，涉及 576 台伺服器／調查仍在進行',
+    source: megaspeedChargeSources[0].url,
+  },
+  {
+    id: 315,
+    date: '2026-12-27',
+    title: '川普改稱不簽署 S.6088 並讓法案繼續程序',
+    type: 'AI 晶片與出口管制',
+    company: '美國白宮／美國國會',
+    status: '已確認',
+    format: '日期為美東時間／總統改變 12 月 24 日擬簽署的公開說法，成法仍取決於憲法程序',
+    source: usChipNoSignatureSources[2].url,
+  },
+  {
+    id: 316,
+    date: '2026-12-27',
+    title: 'Mistral 對外確認部分 Vibe 工作區的資安事件',
+    type: '企業 AI 與資安',
+    company: 'Mistral AI',
+    status: '已確認',
+    format: '原事件涉及 11 月初建立的部分工作區／12 月 24 日通知客戶，27 日對外確認',
+    source: mistralVibeDisclosureSources[0].url,
+  },
+  {
+    id: 317,
+    date: '2026-12-27',
+    title: 'SK hynix 宣布 8 層 32GB HBM4E 開始量產',
+    type: 'AI 供應鏈與記憶體',
+    company: 'SK hynix',
+    status: '已確認',
+    format: '公司宣布完成研發並啟動生產／量產件仍須依客戶時程完成驗證與交付',
+    source: 'https://news.skhynix.com/en/mass-production-hbm4e/',
+  },
+  {
+    id: 318,
+    date: '2027-01-01',
+    title: 'S.6088 預計在未經總統簽署下成法',
+    type: 'AI 晶片與出口管制',
+    company: '美國國會',
+    status: '預計',
+    format: '美聯社報導的成法日／以正式法律紀錄與各條文實施時程為準',
+    source: usChipNoSignatureSources[3].url,
+  },
+  {
+    id: 319,
+    date: '2027-02-22',
+    title: 'Megaspeed 伺服器移轉案預計再開庭',
+    type: 'AI 晶片與司法',
+    company: '新加坡法院／Megaspeed International',
+    status: '預計',
+    format: '美聯社報導案件押後至此日／以法院之後公布的排程為準',
+    source: megaspeedChargeSources[1].url,
+  },
+  {
     id: 310,
     date: '2026-12-26',
     title: '螞蟻公布 Ling‑3.3‑flash，百靈平台 API 上線',
@@ -12550,7 +12732,7 @@ export const calendarEvents = [
     type: 'AI 晶片與出口管制',
     company: '中國商務部／美國白宮',
     status: '已確認',
-    format: '美國總統於 12 月 24 日公開表示將簽署；中國商務部 25 日反對並表示可能採取反制／仍待正式簽署及具體實施措施',
+    format: '美國總統 12 月 24 日公開表示將簽署，中國商務部 25 日反對／總統 27 日改稱不簽署並讓法案往前走，見後續日曆節點',
     source: 'https://www.mofcom.gov.cn/syxwfb/art/2026/art_9c02d085f8f9496fbd75a9a66b6f3790.html',
   },
   {
@@ -16381,6 +16563,72 @@ export const dailyBriefing20261215 = {
 };
 
 export const dailyBriefing = {
+  date: '2026 年 12 月 28 日',
+  updatedAt: '21:43',
+  readingMinutes: 5,
+  title: '從晶片交付到模型服務，四則消息指向同一件事：誰能使用、誰負責',
+  summary: '12 月 27 日 21:43 至 12 月 28 日 21:43（台北時間），美國總統改變晶片管制法案立場、中國 AI 草案首審、新加坡起訴 Megaspeed，以及 Mistral 公開確認 Vibe 工作區資安事件，四件進展通過查證門檻。',
+  lead: '買下伺服器、開通算力和讓 AI 讀取公司資料，是部署專案的三個不同決定。今日四則消息把它們放在同一張供應鏈上：硬體從哪裡交付、模型服務在何地提供，以及企業能否在出事時查明哪些人或服務曾經存取資料。[1][4][7][12][16]',
+  sections: [
+    {
+      heading: '今日全貌：兩部法案處在不同程序',
+      paragraphs: [
+        {
+          text: '川普在美東 12 月 27 日表示會讓 S.6088 往前走，但不會簽署，與三天前公開說法不同。該法案已有國會登錄本。憲法允許總統在法定期限內不退回法案時讓它成法，休會妨礙退回時另有例外。美聯社報導預計 1 月 1 日成法。對亞洲工具和晶片業者，既有許可怎麼轉換、哪些義務何時開始，還要分別讀正式紀錄、條文和後續實施文件。中國商務部先前表示反對，具體措施仍待可核對公告。',
+          citations: [1, 2, 3, 4, 5, 6],
+        },
+        {
+          text: '中國方面，12 月 28 日已進到第一次審議。《人工智能法》草案的公開概要有六章 81 條，提出 AI 分級分類、全生命週期安全以及「關鍵 AI」特別規範。第一財經記錄學者對綜合立法的分歧，The Next Web 則把草案和當前分項規章放在一起看。與美國聚焦晶片及相關運算供給的法案相比，中國此次送審關係到研發、部署及下游應用各環節如何分工。正式義務需待草案全文和後續審議。',
+          citations: [1, 7, 8, 9, 10, 11],
+        },
+      ],
+    },
+    {
+      heading: '消息關聯：設備既有買方，也有實際控制方',
+      paragraphs: [
+        {
+          text: '新加坡警方公布 Megaspeed 面對兩項控罪，指其串謀移轉 576 台配有 NVIDIA 晶片的伺服器，估值約 1.6184 億美元。CNA 先前已從法院資料核對控罪類型，Reuters 尋求律師與相關公司回應，美聯社也指出這次起訴與美國另案的範圍不同。法院尚未裁判。案件與美國法案會被一起討論，原因是兩者都牽涉硬體交付後的控制，但本地刑事控罪、另一司法管轄區的調查和新法都各自有法律依據。',
+          citations: [1, 12, 13, 14, 15],
+        },
+        {
+          text: '同一批設備可能經過組裝商、經銷商、物流商與資料中心，租用算力的客戶還可能在另一地。企業若只留買賣雙方名稱，就很難回答交付後由誰控制。對受影響供應鏈，保存設備序號、最終使用聲明、轉售或遷移的核准資料，以及託管服務使用人，是後續審查時可用來核對流程的一組紀錄。具體法律要求仍須依交易地、產品與判定日期逐項確認。',
+          citations: [1, 3, 4, 12, 13, 14],
+        },
+      ],
+    },
+    {
+      heading: '企業影響：雲端開發要能追溯資料和存取權',
+      paragraphs: [
+        {
+          text: 'Mistral 向媒體確認，11 月初建立且事發時仍在運行的部分 Vibe 沙箱受到未授權存取。公司表示已停用環境、撤銷失竊的系統憑證及直接通知受影響用戶。通知與直接回覆同時揭露一個限制：各沙箱可能包含程式碼、上傳檔案、對話或憑證，公司無法逐一確定哪些內容被複製。企業要先看當時接入的是哪個專案、測試或正式服務，以及哪些憑證和資料曾放入工作區。',
+          citations: [16, 17, 18],
+        },
+        {
+          text: '這裡的取捨也與跨境部署相通。集中式工作區方便共同開發，企業需要事先知道連接授權是否夠細、誰能撤銷權限、工作結束時能否取得紀錄。若同一供應商可存取數個專案，受影響清單就決定排查成本。這些能力可以寫成採購的驗收條件，與晶片或雲端租約中有關追蹤、轉移和稽核的要求一併評估。',
+          citations: [1, 7, 9, 12, 16, 17, 18],
+        },
+      ],
+    },
+    {
+      heading: '未確定處與後續觀察',
+      paragraphs: [
+        {
+          text: '近期看四個節點。美國以正式成法紀錄及主管機關文件核對日期和許可；中國等草案全文、意見徵集或下一輪審議，確認「關鍵 AI」的門檻；新加坡等 2 月 22 日排程與後續法院資料；Vibe 等公司公布更細的工作區範圍、調查資料和用戶通知。這四項進展會分別改變合約條件、部署設計、交易查核及事件應變。',
+          citations: [1, 2, 4, 7, 8, 10, 12, 13, 16, 17, 18],
+        },
+      ],
+    },
+  ],
+  conclusion: '從交付硬體到讓 AI 讀取公司資料，企業可以用同一套問題查核證據：誰取得控制權、紀錄能追到哪裡、發生異常誰能撤銷權限。把這些問題寫進驗收和契約，後續公布的法規、法院資料或供應商調查才有能逐項對照的基準。[1][7][12][16][17][18]',
+  sources: [
+    ...usChipNoSignatureSources,
+    ...chinaAiLawSources,
+    ...megaspeedChargeSources,
+    ...mistralVibeDisclosureSources,
+  ].map(({ name, title, url, type }, index) => ({ id: index + 1, name, title, url, type })),
+};
+
+export const dailyBriefing20261227 = {
   date: '2026 年 12 月 27 日',
   updatedAt: '09:03',
   readingMinutes: 4,
