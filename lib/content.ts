@@ -68,6 +68,107 @@ const ling33FlashSources: Source[] = [
 
 export const articles: Article[] = [
   {
+    "id": "korea-pipc-agentic-privacy-2026-12-28",
+    "image": "/news/korea-pipc-agentic-privacy.png",
+    "imageAlt": "暖色背景上排列多個彩色玻璃資料格，其中一格只放出一顆玻璃珠",
+    "category": "AI 代理與個資治理",
+    "title": "南韓發布 AI 代理個資指引，要求企業釐清權責、資料流向與記憶控制",
+    "summary": "南韓個人資料保護委員會同時發布新指引和更新風險管理模型，界定代理為用戶訂房、購物等工作時，如何適用既有資料保護義務。",
+    "tags": [
+      "南韓 PIPC",
+      "AI 代理",
+      "個人資料",
+      "代理記憶",
+      "資料最小化"
+    ],
+    "evidenceLevel": "官方確認",
+    "evidenceNote": "PIPC 正式公告及附件確認指引；Yonhap 與 Edaily 整理責任與實務場景，iNews24 的現場問答提供境外業者與後續檢查說明。",
+    "body": [
+      {
+        "heading": "共同確認的事實",
+        "text": "南韓個人資料保護委員會（PIPC）12 月 28 日發布 AI 代理個人資料處理指引，同日更新 AI 隱私風險管理模型。新指引將使用者指派任務後的讀取、傳送、儲存及刪除逐段對照既有個資法。服務若串接模型、平台和外部工具，應按各方實際處理角色釐清責任；代理自動執行仍涉及營運者的資料保護義務。[1][2][3]",
+        "citations": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "heading": "訂房場景顯示授權範圍與長期記憶的差異",
+        "text": "PIPC 說明，處理完成指定訂房所需的個資，可能以履行契約為依據；向外部傳輸資料仍要另外核對目的關聯、可預見性及法定要件。Edaily 以訂房資料送錯為例，說明義務如何沿著蒐集到刪除的流程判定。主管機關也提出讓使用者查閱、更正或刪除代理記憶，並在高影響動作前保留人為介入機制。[1][2][3]",
+        "citations": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "heading": "境外服務與稽核方式",
+        "text": "iNews24 的說明會問答記錄，PIPC 表示以南韓居民為服務對象的境外業者，同樣落在適用範圍，主管機關可視情況檢查。Yonhap 另報導，使用者若故意指示代理違法處理個資，個案責任也可能改變。各方角色、操作與移轉紀錄因而影響事故發生後的責任判斷。[1][2][4]",
+        "citations": [
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "heading": "綜合判讀",
+        "text": "對部署代理的企業，指引將個資規則落到可以驗收的產品行為。用同一個訂房場景驗證哪些資料被讀取、傳給哪一個供應商、留在記憶多久，以及使用者能否撤回，會比只看隱私聲明更容易發現落差。後續觀察主管機關如何審查境外服務和多供應商責任。[1][2][3][4]",
+        "citations": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": 1,
+        "name": "南韓個人資料保護委員會（PIPC）",
+        "type": "官方公告",
+        "title": "에이전트에 일 맡겨도 내 개인정보는 안전하게 개인정보위, ｢에이전틱 AI 개인정보 처리 안내서｣ 발간",
+        "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12762",
+        "date": "2026-12-28",
+        "reliability": "第一手官方來源",
+        "reliabilityNote": "公告及附件列明責任、最低必要資料、對外傳送、記憶與自主執行的判斷標準。"
+      },
+      {
+        "id": 2,
+        "name": "Yonhap News Agency",
+        "type": "新聞",
+        "title": "S. Korea issues guidelines specifying firms' responsibility for protecting user data in AI services",
+        "url": "https://en.yna.co.kr/view/AEN20261228006200315",
+        "date": "2026-12-28",
+        "reliability": "可信媒體",
+        "reliabilityNote": "英文報導核對責任基準，並列出使用者故意指示違法時可能改變責任的情形。"
+      },
+      {
+        "id": 3,
+        "name": "Edaily",
+        "type": "新聞",
+        "title": "AI 비서에 예약 맡기면…\"개인정보 보호는 AI 회사가 책임\"",
+        "url": "https://www1.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02640406645683112",
+        "date": "2026-12-28",
+        "reliability": "可信媒體",
+        "reliabilityNote": "具名記者以訂房傳錯資料的情境，拆解指引中的蒐集、傳送、儲存至刪除。"
+      },
+      {
+        "id": 4,
+        "name": "iNews24",
+        "type": "新聞",
+        "title": "[일문일답] 개보위 \"피클·메타에도 안내서 적용⋯필요시 실태점검\"",
+        "url": "https://app.inews24.com/v/9992496",
+        "date": "2026-12-28",
+        "reliability": "可信媒體",
+        "reliabilityNote": "現場問答核對境外營運者適用方式、可能的檢查及主管機關對後續立法的說明。"
+      }
+    ],
+    "publishedAt": "2026-12-29 09:03",
+    "updatedAt": "2026-12-29 09:03",
+    "verified": true
+  },
+  {
     id: 'us-chip-export-no-signature-2026-12-28',
     image: '/news/us-chip-export-no-signature.png',
     imageAlt: '未署名的文件旁放著鋼筆與一枚藍金色晶片',
@@ -12645,6 +12746,58 @@ export const articles: Article[] = [
 
 export const calendarEvents = [
   {
+    "id": 320,
+    "date": "2026-12-28",
+    "title": "南韓 PIPC 發布 AI 代理個資處理指引",
+    "type": "AI 代理與個資治理",
+    "company": "南韓個人資料保護委員會（PIPC）",
+    "status": "已確認",
+    "format": "同日更新 AI 隱私風險管理模型／依既有個資法釐清角色、傳送、記憶與控制",
+    "source": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12762"
+  },
+  {
+    "id": 321,
+    "date": "2026-12-29",
+    "title": "中國對部分腿足式機器人相關產品的出口管制生效",
+    "type": "機器人與出口規則",
+    "company": "中國商務部／海關總署",
+    "status": "已確認",
+    "format": "第 63 號公告所列的生效日／適用範圍以正式公告為準",
+    "source": "https://english.mofcom.gov.cn/News/SpokesmansRemarks/art/2026/art_8d1240fdfc29472fbb6745a63ffeaee5.html"
+  },
+  {
+    "id": 322,
+    "date": "2027-01-12",
+    "title": "燧原科技臨時股東會審議騰訊關係人採購案",
+    "type": "AI 晶片與公司治理",
+    "company": "燧原科技",
+    "status": "已確認",
+    "format": "公司公告於上海 14:00 開會表決，補充協議與 2027 關係人交易額度待股東會審議",
+    "source": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225747808.PDF"
+  },
+  {
+    "id": 323,
+    "date": "2027-06-21",
+    "endDate": "2027-06-22",
+    "title": "2027 日內瓦人工智慧峰會",
+    "type": "AI 國際治理",
+    "company": "瑞士聯邦政府",
+    "status": "已確認",
+    "format": "瑞士日內瓦，邀請制／與 6 月 21 至 24 日的 ITU AI for Good 為不同活動",
+    "source": "https://genevaaisummit.swiss/"
+  },
+  {
+    "id": 324,
+    "date": "2027-06-21",
+    "endDate": "2027-06-24",
+    "title": "ITU AI for Good Global Summit 2027",
+    "type": "AI 產業與國際合作",
+    "company": "International Telecommunication Union",
+    "status": "已確認",
+    "format": "瑞士日內瓦 Palexpo／6 月 23 至 24 日為主議程",
+    "source": "https://2027summit.aiforgood.itu.int/faqs?category=event-venue"
+  },
+  {
     id: 313,
     date: '2026-12-28',
     endDate: '2026-12-31',
@@ -16562,7 +16715,83 @@ export const dailyBriefing20261215 = {
   ],
 };
 
+const december29BriefingSourceUrls = new Set([
+  "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+  "https://www.streetinsider.com/Reuters/Trump%2Bsays%2Bhe%2Bwill%2Blet%2Bexport-control%2Bbill%2Bbecome%2Blaw%2Bwithout%2Bhis%2Bsignature/27514938.html",
+  "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill",
+  "https://apnews.com/article/trump-china-chips-ai-controls-46ae492ad0c609810f270a41f8b913cd",
+  "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct",
+  "https://www.investing.com/news/stock-market-news/singapore-prosecutors-charge-megaspeed-in-case-linked-to-nvidia-chips-5104264",
+  "https://apnews.com/article/singapore-megaspeed-charges-nvidia-chips-transfers-98d10c6a918aaebd940a7efabb7768c2",
+  "https://www.news.cn/20261228/f895464153e04f6c82c9b9446caace8a/c.html",
+  "https://m.yicai.com/news/103510407.html",
+  "https://npcobserver.com/2026/12/23/china-npc-ai-criminal-procedure-finance-pricing-teaher-highway-law/",
+  "https://www.bjnews.com.cn/detail/1798104896129943.html",
+  "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12762",
+  "https://en.yna.co.kr/view/AEN20261228006200315",
+  "https://www1.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02640406645683112",
+  "https://app.inews24.com/v/9992496",
+]);
+
 export const dailyBriefing = {
+  date: "2026 年 12 月 29 日",
+  updatedAt: "09:03",
+  readingMinutes: 5,
+  title: "晶片管制走向成法，AI 代理也必須交代資料流向",
+  summary: "本期查證窗口為台北時間 12 月 28 日 09:03 至 12 月 29 日 09:03。川普改稱會讓晶片出口管制法案在未簽署下成法，新加坡起訴 Megaspeed，中國全面性 AI 法案初審，南韓則發布代理個資指引。",
+  lead: "四則消息都涉及企業如何證明控制仍然有效。晶片跨越銷售商、資料中心與設備維護商，使用者資料則會在模型、代理與外部工具之間移動。美、新、中、韓的措施處於不同程序階段，企業能先把各環節的責任、證據和待決日期寫清楚。[1][4][5][8][12]",
+  sections: [
+    {
+      heading: "今日全貌",
+      paragraphs: [
+        {"text": "美東 12 月 27 日，川普改稱不會簽署出口管制現代化法案 S.6088，將讓程序繼續。Reuters 與 Axios 核對公開表態，GPO 登錄本可查現有條文；美聯社報導預計 1 月 1 日成法。總統表態與各項生效安排應分開登錄，因為不同條款分別涉及許可審查、國會通知、後續追蹤規則與盟友設備政策。", "citations": [1, 2, 3, 4]},
+        {"text": "新加坡警方同日公布 Megaspeed 被控兩項罪名，涉及 576 台裝有 NVIDIA 晶片的伺服器，警方估值約 1.6184 億美元。Reuters 查閱法庭文件並向公司律師求證，AP 補充美國另案與新加坡延庭進度。新加坡控罪針對涉嫌移轉犯罪所得，檢方仍須證明指控，最終流向也由證據認定。", "citations": [5, 6, 7]},
+        {"text": "中國全國人大常委會開始初審 AI 法草案；已披露的六章 81 條包括風險分級、全生命週期安全治理與關鍵 AI 特別規定。南韓主管機關同日發出代理個資指引，從現有個資法出發，說明代理代訂行程或購物時，企業如何處理必要資料、對外傳送與使用者記憶。", "citations": [8, 9, 10, 11, 12, 13, 14, 15]},
+      ],
+    },
+    {
+      heading: "消息關聯與產業影響",
+      paragraphs: [
+        {"text": "美國法案關心出口後的設備掌握能力，新加坡案件凸顯交易經過數個主體後，需要重建採購、移轉與交付的證據。對台灣晶片與設備供應商，日常交付可能牽涉境外客戶、設備維護、備品與轉手限制。若美國後續要求盟友加強設備控制，同一項服務還要對照所在國的實施規則和適用例外。AP 列出的荷、日供應鏈情境屬分析與預期，應以當地規則與許可文件核實。", "citations": [1, 2, 4, 5, 6, 7]},
+        {"text": "中國與南韓的文件反映兩種已走到不同階段的治理作法。中國初審試圖把部分分散的規範放進全國性框架，第一財經列出學界對統一規則與技術變化速度的不同看法。南韓已公布可以拿來檢視產品流程的指引，並在說明會指出服務當地居民的境外業者也在適用範圍。跨境服務因而需要分國家、分角色梳理合約與使用者控制。", "citations": [8, 9, 10, 11, 12, 14, 15]},
+        {"text": "用代理代訂旅館來測，系統可能讀取行事曆，在核對日期後傳送姓名與聯絡資料，最後保留訂單。各步驟涉及不同資料用途。企業可以讓使用者檢視哪些資料被讀取、誰會收到、記憶留多久，以及能否更正或刪除。營運端則要能在發生錯送時指出哪一方接收資料、負責停止處理與聯絡用戶。", "citations": [12, 13, 14, 15]},
+      ],
+    },
+    {
+      heading: "未確定處與後續觀察",
+      paragraphs: [
+        {"text": "晶片線先查 S.6088 的正式成法登錄、執行機關文件與盟友回應，並追蹤 Megaspeed 預定 2 月 22 日的後續庭期。中國方面留意草案全文、公開徵詢及關鍵 AI 定義；南韓方面看主管機關是否公布實態檢查、跨境移轉或多方分工案例。能否從日常紀錄核對交易和資料流，會直接影響企業回應這些程序的速度。", "citations": [1, 4, 5, 6, 7, 8, 10, 12, 15]},
+      ],
+    },
+  ],
+  conclusion: "這四件事可落在三份能持續更新的工作紀錄：設備的持有與流向、代理的資料與權限、各地規則的程序與期限。逐筆保存來源，可以在法規成形或調查推進時調整合約與產品，並交代每項判定根據。[1][5][8][12]",
+  sources: [
+    {"id": 1, "name": "U.S. Government Publishing Office", "title": "S. 6088 – Export Controls Modernization Act of 2026 (Enrolled Bill)", "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm", "type": "官方公告"},
+    {"id": 2, "name": "Reuters（StreetInsider 刊載）", "title": "Trump will not sign China AI chip bill but will let it become law", "url": "https://www.streetinsider.com/Reuters/Trump%2Bsays%2Bhe%2Bwill%2Blet%2Bexport-control%2Bbill%2Bbecome%2Blaw%2Bwithout%2Bhis%2Bsignature/27514938.html", "type": "新聞"},
+    {"id": 3, "name": "Axios", "title": "Trump says he'll let chip export bill \"move forward\" but won't sign it", "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill", "type": "新聞"},
+    {"id": 4, "name": "Associated Press", "title": "What to know about how new US chip export curbs would impact China and the world", "url": "https://apnews.com/article/trump-china-chips-ai-controls-46ae492ad0c609810f270a41f8b913cd", "type": "新聞"},
+    {"id": 5, "name": "Singapore Police Force", "title": "Megaspeed International Pte Ltd Charged For Conspiring To Illegally Transfer Servers Containing Nvidia Chips, Which Were Benefits Of Criminal Conduct", "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct", "type": "官方公告"},
+    {"id": 6, "name": "Reuters（Investing.com 刊載）", "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips", "url": "https://www.investing.com/news/stock-market-news/singapore-prosecutors-charge-megaspeed-in-case-linked-to-nvidia-chips-5104264", "type": "新聞"},
+    {"id": 7, "name": "Associated Press", "title": "Singapore charges Megaspeed in widening Nvidia chip probe", "url": "https://apnews.com/article/singapore-megaspeed-charges-nvidia-chips-transfers-98d10c6a918aaebd940a7efabb7768c2", "type": "新聞"},
+    {"id": 8, "name": "新華社", "title": "人大常委会丨人工智能法草案提请全国人大常委会会议初次审议", "url": "https://www.news.cn/20261228/f895464153e04f6c82c9b9446caace8a/c.html", "type": "新聞"},
+    {"id": 9, "name": "第一財經", "title": "人工智能法草案提请审议，如何促发展、强治理", "url": "https://m.yicai.com/news/103510407.html", "type": "新聞"},
+    {"id": 10, "name": "NPC Observer", "title": "NPCSC Session Watch: AI, Criminal Procedure, Price Wars, Expressway Tolls, Teachers & Financial Regulation", "url": "https://npcobserver.com/2026/12/23/china-npc-ai-criminal-procedure-finance-pricing-teaher-highway-law/", "type": "研究"},
+    {"id": 11, "name": "新京報", "title": "全国人大常委会会议12月28日起举行，拟审议人工智能法草案等", "url": "https://www.bjnews.com.cn/detail/1798104896129943.html", "type": "新聞"},
+    {"id": 12, "name": "南韓個人資料保護委員會（PIPC）", "title": "에이전트에 일 맡겨도 내 개인정보는 안전하게 개인정보위, ｢에이전틱 AI 개인정보 처리 안내서｣ 발간", "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12762", "type": "官方公告"},
+    {"id": 13, "name": "Yonhap News Agency", "title": "S. Korea issues guidelines specifying firms' responsibility for protecting user data in AI services", "url": "https://en.yna.co.kr/view/AEN20261228006200315", "type": "新聞"},
+    {"id": 14, "name": "Edaily", "title": "AI 비서에 예약 맡기면…\"개인정보 보호는 AI 회사가 책임\"", "url": "https://www1.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02640406645683112", "type": "新聞"},
+    {"id": 15, "name": "iNews24", "title": "[일문일답] 개보위 \"피클·메타에도 안내서 적용⋯필요시 실태점검\"", "url": "https://app.inews24.com/v/9992496", "type": "新聞"},
+    ...[
+      ...usChipNoSignatureSources,
+      ...megaspeedChargeSources,
+      ...chinaAiLawSources,
+    ]
+      .filter(({ url }) => !december29BriefingSourceUrls.has(url))
+      .map(({ name, title, url, type }, index) => ({ id: index + 16, name, title, url, type })),
+  ],
+};
+
+export const dailyBriefing20261228 = {
   date: '2026 年 12 月 28 日',
   updatedAt: '21:43',
   readingMinutes: 5,
