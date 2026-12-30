@@ -2215,3 +2215,25 @@
 - **Mistral Vibe 事件**。AFP 原始公開報導在巴黎時間 12 月 27 日傍晚，即台北時間 12 月 28 日凌晨。窗口內另有專業媒體跟進，沒有核實新的事件範圍或公司處置節點，沿用前一期紀錄。[AFP／TV5MONDE](https://information.tv5monde.com/economie/incident-de-securite-en-novembre-chez-mistral-qui-depuis-renforce-sa-plateforme-2850529) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/)
 - **開放模型與年度評論**。Agent‑Venus 模型卡與 Neutrino‑2 報導的原始公開紀錄早於窗口，後續彙整未帶來三條可獨立查證的新事件資料。Tencent Hypa 線索未取得三條獨立的同版本資料。AI 亞洲市場與年度趨勢評論作為背景追蹤。[Agent‑Venus 模型卡](https://huggingface.co/inclusionAI/Agent-Venus-125BA6B/blob/main/README.md) · [Tom’s Hardware](https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops)
 - **AI 日曆**。保留歷史，複核 2026-07-02 至 2027-06-27 資料。以 PIPC、法院案情報導、主管機關與主辦方資料處理新增節點，保留 S.6088 成法與 Megaspeed 後續庭期的預計狀態。查核 CES 1 月 6–9 日、NIST 意見期 2 月 8 日、AAAI 2 月 16–23 日、MWC 3 月 1–4 日、GTC 3 月 15–18 日、ICLR 4 月 26–30 日、USENIX SAIS 6 月 7–8 日、CVPR 6 月 20–24 日；截至本期未見上述日期變動。新增 6 月 21–22 日瑞士聯邦舉辦的日內瓦峰會，以及 ITU 主辦、6 月 21–24 日在 Palexpo 舉行的 AI for Good 全球峰會。未新增傳聞型節點。[NIST](https://www.nist.gov/itl/si-risk-management-framework/si-risk-management-framework-engage) · [CVPR](https://cvpr.thecvf.com/Conferences/2027/Dates) · [Geneva AI Summit](https://genevaaisummit.swiss/) · [ITU](https://2027summit.aiforgood.itu.int/faqs?category=event-venue)
+
+## 2026-12-30 檢查（09:03 CST）
+
+研究窗口為 2026-12-29 09:03 至 2026-12-30 09:03（台北時間）。查閱政府與監管公告、公司發布、國際通訊社、具名科技／產業媒體、技術文件及具名開發者線索。同一公司或同一通訊社的多版本只算一條證據鏈。五件更新通過門檻：美國眾議院排定五位 AI 執行長聽證、Google 公開 Gemini 測試環境事故、Anthropic 補述 Claude 反濫用試驗、摩爾線程發表新 GPU，以及 Robbyant 公開 A 輪。五篇合計 20 筆免費來源，收於當日日報。
+
+### 僅列日曆或仍待查
+
+- **南韓人形機器人安全指引**：跨部會公報標記 12 月 29 日韓國 06:00 發布，即台北 05:00，早於本期窗口。Korea Times、Korea Herald 和 Maeil Business 的報導可核對，列為已確認日曆項。2027 年 1 月企業說明會只公布月份，保留在說明欄。原文：https://www.motir.go.kr/attach/down/e258a4a9a6760923ac9cd310f7a71e4c/26a7c941c4cdadda36b92b2317e3e63e
+- **英國 FCA 代理投資調查**：FCA 公告的機構與樣本可核，Reuters 在本期窗口起點前已刊出；中央社較晚的報導主要依 Reuters，故只補入日曆。來源：https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf 、https://www.investing.com/news/stock-market-news/uk-watchdog-tells-consumers-not-to-share-bank-details-with-ai-agents-5105520
+- **Codex Cloud iPhone／iPad 預覽**：核對 OpenAI 開發者社群公告與使用者回報，原始消息日期為 12 月 28 日。待查正式文件、方案限制和獨立測試。來源：https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446 、https://github.com/openai/codex/issues/71450
+- **騰訊 Chatterfly HarmonyOS 版**：目前訊息主要回溯至 HarmonyOS 開發者帳號，其他報導重述同一路線；未達三條證據鏈。待查商店正式上架項、語音資料處理及獨立跨平台測試。來源：https://aicronaca.it/en/news/tencent-porta-chatterfly-su-harmonyos-l-assistente-vocale-ai-entra-nell-.html 、https://www.itbear.com.cn/html/2026-12/1647647.html
+- **Kimi K3.2 Flash、Agent-Venus、Meta Stem Fission**：本期彙整頁混合早前的正式發布、API 上線與第三方測試。已確認 Agent-Venus 的原始權重與 Stem Fission 論文早於窗口；Kimi K3.2 Flash 應區分 12 月下旬首發與 28 日 API 的後續開放，暫不重發。來源：https://cellcog.ai/blog/kimi-k3-2-flash/ 、https://www.inclusion-ai.org/Agent-Venus/expanded/index.html 、https://rits.shanghai.nyu.edu/news/
+- **美股市場觀察、Intel 中國 GPU 承諾、NVIDIA 測試部門重整**：市場漲跌報導未能切出 AI 個別事件的影響；Intel 主要報導 12 月 22 日已公開，NVIDIA 當日線索以單一具名媒體引述為主。
+- **其他產品與研究線索**：AWS 與 OpenAI 的 Bedrock Managed Agents 預覽有較早的第一手公開文件；Rhine AI Basil 等研究線索缺乏三個獨立實質來源。未納入日報。
+
+### AI 日曆核對
+
+- 固定範圍為 2026-07-03 至 2027-06-28。保存全庫歷史，核對在此範圍內的節點與狀態，並針對即將到來及仍待確認的排程查閱原文、主辦單位與相關報導。
+- 補上五件已發生進展、2 月 9 日聽證、南韓指引、FCA 調查，以及 Google Cloud Next、Confidential Computing Summit、COMPUTEX、ISC、Databricks Data + AI Summit 和 6 月 1 日的兩款 OpenAI API 停用時程。
+- 根據參院公開排程及當日報導，將 Lutnick 12 月 17 日的節點從預計閉門訪談更新為已舉行的公開聽證。來源：https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/ 、https://www.investing.com/news/stock-market-news/four-takeaways-from-commerce-secretary-lutnicks-testimony-on-nvidia-5093236
+- 依原始文件補正四個歷史節點：NVIDIA Nemotron 3.5 Decision 於 12 月 15 日上架、歐盟第 50(2) 條對既有系統的過渡期於 12 月 2 日屆滿、AWS Quick Docs 於 11 月 29 日開放申請、LangChain 於 11 月 20 日發表新一波 LangSmith 能力。保留原事件編號。
+- CES、AAAI、MWC、GTC、ICLR、SAIS、CVPR、日內瓦兩個峰會沿用主辦方日期。歐盟 2 月 5 日非正式會議已列於歐洲理事會官網，AI 議程仍為預計；S.6088 完成成法的正式登錄及 Megaspeed 後續開庭仍維持待核。比利時 Farciennes 許可案排程仍為 1 月 7 日。未發現其他足以確認的延期或取消。
