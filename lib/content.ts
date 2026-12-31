@@ -101,7 +101,88 @@ const robbyantSeriesASources: Source[] = [
   { id: 4, name: '中國經營報（東方財富網刊載）', type: '新聞', title: '20余家机构参投 蚂蚁灵波60亿元A轮融资加码“通用大脑”商业化', url: 'https://finance.eastmoney.com/a/202612293966730020.html', date: '2026-12-29', reliability: '可信媒體', reliabilityNote: '原創報導補充產業合作者、既有工作場景與公司內部商業化方向。' },
 ];
 
+const taiwanAiInvestmentSources: Source[] = [
+  { id: 1, name: '經濟部投資審議司', type: '官方公告', title: '經濟部投資審議會第38次會議核准重大投資案件', url: 'https://www.moea.gov.tw/Mns/populace/news/News.aspx?kind=1&menu_id=40&news_id=124980', date: '2026-12-30', reliability: '第一手官方來源', reliabilityNote: '核對核准日、增資方、收款公司、原幣金額及核准用途。' },
+  { id: 2, name: '中央社', type: '新聞', title: '經部：核准輝達增資台灣15億開發商辦　鴻海布局美國越南', url: 'https://www.cna.com.tw/news/afe/202612300269.aspx', date: '2026-12-30', reliability: '可信媒體', reliabilityNote: '具名採訪整理投審會核准事項，交代輝達在台辦公空間與鴻海美越布局。' },
+  { id: 3, name: '經濟日報', type: '新聞', title: '經部通過輝達增資開發商辦 以及啓碁、緯創、鴻海投資美國', url: 'https://money.udn.com/money/story/7307/9971528', date: '2026-12-30', reliability: '可信媒體', reliabilityNote: '獨立編採報導，核對美國投資對象、廠房與研發用途。' },
+  { id: 4, name: '鉅亨網', type: '新聞', title: '非紅供應鏈加速擴張！投審會拍板鴻海、緯創、台達電等大廠對外投資逾459億', url: 'https://news.cnyes.com/news/print/6709370', date: '2026-12-30', reliability: '可信媒體', reliabilityNote: '張韶雯具名報導，比較同批台灣電子業境外配置。總額包含非 AI 專案。' },
+];
+
+const xiaomiRobotics2Sources: Source[] = [
+  { id: 1, name: 'Xiaomi Robotics', type: '技術文件', title: 'Xiaomi-Robotics-2', url: 'https://robotics.xiaomi.com/xiaomi-robotics-2.html', date: '2026-12-30', reliability: '第一手官方來源', reliabilityNote: '小米技術團隊公布模型、測試設計與自家產線展示。工廠數字由小米量測。' },
+  { id: 2, name: 'IT之家', type: '新聞', title: '小米发布 Xiaomi-Robotics-2，汽车产线连续打工 20 小时，还能自己叠衣服', url: 'https://www.ithome.com/1/049/685.htm', date: '2026-12-30', reliability: '可信媒體', reliabilityNote: '汪淼具名報導，列出 48 項真機評測、六種任務與微調對照條件。' },
+  { id: 3, name: 'RoboCasa365', type: '研究', title: 'RoboCasa Leaderboard', url: 'https://robocasa.ai/leaderboard', date: '2026-12-31（查閱）', reliability: '研究或技術來源', reliabilityNote: '獨立維護的仿真榜列出模型及 69.2% 成功率，與小米工廠測試分開解讀。名次會隨版本更新。' },
+  { id: 4, name: '快科技', type: '新聞', title: '小米发布Xiaomi-Robotics-2：国内首个真实场景开箱即用的通用机器人基座模型', url: 'https://news.mydrivers.com/1/1177/1177026.htm', date: '2026-12-30', reliability: '可信媒體', reliabilityNote: '振亭具名技術報導，說明動作解碼、資料來源與產線節拍的關聯。案例數字採小米資料。' },
+];
+
+const qianjueRoboticsFundingSources: Source[] = [
+  { id: 1, name: '蓋世汽車', type: '新聞', title: 'Seeds | 千诀科技完成数亿元B1轮融资', url: 'https://www.gasgoo.com/apps/e060bad9eca91db7f01403fc7120041f/robot/news/70482436-seeds-%E5%8D%83%E8%AF%80%E7%A7%91%E6%8A%80%E5%AE%8C%E6%88%90%E6%95%B0%E4%BA%BF%E5%85%83b1%E8%BD%AE%E8%9E%8D%E8%B5%84/', date: '2026-12-30', reliability: '可信媒體', reliabilityNote: '產業編輯報導核對投資方，並引述營運方副總經理談 API 與硬體整合。' },
+  { id: 2, name: '科創板日報（東方財富網刊載）', type: '新聞', title: '南京千诀科技完成数亿元B1轮融资 南京国资出手', url: 'https://finance.eastmoney.com/a/202612303968271160.html', date: '2026-12-30', reliability: '可信媒體', reliabilityNote: '原創資本報導核對投資者身分，另引產業觀點說明取得實體互動資料的限制。' },
+  { id: 3, name: 'DoNews', type: '新聞', title: '千诀科技完成数亿元B1轮融资', url: 'https://www.donews.com/news/detail/1/6854739.html', date: '2026-12-30', reliability: '可信媒體', reliabilityNote: '楊亮具名報導查核公司宣布的輪次、資金用途與產品路線。適配機種及測試數字屬公司口徑。' },
+  { id: 4, name: '北京市科委、中關村管委會（北京商報）', type: '新聞', title: '千诀科技发布Polibrain预测式世界模型', url: 'https://kw.beijing.gov.cn/xwdt/kcyx/xwdtyqqy/202610/t20261021_4912711.html', date: '2026-10-21', reliability: '可信媒體', reliabilityNote: '魏蔚具名的模型發布報導。用於核對產品與前一輪背景，不計入 B1 融資的三條來源。' },
+];
+
 export const articles: Article[] = [
+  {
+    id: 'taiwan-ai-investment-review-2026-12-30',
+    image: '/news/taiwan-ai-investment-review.png',
+    imageAlt: '伺服器機櫃裝配線與窗外的藍色玻璃辦公大樓示意圖',
+    category: 'AI 供應鏈與投資',
+    title: '投審會准輝達在台增資 15 億元，鴻海、緯創擴充美國 AI 伺服器布局',
+    summary: '投審會同批核准輝達商辦開發資金、鴻海矽谷 AI 機櫃實驗室與新產品導入產線，以及緯創美國 AI 伺服器製造增資。',
+    publishedAt: '2026-12-31 09:03',
+    updatedAt: '2026-12-31 09:03',
+    tags: ['NVIDIA', '鴻海', '緯創', '經濟部', 'AI 伺服器'],
+    verified: true,
+    evidenceLevel: '官方確認',
+    evidenceNote: '投審會公告確認核准項目、金額及用途，中央社、經濟日報及鉅亨網各自報導。核准文件無完工、出貨或客戶承諾。',
+    body: [
+      { heading: '同一次核准的三種資金用途', text: '台灣經濟部 12 月 30 日公布，NVIDIA 可向台灣輝達經典增資新台幣 15 億元，用於商辦大樓土地地上權取得和開發。緯創獲准以 1.5 億美元增資美國子公司，投入 AI 伺服器製造。鴻海獲准透過美國子公司向 Q-EDGE 轉增資 1.88 億美元，用於在矽谷設立 AI 機櫃實驗室及建置新產品導入（NPI）產線。', citations: [1, 2, 3] },
+      { heading: '據點和項目各有分工', text: '經濟日報分列研發及製造用途。鉅亨網把這批核准案放在台廠分散據點的脈絡中，也列出鴻海另外兩筆投入越南伺服器及儲存設備工廠的資金。官方所列八件對外投資合計約 13.88 億美元，其中還包括其他產業。輝達在台商辦案屬僑外投資，金額也另列。', citations: [1, 2, 3, 4] },
+      { heading: '綜合判讀', text: '三筆核准分別對應辦公空間、機櫃驗證與新產品導入、伺服器製造。這些用途可以幫助供應商判讀下一個採購環節。矽谷案可追實驗室和產線啟用，以及機櫃何時完成客戶驗收；緯創案可追設備進駐與量產時程；輝達商辦則要看地上權及開發進度。三者的金額各有用途，現有文件尚無法推算 GPU 產能或新增出貨。', citations: [1, 2, 3, 4] },
+    ],
+    sources: taiwanAiInvestmentSources,
+  },
+  {
+    id: 'xiaomi-robotics-2-2026-12-30',
+    image: '/news/xiaomi-robotics-2.png',
+    imageAlt: '藍色工業工作檯上的兩支機械手臂正對準橘色折疊料箱',
+    category: '具身智慧',
+    title: '小米推出 Xiaomi-Robotics-2，公布汽車工廠 20 小時料箱測試',
+    summary: '小米稱兩台機器人在單一工位連續作業 20 小時、折疊 3,294 個料箱。公開模擬榜與公司真機測試可用來比較不同能力。',
+    publishedAt: '2026-12-31 09:03',
+    updatedAt: '2026-12-31 09:03',
+    tags: ['小米', 'Xiaomi-Robotics-2', '具身智慧', '工業自動化', 'RoboCasa365'],
+    verified: true,
+    evidenceLevel: '官方確認',
+    evidenceNote: '小米正式發布，兩家具名媒體報導並比對測試條件。RoboCasa365 提供另一個仿真比較場，沒有驗證工廠運轉時數或料箱量。',
+    body: [
+      { heading: '發布與真機測試', text: '小米 12 月 30 日發布新一代機器人基礎模型 Xiaomi-Robotics-2。據團隊紀錄，在小米汽車工廠一個料箱工位上，兩台機器人連續 20 小時自主折疊 3,294 個料箱。公司另挑出 48 項真機開放任務做定量測試，報告平均任務進度 78.1%、成功率 54.2%。兩個數字衡量的分別是完成了多少步驟和整項任務是否成功。', citations: [1, 2, 4] },
+      { heading: '仿真、特定工位和陌生任務', text: 'RoboCasa365 獨立維護榜單，現列這款模型在模擬廚房任務中有 69.2% 的整體成功率。小米另在六項真機複雜任務上比較微調資料量，表示平均每項不足兩小時的示範資料可追平部分基線使用全量資料的表現。快科技補述系統如何用觀測與先前動作生成連續控制。不同測試使用的環境、工作與資源不同，成績應依各自設定解讀。', citations: [1, 2, 3, 4] },
+      { heading: '綜合判讀', text: '20 小時案例把評估拉到工位節拍與長時間運行。採購方下一步可比較不同物料批次、夾具和產線下的吞吐量、停機與人工介入頻率，以及換線時需要補多少示範。單一工位已展示的運作與 48 項任務的成功率，可作為兩個不同的驗收基準。', citations: [1, 2, 3, 4] },
+    ],
+    sources: xiaomiRobotics2Sources,
+  },
+  {
+    id: 'qianjue-robotics-b1-2026-12-30',
+    image: '/news/qianjue-robotics-b1.png',
+    imageAlt: '酒紅色工作檯上一支機器人夾爪與幾個供操作的零件',
+    category: '具身智慧與投資',
+    title: '南京千訣科技公布數億元人民幣 B1 輪，投入可跨機型的機器人模型',
+    summary: '三家產業及財經媒體核對輪次與投資方。公司希望透過預測式世界模型和操作介面，讓不同機器人共用部分感知與決策能力。',
+    publishedAt: '2026-12-31 09:03',
+    updatedAt: '2026-12-31 09:03',
+    tags: ['千訣科技', '世界模型', '具身智慧', '創投', 'Polibrain'],
+    verified: true,
+    evidenceLevel: '多方證實',
+    evidenceNote: '蓋世汽車、科創板日報與 DoNews 各自報導同一融資。精確金額、估值與交易文件未公開。10 月產品報導只用於背景。',
+    body: [
+      { heading: '三方核對的融資資訊', text: '12 月 30 日，蓋世汽車、科創板日報與 DoNews 報導南京千訣科技近期完成 B1 輪，金額為數億元人民幣，參與方包括南京市創新投資集團、鐘山科創基金與追加投資的英諾基金。資金擬用於預測式世界模型、產品迭代、招募及產業化。公開報導沒有拆出個別出資額或投後估值。', citations: [1, 2, 3] },
+      { heading: '模型供應商要交付什麼', text: '千訣在 10 月公布 Polibrain，希望讓機器人預測動作後的物理狀態，並透過 PoliAct 介面向設備輸出操作資訊。蓋世汽車引述公司副總經理指出，介面的實用性取決於能否理解各類設備和現場。科創板日報則引述券商觀點指出，物理互動資料取得成本高，能否靠更多資料穩定提升跨場景表現仍待驗證。', citations: [1, 2, 3, 4] },
+      { heading: '綜合判讀', text: '這輪募資讓供應商有資源擴展模型與整合服務。對設備商及使用端，較可比較的里程碑包括新機型需要多少部署工時、是否能用同一資料流程驗收，以及服務成功率在廠區更換後如何維持。媒體列出的適配機種與試點，可用來找驗證對象，出貨、付費與續約規模仍待公開。', citations: [1, 2, 3] },
+    ],
+    sources: qianjueRoboticsFundingSources,
+  },
   {
     id: 'us-house-frontier-ai-hearing-2026-12-29',
     image: '/news/us-house-frontier-ai-hearing.png',
@@ -12881,6 +12962,110 @@ export const articles: Article[] = [
 
 export const calendarEvents = [
   {
+    id: 339,
+    date: '2026-12-30',
+    title: '投審會核准輝達、鴻海與緯創增資項目',
+    type: 'AI 基礎設施與投資',
+    company: '經濟部投資審議會',
+    status: '已確認',
+    format: '輝達在台商辦、鴻海美國 AI 機櫃實驗室與新產品導入、緯創美國伺服器製造',
+    source: taiwanAiInvestmentSources[0].url,
+  },
+  {
+    id: 340,
+    date: '2026-12-30',
+    title: '小米發布 Xiaomi-Robotics-2',
+    type: '具身智慧與產品發布',
+    company: 'Xiaomi Robotics',
+    status: '已確認',
+    format: '公司公布模型與汽車工廠測試，工廠數字為小米自測',
+    source: xiaomiRobotics2Sources[0].url,
+  },
+  {
+    id: 341,
+    date: '2026-12-30',
+    title: '南京千訣科技 B1 輪融資公開',
+    type: '具身智慧與投資',
+    company: '南京千訣科技',
+    status: '已確認',
+    format: '媒體核對數億元人民幣及投資方，精確交割日期未公開',
+    source: qianjueRoboticsFundingSources[0].url,
+  },
+  {
+    id: 342,
+    date: '2026-12-29',
+    title: '面壁智能公布 MiniCPM-o 5.5 模型權重',
+    type: '多模態模型與開放權重',
+    company: 'OpenBMB／面壁智能',
+    status: '已確認',
+    format: '12 月 23 日發表模型及開放 API；12 月 29 日另公開權重與部署指南',
+    source: 'https://github.com/OpenBMB/MiniCPM-o/blob/main/README_zh.md',
+  },
+  {
+    id: 343,
+    date: '2026-12-29',
+    title: '上海市公布 2027–2030 年資訊基礎設施行動方案',
+    type: 'AI 產業政策',
+    company: '上海市經濟和資訊化委員會',
+    status: '已確認',
+    format: '委員會網站標記 12 月 29 日公開；智算規模及十萬卡級叢集屬政策目標',
+    source: 'https://www.sheitc.sh.gov.cn/cyfz/20261229/7ccbdf452b884be28942ab90bb75e609.html',
+  },
+  {
+    id: 344,
+    date: '2027-01-04',
+    endDate: '2027-01-08',
+    title: 'WACV 2027 電腦視覺應用冬季會議',
+    type: '電腦視覺與研究',
+    company: 'IEEE／Computer Vision Foundation',
+    status: '已確認',
+    format: '美國佛羅里達州 Lake Buena Vista／主辦方公布會期',
+    source: 'https://wacv.thecvf.com/Conferences/2027/index.html',
+  },
+  {
+    id: 345,
+    date: '2027-02-17',
+    endDate: '2027-02-19',
+    title: 'SEMICON Korea 2027',
+    type: '半導體與 AI 供應鏈',
+    company: 'SEMI',
+    status: '已確認',
+    format: '南韓首爾 COEX 等場地／含半導體設備、材料及技術論壇',
+    source: 'https://www.semiconkorea.org/en/',
+  },
+  {
+    id: 346,
+    date: '2027-02-17',
+    endDate: '2027-02-19',
+    title: 'AI Engineer Europe 2027',
+    type: 'AI 工程與開發者大會',
+    company: 'AI Engineer',
+    status: '已確認',
+    format: '英國倫敦 ExCeL／主辦方公布三天會期及議程',
+    source: 'https://ai.engineer/europe/2027',
+  },
+  {
+    id: 347,
+    date: '2027-03-20',
+    endDate: '2027-03-22',
+    title: 'SRIA 2027 社交機器人與智慧代理國際會議',
+    type: '具身智慧與研究',
+    company: '臺灣社交機器人學會',
+    status: '已確認',
+    format: '台北／聚焦人機共存、社交機器人及智慧代理',
+    source: 'https://sria2027.fju.edu.tw/index.zh-TW.html',
+  },
+  {
+    id: 348,
+    date: '2027-01-24',
+    title: 'SRIA 2027 第一輪論文錄取通知改期',
+    type: 'AI 研究與徵稿',
+    company: '臺灣社交機器人學會',
+    status: '已確認',
+    format: '主辦方將原訂 1 月 15 日的通知移至 1 月 24 日；與第一輪投稿截止為不同節點',
+    source: 'https://sria2027.fju.edu.tw/index.zh-TW.html',
+  },
+  {
     id: 325,
     date: '2026-12-29',
     title: '美國眾議院委員會公布五位前沿 AI 執行長聽證安排',
@@ -17015,6 +17200,45 @@ const december29BriefingSourceUrls = new Set([
 ]);
 
 export const dailyBriefing = {
+  date: '2026 年 12 月 31 日',
+  updatedAt: '09:03',
+  readingMinutes: 5,
+  title: '台廠核准新一批 AI 投資，機器人模型走向工位驗證',
+  summary: '台北時間 12 月 30 日 09:03 至 12 月 31 日 09:03，有三件事通過查證。台灣投審會核准輝達、鴻海與緯創的增資案，小米公布新一代機器人模型與料箱工位試驗，千訣科技則宣布完成 B1 輪融資。',
+  lead: '年底兩條產業消息都指向現場交付。在伺服器供應鏈，投資案把商辦、機櫃驗證和製造拆成具體項目。在機器人業，工廠試驗開始報告連續作業時數，模型公司也在募資做跨機型整合。三則消息提供三類不同證據：主管機關核准、公司實測，以及已公開的融資訊息。[1][5][7][9][10]',
+  sections: [
+    {
+      heading: '今日全貌',
+      paragraphs: [
+        { text: '經濟部投審會 12 月 30 日核准 NVIDIA 在台增資新台幣 15 億元，用於商辦大樓地上權及開發。同一批核准案還包括緯創增資美國子公司 1.5 億美元，投入 AI 伺服器製造，以及鴻海透過美國子公司轉增資 Q-EDGE 1.88 億美元，在矽谷設 AI 機櫃實驗室和新產品導入產線。中央社和經濟日報核對各筆用途，鉅亨網補上台廠對美國和越南不同據點的配置。', citations: [1, 2, 3, 4] },
+        { text: '小米推出 Xiaomi-Robotics-2，公布兩台機器人在汽車工廠同一工位連續作業 20 小時、折疊 3,294 個料箱。公司另一組包含 48 項開放任務的真機試驗，整項任務成功率為 54.2%。獨立模擬榜 RoboCasa365 有 69.2% 的整體成功率，可與其他模型按榜單設定比較。三個數字各自回答持續作業、真機任務完成、模擬表現的問題。', citations: [5, 6, 7, 8] },
+        { text: '千訣科技近期完成數億元人民幣 B1 輪，三家原創報導均列南京市創新投資集團、鐘山科創基金與英諾基金。融資支持既有預測式世界模型的研發、產品與產業化。千訣希望透過 PoliAct 介面把感知、決策和操作能力接到不同設備，精確交易條件及規模化部署仍待公開。', citations: [9, 10, 11, 12] },
+      ],
+    },
+    {
+      heading: '消息關聯與市場影響',
+      paragraphs: [
+        { text: '鴻海的矽谷計畫把整櫃驗證和導入產線放在同一筆核准案，緯創的美國案則直接指向製造。機櫃完成原型驗證後，仍要經過設備進駐、客戶驗收與量產排程。對零組件商，實驗室和量產線的採購量級與驗收條件不同。相比之下，輝達在台案的文件用途是商辦，下一步可從地上權取得和開發程序觀察。把三家公司增資視為同一類產能訊號，會高估眼前已可供應的設備。', citations: [1, 2, 3, 4] },
+        { text: '小米與千訣從兩個方向碰到整合問題。小米用自己可控制的汽車工位驗證連續作業，展示在已知環境把模型動作接進節拍的可行性。千訣把模型能力做成其他設備可呼叫的介面，潛在客戶較廣，但要為不同感測器、夾具與安全流程付出實作成本。對工廠或系統整合商，兩條路線可用相同驗收條件比較，例如異常多久能恢復、每次換線需多少工時，以及能否在另一廠區重現。', citations: [5, 6, 8, 9, 10, 11] },
+        { text: '評估具身模型時，幾種資料可互相補足。仿真用同一套任務方便比對模型，實際部署還要測感測器誤差和意外停機。小米公布的六項微調比較可以做為估算資料收集成本的起點；千訣的融資則有助擴充可用工程人力。模型商公開的適配清單可用來挑選試驗設備，客戶營運預算仍要看長期維護、現場支援及每次更換工序帶來的實際開銷。', citations: [5, 6, 7, 9, 10, 11] },
+      ],
+    },
+    {
+      heading: '未確定處與後續觀察',
+      paragraphs: [
+        { text: '伺服器案先追資金實際到位、場地啟用、設備採購及客戶驗收。機器人案則追小米是否公布換線和故障紀錄，以及千訣能否揭露多據點付費驗收、部署週期和跨機型維護責任。若新測試只增加一次展示，能回答的問題仍限當下的工位和任務。可持續觀察的是同一套流程能否在另一批物料或另一座工廠維持可接受的錯誤率和成本。', citations: [1, 3, 5, 7, 9, 10, 11] },
+      ],
+    },
+  ],
+  conclusion: '本期可核對的是主管機關批准三筆不同用途的投資、單一工位的長時試驗，以及一輪有列名出資者的募資。再往前一步，要看製造端能否提出量產驗收，模型端能否在不同設備和環境重複交付。這兩項會決定宣布的投入如何轉化為企業可用的產能。[1][5][7][9][10]',
+  sources: [
+    ...taiwanAiInvestmentSources,
+    ...xiaomiRobotics2Sources,
+    ...qianjueRoboticsFundingSources,
+  ].map(({ name, title, url, type }, index) => ({ id: index + 1, name, title, url, type })),
+};
+
+export const dailyBriefing20261230 = {
   date: '2026 年 12 月 30 日',
   updatedAt: '09:03',
   readingMinutes: 5,

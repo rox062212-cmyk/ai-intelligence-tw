@@ -2237,3 +2237,24 @@
 - 根據參院公開排程及當日報導，將 Lutnick 12 月 17 日的節點從預計閉門訪談更新為已舉行的公開聽證。來源：https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/ 、https://www.investing.com/news/stock-market-news/four-takeaways-from-commerce-secretary-lutnicks-testimony-on-nvidia-5093236
 - 依原始文件補正四個歷史節點：NVIDIA Nemotron 3.5 Decision 於 12 月 15 日上架、歐盟第 50(2) 條對既有系統的過渡期於 12 月 2 日屆滿、AWS Quick Docs 於 11 月 29 日開放申請、LangChain 於 11 月 20 日發表新一波 LangSmith 能力。保留原事件編號。
 - CES、AAAI、MWC、GTC、ICLR、SAIS、CVPR、日內瓦兩個峰會沿用主辦方日期。歐盟 2 月 5 日非正式會議已列於歐洲理事會官網，AI 議程仍為預計；S.6088 完成成法的正式登錄及 Megaspeed 後續開庭仍維持待核。比利時 Farciennes 許可案排程仍為 1 月 7 日。未發現其他足以確認的延期或取消。
+
+## 2026-12-31 檢查（09:03 CST）
+
+研究窗口為 2026-12-30 09:03 至 2026-12-31 09:03（台北時間）。查核政府與法院、企業發布、具名媒體、公開基準、研究及開發者線索。三件事通過發布門檻：台灣投審會核准輝達、鴻海與緯創增資，小米發布 Xiaomi-Robotics-2，以及南京千訣科技 B1 輪公開。日報連回三篇文章採用的 12 筆免費來源。
+
+### 保留待查或補入歷史的線索
+
+- **面壁 MiniCPM-o 5.5**。12 月 30 日有多篇報導，但 OpenBMB 開放權重公告在台北 12 月 29 日 23:14 左右已公開，API 更早釋出。補日曆權重節點，後續可核對第三方延遲、工具調用與硬體需求。來源：https://github.com/OpenBMB/MiniCPM-o/blob/main/README_zh.md 、https://www.arex-research.com/articles/c575a335-4b0a-4f66-a164-c1d0fab9586b
+- **上海智算叢集規劃**。經信委原文標記發布日為 12 月 29 日，12 月 30–31 日為媒體跟進。補入歷史日曆，十萬卡級叢集和 500 EFlops（FP16）均屬政策目標。來源：https://www.sheitc.sh.gov.cn/cyfz/20261229/7ccbdf452b884be28942ab90bb75e609.html 、https://www.cls.cn/detail/2577193
+- **Meta Alexandr Wang 私下談話**。具名報導可查，王本人道歉貼文時間為台北 12 月 30 日約 06:36，先於本期窗口。後續報導尚未提供新的治理措施或正式政策變更。來源：https://x.com/alexandr_wang/status/2138041488231879045 、https://www.thewrap.com/industry-news/tech/meta-ai-chief-alexandr-wang-apologizes-for-calling-humans-slur-stupid-at-tech-retreat/
+- **優艾智合延期與元點 M1 下線活動**。前者的港交所通知為 12 月 28 日，後者的蘇州交付儀式為 12 月 29 日。晚出的報導分析較早事件，未查到新的上市日期或可獨立核對的零售交付明細。來源：https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1228/2026122801172_c.pdf 、https://finance.eastmoney.com/a/202612303967254792.html 、https://www.thepaper.cn/newsDetail_forward_34811950
+- **通用模型駕駛場地測試**。Axios 具名報導測試設計和封閉場地結果，找到的二手頁近期主要沿用同一路線。尚缺可閱讀的完整實驗紀錄及第三條獨立證據，留待追查。來源：https://www.axios.com/2026/12/30/ai-language-models-drive-car-test
+- **緬因州 Eastport 海底資料中心**。美聯社當期報導包含新採訪，但市府禁令、開發提案和在地反對聲音多為較早程序。優先追蹤公開許可或議決紀錄及生效日。來源：https://apnews.com/article/ebfb06490f3f1845c2fffbe2fef20a2c 、https://themainemonitor.org/analysis-finds-eastport-voter-approval-data-projects-unlawful/
+- **Google、Anthropic 與美國聽證後續**。延伸報導圍繞已發布的 Google 測試環境揭露、Claude 裝置測試及 2 月 9 日國會聽證。未見窗口內可核的新增事故範圍、受影響資料或聽證變動。
+
+### AI 日曆核對
+
+- 區間為 2026-07-04 至 2027-06-29。保留所有歷史，核對資料區間、即將到來的主辦方排程和未決事項。新增三則當期事件、MiniCPM-o 與上海政策兩個歷史節點，及 WACV、SEMICON Korea、AI Engineer Europe、SRIA 和 SRIA 改期節點，合計 10 筆。
+- SRIA 主辦方把第一輪論文錄取通知由 2027 年 1 月 15 日移至 1 月 24 日，會期仍為 3 月 20–22 日。來源：https://sria2027.fju.edu.tw/index.zh-TW.html
+- 核對 CES、AAAI、MWC、GTC 及 CVPR，未見日期變動。NeurIPS 2026 保留三站歷史日期。另核對 Google Cloud Next 與 Databricks Data + AI Summit 的既有會期。來源：https://www.ces.tech/ 、https://aaai.org/conference/aaai/aaai-27/ 、https://www.mwcbarcelona.com/about 、https://www.nvidia.com/gtc/ 、https://cvpr.thecvf.com/Conferences/2027/Dates 、https://neurips.cc/Conferences/2026/Dates 、https://cloud.google.com/blog/topics/google-cloud-next/google-cloud-next-27-registration-is-open 、https://www.databricks.com/dataaisummit
+- S.6088 仍維持預計 1 月 1 日成法，GPO 查到的文本是登錄法案。新加坡法院可核對 Megaspeed 的 12 月 28 日庭期，2 月 22 日日期仍依媒體報導列預計。來源：https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm 、https://www.judiciary.gov.sg/hearing-list/hearing-list-details/ds-4-100001952658
